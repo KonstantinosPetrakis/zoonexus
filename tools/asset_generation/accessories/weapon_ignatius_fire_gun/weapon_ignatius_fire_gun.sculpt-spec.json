@@ -1,0 +1,88 @@
+{
+  "targetName": "Ignatius’s fire gun",
+  "targetId": "weapon_ignatius_fire_gun",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/ignatius/front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      0.44,
+      0.5,
+      1.08
+    ],
+    "features": [
+      "Side silhouette follows the curved iron vessel with an inset amber center.",
+      "Dark iron sides and scorched copper vents give the receiver a broad profile.",
+      "Lower handle ends at the palm anchor, with a second support point forward."
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/ignatius/front.jpg",
+      "notes": "Costume palette and original character silhouette."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "furnace_shell",
+      "primitive": "lathe",
+      "level": "macro",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Side silhouette follows the curved iron vessel with an inset amber center."
+    },
+    {
+      "id": "heavy_receiver",
+      "primitive": "box",
+      "level": "meso",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Dark iron sides and scorched copper vents give the receiver a broad profile."
+    },
+    {
+      "id": "bound_grip",
+      "primitive": "curve-sweep",
+      "level": "meso",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Lower handle ends at the palm anchor, with a second support point forward."
+    }
+  ],
+  "materials": [
+    {
+      "id": "iron",
+      "baseColor": "#55544b",
+      "roughness": 0.63,
+      "metalness": 0.38
+    },
+    {
+      "id": "ember",
+      "baseColor": "#ff7130",
+      "roughness": 0.72,
+      "metalness": 0
+    }
+  ],
+  "proceduralStrategy": [
+    "Side silhouette follows the curved iron vessel with an inset amber center.",
+    "Dark iron sides and scorched copper vents give the receiver a broad profile.",
+    "Lower handle ends at the palm anchor, with a second support point forward."
+  ],
+  "assumptions": [
+    "Original fantastical forge-tool design derived from the reference armor’s black iron and burnt copper. The origin is at the right grip. +Z points out of the furnace opening."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "weapon_ignatius_fire_gun.glb"
+    }
+  ]
+}

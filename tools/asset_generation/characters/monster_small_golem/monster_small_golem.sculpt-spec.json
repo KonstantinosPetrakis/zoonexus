@@ -1,0 +1,701 @@
+{
+  "targetName": "Scarecrow Bandit",
+  "targetId": "monster_small_golem",
+  "schemaVersion": "2.1",
+  "sourceImage": "./monster_small_golem_turnaround.jpg",
+  "references": [{"file": "./monster_small_golem_turnaround.jpg", "role": "base", "panelBoundariesPx": [765, 1407]}],
+  "suitability": "conditional",
+  "coordinateFrame": {"up": "+Y", "forward": "+Z", "handedness": "right", "units": "meters", "origin": "Ground plane beneath torso"},
+  "referenceCamera": {
+    "projection": "orthographic",
+    "width": 2172,
+    "height": 724,
+    "views": {
+      "front": {"eye": [0, 0, 1], "panel": 0, "cropBoundsPx": [0, 0, 765, 724]},
+      "profile": {"eye": [1, 0, 0], "panel": 1, "cropBoundsPx": [765, 0, 1407, 724]},
+      "rear": {"eye": [0, 0, -1], "panel": 2, "cropBoundsPx": [1407, 0, 2172, 724]}
+    }
+  },
+  "silhouette": {"pose": "T-pose", "widthToHeight": 1.06, "proportionSource": "Read from the turnaround panels"},
+  "preSpecAssessment": {
+    "objectClass": {"primaryType": "Scarecrow Bandit", "primaryDomain": "character"},
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 3,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 3,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {"macroComponents": 4, "mesoComponents": 4, "microFeatureGroups": 8, "materialLayers": 5, "repetitionSystems": 1}
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 4.55,
+      "proportions": {"headUnit": 0.22, "legs": 2.05, "torso": 2.5, "shoulderWidth": 1.09, "hipWidth": 1.05},
+      "pose": {"type": "T-pose"},
+      "source": "Approximate landmarks from the front and profile drawings",
+      "faceLandmarks": {"eyeLine": 0.49, "noseBase": 0.64, "mouthLine": 0.77, "source": "Approximate positions relative to skull extents"}
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": ["macro", "meso", "micro"],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Moderate depth beneath clothing, with more detail where repeated meshes define the silhouette."
+    },
+    "detailInventory": {
+      "details": [
+        {
+          "id": "body-form",
+          "name": "Short faded rust bib, burlap shoulders",
+          "kind": "contour",
+          "description": "Short faded rust bib, burlap shoulders",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "body",
+          "mapsTo": {"ref": "body/body-form"}
+        },
+        {
+          "id": "head-form",
+          "name": "Round burlap sack with crossed button eyes",
+          "kind": "contour",
+          "description": "Round burlap sack with crossed button eyes",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "head",
+          "mapsTo": {"ref": "head/head-form"}
+        },
+        {
+          "id": "legs-form",
+          "name": "Slender bent dowels and wrapped boots",
+          "kind": "contour",
+          "description": "Slender bent dowels and wrapped boots",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "legs",
+          "mapsTo": {"ref": "legs/legs-form"}
+        },
+        {
+          "id": "arms-form",
+          "name": "Long thin timber arms and rolled sleeves",
+          "kind": "contour",
+          "description": "Long thin timber arms and rolled sleeves",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "arms",
+          "mapsTo": {"ref": "arms/arms-form"}
+        },
+        {
+          "id": "hat-form",
+          "name": "Short lopsided ochre cap with straw under brim",
+          "kind": "contour",
+          "description": "Short lopsided ochre cap with straw under brim",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "hat",
+          "mapsTo": {"ref": "hat/hat-form"}
+        },
+        {
+          "id": "belt-form",
+          "name": "Twisted rope with offset knot",
+          "kind": "contour",
+          "description": "Twisted rope with offset knot",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "belt",
+          "mapsTo": {"ref": "belt/belt-form"}
+        },
+        {
+          "id": "patches-form",
+          "name": "Square patches and coarse stitches",
+          "kind": "contour",
+          "description": "Square patches and coarse stitches",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "patches",
+          "mapsTo": {"ref": "patches/patches-form"}
+        },
+        {
+          "id": "wrappers-form",
+          "name": "Straw tufts and linen wrapping at wrists and ankles",
+          "kind": "contour",
+          "description": "Straw tufts and linen wrapping at wrists and ankles",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "wrappers",
+          "mapsTo": {"ref": "wrappers/wrappers-form"}
+        }
+      ],
+      "targetMinDetails": 8
+    }
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Standalone bind-pose GLB at the entity visual height, with a grounded feet or hoof baseline.",
+      "The silhouette and the named character features read from front, profile, rear and three-quarter views.",
+      "Keep the base joints and body geometry shared with any Primal Harvest variant."
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "mesoComponents": 4,
+      "microFeatureGroups": 8,
+      "materialLayers": 3,
+      "repetitionSystems": 1,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "hat",
+        "name": "Short lopsided ochre cap with straw under brim",
+        "required": true,
+        "qualityCriteria": ["Short lopsided ochre cap with straw under brim"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "belt",
+        "name": "Twisted rope with offset knot",
+        "required": true,
+        "qualityCriteria": ["Twisted rope with offset knot"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "patches",
+        "name": "Square patches and coarse stitches",
+        "required": true,
+        "qualityCriteria": ["Square patches and coarse stitches"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "wrappers",
+        "name": "Straw tufts and linen wrapping at wrists and ankles",
+        "required": true,
+        "qualityCriteria": ["Straw tufts and linen wrapping at wrists and ankles"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      }
+    ],
+    "requiredRepeatedSystems": ["Short lopsided ochre cap with straw under brim"],
+    "requiredMaterialLayers": ["burlap", "coat", "straw", "wood", "buttons"],
+    "blockerConditions": ["An appendage floats, intersects visibly or breaks its bind-pose silhouette."]
+  },
+  "componentTree": [
+    {
+      "id": "body",
+      "name": "Short faded rust bib, burlap shoulders",
+      "parent": null,
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Short faded rust bib, burlap shoulders",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "burlap",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#bd985c"],
+        "finish": "opaque",
+        "notes": "Short faded rust bib, burlap shoulders",
+        "dominantAlbedo": "rgba(189, 152, 92, 1)",
+        "secondaryAlbedo": "rgba(155, 76, 48, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "body-form",
+          "name": "Short faded rust bib, burlap shoulders",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "actionProfile": {"animationRole": "root", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "head",
+      "name": "Round burlap sack with crossed button eyes",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Round burlap sack with crossed button eyes",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "burlap",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#bd985c"],
+        "finish": "opaque",
+        "notes": "Round burlap sack with crossed button eyes",
+        "dominantAlbedo": "rgba(189, 152, 92, 1)",
+        "secondaryAlbedo": "rgba(155, 76, 48, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "head-form",
+          "name": "Round burlap sack with crossed button eyes",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-head",
+        "localStart": [0, 0.32, 0.008],
+        "localEnd": [0, 0.32, 0.008],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "legs",
+      "name": "Slender bent dowels and wrapped boots",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Slender bent dowels and wrapped boots",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "burlap",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#bd985c"],
+        "finish": "opaque",
+        "notes": "Slender bent dowels and wrapped boots",
+        "dominantAlbedo": "rgba(189, 152, 92, 1)",
+        "secondaryAlbedo": "rgba(155, 76, 48, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "legs-form",
+          "name": "Slender bent dowels and wrapped boots",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-legs",
+        "localStart": [0.062, 0.001, 0],
+        "localEnd": [0.062, 0.001, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "arms",
+      "name": "Long thin timber arms and rolled sleeves",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Long thin timber arms and rolled sleeves",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "burlap",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#bd985c"],
+        "finish": "opaque",
+        "notes": "Long thin timber arms and rolled sleeves",
+        "dominantAlbedo": "rgba(189, 152, 92, 1)",
+        "secondaryAlbedo": "rgba(155, 76, 48, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "arms-form",
+          "name": "Long thin timber arms and rolled sleeves",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-arms",
+        "localStart": [0.114, 0.202, 0.005],
+        "localEnd": [0.114, 0.202, 0.005],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "hat",
+      "name": "Short lopsided ochre cap with straw under brim",
+      "parent": "head",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Short lopsided ochre cap with straw under brim",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#9b4c30"],
+        "finish": "opaque",
+        "notes": "Short lopsided ochre cap with straw under brim",
+        "dominantAlbedo": "rgba(155, 76, 48, 1)",
+        "secondaryAlbedo": "rgba(213, 163, 73, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "hat-form",
+          "name": "Short lopsided ochre cap with straw under brim",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "head-hat",
+        "localStart": [0, 0.107, -0.006],
+        "localEnd": [0, 0.107, -0.006],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "belt",
+      "name": "Twisted rope with offset knot",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "tube",
+      "topologyClass": "fiber-strand",
+      "topologyRationale": "Twisted rope with offset knot",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "straw",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#d5a349"],
+        "finish": "opaque",
+        "notes": "Twisted rope with offset knot",
+        "dominantAlbedo": "rgba(213, 163, 73, 1)",
+        "secondaryAlbedo": "rgba(105, 70, 34, 1)",
+        "materialClass": "wood",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "belt-form", "name": "Twisted rope with offset knot", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-belt",
+        "localStart": [0, 0.027, 0],
+        "localEnd": [0, 0.027, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "patches",
+      "name": "Square patches and coarse stitches",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Square patches and coarse stitches",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "wood",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#694622"],
+        "finish": "opaque",
+        "notes": "Square patches and coarse stitches",
+        "dominantAlbedo": "rgba(105, 70, 34, 1)",
+        "secondaryAlbedo": "rgba(73, 50, 36, 1)",
+        "materialClass": "wood",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "patches-form",
+          "name": "Square patches and coarse stitches",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-patches",
+        "localStart": [0.103, -0.063, 0.099],
+        "localEnd": [0.103, -0.063, 0.099],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "wrappers",
+      "name": "Straw tufts and linen wrapping at wrists and ankles",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Straw tufts and linen wrapping at wrists and ankles",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "buttons",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#493224"],
+        "finish": "opaque",
+        "notes": "Straw tufts and linen wrapping at wrists and ankles",
+        "dominantAlbedo": "rgba(73, 50, 36, 1)",
+        "secondaryAlbedo": "rgba(189, 152, 92, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "wrappers-form",
+          "name": "Straw tufts and linen wrapping at wrists and ankles",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-wrappers",
+        "localStart": [0.414, 0.202, 0.005],
+        "localEnd": [0.414, 0.202, 0.005],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    }
+  ],
+  "materials": [
+    {
+      "id": "burlap",
+      "color": "#bd985c",
+      "roughness": {"base": 0.9, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#bd985c", "secondary": ["#9b4c30"]},
+      "localOverrides": [{"id": "burlap-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "coat",
+      "color": "#9b4c30",
+      "roughness": {"base": 0.89, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#9b4c30", "secondary": ["#d5a349"]},
+      "localOverrides": [{"id": "coat-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "straw",
+      "color": "#d5a349",
+      "roughness": {"base": 0.92, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#d5a349", "secondary": ["#694622"]},
+      "localOverrides": [{"id": "straw-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "wood",
+      "color": "#694622",
+      "roughness": {"base": 0.87, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#694622", "secondary": ["#493224"]},
+      "localOverrides": [{"id": "wood-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "buttons",
+      "color": "#493224",
+      "roughness": {"base": 0.77, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#493224", "secondary": ["#bd985c"]},
+      "localOverrides": [{"id": "buttons-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    }
+  ],
+  "performanceBudget": {"targetTriangles": 13000},
+  "proceduralStrategy": [
+    "Build closed local forms with rounded lofts, tapered sweeps and separate fitted shells.",
+    "Use broad vertex-color albedo and standard roughness/metalness. Infer the underside and hidden surfaces."
+  ],
+  "glbExports": [{"variant": "base", "file": "monster_small_golem.glb"}],
+  "assumptions": ["Underside, occluded mating surfaces and depth between panels are inferred."],
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": ["key light", "fill light", "rim light", "HDRI/environment reflection", "contact shadow"],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Short faded rust bib, burlap shoulders",
+      "Round burlap sack with crossed button eyes",
+      "Slender bent dowels and wrapped boots",
+      "Long thin timber arms and rolled sleeves",
+      "Short lopsided ochre cap with straw under brim",
+      "Twisted rope with offset knot",
+      "Square patches and coarse stitches",
+      "Straw tufts and linen wrapping at wrists and ankles"
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"]
+  },
+  "actionReadiness": {"contract": "Named transform groups with stable rest pivots. Bind-pose draft for downstream skinning."},
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "featureReviewPolicy": {"enabled": true, "maxCriticalFeaturesPerPass": 5, "maxImportantFeaturesPerPass": 3}
+    }
+  },
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Set orthographic proportions and bind-pose footprint.",
+      "componentRefs": ["body", "head", "legs", "arms"],
+      "acceptance": ["Set orthographic proportions and bind-pose footprint."]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Fit appendage roots, joints and shells to the body.",
+      "componentRefs": ["body", "head", "legs", "arms", "hat", "belt", "patches", "wrappers"],
+      "acceptance": ["Fit appendage roots, joints and shells to the body."]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Block PBR finishes and silhouette-defining color regions.",
+      "componentRefs": ["body", "head", "legs", "arms", "hat", "belt", "patches", "wrappers"],
+      "acceptance": ["Block PBR finishes and silhouette-defining color regions."]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Check dark and light values under soft neutral light.",
+      "componentRefs": ["body", "head", "legs", "arms", "hat", "belt", "patches", "wrappers"],
+      "acceptance": ["Check dark and light values under soft neutral light."]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Preserve independent anatomical groups when merging by finish.",
+      "componentRefs": ["body", "head", "legs", "arms", "hat", "belt", "patches", "wrappers"],
+      "acceptance": ["Preserve independent anatomical groups when merging by finish."]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Verify the merged export against its triangle budget.",
+      "componentRefs": ["body", "head", "legs", "arms", "hat", "belt", "patches", "wrappers"],
+      "acceptance": ["Verify the merged export against its triangle budget."]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": ["blockout", "structural-pass", "material-pass", "lighting-pass", "interaction-pass", "optimization-pass"],
+    "currentPass": "blockout",
+    "completedPasses": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-real-time",
+    "materialPass": {
+      "albedo": "broad palette bands and shape-directed vertex tones",
+      "reflectance": "opaque glTF PBR with per-finish roughness and metalness",
+      "source": "front, profile and rear painted panels. Occluded colors inferred from adjacent panels."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "anatomy-proportion",
+      "name": "T-pose proportions",
+      "tier": "critical",
+      "passIds": ["blockout"],
+      "componentRefs": ["body", "head", "legs", "arms"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "face-landmark-placement",
+      "name": "Round burlap sack with crossed button eyes",
+      "tier": "critical",
+      "passIds": ["structural-pass"],
+      "componentRefs": ["head"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "pose-silhouette",
+      "name": "Short lopsided ochre cap with straw under brim",
+      "tier": "critical",
+      "passIds": ["blockout", "structural-pass"],
+      "componentRefs": ["legs", "arms", "hat"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "outfit-and-palette",
+      "name": "belt, patches, wrappers",
+      "tier": "critical",
+      "passIds": ["material-pass"],
+      "componentRefs": ["hat", "belt", "patches", "wrappers"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    }
+  ],
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "imageRegion": {"x": 0.0, "y": 0, "width": 0.35220994475138123, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Short lopsided ochre cap with straw under brim"],
+      "confidence": 0.85
+    },
+    {
+      "id": "profile",
+      "view": "profile",
+      "imageRegion": {"x": 0.35220994475138123, "y": 0, "width": 0.2955801104972376, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Short lopsided ochre cap with straw under brim"],
+      "confidence": 0.85
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "imageRegion": {"x": 0.6477900552486188, "y": 0, "width": 0.35220994475138123, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Short lopsided ochre cap with straw under brim"],
+      "confidence": 0.85
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "head-repeat",
+      "name": "Cross-stitch both button eyes and space short stitches along the grin.",
+      "componentRefs": ["head"],
+      "distribution": "Cross-stitch both button eyes and space short stitches along the grin.",
+      "evidenceRefs": ["front", "profile", "rear"]
+    }
+  ],
+  "lightingFromPhoto": [
+    "Large neutral area key above and forward.",
+    "Soft opposing fill with even exposure.",
+    "Soft rear edge light, neutral tone mapping and an orthographic ground-contact check. Inspect the foot contact shadow."
+  ]
+}

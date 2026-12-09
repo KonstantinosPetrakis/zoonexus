@@ -1,0 +1,93 @@
+{
+  "targetName": "Lily’s hip quiver and harness",
+  "targetId": "gear_lily_quiver",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/lily/lily_front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      0.28,
+      0.87,
+      0.28
+    ],
+    "features": [
+      "open leather lip",
+      "rolled leather edging",
+      "quiver leaf trim",
+      "four carrot arrows",
+      "crossbody strap",
+      "hip pouch"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/lily/lily_front.jpg",
+      "notes": "Carrot quiver detail and its leather-and-leaf construction."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "quiver",
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A double-wall revolved profile models the open mouth and closed base.",
+      "level": "macro"
+    },
+    {
+      "id": "arrows",
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four arrows sit with their heads in the sleeve and their leaf fletching visible.",
+      "level": "meso"
+    },
+    {
+      "id": "strap",
+      "primitive": "curve-sweep",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The harness follows the front and back of Lily’s rest-pose torso.",
+      "level": "meso"
+    }
+  ],
+  "materials": [
+    {
+      "id": "base",
+      "name": "Vegetal and leather finish",
+      "baseColor": "#a7653b",
+      "roughness": 0.82,
+      "metalness": 0
+    }
+  ],
+  "proceduralStrategy": [
+    "open leather lip",
+    "rolled leather edging",
+    "quiver leaf trim",
+    "four carrot arrows",
+    "crossbody strap",
+    "hip pouch"
+  ],
+  "assumptions": [
+    "The quiver has a local hip_mount. The harness is already in Lily’s rest-pose coordinates."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "gear_lily_quiver.glb"
+    },
+    {
+      "variant": "harness",
+      "file": "gear_lily_harness.glb"
+    }
+  ]
+}

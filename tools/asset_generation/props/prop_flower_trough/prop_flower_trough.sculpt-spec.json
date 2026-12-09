@@ -1,0 +1,5253 @@
+{
+  "targetName": "Rustic Ivy Flower Trough",
+  "targetId": "prop_flower_trough",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./prop_flower_trough.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": -12,
+      "pitch": 15,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Rustic Ivy Flower Trough",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "wood",
+        "unknown"
+      ],
+      "notes": "A wide cedar planter with sloping wooden walls, a continuous rim, trailing ivy and individual blue plant flowers."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 9,
+        "microFeatureGroups": 13,
+        "materialLayers": 5,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Build a wide low wooden container with actual recessed planting soil under the plank lip.",
+        "Fold ivy leaves into the foliage crown and make three visible stem falls along the front.",
+        "Keep the planter and ivy shape steady across sky-blue, dusty red or gold sunflower plantings."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A wide cedar planter with sloping wooden walls, a continuous rim, trailing ivy and individual blue plant flowers."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "long-side-boards-long-side-boards-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "long-side-boards-long-side-boards-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Long upper and lower planks surround the planting bed.",
+          "confidence": 0.9
+        },
+        {
+          "id": "end-grain-panels-end-grain-panels-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "end-grain-panels-end-grain-panels-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "End planks taper back to the trough rim.",
+          "confidence": 0.9
+        },
+        {
+          "id": "reinforced-rim-reinforced-rim-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "reinforced-rim-reinforced-rim-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Thick warm cedar rim surrounds the exposed soil.",
+          "confidence": 0.9
+        },
+        {
+          "id": "standing-feet-and-cleats-standing-feet-and-cleats-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "standing-feet-and-cleats-standing-feet-and-cleats-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Low feet keep the wooden floor above ground.",
+          "confidence": 0.9
+        },
+        {
+          "id": "corner-posts-and-nails-corner-posts-and-nails-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "corner-posts-and-nails-corner-posts-and-nails-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Reinforcing corner posts frame plank edges.",
+          "confidence": 0.9
+        },
+        {
+          "id": "planter-soil-planter-soil-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "planter-soil-planter-soil-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Soil is recessed below the top rails.",
+          "confidence": 0.9
+        },
+        {
+          "id": "foliage-underplanting-foliage-underplanting-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "foliage-underplanting-foliage-underplanting-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Basal low leafy clumps form a dense body.",
+          "confidence": 0.9
+        },
+        {
+          "id": "pointed-upper-leaves-pointed-upper-leaves-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "pointed-upper-leaves-pointed-upper-leaves-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Three wide folded leaves per station break foliage silhouettes.",
+          "confidence": 0.9
+        },
+        {
+          "id": "flower-stems-flower-stems-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "flower-stems-flower-stems-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Slender flower stems rise from the loam.",
+          "confidence": 0.9
+        },
+        {
+          "id": "layered-flower-petals-layered-flower-petals-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "layered-flower-petals-layered-flower-petals-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Visible closed tapered petals open toward the camera.",
+          "confidence": 0.9
+        },
+        {
+          "id": "visible-pollen-centers-visible-pollen-centers-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "visible-pollen-centers-visible-pollen-centers-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Raised warm flower centers distinguish petal shapes.",
+          "confidence": 0.9
+        },
+        {
+          "id": "hanging-ivy-stems-hanging-ivy-stems-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "hanging-ivy-stems-hanging-ivy-stems-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Continuous dark green stems reach down from the planter.",
+          "confidence": 0.9
+        },
+        {
+          "id": "draped-ivy-leaves-draped-ivy-leaves-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "draped-ivy-leaves-draped-ivy-leaves-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Three individually folded leaves per ivy fall hang across the wood.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./prop_flower_trough.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Build a wide low wooden container with actual recessed planting soil under the plank lip.",
+      "Fold ivy leaves into the foliage crown and make three visible stem falls along the front.",
+      "Keep the planter and ivy shape steady across sky-blue, dusty red or gold sunflower plantings."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Build a wide low wooden container with actual recessed planting soil under the plank lip."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Fold ivy leaves into the foliage crown and make three visible stem falls along the front."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the planter and ivy shape steady across sky-blue, dusty red or gold sunflower plantings."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Build a wide low wooden container with actual recessed planting soil under the plank lip.",
+      "Fold ivy leaves into the foliage crown and make three visible stem falls along the front.",
+      "Keep the planter and ivy shape steady across sky-blue, dusty red or gold sunflower plantings."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "prop_flower_trough-silhouette",
+      "name": "Build a wide low wooden container with actual recessed planting soil under the plank lip.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_flower_trough-structure",
+      "name": "Fold ivy leaves into the foliage crown and make three visible stem falls along the front.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_flower_trough-finish",
+      "name": "Keep the planter and ivy shape steady across sky-blue, dusty red or gold sunflower plantings.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "All flowers and ivy are static, solid petal and leaf geometry. The sunflower variation has different petal geometry and bloom count."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [2.4, 0.95, 1]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A wide cedar planter with sloping wooden walls, a continuous rim, trailing ivy and individual blue plant flowers.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Open soil bed reads in gaps between plants. Low feet retain a ground gap beneath the planter."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Build a wide low wooden container with actual recessed planting soil under the plank lip.",
+        "Fold ivy leaves into the foliage crown and make three visible stem falls along the front.",
+        "Keep the planter and ivy shape steady across sky-blue, dusty red or gold sunflower plantings."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "long-side-boards",
+      "name": "Sloping cedar long side boards",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Long upper and lower planks surround the planting bed.",
+      "geometryDescriptor": {
+        "topologyIntent": "Long upper and lower planks surround the planting bed.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.34,
+        "height": 0.45,
+        "depth": 0.95,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.3,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.34,
+            0.45,
+            0.95
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "long-side-boards",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "long-side-boards-long-side-boards-form",
+          "kind": "contour",
+          "description": "Long upper and lower planks surround the planting bed.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(153,98,55,1)",
+        "secondaryAlbedo": "rgba(186,130,76,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "long-side-boards"
+      }
+    },
+    {
+      "id": "end-grain-panels",
+      "name": "Two closed planter end panels",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "End planks taper back to the trough rim.",
+      "geometryDescriptor": {
+        "topologyIntent": "End planks taper back to the trough rim.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.37,
+        "height": 0.43,
+        "depth": 0.91,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.3,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.37,
+            0.43,
+            0.91
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "end-grain-panels",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "end-grain-panels-end-grain-panels-form",
+          "kind": "contour",
+          "description": "End planks taper back to the trough rim.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(153,98,55,1)",
+        "secondaryAlbedo": "rgba(186,130,76,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "end-grain-panels"
+      }
+    },
+    {
+      "id": "reinforced-rim",
+      "name": "Continuous timber rim and reinforcing rails",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Thick warm cedar rim surrounds the exposed soil.",
+      "geometryDescriptor": {
+        "topologyIntent": "Thick warm cedar rim surrounds the exposed soil.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.4,
+        "height": 0.077,
+        "depth": 0.98,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.525,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.4,
+            0.077,
+            0.98
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "reinforced-rim",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "reinforced-rim-reinforced-rim-form",
+          "kind": "contour",
+          "description": "Thick warm cedar rim surrounds the exposed soil.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(153,98,55,1)",
+        "secondaryAlbedo": "rgba(186,130,76,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "reinforced-rim"
+      }
+    },
+    {
+      "id": "standing-feet-and-cleats",
+      "name": "Oak foot timbers and side cleats",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Low feet keep the wooden floor above ground.",
+      "geometryDescriptor": {
+        "topologyIntent": "Low feet keep the wooden floor above ground.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.23,
+        "height": 0.19,
+        "depth": 0.94,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.126,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.23,
+            0.19,
+            0.94
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "standing-feet-and-cleats",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "standing-feet-and-cleats-standing-feet-and-cleats-form",
+          "kind": "contour",
+          "description": "Low feet keep the wooden floor above ground.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(153,98,55,1)",
+        "secondaryAlbedo": "rgba(186,130,76,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "standing-feet-and-cleats"
+      }
+    },
+    {
+      "id": "corner-posts-and-nails",
+      "name": "Raked corner staves",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four reinforcing corner posts frame the plank edges.",
+      "geometryDescriptor": {
+        "topologyIntent": "Reinforcing corner posts frame plank edges.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.35,
+        "height": 0.5,
+        "depth": 0.96,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.3,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.35,
+            0.5,
+            0.96
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "corner-posts-and-nails",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "corner-posts-and-nails-corner-posts-and-nails-form",
+          "kind": "contour",
+          "description": "Reinforcing corner posts frame plank edges.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(153,98,55,1)",
+        "secondaryAlbedo": "rgba(186,130,76,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "corner-posts-and-nails"
+      }
+    },
+    {
+      "id": "planter-soil",
+      "name": "Dark planting soil",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Soil is recessed below the top rails.",
+      "geometryDescriptor": {
+        "topologyIntent": "Soil is recessed below the top rails.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.18,
+        "height": 0.15,
+        "depth": 0.85,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.39,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.18,
+            0.15,
+            0.85
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "planter-soil",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "dirt",
+      "materialLayers": [
+        "dirt"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "planter-soil-planter-soil-form",
+          "kind": "contour",
+          "description": "Soil is recessed below the top rails.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(77,58,38,1)",
+        "secondaryAlbedo": "rgba(107,87,57,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "planter-soil"
+      }
+    },
+    {
+      "id": "foliage-underplanting",
+      "name": "Low leaf masses along bed",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Basal low leafy clumps form a dense body.",
+      "geometryDescriptor": {
+        "topologyIntent": "Basal low leafy clumps form a dense body.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.32,
+        "height": 0.28,
+        "depth": 0.87,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.61,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.32,
+            0.28,
+            0.87
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "foliage-underplanting",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "ivy",
+      "materialLayers": [
+        "ivy"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "foliage-underplanting-foliage-underplanting-form",
+          "kind": "contour",
+          "description": "Basal low leafy clumps form a dense body.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(90,120,49,1)",
+        "secondaryAlbedo": "rgba(121,148,66,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "foliage-underplanting"
+      }
+    },
+    {
+      "id": "pointed-upper-leaves",
+      "name": "Individually folded foliage leaves",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Three wide folded leaves per station break foliage silhouettes.",
+      "geometryDescriptor": {
+        "topologyIntent": "Three wide folded leaves per station break foliage silhouettes.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.32,
+        "height": 0.32,
+        "depth": 0.9,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.63,
+          0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.32,
+            0.32,
+            0.9
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "pointed-upper-leaves",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "ivy",
+      "materialLayers": [
+        "ivy"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "pointed-upper-leaves-pointed-upper-leaves-form",
+          "kind": "contour",
+          "description": "Three wide folded leaves per station break foliage silhouettes.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(90,120,49,1)",
+        "secondaryAlbedo": "rgba(121,148,66,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "pointed-upper-leaves"
+      }
+    },
+    {
+      "id": "flower-stems",
+      "name": "Visible green blossom support stems",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Slender flower stems rise from the loam.",
+      "geometryDescriptor": {
+        "topologyIntent": "Slender flower stems rise from the loam.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.16,
+        "height": 0.5,
+        "depth": 0.61,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.64,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.16,
+            0.5,
+            0.61
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "flower-stems",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "ivy",
+      "materialLayers": [
+        "ivy"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "flower-stems-flower-stems-form",
+          "kind": "contour",
+          "description": "Slender flower stems rise from the loam.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(90,120,49,1)",
+        "secondaryAlbedo": "rgba(121,148,66,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "flower-stems"
+      }
+    },
+    {
+      "id": "layered-flower-petals",
+      "name": "Pale five-petal blossoms or sunflower rays",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Visible closed tapered petals open toward the camera.",
+      "geometryDescriptor": {
+        "topologyIntent": "Visible closed tapered petals open toward the camera.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.18,
+        "height": 0.4,
+        "depth": 0.65,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.77,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.18,
+            0.4,
+            0.65
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "layered-flower-petals",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "petal",
+      "materialLayers": [
+        "petal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "layered-flower-petals-layered-flower-petals-form",
+          "kind": "contour",
+          "description": "Visible closed tapered petals open toward the camera.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(101,132,189,1)",
+        "secondaryAlbedo": "rgba(142,169,223,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "layered-flower-petals"
+      }
+    },
+    {
+      "id": "visible-pollen-centers",
+      "name": "Raised pollen centers",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Raised warm flower centers distinguish petal shapes.",
+      "geometryDescriptor": {
+        "topologyIntent": "Raised warm flower centers distinguish petal shapes.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.11,
+        "height": 0.27,
+        "depth": 0.59,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.77,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.11,
+            0.27,
+            0.59
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "visible-pollen-centers",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "pollen",
+      "materialLayers": [
+        "pollen"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "visible-pollen-centers-visible-pollen-centers-form",
+          "kind": "contour",
+          "description": "Raised warm flower centers distinguish petal shapes.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(188,133,40,1)",
+        "secondaryAlbedo": "rgba(222,176,70,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "visible-pollen-centers"
+      }
+    },
+    {
+      "id": "hanging-ivy-stems",
+      "name": "Three dangling ivy stems",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Continuous dark green stems reach down from the planter.",
+      "geometryDescriptor": {
+        "topologyIntent": "Continuous dark green stems reach down from the planter.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.56,
+        "height": 0.46,
+        "depth": 0.24,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.21,
+          0.37,
+          0.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.56,
+            0.46,
+            0.24
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "hanging-ivy-stems",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "ivy",
+      "materialLayers": [
+        "ivy"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "hanging-ivy-stems-hanging-ivy-stems-form",
+          "kind": "contour",
+          "description": "Continuous dark green stems reach down from the planter.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(90,120,49,1)",
+        "secondaryAlbedo": "rgba(121,148,66,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "hanging-ivy-stems"
+      }
+    },
+    {
+      "id": "draped-ivy-leaves",
+      "name": "Front trailing ivy leaves",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Three individually folded leaves per ivy fall hang across the wood.",
+      "geometryDescriptor": {
+        "topologyIntent": "Three individually folded leaves per ivy fall hang across the wood.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.68,
+        "height": 0.5,
+        "depth": 0.12,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.21,
+          0.34,
+          0.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.68,
+            0.5,
+            0.12
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "draped-ivy-leaves",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "ivy",
+      "materialLayers": [
+        "ivy"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "draped-ivy-leaves-draped-ivy-leaves-form",
+          "kind": "contour",
+          "description": "Three individually folded leaves per ivy fall hang across the wood.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(90,120,49,1)",
+        "secondaryAlbedo": "rgba(121,148,66,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "draped-ivy-leaves"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "oak",
+      "name": "Weathered red cedar",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#996237",
+      "color": "#996237",
+      "albedo": {
+        "dominant": "#996237",
+        "secondary": [
+          "#ba824c"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#996237",
+          "#ba824c"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "oak-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "dirt",
+      "name": "Dark planting loam",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#4d3a26",
+      "color": "#4d3a26",
+      "albedo": {
+        "dominant": "#4d3a26",
+        "secondary": [
+          "#6b5739"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#4d3a26",
+          "#6b5739"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "dirt-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "ivy",
+      "name": "Fresh green ivy",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5a7831",
+      "color": "#5a7831",
+      "albedo": {
+        "dominant": "#5a7831",
+        "secondary": [
+          "#799442"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5a7831",
+          "#799442"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "ivy-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "petal",
+      "name": "Periwinkle blue petals",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#6584bd",
+      "color": "#6584bd",
+      "albedo": {
+        "dominant": "#6584bd",
+        "secondary": [
+          "#8ea9df"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#6584bd",
+          "#8ea9df"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "petal-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "pollen",
+      "name": "Golden flower centers",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#bc8528",
+      "color": "#bc8528",
+      "albedo": {
+        "dominant": "#bc8528",
+        "secondary": [
+          "#deb046"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#bc8528",
+          "#deb046"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "pollen-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "three-ivy-falls",
+      "name": "Three trailing ivy falls",
+      "count": 4,
+      "elementComponentIds": [
+        "draped-ivy-leaves"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "seven-leaf-stations",
+      "name": "Staggered folded foliage groups",
+      "count": 4,
+      "elementComponentIds": [
+        "pointed-upper-leaves"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "repeated-petal-rays",
+      "name": "Repeated petals around raised flower centers",
+      "count": 4,
+      "elementComponentIds": [
+        "layered-flower-petals"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "long-side-boards",
+        "end-grain-panels",
+        "reinforced-rim",
+        "foliage-underplanting"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T23:07:39.482336+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:07:40.127753+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:07:40.775394+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:07:41.428459+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:07:42.108085+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:07:42.770086+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:07:43.431850+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:07:44.102460+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T23:07:39.482336+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "action": "continue",
+      "summary": "The cedar planter carries folded ivy and individually shaped flowers. Its three palettes include a five-head sunflower arrangement. The result keeps the raised lip and foliage contour within the Low triangle budget.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:07:40.127753+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "action": "continue",
+      "summary": "The cedar planter carries folded ivy and individually shaped flowers. Its three palettes include a five-head sunflower arrangement. The result keeps the raised lip and foliage contour within the Low triangle budget.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:07:40.775394+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "action": "continue",
+      "summary": "The cedar planter carries folded ivy and individually shaped flowers. Its three palettes include a five-head sunflower arrangement. The result keeps the raised lip and foliage contour within the Low triangle budget.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:07:41.428459+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "action": "continue",
+      "summary": "The cedar planter carries folded ivy and individually shaped flowers. Its three palettes include a five-head sunflower arrangement. The result keeps the raised lip and foliage contour within the Low triangle budget.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:07:42.108085+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "action": "continue",
+      "summary": "The cedar planter carries folded ivy and individually shaped flowers. Its three palettes include a five-head sunflower arrangement. The result keeps the raised lip and foliage contour within the Low triangle budget.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:07:42.770086+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "action": "continue",
+      "summary": "The cedar planter carries folded ivy and individually shaped flowers. Its three palettes include a five-head sunflower arrangement. The result keeps the raised lip and foliage contour within the Low triangle budget.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:07:43.431850+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "action": "continue",
+      "summary": "The cedar planter carries folded ivy and individually shaped flowers. Its three palettes include a five-head sunflower arrangement. The result keeps the raised lip and foliage contour within the Low triangle budget.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:07:44.102460+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.91,
+        "formDetail": 0.83,
+        "materialSurface": 0.86,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_flower_trough-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The low wide planter and slightly flared end walls read at the fixed and gameplay views."
+        },
+        {
+          "id": "prop_flower_trough-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Three foliage trails visibly drape over the front edge. Individual raised flowers and a soil bed are modeled between the slats."
+        },
+        {
+          "id": "prop_flower_trough-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The render simplifies the illustration's dense layered leaves and finer petal contours to meet the Low budget."
+        }
+      ],
+      "action": "continue",
+      "summary": "The cedar planter carries folded ivy and individually shaped flowers. Its three palettes include a five-head sunflower arrangement. The result keeps the raised lip and foliage contour within the Low triangle budget.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 1200,
+    "maxDrawCalls": 2,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Rustic Ivy Flower Trough An open low cedar trough with folded trailing ivy leaves and seven pale blue five-petal blossoms among low leaf fans",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-roughness",
+        "file_path": "grimoire/glossary/3d_vocabulary.md",
+        "heading": "Material And PBR",
+        "key_path": null,
+        "score": 5.303051990848,
+        "snippets": [
+          "Roughness is microfacet scatter: high roughness reads matte and low roughness reads glossy. Recognition cues: low roughness reads as a sharp, mirror-like, tight specular highlight; high roughness reads as a blurry, wide, dim highlight and matte ..."
+        ],
+        "source_refs": [
+          {
+            "path": "grimoire/glossary/3d_vocabulary.md",
+            "heading": "Material And PBR",
+            "key_path": null
+          },
+          {
+            "path": "grimoire/intake/image_analysis.md",
+            "heading": "Layer 5 — Materials & surface (PBR)",
+            "key_path": null
+          },
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[1]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "grimoire/glossary/3d_vocabulary.md"
+          },
+          {
+            "kind": "notebooklm-research",
+            "ref": "notebooklm:4b03c2f9-8393-411f-b5b4-039ab9532843",
+            "note": "Validated generic schema vocabulary; numeric claims remain backed by local source_refs."
+          },
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation — merged recognition cues + Three.js target instead of duplicating this entity."
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-metalness",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[0]",
+        "score": 3.710908598261,
+        "snippets": [
+          "... dẫn điện (1.0); giá trị trung gian là pha trộn tuyến tính. Recognition cues: Metallic surfaces tint their reflections with the base color at grazing angles instead of showing white specular highlights; CS2 specifically uses a strict ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[0]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-capsulegeometry-rounded-edge-components",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[6]",
+        "score": 3.640314154877,
+        "snippets": [
+          "Maps to components with hemispherical rounded ends. Ánh xạ tới các bộ phận có đầu bo tròn dạng bán cầu. Recognition cues: Rod-like part with distinctly rounded (not flat-cut) ends, e.g. a knife spine or a safety lever Dấu hiệu nhận diện: Bộ phận ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[6]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "blue_blossom": "Periwinkle blue five-petal blossoms with gold centers",
+    "red_blossom": "Red-pink five-petal blossoms with gold centers",
+    "sunflower_gold": "Five sunflower heads with narrow gold rays and russet seed centers"
+  },
+  "proceduralFactory": {
+    "module": "propFlowerTrough.ts",
+    "exportFunction": "createFlowerTroughModel",
+    "options": {
+      "variant": [
+        "blue_blossom",
+        "red_blossom",
+        "sunflower_gold"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Original farm game flower planter trough, one long low rustic rectangular trough of wooden planks, 2.4m long, 1m wide, full height under 0.95m, no scene. Light gray uniform #e3e3e3 studio backdrop with no shadow beyond the silhouette, no ground, no text, subject fully in frame, generous margins. Long front side facing camera, about yaw 12 degrees and above 16 degrees. A trapezoidal open chest with sloping cedar plank walls, two horizontal shallow board bands front, robust lip boards around the opening, two end posts, two tiny block feet, dark soil visible inside around plants. Dense rounded fresh green leafy mounds and scalloped ivy leaves trailing over the front lip in three separated falls, especially left corner and middle right. Seven visible large periwinkle sky-blue five-petal blossoms with little warm gold centers scattered across the top among the leaves, some looking outward and others slightly upright. Plants extend only about half the height of the wooden box above it, broad low shape. Several separate wide ivy leaves near the front remain readable at game distance. Rustic warm brown against leafy green and sky-blue, avoid overly busy miniature foliage. Simple painterly stylized 3D geometry for an attractive low-poly isometric fantasy farming map. No extras."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8605,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0498,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 29.92,
+          "perComponent": [
+            {
+              "componentId": "long-side-boards",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "end-grain-panels",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "reinforced-rim",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "standing-feet-and-cleats",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "corner-posts-and-nails",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "planter-soil",
+              "deltaE": 29.92
+            },
+            {
+              "componentId": "foliage-underplanting",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "pointed-upper-leaves",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "flower-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "layered-flower-petals",
+              "deltaE": 14.08
+            },
+            {
+              "componentId": "visible-pollen-centers",
+              "deltaE": 18.29
+            },
+            {
+              "componentId": "hanging-ivy-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "draped-ivy-leaves",
+              "deltaE": 7.5
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11663]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11333]"
+      ],
+      "renderHash": "e196c4bc0a636ef4",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8605,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0498,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 29.92,
+          "perComponent": [
+            {
+              "componentId": "long-side-boards",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "end-grain-panels",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "reinforced-rim",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "standing-feet-and-cleats",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "corner-posts-and-nails",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "planter-soil",
+              "deltaE": 29.92
+            },
+            {
+              "componentId": "foliage-underplanting",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "pointed-upper-leaves",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "flower-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "layered-flower-petals",
+              "deltaE": 14.08
+            },
+            {
+              "componentId": "visible-pollen-centers",
+              "deltaE": 18.29
+            },
+            {
+              "componentId": "hanging-ivy-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "draped-ivy-leaves",
+              "deltaE": 7.5
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11663]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11333]"
+      ],
+      "renderHash": "e196c4bc0a636ef4",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8605,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0498,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 29.92,
+          "perComponent": [
+            {
+              "componentId": "long-side-boards",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "end-grain-panels",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "reinforced-rim",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "standing-feet-and-cleats",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "corner-posts-and-nails",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "planter-soil",
+              "deltaE": 29.92
+            },
+            {
+              "componentId": "foliage-underplanting",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "pointed-upper-leaves",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "flower-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "layered-flower-petals",
+              "deltaE": 14.08
+            },
+            {
+              "componentId": "visible-pollen-centers",
+              "deltaE": 18.29
+            },
+            {
+              "componentId": "hanging-ivy-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "draped-ivy-leaves",
+              "deltaE": 7.5
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11663]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11333]"
+      ],
+      "renderHash": "e196c4bc0a636ef4",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_flower_trough\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8605,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0498,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 18.29,
+          "perComponent": [
+            {
+              "componentId": "long-side-boards",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "end-grain-panels",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "reinforced-rim",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "standing-feet-and-cleats",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "corner-posts-and-nails",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "planter-soil",
+              "deltaE": 14.21
+            },
+            {
+              "componentId": "foliage-underplanting",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "pointed-upper-leaves",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "flower-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "layered-flower-petals",
+              "deltaE": 14.08
+            },
+            {
+              "componentId": "visible-pollen-centers",
+              "deltaE": 18.29
+            },
+            {
+              "componentId": "hanging-ivy-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "draped-ivy-leaves",
+              "deltaE": 7.5
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "planter-soil": {
+            "crop": [
+              0.2,
+              0.397,
+              0.87,
+              0.511
+            ],
+            "medianRGBAndSamples": [
+              [
+                [
+                  87,
+                  48,
+                  25
+                ],
+                4120
+              ],
+              [
+                [
+                  93,
+                  70,
+                  55
+                ],
+                2268
+              ]
+            ],
+            "deltaE": 14.21,
+            "wholeFrameDeltaE": 29.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11663]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11333]"
+      ],
+      "renderHash": "e196c4bc0a636ef4",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8605,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0498,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 18.29,
+          "perComponent": [
+            {
+              "componentId": "long-side-boards",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "end-grain-panels",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "reinforced-rim",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "standing-feet-and-cleats",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "corner-posts-and-nails",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "planter-soil",
+              "deltaE": 14.21
+            },
+            {
+              "componentId": "foliage-underplanting",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "pointed-upper-leaves",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "flower-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "layered-flower-petals",
+              "deltaE": 14.08
+            },
+            {
+              "componentId": "visible-pollen-centers",
+              "deltaE": 18.29
+            },
+            {
+              "componentId": "hanging-ivy-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "draped-ivy-leaves",
+              "deltaE": 7.5
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "planter-soil": {
+            "crop": [
+              0.2,
+              0.397,
+              0.87,
+              0.511
+            ],
+            "medianRGBAndSamples": [
+              [
+                [
+                  87,
+                  48,
+                  25
+                ],
+                4120
+              ],
+              [
+                [
+                  93,
+                  70,
+                  55
+                ],
+                2268
+              ]
+            ],
+            "deltaE": 14.21,
+            "wholeFrameDeltaE": 29.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11663]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11333]"
+      ],
+      "renderHash": "e196c4bc0a636ef4",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8605,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0498,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 18.29,
+          "perComponent": [
+            {
+              "componentId": "long-side-boards",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "end-grain-panels",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "reinforced-rim",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "standing-feet-and-cleats",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "corner-posts-and-nails",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "planter-soil",
+              "deltaE": 14.21
+            },
+            {
+              "componentId": "foliage-underplanting",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "pointed-upper-leaves",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "flower-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "layered-flower-petals",
+              "deltaE": 14.08
+            },
+            {
+              "componentId": "visible-pollen-centers",
+              "deltaE": 18.29
+            },
+            {
+              "componentId": "hanging-ivy-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "draped-ivy-leaves",
+              "deltaE": 7.5
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "planter-soil": {
+            "crop": [
+              0.2,
+              0.397,
+              0.87,
+              0.511
+            ],
+            "medianRGBAndSamples": [
+              [
+                [
+                  87,
+                  48,
+                  25
+                ],
+                4120
+              ],
+              [
+                [
+                  93,
+                  70,
+                  55
+                ],
+                2268
+              ]
+            ],
+            "deltaE": 14.21,
+            "wholeFrameDeltaE": 29.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11663]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11333]"
+      ],
+      "renderHash": "e196c4bc0a636ef4",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8605,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0498,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 18.29,
+          "perComponent": [
+            {
+              "componentId": "long-side-boards",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "end-grain-panels",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "reinforced-rim",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "standing-feet-and-cleats",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "corner-posts-and-nails",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "planter-soil",
+              "deltaE": 14.21
+            },
+            {
+              "componentId": "foliage-underplanting",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "pointed-upper-leaves",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "flower-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "layered-flower-petals",
+              "deltaE": 14.08
+            },
+            {
+              "componentId": "visible-pollen-centers",
+              "deltaE": 18.29
+            },
+            {
+              "componentId": "hanging-ivy-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "draped-ivy-leaves",
+              "deltaE": 7.5
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "planter-soil": {
+            "crop": [
+              0.2,
+              0.397,
+              0.87,
+              0.511
+            ],
+            "medianRGBAndSamples": [
+              [
+                [
+                  87,
+                  48,
+                  25
+                ],
+                4120
+              ],
+              [
+                [
+                  93,
+                  70,
+                  55
+                ],
+                2268
+              ]
+            ],
+            "deltaE": 14.21,
+            "wholeFrameDeltaE": 29.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11663]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11333]"
+      ],
+      "renderHash": "e196c4bc0a636ef4",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8605,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0498,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 18.29,
+          "perComponent": [
+            {
+              "componentId": "long-side-boards",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "end-grain-panels",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "reinforced-rim",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "standing-feet-and-cleats",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "corner-posts-and-nails",
+              "deltaE": 3.21
+            },
+            {
+              "componentId": "planter-soil",
+              "deltaE": 14.21
+            },
+            {
+              "componentId": "foliage-underplanting",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "pointed-upper-leaves",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "flower-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "layered-flower-petals",
+              "deltaE": 14.08
+            },
+            {
+              "componentId": "visible-pollen-centers",
+              "deltaE": 18.29
+            },
+            {
+              "componentId": "hanging-ivy-stems",
+              "deltaE": 7.5
+            },
+            {
+              "componentId": "draped-ivy-leaves",
+              "deltaE": 7.5
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "planter-soil": {
+            "crop": [
+              0.2,
+              0.397,
+              0.87,
+              0.511
+            ],
+            "medianRGBAndSamples": [
+              [
+                [
+                  87,
+                  48,
+                  25
+                ],
+                4120
+              ],
+              [
+                [
+                  93,
+                  70,
+                  55
+                ],
+                2268
+              ]
+            ],
+            "deltaE": 14.21,
+            "wholeFrameDeltaE": 29.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11663]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11333]"
+      ],
+      "renderHash": "e196c4bc0a636ef4",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "blue_blossom",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_flower_trough_blue_blossom.glb",
+      "meshCount": 2,
+      "triangleCount": 1182,
+      "sha256": "6d57b247ee7e179a81930b52dff3d129452d13a6e54984654fd999e470b7fe41"
+    },
+    {
+      "variant": "red_blossom",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_flower_trough_red_blossom.glb",
+      "meshCount": 2,
+      "triangleCount": 1182,
+      "sha256": "2adcac8650e10d47881648cdcc278bbbe113732dddb08f50ae04ae80590f1b67"
+    },
+    {
+      "variant": "sunflower_gold",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_flower_trough_sunflower_gold.glb",
+      "meshCount": 2,
+      "triangleCount": 1142,
+      "sha256": "81f4a0cf4e77eee3a26af9f5e68034a01e6ec6487cd6385650c7a630c2fee401"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      2.4,
+      0.95,
+      1
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8605,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.0498,
+      "colorDelta": {
+        "checked": 13,
+        "maxDeltaE": 18.29,
+        "perComponent": [
+          {
+            "componentId": "long-side-boards",
+            "deltaE": 3.21
+          },
+          {
+            "componentId": "end-grain-panels",
+            "deltaE": 3.21
+          },
+          {
+            "componentId": "reinforced-rim",
+            "deltaE": 3.21
+          },
+          {
+            "componentId": "standing-feet-and-cleats",
+            "deltaE": 3.21
+          },
+          {
+            "componentId": "corner-posts-and-nails",
+            "deltaE": 3.21
+          },
+          {
+            "componentId": "planter-soil",
+            "deltaE": 14.21
+          },
+          {
+            "componentId": "foliage-underplanting",
+            "deltaE": 7.5
+          },
+          {
+            "componentId": "pointed-upper-leaves",
+            "deltaE": 7.5
+          },
+          {
+            "componentId": "flower-stems",
+            "deltaE": 7.5
+          },
+          {
+            "componentId": "layered-flower-petals",
+            "deltaE": 14.08
+          },
+          {
+            "componentId": "visible-pollen-centers",
+            "deltaE": 18.29
+          },
+          {
+            "componentId": "hanging-ivy-stems",
+            "deltaE": 7.5
+          },
+          {
+            "componentId": "draped-ivy-leaves",
+            "deltaE": 7.5
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "planter-soil": {
+          "crop": [
+            0.2,
+            0.397,
+            0.87,
+            0.511
+          ],
+          "medianRGBAndSamples": [
+            [
+              [
+                87,
+                48,
+                25
+              ],
+              4120
+            ],
+            [
+              [
+                93,
+                70,
+                55
+              ],
+              2268
+            ]
+          ],
+          "deltaE": 14.21,
+          "wholeFrameDeltaE": 29.92
+        }
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "All flowers and ivy are static, solid petal and leaf geometry. The sunflower variation has different petal geometry and bloom count.",
+    "openPlantingBed": {
+      "numberOfSoilSamples": 15,
+      "visibleSoilSamples": 15,
+      "soilHeight": 0.45386
+    },
+    "identicalBlossomPaletteGeometry": {
+      "blue_blossom": {
+        "geometry": "004fe821ce373a5fcd2a7c3ec6979320dd85e384d5b4fc9def92ada1cbcdeee3",
+        "colors": "170a67e89498267bd8778e49f35732367fa0d58fc333c42241731489bbc14c8b"
+      },
+      "red_blossom": {
+        "geometry": "004fe821ce373a5fcd2a7c3ec6979320dd85e384d5b4fc9def92ada1cbcdeee3",
+        "colors": "3953ce18c79392538601ba31db9bd39a21b615833abdc923b032040a64076cdf"
+      }
+    }
+  }
+}

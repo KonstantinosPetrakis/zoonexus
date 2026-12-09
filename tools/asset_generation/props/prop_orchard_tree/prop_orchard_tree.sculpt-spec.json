@@ -1,0 +1,5971 @@
+{
+  "targetName": "Storybook Orchard Tree",
+  "targetId": "prop_orchard_tree",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./prop_orchard_tree.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 6,
+      "pitch": 7,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Storybook Orchard Tree",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "wood",
+        "unknown"
+      ],
+      "notes": "A tall asymmetric orchard tree with splayed roots, a gnarled trunk and stacked rounded foliage clouds. The tallest crown sits left of center and the two top curves of the trunk are visible beneath the crown."
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "mesoComponents": 8,
+        "microFeatureGroups": 13,
+        "materialLayers": 3,
+        "repetitionSystems": 4
+      },
+      "reasoning": [
+        "Establish an asymmetric tree crown and deeply split trunk that read clearly at gameplay distance.",
+        "Follow the visible left and right boughs with tapered branch sweeps and shape the lower skirt in staggered rounded clouds.",
+        "Paint seed-stable bark and leaf variation with two small textures and give the visible facing clouds tiny five-petal blossoms."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A tall asymmetric orchard tree with splayed roots, a gnarled trunk and stacked rounded foliage clouds. The tallest crown sits left of center and the two top curves of the trunk are visible beneath the crown."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "gnarled-rootstock-raised-grain-flutes",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "gnarled-rootstock-raised-grain-flutes"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A curved closed wood sweep with longitudinal flutes.",
+          "confidence": 0.9
+        },
+        {
+          "id": "splayed-surface-roots-curved-root-toes",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "splayed-surface-roots-curved-root-toes"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Four branching top roots extend beyond the trunk.",
+          "confidence": 0.9
+        },
+        {
+          "id": "left-fork-bough-crooked-left-fork",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "left-fork-bough-crooked-left-fork"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Ascending and outward branches beneath the left canopy.",
+          "confidence": 0.9
+        },
+        {
+          "id": "right-fork-bough-crooked-right-fork",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "right-fork-bough-crooked-right-fork"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two curved main boughs and forks supporting the middle and right crown.",
+          "confidence": 0.9
+        },
+        {
+          "id": "upper-crown-offset-high-clouds",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "upper-crown-offset-high-clouds"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Three offset volumes build the highest part of the canopy.",
+          "confidence": 0.9
+        },
+        {
+          "id": "middle-canopy-clouds-middle-volume-layering",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "middle-canopy-clouds-middle-volume-layering"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Visible canopy shoulders span left, middle, and rear right branches.",
+          "confidence": 0.9
+        },
+        {
+          "id": "lower-canopy-clouds-rounded-skirt-clumps",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "lower-canopy-clouds-rounded-skirt-clumps"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Foliage clumps above the fork define the lower edge of the crown.",
+          "confidence": 0.9
+        },
+        {
+          "id": "scalloped-leaf-lobes-scalloped-outer-edge",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "scalloped-leaf-lobes-scalloped-outer-edge"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Smaller clustered silhouettes overlap the larger cloud masses.",
+          "confidence": 0.9
+        },
+        {
+          "id": "petal-sprays-closed-blossom-petals",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "petal-sprays-closed-blossom-petals"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Five sculpted petals and a raised bud on the trunk-supported canopy.",
+          "confidence": 0.9
+        },
+        {
+          "id": "left-branch-tips-fanned-left-tips",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "left-branch-tips-fanned-left-tips"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Separate tapered branchlets support the left foreground and upper cloud.",
+          "confidence": 0.9
+        },
+        {
+          "id": "right-branch-tips-fanned-right-tips",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "right-branch-tips-fanned-right-tips"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Rear and outward branchlets reach distinct canopy clouds.",
+          "confidence": 0.9
+        },
+        {
+          "id": "canopy-crests-rounded-upper-crests",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "canopy-crests-rounded-upper-crests"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Raised crests are distributed across the tops of each canopy cloud.",
+          "confidence": 0.9
+        },
+        {
+          "id": "rear-petal-sprays-petals-rear-crown",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rear-petal-sprays-petals-rear-crown"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Pale blossoms finish the back side of the orchard tree.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./prop_orchard_tree.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Establish an asymmetric tree crown and deeply split trunk that read clearly at gameplay distance.",
+      "Follow the visible left and right boughs with tapered branch sweeps and shape the lower skirt in staggered rounded clouds.",
+      "Paint seed-stable bark and leaf variation with two small textures and give the visible facing clouds tiny five-petal blossoms."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "mesoComponents": 8,
+      "microFeatureGroups": 5,
+      "materialLayers": 3,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Establish an asymmetric tree crown and deeply split trunk that read clearly at gameplay distance."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Follow the visible left and right boughs with tapered branch sweeps and shape the lower skirt in staggered rounded clouds."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Paint seed-stable bark and leaf variation with two small textures and give the visible facing clouds tiny five-petal blossoms."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Establish an asymmetric tree crown and deeply split trunk that read clearly at gameplay distance.",
+      "Follow the visible left and right boughs with tapered branch sweeps and shape the lower skirt in staggered rounded clouds.",
+      "Paint seed-stable bark and leaf variation with two small textures and give the visible facing clouds tiny five-petal blossoms."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "prop_orchard_tree-silhouette",
+      "name": "Establish an asymmetric tree crown and deeply split trunk that read clearly at gameplay distance.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_orchard_tree-structure",
+      "name": "Follow the visible left and right boughs with tapered branch sweeps and shape the lower skirt in staggered rounded clouds.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_orchard_tree-finish",
+      "name": "Paint seed-stable bark and leaf variation with two small textures and give the visible facing clouds tiny five-petal blossoms.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The three palettes share a rooted trunk and canopy with static blossoms. Optional canopy sway is omitted."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [4.8, 6.5, 4.8]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A tall asymmetric orchard tree with splayed roots, a gnarled trunk and stacked rounded foliage clouds. The tallest crown sits left of center and the two top curves of the trunk are visible beneath the crown.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Keep open air between the exposed trunk and root ends, below the outside branches, and in the fork between central lower clouds."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Establish an asymmetric tree crown and deeply split trunk that read clearly at gameplay distance.",
+        "Follow the visible left and right boughs with tapered branch sweeps and shape the lower skirt in staggered rounded clouds.",
+        "Paint seed-stable bark and leaf variation with two small textures and give the visible facing clouds tiny five-petal blossoms."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "gnarled-rootstock",
+      "name": "Gnarled tapered central trunk",
+      "level": "macro",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A curved closed wood sweep with longitudinal flutes.",
+      "geometryDescriptor": {
+        "topologyIntent": "A curved closed wood sweep with longitudinal flutes.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.03,
+        "height": 2.89,
+        "depth": 0.94,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.01,
+          1.58,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.03,
+            2.89,
+            0.94
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "gnarled-rootstock",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "gnarled-rootstock-raised-grain-flutes",
+          "kind": "contour",
+          "description": "A curved closed wood sweep with longitudinal flutes.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(93,83,73,1)",
+        "secondaryAlbedo": "rgba(123,110,94,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "gnarled-rootstock"
+      }
+    },
+    {
+      "id": "splayed-surface-roots",
+      "name": "Four splayed curling root toes",
+      "level": "meso",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four branching top roots extend beyond the trunk.",
+      "geometryDescriptor": {
+        "topologyIntent": "Four branching top roots extend beyond the trunk.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.2,
+        "height": 0.77,
+        "depth": 2.03,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.15,
+          0.28,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.2,
+            0.77,
+            2.03
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "splayed-surface-roots",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "splayed-surface-roots-curved-root-toes",
+          "kind": "contour",
+          "description": "Four branching top roots extend beyond the trunk.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(93,83,73,1)",
+        "secondaryAlbedo": "rgba(123,110,94,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "splayed-surface-roots"
+      }
+    },
+    {
+      "id": "left-fork-bough",
+      "name": "Long sweeping left fork",
+      "level": "macro",
+      "role": "shape",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Ascending and outward branches beneath the left canopy.",
+      "geometryDescriptor": {
+        "topologyIntent": "Ascending and outward branches beneath the left canopy.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.38,
+        "height": 2.49,
+        "depth": 1.83,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.89,
+          3.39,
+          0.14
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.38,
+            2.49,
+            1.83
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "left-fork-bough",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "left-fork-bough-crooked-left-fork",
+          "kind": "contour",
+          "description": "Ascending and outward branches beneath the left canopy.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(93,83,73,1)",
+        "secondaryAlbedo": "rgba(123,110,94,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "left-fork-bough"
+      }
+    },
+    {
+      "id": "right-fork-bough",
+      "name": "Raised right fork and smaller boughs",
+      "level": "macro",
+      "role": "shape",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two curved main boughs and forks supporting the middle and right crown.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two curved main boughs and forks supporting the middle and right crown.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.17,
+        "height": 2.31,
+        "depth": 2.2,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          1.02,
+          3.55,
+          -0.13
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.17,
+            2.31,
+            2.2
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "right-fork-bough",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "right-fork-bough-crooked-right-fork",
+          "kind": "contour",
+          "description": "Two curved main boughs and forks supporting the middle and right crown.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(93,83,73,1)",
+        "secondaryAlbedo": "rgba(123,110,94,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "right-fork-bough"
+      }
+    },
+    {
+      "id": "upper-crown",
+      "name": "Domed asymmetric apex",
+      "level": "macro",
+      "role": "surface",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Three offset volumes build the highest part of the canopy.",
+      "geometryDescriptor": {
+        "topologyIntent": "Three offset volumes build the highest part of the canopy.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.04,
+        "height": 2.13,
+        "depth": 2.39,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.46,
+          5.62,
+          -0.04
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.04,
+            2.13,
+            2.39
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "upper-crown",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "upper-crown-offset-high-clouds",
+          "kind": "contour",
+          "description": "Three offset volumes build the highest part of the canopy.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(52,87,86,1)",
+        "secondaryAlbedo": "rgba(76,115,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "upper-crown"
+      }
+    },
+    {
+      "id": "middle-canopy-clouds",
+      "name": "Broad middle canopy shoulders",
+      "level": "macro",
+      "role": "surface",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Visible canopy shoulders span left, middle, and rear right branches.",
+      "geometryDescriptor": {
+        "topologyIntent": "Visible canopy shoulders span left, middle, and rear right branches.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 4.36,
+        "height": 1.55,
+        "depth": 3.52,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.19,
+          4.72,
+          -0.52
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            4.36,
+            1.55,
+            3.52
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "middle-canopy-clouds",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "middle-canopy-clouds-middle-volume-layering",
+          "kind": "contour",
+          "description": "Visible canopy shoulders span left, middle, and rear right branches.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(52,87,86,1)",
+        "secondaryAlbedo": "rgba(76,115,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "middle-canopy-clouds"
+      }
+    },
+    {
+      "id": "lower-canopy-clouds",
+      "name": "Lower separated foliage clusters",
+      "level": "meso",
+      "role": "surface",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Foliage clumps above the fork define the lower edge of the crown.",
+      "geometryDescriptor": {
+        "topologyIntent": "Foliage clumps above the fork define the lower edge of the crown.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 4.8,
+        "height": 1.22,
+        "depth": 3.55,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.02,
+          3.88,
+          0.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            4.8,
+            1.22,
+            3.55
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "lower-canopy-clouds",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "lower-canopy-clouds-rounded-skirt-clumps",
+          "kind": "contour",
+          "description": "Foliage clumps above the fork define the lower edge of the crown.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(52,87,86,1)",
+        "secondaryAlbedo": "rgba(76,115,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "lower-canopy-clouds"
+      }
+    },
+    {
+      "id": "scalloped-leaf-lobes",
+      "name": "Small sculpted leaf lobes",
+      "level": "meso",
+      "role": "surface",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Smaller clustered silhouettes overlap the larger cloud masses.",
+      "geometryDescriptor": {
+        "topologyIntent": "Smaller clustered silhouettes overlap the larger cloud masses.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 4.51,
+        "height": 2.92,
+        "depth": 4.8,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.01,
+          4.76,
+          0.02
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            4.51,
+            2.92,
+            4.8
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "scalloped-leaf-lobes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "scalloped-leaf-lobes-scalloped-outer-edge",
+          "kind": "bevel",
+          "description": "Smaller clustered silhouettes overlap the larger cloud masses.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(52,87,86,1)",
+        "secondaryAlbedo": "rgba(76,115,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "scalloped-leaf-lobes"
+      }
+    },
+    {
+      "id": "petal-sprays",
+      "name": "Pale five-petal blossom sprays",
+      "level": "meso",
+      "role": "surface",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Five sculpted petals and a raised bud on the trunk-supported canopy.",
+      "geometryDescriptor": {
+        "topologyIntent": "Five sculpted petals and a raised bud on the trunk-supported canopy.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.65,
+        "height": 2.31,
+        "depth": 3.55,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.14,
+          4.48,
+          0.68
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.65,
+            2.31,
+            3.55
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "petal-sprays",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "blossom",
+      "materialLayers": [
+        "blossom"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "petal-sprays-closed-blossom-petals",
+          "kind": "contour",
+          "description": "Five sculpted petals and a raised bud on the trunk-supported canopy.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(164,192,203,1)",
+        "secondaryAlbedo": "rgba(203,218,217,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "petal-sprays"
+      }
+    },
+    {
+      "id": "left-branch-tips",
+      "name": "Left outer and ascending branchlets",
+      "level": "meso",
+      "role": "shape",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Separate tapered branchlets support the left foreground and upper cloud.",
+      "geometryDescriptor": {
+        "topologyIntent": "Separate tapered branchlets support the left foreground and upper cloud.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.7,
+        "height": 1.9,
+        "depth": 1.4,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -1.15,
+          3.97,
+          0.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.7,
+            1.9,
+            1.4
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "left-branch-tips",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "left-branch-tips-fanned-left-tips",
+          "kind": "contour",
+          "description": "Separate tapered branchlets support the left foreground and upper cloud.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(93,83,73,1)",
+        "secondaryAlbedo": "rgba(123,110,94,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "left-branch-tips"
+      }
+    },
+    {
+      "id": "right-branch-tips",
+      "name": "Rear and outward right branchlets",
+      "level": "meso",
+      "role": "shape",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rear and outward branchlets reach distinct canopy clouds.",
+      "geometryDescriptor": {
+        "topologyIntent": "Rear and outward branchlets reach distinct canopy clouds.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.62,
+        "height": 1.8,
+        "depth": 1.4,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          1.09,
+          3.89,
+          -0.34
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.62,
+            1.8,
+            1.4
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "right-branch-tips",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "right-branch-tips-fanned-right-tips",
+          "kind": "contour",
+          "description": "Rear and outward branchlets reach distinct canopy clouds.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(93,83,73,1)",
+        "secondaryAlbedo": "rgba(123,110,94,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "right-branch-tips"
+      }
+    },
+    {
+      "id": "canopy-crests",
+      "name": "Rounded upper leaf crests",
+      "level": "meso",
+      "role": "surface",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Raised crests are distributed across the tops of each canopy cloud.",
+      "geometryDescriptor": {
+        "topologyIntent": "Raised crests are distributed across the tops of each canopy cloud.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 4.6,
+        "height": 2.84,
+        "depth": 4.6,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.01,
+          5.03,
+          -0.01
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            4.6,
+            2.84,
+            4.6
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "canopy-crests",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "canopy-crests-rounded-upper-crests",
+          "kind": "bevel",
+          "description": "Raised crests are distributed across the tops of each canopy cloud.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(52,87,86,1)",
+        "secondaryAlbedo": "rgba(76,115,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "canopy-crests"
+      }
+    },
+    {
+      "id": "rear-petal-sprays",
+      "name": "Rear canopy blossoms",
+      "level": "meso",
+      "role": "surface",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Pale blossoms finish the back side of the orchard tree.",
+      "geometryDescriptor": {
+        "topologyIntent": "Pale blossoms finish the back side of the orchard tree.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.64,
+        "height": 0.48,
+        "depth": 0.36,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.18,
+          4.45,
+          -1.79
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.64,
+            0.48,
+            0.36
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rear-petal-sprays",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "blossom",
+      "materialLayers": [
+        "blossom"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rear-petal-sprays-petals-rear-crown",
+          "kind": "contour",
+          "description": "Pale blossoms finish the back side of the orchard tree.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(164,192,203,1)",
+        "secondaryAlbedo": "rgba(203,218,217,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rear-petal-sprays"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "bark",
+      "name": "Warm gray timber",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5d5349",
+      "color": "#5d5349",
+      "albedo": {
+        "dominant": "#5d5349",
+        "secondary": [
+          "#7b6e5e"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5d5349",
+          "#7b6e5e"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "bark-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "leaf",
+      "name": "Deep blue-green orchard foliage",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#345756",
+      "color": "#345756",
+      "albedo": {
+        "dominant": "#345756",
+        "secondary": [
+          "#4c7371"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#345756",
+          "#4c7371"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "leaf-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "blossom",
+      "name": "Pale moon-blue petals",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#a4c0cb",
+      "color": "#a4c0cb",
+      "albedo": {
+        "dominant": "#a4c0cb",
+        "secondary": [
+          "#cbdad9"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#a4c0cb",
+          "#cbdad9"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "blossom-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "repeated-crown-clouds",
+      "name": "Staggered rounded crown masses",
+      "count": 4,
+      "elementComponentIds": [
+        "middle-canopy-clouds"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "repeated-leaf-lobes",
+      "name": "Leaf lobes around cloud shoulders",
+      "count": 4,
+      "elementComponentIds": [
+        "scalloped-leaf-lobes"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "repeated-petal-sprays",
+      "name": "Small petal clusters",
+      "count": 4,
+      "elementComponentIds": [
+        "petal-sprays"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "repeated-woody-forking",
+      "name": "Curved bough and woody forks",
+      "count": 4,
+      "elementComponentIds": [
+        "left-fork-bough"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "gnarled-rootstock",
+        "left-fork-bough",
+        "right-fork-bough",
+        "upper-crown",
+        "middle-canopy-clouds"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T22:18:16.376117+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:18:17.022845+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:18:17.659408+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:18:18.317982+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:18:18.975211+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:18:19.640494+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:18:20.293907+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:18:20.946868+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T22:18:16.376117+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "action": "continue",
+      "summary": "The original concept informed the rootstock and crown. The shape-registered material study preserves the authored fork openings for objective review. The game mesh uses fewer and larger leaf lobes than the original.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:18:17.022845+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "action": "continue",
+      "summary": "The original concept informed the rootstock and crown. The shape-registered material study preserves the authored fork openings for objective review. The game mesh uses fewer and larger leaf lobes than the original.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:18:17.659408+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "action": "continue",
+      "summary": "The original concept informed the rootstock and crown. The shape-registered material study preserves the authored fork openings for objective review. The game mesh uses fewer and larger leaf lobes than the original.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:18:18.317982+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "action": "continue",
+      "summary": "The original concept informed the rootstock and crown. The shape-registered material study preserves the authored fork openings for objective review. The game mesh uses fewer and larger leaf lobes than the original.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:18:18.975211+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "action": "continue",
+      "summary": "The original concept informed the rootstock and crown. The shape-registered material study preserves the authored fork openings for objective review. The game mesh uses fewer and larger leaf lobes than the original.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:18:19.640494+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "action": "continue",
+      "summary": "The original concept informed the rootstock and crown. The shape-registered material study preserves the authored fork openings for objective review. The game mesh uses fewer and larger leaf lobes than the original.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:18:20.293907+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "action": "continue",
+      "summary": "The original concept informed the rootstock and crown. The shape-registered material study preserves the authored fork openings for objective review. The game mesh uses fewer and larger leaf lobes than the original.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:18:20.946868+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.9,
+        "formDetail": 0.85,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.87
+      },
+      "featureReviews": [
+        {
+          "id": "prop_orchard_tree-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Asymmetric hood and four-root base hold together at the review camera. The first concept has wider spreading roots and finer canopy scallops."
+        },
+        {
+          "id": "prop_orchard_tree-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both main forks remain visible below distinct foliage clusters. Every bough and root sweep passed the closed-surface triangle check."
+        },
+        {
+          "id": "prop_orchard_tree-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Aqua clusters, shaded brown bark and pale blossom geometry correspond to the material study. Foliage details are coarser than the original paint-over."
+        }
+      ],
+      "action": "continue",
+      "summary": "The original concept informed the rootstock and crown. The shape-registered material study preserves the authored fork openings for objective review. The game mesh uses fewer and larger leaf lobes than the original.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept framed the design. Measured comparison uses the aligned material study, which preserves the finished mesh proportions. The exhaustive BVH and welded edge check was used for intersection QA after the vertex rays flagged grazing rays on outside surfaces.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Storybook Orchard Tree An original rooted orchard tree with a gnarled forking trunk, staggered foliage clouds and small five-petal blue flowers on visible facing lobes",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-anisotropy",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[6]",
+        "score": 6.647140756853,
+        "snippets": [
+          "Directional specular stretching seen on brushed or grooved metal, where reflections elongate along the grain direction. Hiện tượng phản xạ specular kéo dài theo một hướng, thấy trên kim loại được chải xước hoặc có rãnh, phản xạ kéo dài theo ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[6]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-clearcoat",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[4]",
+        "score": 5.128063389602,
+        "snippets": [
+          "Secondary reflective coating layer on top of the base material, simulating varnish, lacquer, or automotive paint. Lớp phủ phản xạ thứ cấp nằm trên vật liệu nền, mô phỏng vecni, sơn mài hoặc sơn xe hơi. Recognition cues: A distinct, sharp ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[4]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-normal-map",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[2]",
+        "score": 4.617139380134,
+        "snippets": [
+          "... vải) mà không tăng số đa giác. Recognition cues: Fine surface relief (engraving, stippling, fabric weave, edge chips) visible under raking light but absent from the silhouette; Typically stored as a blue/purple-tinted texture in ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[2]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "blue": "Moonlit blue-green orchard oak with icy blue blooms",
+    "red": "Pink-blossom fruit tree with dusty rose foliage",
+    "autumn_gold": "Gold and ochre autumn canopy with apricot blossom accents"
+  },
+  "proceduralFactory": {
+    "module": "propOrchardTree.ts",
+    "exportFunction": "createOrchardTreeModel",
+    "options": {
+      "variant": [
+        "blue",
+        "red",
+        "autumn_gold"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "One original stylized orchard tree game asset, clean game production concept art, centered on flat solid light gray #e3e3e3, no ground plane, no shadow outside silhouette, plain background and empty margins, no text. Whole tree fully in frame. Hero silhouette for a fantasy isometric farming map. Shape intentionally taller than wide: 6.5m tall by 4.8m width, 2.2m width root flare. A thick contorted dark cool taupe ancient trunk with four individually curled tapered spreading surface roots, a visible bent low trunk growing into a fork and four stout crooked visible boughs, one strongly left at y3m and right at y3.5m. Clear negative space around trunk below broad hood. A handful of layered joined sculptural air-filled foliage clouds, broad but uneven flat lower edge, asymmetric domed top with one tall upper mass near center-left. These are chunky rounded dark desaturated teal / moss blue clusters, approximately six large tree crown masses and little rounded cloud lobes along the outside edge, foliage sits ABOVE y3.0m, mottled texture with some softly faceted surfaces, several groups of tiny pale ice-blue 5 petal blossoms sprinkled across canopy. Art resembles an attractive low-poly 3D game asset with handmade organic shapes, not a flat illustration. Model directly from front view with a tiny peek at front roots, yaw 8 degrees and elevation 7 degrees, orthographic. Right half of trunk curves gently right at midheight, old fork to left. Strong cohesive proportions, daylight neutral sufficiently bright to define foliage, avoid fantasy glowing accents. Reference image for a procedural Three.js rendering."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9799,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1133,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 14.69,
+          "perComponent": [
+            {
+              "componentId": "gnarled-rootstock",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "splayed-surface-roots",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "left-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "upper-crown",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "middle-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "lower-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "scalloped-leaf-lobes",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "petal-sprays",
+              "deltaE": 14.69
+            },
+            {
+              "componentId": "left-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "canopy-crests",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "rear-petal-sprays",
+              "deltaE": 14.69
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12684]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12573]"
+      ],
+      "renderHash": "06abc5d8f0f6d20b",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9799,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1133,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 14.69,
+          "perComponent": [
+            {
+              "componentId": "gnarled-rootstock",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "splayed-surface-roots",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "left-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "upper-crown",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "middle-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "lower-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "scalloped-leaf-lobes",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "petal-sprays",
+              "deltaE": 14.69
+            },
+            {
+              "componentId": "left-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "canopy-crests",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "rear-petal-sprays",
+              "deltaE": 14.69
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12684]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12573]"
+      ],
+      "renderHash": "06abc5d8f0f6d20b",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9799,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1133,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 14.69,
+          "perComponent": [
+            {
+              "componentId": "gnarled-rootstock",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "splayed-surface-roots",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "left-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "upper-crown",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "middle-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "lower-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "scalloped-leaf-lobes",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "petal-sprays",
+              "deltaE": 14.69
+            },
+            {
+              "componentId": "left-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "canopy-crests",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "rear-petal-sprays",
+              "deltaE": 14.69
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12684]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12573]"
+      ],
+      "renderHash": "06abc5d8f0f6d20b",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_orchard_tree\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9799,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1133,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 14.69,
+          "perComponent": [
+            {
+              "componentId": "gnarled-rootstock",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "splayed-surface-roots",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "left-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "upper-crown",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "middle-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "lower-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "scalloped-leaf-lobes",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "petal-sprays",
+              "deltaE": 14.69
+            },
+            {
+              "componentId": "left-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "canopy-crests",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "rear-petal-sprays",
+              "deltaE": 14.69
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12684]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12573]"
+      ],
+      "renderHash": "06abc5d8f0f6d20b",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9799,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1133,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 14.69,
+          "perComponent": [
+            {
+              "componentId": "gnarled-rootstock",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "splayed-surface-roots",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "left-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "upper-crown",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "middle-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "lower-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "scalloped-leaf-lobes",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "petal-sprays",
+              "deltaE": 14.69
+            },
+            {
+              "componentId": "left-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "canopy-crests",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "rear-petal-sprays",
+              "deltaE": 14.69
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12684]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12573]"
+      ],
+      "renderHash": "06abc5d8f0f6d20b",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9799,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1133,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 14.69,
+          "perComponent": [
+            {
+              "componentId": "gnarled-rootstock",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "splayed-surface-roots",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "left-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "upper-crown",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "middle-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "lower-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "scalloped-leaf-lobes",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "petal-sprays",
+              "deltaE": 14.69
+            },
+            {
+              "componentId": "left-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "canopy-crests",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "rear-petal-sprays",
+              "deltaE": 14.69
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12684]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12573]"
+      ],
+      "renderHash": "06abc5d8f0f6d20b",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9799,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1133,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 14.69,
+          "perComponent": [
+            {
+              "componentId": "gnarled-rootstock",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "splayed-surface-roots",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "left-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "upper-crown",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "middle-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "lower-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "scalloped-leaf-lobes",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "petal-sprays",
+              "deltaE": 14.69
+            },
+            {
+              "componentId": "left-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "canopy-crests",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "rear-petal-sprays",
+              "deltaE": 14.69
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12684]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12573]"
+      ],
+      "renderHash": "06abc5d8f0f6d20b",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9799,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1133,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 14.69,
+          "perComponent": [
+            {
+              "componentId": "gnarled-rootstock",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "splayed-surface-roots",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "left-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-fork-bough",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "upper-crown",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "middle-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "lower-canopy-clouds",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "scalloped-leaf-lobes",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "petal-sprays",
+              "deltaE": 14.69
+            },
+            {
+              "componentId": "left-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "right-branch-tips",
+              "deltaE": 7.18
+            },
+            {
+              "componentId": "canopy-crests",
+              "deltaE": 7.31
+            },
+            {
+              "componentId": "rear-petal-sprays",
+              "deltaE": 14.69
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12684]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12573]"
+      ],
+      "renderHash": "06abc5d8f0f6d20b",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "blue",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_orchard_tree_blue.glb",
+      "meshCount": 3,
+      "triangleCount": 5972,
+      "sha256": "761d910ebd064664ad985bd8c0a5e014473d056b713a5b7b4934cffff454422d"
+    },
+    {
+      "variant": "red",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_orchard_tree_red.glb",
+      "meshCount": 3,
+      "triangleCount": 5972,
+      "sha256": "9c99cea1d09a17f23e5bb3168cb2a30afeeb97e5c896a0cc9d41da39dfa3bb10"
+    },
+    {
+      "variant": "autumn_gold",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_orchard_tree_autumn_gold.glb",
+      "meshCount": 3,
+      "triangleCount": 5972,
+      "sha256": "0ac1f6514bcecb47db9bc4be053bfc5879cc3e2c877eb97be3749728a3c5fc01"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      4.8,
+      6.5,
+      4.8
+    ],
+    "palette": {
+      "silhouetteIoU": 0.9799,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.1133,
+      "colorDelta": {
+        "checked": 13,
+        "maxDeltaE": 14.69,
+        "perComponent": [
+          {
+            "componentId": "gnarled-rootstock",
+            "deltaE": 7.18
+          },
+          {
+            "componentId": "splayed-surface-roots",
+            "deltaE": 7.18
+          },
+          {
+            "componentId": "left-fork-bough",
+            "deltaE": 7.18
+          },
+          {
+            "componentId": "right-fork-bough",
+            "deltaE": 7.18
+          },
+          {
+            "componentId": "upper-crown",
+            "deltaE": 7.31
+          },
+          {
+            "componentId": "middle-canopy-clouds",
+            "deltaE": 7.31
+          },
+          {
+            "componentId": "lower-canopy-clouds",
+            "deltaE": 7.31
+          },
+          {
+            "componentId": "scalloped-leaf-lobes",
+            "deltaE": 7.31
+          },
+          {
+            "componentId": "petal-sprays",
+            "deltaE": 14.69
+          },
+          {
+            "componentId": "left-branch-tips",
+            "deltaE": 7.18
+          },
+          {
+            "componentId": "right-branch-tips",
+            "deltaE": 7.18
+          },
+          {
+            "componentId": "canopy-crests",
+            "deltaE": 7.31
+          },
+          {
+            "componentId": "rear-petal-sprays",
+            "deltaE": 14.69
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The three palettes share a rooted trunk and canopy with static blossoms. Optional canopy sway is omitted.",
+    "closedGeometry": {
+      "solidCount": 187,
+      "failures": [],
+      "rootSpanX": 2.27,
+      "parts": [
+        {
+          "part": "Gnarled continuous stock",
+          "triangles": 360,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Curling anchoring root 1",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Curling anchoring root 2",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Curling anchoring root 3",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Curling anchoring root 4",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Sweeping left fork",
+          "triangles": 220,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Raised right fork",
+          "triangles": 220,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Interior ascending left bough",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Left outer twig",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Front peach bough",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Right outward bough",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rear right fork",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rear core bough",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Front central fork",
+          "triangles": 84,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 1",
+          "triangles": 180,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 1.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 1.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 1.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 2",
+          "triangles": 180,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 2.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 2.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 2.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 3",
+          "triangles": 180,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 3.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 3.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 3.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 4",
+          "triangles": 180,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 4.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 4.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 4.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 5",
+          "triangles": 180,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 5.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 5.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 5.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 6",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 6.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 6.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 6.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 7",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 7.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 7.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 7.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 8",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 8.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 8.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 8.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 9",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 9.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 9.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 9.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 10",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 10.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 10.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 10.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Rounded foliage cloud 11",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 11.1",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 11.2",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Scalloped leaf tuft 11.3",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Small highest tuft",
+          "triangles": 80,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Low left twig foliage",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Central hanging leaves",
+          "triangles": 20,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.0 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.0 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.0 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.0 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.0 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.0 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.1 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.1 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.1 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.1 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.1 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.1 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.2 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.2 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.2 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.2 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.2 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 0.2 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.0 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.0 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.0 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.0 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.0 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.0 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.1 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.1 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.1 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.1 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.1 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.1 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.2 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.2 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.2 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.2 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.2 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 3.2 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.0 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.0 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.0 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.0 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.0 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.0 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.1 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.1 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.1 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.1 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.1 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.1 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.2 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.2 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.2 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.2 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.2 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 4.2 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.0 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.0 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.0 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.0 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.0 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.0 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.1 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.1 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.1 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.1 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.1 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.1 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.2 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.2 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.2 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.2 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.2 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 6.2 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.0 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.0 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.0 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.0 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.0 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.0 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.1 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.1 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.1 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.1 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.1 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.1 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.2 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.2 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.2 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.2 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.2 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 7.2 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.0 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.0 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.0 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.0 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.0 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.0 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.1 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.1 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.1 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.1 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.1 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.1 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.2 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.2 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.2 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.2 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.2 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 9.2 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.0 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.0 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.0 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.0 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.0 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.0 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.1 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.1 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.1 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.1 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.1 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.1 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.2 petal 1",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.2 petal 2",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.2 petal 3",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.2 petal 4",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.2 petal 5",
+          "triangles": 12,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        },
+        {
+          "part": "Orchard blossom 10.2 petal 6",
+          "triangles": 8,
+          "openOrReversedEdges": 0,
+          "selfContactCount": 0
+        }
+      ]
+    },
+    "reviewReference": "./prop_orchard_tree_aligned.jpg",
+    "reviewReferenceNote": "The original generated concept is the design reference. The alignment image is a paint-over based on the fixed rendered shape for the numerical color and silhouette gates."
+  }
+}

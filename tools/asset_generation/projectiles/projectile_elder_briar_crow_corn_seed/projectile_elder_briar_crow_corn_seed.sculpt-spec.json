@@ -1,0 +1,636 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Elder Briar-Crow corn seed",
+  "targetId": "projectile_elder_briar_crow_corn_seed",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Landscape orthographic production sheet for one isolated storybook fantasy-farm MOBA projectile. Show three evenly spaced, equally scaled full views of the SAME object: looking directly at the tip, exact side with tip facing right, and directly at the rear. Stylized chunky hand-painted 3D game model aesthetic, bold readable forms, soft even studio lighting, solid light warm gray backdrop. Wide margins, no captions, trails, people or scenery. One heavy broad triangular dark amber corn kernel wrapped in a plum briar cage with exactly three chunky swept-back thorns. Expose the pointed gold tip; chunky wide silhouette."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Centered around origin with the gold kernel tip toward +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "A broader, triangular dark amber kernel cradled by a three-thorn cage of plum briars.",
+    "dimensionsMeters": [
+      0.29,
+      0.28,
+      0.44
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "A broader, triangular dark amber kernel cradled by a three-thorn cage of plum briars.",
+      "Three broad tapering sides converge on the forward tip",
+      "Swept plum struts frame exposed amber panels",
+      "Exactly three recurved thorns at different radial positions",
+      "Centered visual bounds and a clear +Z travel orientation."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "kernel",
+        "name": "Kernel",
+        "required": true,
+        "qualityCriteria": [
+          "Three broad tapering sides converge on the forward tip"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "briar_cage",
+        "name": "Briar cage",
+        "required": true,
+        "qualityCriteria": [
+          "Swept plum struts frame exposed amber panels"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "thorns",
+        "name": "Thorns",
+        "required": true,
+        "qualityCriteria": [
+          "Exactly three recurved thorns at different radial positions"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "kernel",
+      "level": "macro",
+      "role": "Three broad tapering sides converge on the forward tip",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Three broad tapering sides converge on the forward tip.",
+      "localFeatures": [
+        {
+          "id": "kernel_detail_1",
+          "description": "broad amber volume"
+        },
+        {
+          "id": "kernel_detail_2",
+          "description": "strong narrow nose"
+        },
+        {
+          "id": "kernel_detail_3",
+          "description": "brighter forward gold tip"
+        }
+      ],
+      "material": "dark_amber_corn",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(194, 119, 38, 1)",
+        "secondaryAlbedo": "rgba(230, 167, 67, 1)",
+        "materialClassConfidence": 0.3
+      }
+    },
+    {
+      "id": "briar_cage",
+      "level": "macro",
+      "role": "Swept plum struts frame exposed amber panels",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Swept plum struts frame exposed amber panels.",
+      "localFeatures": [
+        {
+          "id": "briar_cage_detail_1",
+          "description": "three exposed side panels"
+        },
+        {
+          "id": "briar_cage_detail_2",
+          "description": "closed aft collar"
+        },
+        {
+          "id": "briar_cage_detail_3",
+          "description": "twisting cage rails"
+        }
+      ],
+      "material": "plum_briar_cage",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(98, 49, 76, 1)",
+        "secondaryAlbedo": "rgba(135, 61, 87, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "thorns",
+      "level": "macro",
+      "role": "Exactly three recurved thorns at different radial positions",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Exactly three recurved thorns at different radial positions.",
+      "localFeatures": [
+        {
+          "id": "thorns_detail_1",
+          "description": "three radial thorns"
+        },
+        {
+          "id": "thorns_detail_2",
+          "description": "rearward sweep"
+        },
+        {
+          "id": "thorns_detail_3",
+          "description": "pointed plum tips"
+        }
+      ],
+      "material": "red_plum_thorn",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(135, 61, 87, 1)",
+        "secondaryAlbedo": "rgba(98, 49, 76, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability."
+  ],
+  "anchors": [],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_elder_briar_crow_corn_seed.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "dark_amber_corn",
+      "name": "Dark amber corn",
+      "type": "standard",
+      "baseColor": "#c27726",
+      "roughness": {
+        "base": 0.48
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#c27726",
+          "#e6a743",
+          "#62314c",
+          "#873d57"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "gold_keratin_tip",
+      "name": "Gold keratin tip",
+      "type": "standard",
+      "baseColor": "#e6a743",
+      "roughness": {
+        "base": 0.45
+      },
+      "metalness": 0
+    },
+    {
+      "id": "plum_briar_cage",
+      "name": "Plum briar cage",
+      "type": "standard",
+      "baseColor": "#62314c",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "red_plum_thorn",
+      "name": "Red plum thorn",
+      "type": "standard",
+      "baseColor": "#873d57",
+      "roughness": {
+        "base": 0.58
+      },
+      "metalness": 0
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Elder Briar-Crow corn seed",
+      "formLanguage": [
+        "organic",
+        "faceted"
+      ],
+      "structureKind": [
+        "compound object",
+        "layered shell"
+      ],
+      "motionPotential": [
+        "whole-object transform"
+      ],
+      "materialFamilies": [
+        "botanical",
+        "bark"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 0
+      },
+      "estimatedCounts": {
+        "macroComponents": 3,
+        "microFeatureGroups": 9,
+        "materialLayers": 4
+      },
+      "reasoning": [
+        "A broader, triangular dark amber kernel cradled by a three-thorn cage of plum briars."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": false,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "kernel_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "kernel_detail_1"
+          }
+        },
+        {
+          "id": "kernel_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "kernel_detail_2"
+          }
+        },
+        {
+          "id": "kernel_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "kernel_detail_3"
+          }
+        },
+        {
+          "id": "briar_cage_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "briar_cage_detail_1"
+          }
+        },
+        {
+          "id": "briar_cage_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "briar_cage_detail_2"
+          }
+        },
+        {
+          "id": "briar_cage_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "briar_cage_detail_3"
+          }
+        },
+        {
+          "id": "thorns_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "thorns_detail_1"
+          }
+        },
+        {
+          "id": "thorns_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "thorns_detail_2"
+          }
+        },
+        {
+          "id": "thorns_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "thorns_detail_3"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "A broader, triangular dark amber kernel cradled by a three-thorn cage of plum briars.",
+      "Centered around origin with the gold kernel tip toward +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "kernel",
+      "name": "Three broad tapering sides converge on the forward tip",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "kernel"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "briar_cage",
+      "name": "Swept plum struts frame exposed amber panels",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "briar_cage"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "thorns",
+      "name": "Exactly three recurved thorns at different radial positions",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "thorns"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "kernel",
+        "briar_cage",
+        "thorns"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "kernel",
+        "briar_cage",
+        "thorns"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "kernel",
+        "briar_cage",
+        "thorns"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "kernel",
+        "briar_cage",
+        "thorns"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "kernel",
+        "briar_cage",
+        "thorns"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "kernel",
+        "briar_cage",
+        "thorns"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "kernel",
+        "briar_cage",
+        "thorns"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "kernel",
+        "briar_cage",
+        "thorns"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Standalone flight visual",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "projectile_elder_briar_crow_corn_seed",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Centered around origin with the gold kernel tip toward +Z."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build kernel with lathe geometry and assign separately named surfaces.",
+    "Build briar cage with tapered-sweep geometry and assign separately named surfaces.",
+    "Build thorns with tapered-sweep geometry and assign separately named surfaces.",
+    "Normalize the bounds about the flight origin and combine static mesh primitives by material on export."
+  ]
+}

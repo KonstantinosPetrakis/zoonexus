@@ -1,0 +1,262 @@
+/* ==================== CHAMPION SELECT TEAM COLUMNS (3-WING LAYOUT) ==================== */
+.champ-select-stage {
+  width: 100%;
+  max-width: min(100%, 195vh);
+  display: grid;
+  grid-template-columns: clamp(200px, 17vw, 290px) minmax(0, 1fr) clamp(200px, 17vw, 290px);
+  gap: clamp(10px, 1.4vw, 24px);
+  flex: 1;
+  min-height: clamp(280px, 48vh, 480px);
+}
+
+.champ-select-stage > .champ-select-body {
+  max-width: none;
+  min-width: 0;
+  min-height: 0;
+}
+
+.champ-select-team-column {
+  background:
+    linear-gradient(180deg, rgba(28, 20, 13, 0.62), rgba(14, 10, 7, 0.92)),
+    var(--hv-wood-tile) center / 260px repeat;
+  border: 2px solid var(--hv-team-border);
+  border-radius: 12px;
+  padding: clamp(10px, 1.3vh, 20px);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.8), inset 0 0 18px var(--hv-team-tint);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1.1vh, 16px);
+  min-width: 0;
+  min-height: 0;
+}
+
+.champ-select-team-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-bottom: clamp(6px, 0.8vh, 12px);
+  border-bottom: 1.5px solid rgba(114, 81, 52, 0.55);
+}
+
+.champ-select-team-heading {
+  font-family: var(--hv-font-display);
+  font-size: clamp(13px, 1.5vh, 22px);
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--hv-team-accent-soft);
+}
+
+.champ-select-team-sub {
+  font-size: clamp(9px, 0.95vh, 13px);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--hv-ink-muted);
+}
+
+.champ-select-team-slots {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1vh, 14px);
+  flex: 1;
+  min-height: 0;
+}
+
+.champ-select-slot {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 0.9vh, 14px);
+  padding: clamp(8px, 1vh, 14px);
+  border-radius: 9px;
+  background: rgba(20, 14, 10, 0.88);
+  border: 1.5px solid var(--hv-wood-border);
+  min-width: 0;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.champ-select-slot.is-empty {
+  background: rgba(14, 10, 7, 0.45);
+  border-style: dashed;
+  border-color: rgba(114, 81, 52, 0.45);
+  opacity: 0.72;
+}
+
+.champ-select-slot.is-hovered {
+  border-style: dashed;
+  border-color: var(--hv-team-accent);
+  background: rgba(26, 19, 13, 0.86);
+}
+
+.champ-select-slot.is-locked {
+  border-color: var(--hv-gold-bright);
+  background: linear-gradient(180deg, rgba(46, 33, 21, 0.94), rgba(24, 17, 11, 0.96));
+  box-shadow: 0 0 14px rgba(234, 179, 8, 0.24);
+}
+
+.champ-select-slot.is-local {
+  box-shadow: inset 0 0 0 1px var(--hv-team-glow);
+}
+
+.champ-select-slot-avatar {
+  position: relative;
+  width: clamp(38px, 4.4vh, 64px);
+  height: clamp(38px, 4.4vh, 64px);
+  border-radius: 50%;
+  background: #140f0b;
+  border: 2px solid var(--hv-wood-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.champ-select-slot.is-hovered .champ-select-slot-avatar {
+  border-color: var(--hv-team-accent);
+}
+
+.champ-select-slot.is-hovered .champ-select-slot-avatar-img {
+  opacity: 0.72;
+  filter: saturate(0.7);
+}
+
+.champ-select-slot.is-locked .champ-select-slot-avatar {
+  border-color: var(--hv-gold-bright);
+}
+
+.champ-select-slot-avatar-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.champ-select-slot-initial {
+  font-size: clamp(14px, 1.6vh, 22px);
+  font-weight: 800;
+  color: var(--hv-gold-bright);
+  z-index: 1;
+}
+
+.champ-select-slot-placeholder {
+  font-size: clamp(13px, 1.5vh, 20px);
+  font-weight: 800;
+  color: var(--hv-ink-subtle);
+}
+
+.champ-select-slot-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+}
+
+.champ-select-slot-player-row,
+.champ-select-slot-champ-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.champ-select-slot-player {
+  font-size: clamp(11px, 1.2vh, 16px);
+  font-weight: 800;
+  color: var(--hv-ink-cream);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.champ-select-you-pill {
+  flex-shrink: 0;
+  font-size: clamp(8px, 0.85vh, 11px);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--hv-team-tint);
+  border: 1px solid var(--hv-team-border);
+  color: var(--hv-team-accent-soft);
+}
+
+.champ-select-slot-champ {
+  font-size: clamp(10px, 1.05vh, 14px);
+  color: var(--hv-ink-warm);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.champ-select-status-pill {
+  flex-shrink: 0;
+  font-size: clamp(8px, 0.82vh, 11px);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.champ-select-status-pill.is-locked {
+  background: rgba(22, 101, 52, 0.5);
+  border: 1px solid rgba(74, 222, 128, 0.6);
+  color: #bbf7d0;
+}
+
+.champ-select-status-pill.is-hovered {
+  background: var(--hv-team-tint);
+  border: 1px solid var(--hv-team-border);
+  color: var(--hv-team-accent-soft);
+}
+
+.champ-select-status-pill.is-picking {
+  background: rgba(60, 44, 29, 0.55);
+  border: 1px solid rgba(139, 104, 59, 0.5);
+  color: var(--hv-ink-muted);
+}
+
+.champ-select-slot-empty-label {
+  font-size: clamp(11px, 1.15vh, 15px);
+  color: var(--hv-ink-subtle);
+}
+
+.champ-select-slot-spells {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.champ-select-slot-spell-img {
+  width: clamp(16px, 1.8vh, 24px);
+  height: clamp(16px, 1.8vh, 24px);
+  border-radius: 4px;
+  border: 1px solid var(--hv-wood-border);
+  background: #140f0b;
+  object-fit: cover;
+}
+
+@media (max-width: 1120px) {
+  .champ-select-stage {
+    grid-template-columns: 1fr 1fr;
+    min-height: auto;
+  }
+
+  .champ-select-stage > .champ-select-body {
+    grid-column: 1 / -1;
+    order: 2;
+  }
+}
+
+@media (max-width: 760px) {
+  .champ-select-stage {
+    grid-template-columns: 1fr;
+  }
+
+  .champ-select-stage > .champ-select-body {
+    order: 0;
+  }
+}

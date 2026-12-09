@@ -1,0 +1,4887 @@
+{
+  "targetName": "Orchard Crystal Totem",
+  "targetId": "struct_crystal_totem",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./struct_crystal_totem.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 9,
+      "pitch": 13,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Orchard Crystal Totem",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "stone",
+        "wood",
+        "metal",
+        "unknown"
+      ],
+      "notes": "Low wide octagonal three-course slate plinth, tapered timber tower and four upturned cradle prongs around a floating cyan diamond."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "mesoComponents": 6,
+        "microFeatureGroups": 11,
+        "materialLayers": 5,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Follow the stepped octagonal footing and the transition from stone to a narrow bronze-banded stave shaft.",
+        "Build the weighted foot, layered stonework and four partly iron-clad wooden cradle prongs under the levitating crystal.",
+        "Keep the cyan or pink faceted center bright against dark metals and use harvest ears in the wood, stone and shield."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Low wide octagonal three-course slate plinth, tapered timber tower and four upturned cradle prongs around a floating cyan diamond."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "foundation-rock-bevel",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "foundation-rock-bevel"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Broad bottom course of slate with deep bevels and uneven seams",
+          "confidence": 0.9
+        },
+        {
+          "id": "plinth-courses-ledges",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "plinth-courses-ledges"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two beveled raised octagonal masonry courses step toward the timber",
+          "confidence": 0.9
+        },
+        {
+          "id": "stone-scrolls-carvings",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "stone-scrolls-carvings"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Repeated crop palmettes arranged around the octagonal panels",
+          "confidence": 0.9
+        },
+        {
+          "id": "timber-staves-staves",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "timber-staves-staves"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Tapered vertical oak staves with modeled seams and grain on each face",
+          "confidence": 0.9
+        },
+        {
+          "id": "wood-wheat-wheat",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "wood-wheat-wheat"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Raised harvest ear relief stands above the grain-stained wood",
+          "confidence": 0.9
+        },
+        {
+          "id": "bronze-belts-fasteners",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "bronze-belts-fasteners"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two wide bronze sleeves support the wood with hammered fasteners",
+          "confidence": 0.9
+        },
+        {
+          "id": "cradle-clamps-prong-shoes",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "cradle-clamps-prong-shoes"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Banded iron seating clamps and a bronze lip under the upturned forks",
+          "confidence": 0.9
+        },
+        {
+          "id": "cradle-prongs-fork-bends",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cradle-prongs-fork-bends"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Four angled outward timber forks with inset metal edge protection",
+          "confidence": 0.9
+        },
+        {
+          "id": "shield-backs-escutcheon",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "shield-backs-escutcheon"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Beveled octagonal brass-and-iron shields support the harvest signal",
+          "confidence": 0.9
+        },
+        {
+          "id": "shield-runes-lit-inlay",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "shield-runes-lit-inlay"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Cyan or pink inlaid stalks form a simple harvest symbol",
+          "confidence": 0.9
+        },
+        {
+          "id": "focal-crystal-crystal-facets",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "focal-crystal-crystal-facets"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Facet rows define the hovering six-plane diamond and catch the cyan light",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./struct_crystal_totem.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Follow the stepped octagonal footing and the transition from stone to a narrow bronze-banded stave shaft.",
+      "Build the weighted foot, layered stonework and four partly iron-clad wooden cradle prongs under the levitating crystal.",
+      "Keep the cyan or pink faceted center bright against dark metals and use harvest ears in the wood, stone and shield."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Follow the stepped octagonal footing and the transition from stone to a narrow bronze-banded stave shaft."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Build the weighted foot, layered stonework and four partly iron-clad wooden cradle prongs under the levitating crystal."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the cyan or pink faceted center bright against dark metals and use harvest ears in the wood, stone and shield."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Follow the stepped octagonal footing and the transition from stone to a narrow bronze-banded stave shaft.",
+      "Build the weighted foot, layered stonework and four partly iron-clad wooden cradle prongs under the levitating crystal.",
+      "Keep the cyan or pink faceted center bright against dark metals and use harvest ears in the wood, stone and shield."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "struct_crystal_totem-silhouette",
+      "name": "Follow the stepped octagonal footing and the transition from stone to a narrow bronze-banded stave shaft.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "struct_crystal_totem-structure",
+      "name": "Build the weighted foot, layered stonework and four partly iron-clad wooden cradle prongs under the levitating crystal.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "struct_crystal_totem-finish",
+      "name": "Keep the cyan or pink faceted center bright against dark metals and use harvest ears in the wood, stone and shield.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The floating crystal has independent idle bob and spin, and a short fire flare and recoil. The static shield gives the team cue."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [4.4, 7.2, 4.4]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Low wide octagonal three-course slate plinth, tapered timber tower and four upturned cradle prongs around a floating cyan diamond.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Four gaps between the prongs and open air below the levitating crystal."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Follow the stepped octagonal footing and the transition from stone to a narrow bronze-banded stave shaft.",
+        "Build the weighted foot, layered stonework and four partly iron-clad wooden cradle prongs under the levitating crystal.",
+        "Keep the cyan or pink faceted center bright against dark metals and use harvest ears in the wood, stone and shield."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "foundation",
+      "name": "Octagonal footing",
+      "level": "macro",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Broad bottom course of slate with deep bevels and uneven seams",
+      "geometryDescriptor": {
+        "topologyIntent": "Broad bottom course of slate with deep bevels and uneven seams",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 4.4,
+        "height": 0.51,
+        "depth": 4.4,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.26,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            4.4,
+            0.51,
+            4.4
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "foundation",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "foundation-rock-bevel",
+          "kind": "bevel",
+          "description": "Broad bottom course of slate with deep bevels and uneven seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(75,91,89,1)",
+        "secondaryAlbedo": "rgba(107,115,111,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "foundation"
+      }
+    },
+    {
+      "id": "plinth-courses",
+      "name": "Carved tiered plinth",
+      "level": "macro",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two beveled raised octagonal masonry courses step toward the timber",
+      "geometryDescriptor": {
+        "topologyIntent": "Two beveled raised octagonal masonry courses step toward the timber",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.78,
+        "height": 1.78,
+        "depth": 3.78,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.31,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.78,
+            1.78,
+            3.78
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "plinth-courses",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "plinth-courses-ledges",
+          "kind": "seam",
+          "description": "Two beveled raised octagonal masonry courses step toward the timber",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(75,91,89,1)",
+        "secondaryAlbedo": "rgba(107,115,111,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "plinth-courses"
+      }
+    },
+    {
+      "id": "stone-scrolls",
+      "name": "Floral relief in carved slate",
+      "level": "meso",
+      "role": "detail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Repeated crop palmettes arranged around the octagonal panels",
+      "geometryDescriptor": {
+        "topologyIntent": "Repeated crop palmettes arranged around the octagonal panels",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.63,
+        "height": 1.27,
+        "depth": 3.63,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.2,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.63,
+            1.27,
+            3.63
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "stone-scrolls",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "stone-scrolls-carvings",
+          "kind": "ridge",
+          "description": "Repeated crop palmettes arranged around the octagonal panels",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(75,91,89,1)",
+        "secondaryAlbedo": "rgba(107,115,111,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "stone-scrolls"
+      }
+    },
+    {
+      "id": "timber-staves",
+      "name": "Tapered stave shaft",
+      "level": "macro",
+      "role": "body",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tapered vertical oak staves with modeled seams and grain on each face",
+      "geometryDescriptor": {
+        "topologyIntent": "Tapered vertical oak staves with modeled seams and grain on each face",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.6,
+        "height": 2.99,
+        "depth": 2.6,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.58,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.6,
+            2.99,
+            2.6
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "timber-staves",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "timber-staves-staves",
+          "kind": "seam",
+          "description": "Tapered vertical oak staves with modeled seams and grain on each face",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(107,67,44,1)",
+        "secondaryAlbedo": "rgba(143,93,55,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "timber-staves"
+      }
+    },
+    {
+      "id": "wood-wheat",
+      "name": "Carved oak wheat details",
+      "level": "meso",
+      "role": "detail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Raised harvest ear relief stands above the grain-stained wood",
+      "geometryDescriptor": {
+        "topologyIntent": "Raised harvest ear relief stands above the grain-stained wood",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.52,
+        "height": 0.92,
+        "depth": 2.52,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.96,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.52,
+            0.92,
+            2.52
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "wood-wheat",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "wood-wheat-wheat",
+          "kind": "ridge",
+          "description": "Raised harvest ear relief stands above the grain-stained wood",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(107,67,44,1)",
+        "secondaryAlbedo": "rgba(143,93,55,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "wood-wheat"
+      }
+    },
+    {
+      "id": "bronze-belts",
+      "name": "Strapped metal sleeves",
+      "level": "meso",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two wide bronze sleeves support the wood with hammered fasteners",
+      "geometryDescriptor": {
+        "topologyIntent": "Two wide bronze sleeves support the wood with hammered fasteners",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.62,
+        "height": 2.59,
+        "depth": 2.62,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.54,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.62,
+            2.59,
+            2.62
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "bronze-belts",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "bronze-belts-fasteners",
+          "kind": "seam",
+          "description": "Two wide bronze sleeves support the wood with hammered fasteners",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(91,87,71,1)",
+        "secondaryAlbedo": "rgba(123,97,59,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "bronze-belts"
+      }
+    },
+    {
+      "id": "cradle-clamps",
+      "name": "Iron crown clamps",
+      "level": "meso",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Banded iron seating clamps and a bronze lip under the upturned forks",
+      "geometryDescriptor": {
+        "topologyIntent": "Banded iron seating clamps and a bronze lip under the upturned forks",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.32,
+        "height": 0.38,
+        "depth": 2.32,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          4.98,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.32,
+            0.38,
+            2.32
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "cradle-clamps",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "cradle-clamps-prong-shoes",
+          "kind": "bevel",
+          "description": "Banded iron seating clamps and a bronze lip under the upturned forks",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(91,87,71,1)",
+        "secondaryAlbedo": "rgba(123,97,59,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "cradle-clamps"
+      }
+    },
+    {
+      "id": "cradle-prongs",
+      "name": "Timber crown forks",
+      "level": "macro",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four angled outward timber forks with inset metal edge protection",
+      "geometryDescriptor": {
+        "topologyIntent": "Four angled outward timber forks with inset metal edge protection",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.85,
+        "height": 1.09,
+        "depth": 2.85,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          5.52,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.85,
+            1.09,
+            2.85
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "cradle-prongs",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "cradle-prongs-fork-bends",
+          "kind": "contour",
+          "description": "Four angled outward timber forks with inset metal edge protection",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(107,67,44,1)",
+        "secondaryAlbedo": "rgba(143,93,55,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "cradle-prongs"
+      }
+    },
+    {
+      "id": "shield-backs",
+      "name": "Doubled crop shields",
+      "level": "meso",
+      "role": "team identification",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Beveled octagonal brass-and-iron shields support the harvest signal",
+      "geometryDescriptor": {
+        "topologyIntent": "Beveled octagonal brass-and-iron shields support the harvest signal",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.73,
+        "height": 1.16,
+        "depth": 2.55,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.77,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.73,
+            1.16,
+            2.55
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "shield-backs",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "shield-backs-escutcheon",
+          "kind": "bevel",
+          "description": "Beveled octagonal brass-and-iron shields support the harvest signal",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(91,87,71,1)",
+        "secondaryAlbedo": "rgba(123,97,59,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "shield-backs"
+      }
+    },
+    {
+      "id": "shield-runes",
+      "name": "Glowing crop inlay",
+      "level": "meso",
+      "role": "team identification",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Cyan or pink inlaid stalks form a simple harvest symbol",
+      "geometryDescriptor": {
+        "topologyIntent": "Cyan or pink inlaid stalks form a simple harvest symbol",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.41,
+        "height": 0.8,
+        "depth": 2.56,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.77,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.41,
+            0.8,
+            2.56
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "shield-runes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "rune",
+      "materialLayers": [
+        "rune"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "shield-runes-lit-inlay",
+          "kind": "ridge",
+          "description": "Cyan or pink inlaid stalks form a simple harvest symbol",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(59,209,217,1)",
+        "secondaryAlbedo": "rgba(113,245,240,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "shield-runes"
+      }
+    },
+    {
+      "id": "focal-crystal",
+      "name": "Levitating diamond core",
+      "level": "macro",
+      "role": "animation",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Facet rows define the hovering six-plane diamond and catch the cyan light",
+      "geometryDescriptor": {
+        "topologyIntent": "Facet rows define the hovering six-plane diamond and catch the cyan light",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.04,
+        "height": 1.4,
+        "depth": 1.04,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          6.5,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "Animated rigid prism with continuous spin and hover and a fire flare and recoil",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.04,
+            1.4,
+            1.04
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "focal-crystal",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "gem",
+      "materialLayers": [
+        "gem"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "focal-crystal-crystal-facets",
+          "kind": "contour",
+          "description": "Facet rows define the hovering six-plane diamond and catch the cyan light",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(81,197,208,1)",
+        "secondaryAlbedo": "rgba(146,234,235,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "focal-crystal"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "stone",
+      "name": "Carved slate",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#4b5b59",
+      "color": "#4b5b59",
+      "albedo": {
+        "dominant": "#4b5b59",
+        "secondary": [
+          "#6b736f"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#4b5b59",
+          "#6b736f"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "stone-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "wood",
+      "name": "Orchard oak",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#6b432c",
+      "color": "#6b432c",
+      "albedo": {
+        "dominant": "#6b432c",
+        "secondary": [
+          "#8f5d37"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#6b432c",
+          "#8f5d37"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "metal",
+      "name": "Patinated iron and bronze",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5b5747",
+      "color": "#5b5747",
+      "albedo": {
+        "dominant": "#5b5747",
+        "secondary": [
+          "#7b613b"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5b5747",
+          "#7b613b"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "metal-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "rune",
+      "name": "Cyan rune",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#3bd1d9",
+      "color": "#3bd1d9",
+      "albedo": {
+        "dominant": "#3bd1d9",
+        "secondary": [
+          "#71f5f0"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#3bd1d9",
+          "#71f5f0"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "rune-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "gem",
+      "name": "Cyan crystal",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#51c5d0",
+      "color": "#51c5d0",
+      "albedo": {
+        "dominant": "#51c5d0",
+        "secondary": [
+          "#92eaeb"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#51c5d0",
+          "#92eaeb"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "gem-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "sill-courses",
+      "name": "Repeated coping blocks around the plinth",
+      "count": 4,
+      "elementComponentIds": [
+        "plinth-courses"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "prongs",
+      "name": "Four elbow-cut cradle forks",
+      "count": 4,
+      "elementComponentIds": [
+        "cradle-prongs"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "shaft-staves",
+      "name": "Oak staves in octagonal walls",
+      "count": 4,
+      "elementComponentIds": [
+        "timber-staves"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "foundation",
+        "plinth-courses",
+        "timber-staves",
+        "cradle-prongs",
+        "focal-crystal"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-23T22:33:30.738195+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:33:31.409947+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:33:32.097849+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:33:32.771498+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:33:33.443166+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:33:34.158458+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:33:34.843123+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:33:35.548230+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-23T22:33:30.738195+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "action": "continue",
+      "summary": "Octagonal tower with separate floating crystal, muted weathered stone and bronze hardware. It has distinct gameplay and fixed-view silhouettes.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:33:31.409947+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "action": "continue",
+      "summary": "Octagonal tower with separate floating crystal, muted weathered stone and bronze hardware. It has distinct gameplay and fixed-view silhouettes.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:33:32.097849+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "action": "continue",
+      "summary": "Octagonal tower with separate floating crystal, muted weathered stone and bronze hardware. It has distinct gameplay and fixed-view silhouettes.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:33:32.771498+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "action": "continue",
+      "summary": "Octagonal tower with separate floating crystal, muted weathered stone and bronze hardware. It has distinct gameplay and fixed-view silhouettes.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:33:33.443166+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "action": "continue",
+      "summary": "Octagonal tower with separate floating crystal, muted weathered stone and bronze hardware. It has distinct gameplay and fixed-view silhouettes.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:33:34.158458+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "action": "continue",
+      "summary": "Octagonal tower with separate floating crystal, muted weathered stone and bronze hardware. It has distinct gameplay and fixed-view silhouettes.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:33:34.843123+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "action": "continue",
+      "summary": "Octagonal tower with separate floating crystal, muted weathered stone and bronze hardware. It has distinct gameplay and fixed-view silhouettes.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:33:35.548230+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.86,
+        "formDetail": 0.84,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.85
+      },
+      "featureReviews": [
+        {
+          "id": "struct_crystal_totem-silhouette",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The stepped stone plinth supports a narrow full-height wooden shaft and the crown preserves visible air around the separate prism."
+        },
+        {
+          "id": "struct_crystal_totem-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The base has three levels and oak staves, cap bands and four elbow-cut prongs are visible during orbit."
+        },
+        {
+          "id": "struct_crystal_totem-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The carved shield and team crystal hold contrast over the dark ashlar, timber, and metal. Wheat relief and individual crystal facets are readable."
+        }
+      ],
+      "action": "continue",
+      "summary": "Octagonal tower with separate floating crystal, muted weathered stone and bronze hardware. It has distinct gameplay and fixed-view silhouettes.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 11500,
+    "maxDrawCalls": 5,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Orchard Crystal Totem fantasy tower octagonal stone stepped plinth wooden body tapered timber bronze bands carved floral rune metal prongs levitating cyan diamond crystal turret",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.shader-mapping-conegeometry-tapered-tips",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[11]",
+        "score": 6.299817361323,
+        "snippets": [
+          "Maps to tapered projectile-like or pointed components. Ánh xạ tới các bộ phận thon nhọn giống đầu đạn hoặc có mũi nhọn. Recognition cues: Tapered pointed shape narrowing to a point — projectile tips, some conical muzzle device shapes Dấu hiệu ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[11]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-cylindergeometry-barrels-round-components",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[4]",
+        "score": 3.752966399396,
+        "snippets": [
+          "... có tiết diện tròn dạng nòng. Recognition cues: Long uniform-cross-section round part (barrel, suppressor, muzzle brake body, cleaning rod, magazine tube) Dấu hiệu nhận diện: Bộ phận tròn có tiết diện đều dài (nòng súng, ống giảm thanh, ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[4]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-anisotropy",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[6]",
+        "score": 2.97305122627,
+        "snippets": [
+          "Directional specular stretching seen on brushed or grooved metal, where reflections elongate along the grain direction. Hiện tượng phản xạ specular kéo dài theo một hướng, thấy trên kim loại được chải xước hoặc có rãnh, phản xạ kéo dài theo ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[6]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "blue": "Cyan Totem",
+    "red": "Pink Warden"
+  },
+  "proceduralFactory": {
+    "module": "structCrystalTotem.ts",
+    "exportFunction": "createCrystalTotemModel",
+    "options": {
+      "variant": [
+        "blue",
+        "red"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169",
+    "animationClips": [
+      {
+        "name": "idle",
+        "durationSeconds": 7.2,
+        "binding": "TotemCrystal",
+        "tracks": [
+          "quaternion",
+          "position"
+        ]
+      },
+      {
+        "name": "fire",
+        "durationSeconds": 0.8,
+        "binding": "TotemCrystal",
+        "tracks": [
+          "scale",
+          "position"
+        ]
+      }
+    ]
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Original Zoonexus Harvest Valley isometric fantasy farm MOBA hero turret asset, isolated centered on perfectly flat light gray background, no ground plane or text, full asset with wide margins, orthographic FRONT three-quarter view at 18° azimuth and 11° elevation. A tower about 1.64 times as tall as its maximum width, 7.2 m overall height by 4.4 m across. Design obeys geometry precisely: a wide octagonal dark grayed blue-green carved stone stepped plinth occupies from ground to 2.2 m height (three stepped bands with beveled gray stone block edges, discreet moss distress, no vegetation tufts or loose items). Slightly tapered heavy carved warm dark timber octagonal shaft rises from the plinth at 2.2 m and tops out at 5.1 m, about 2.2 m wide, held with two patinated dark bronze bands and inset upright cyan shield rune on the front. Just four stout outward-bending iron-and-timber prongs with blue-black bases flare slightly round the shaft crown, end below the center of the crystal at up to 5.85 m. Centered above that is a single visibly levitating faceted icy-cyan diamond crystal from 5.8 to 7.2 m, about 1.25 m wide, with a narrow dark visible air gap at its point. No other floats, no vortex or dangling parts, no exterior cylinders beyond the plinth width, no surrounding land. Shape readily readable at game camera, chunky almost hand-painted stylized 3D treatment, restrained cool dark stone under warm wood and small aged bronze and cyan accents, neutral soft studio light."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8933,
+        "aspectRatioDelta": 0.044,
+        "scaleDelta": 0.0461,
+        "bilateralSymmetryError": 0.0153,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 21.04,
+          "perComponent": [
+            {
+              "componentId": "foundation",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "plinth-courses",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "stone-scrolls",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "timber-staves",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "wood-wheat",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "bronze-belts",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-clamps",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-prongs",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "shield-backs",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "shield-runes",
+              "deltaE": 21.04
+            },
+            {
+              "componentId": "focal-crystal",
+              "deltaE": 16.29
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: 5.9% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured",
+        "render: 4.7% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured"
+      ],
+      "renderHash": "386ba98702627443",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8933,
+        "aspectRatioDelta": 0.044,
+        "scaleDelta": 0.0461,
+        "bilateralSymmetryError": 0.0153,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 21.04,
+          "perComponent": [
+            {
+              "componentId": "foundation",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "plinth-courses",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "stone-scrolls",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "timber-staves",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "wood-wheat",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "bronze-belts",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-clamps",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-prongs",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "shield-backs",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "shield-runes",
+              "deltaE": 21.04
+            },
+            {
+              "componentId": "focal-crystal",
+              "deltaE": 16.29
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: 5.9% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured",
+        "render: 4.7% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured"
+      ],
+      "renderHash": "386ba98702627443",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8933,
+        "aspectRatioDelta": 0.044,
+        "scaleDelta": 0.0461,
+        "bilateralSymmetryError": 0.0153,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 21.04,
+          "perComponent": [
+            {
+              "componentId": "foundation",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "plinth-courses",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "stone-scrolls",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "timber-staves",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "wood-wheat",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "bronze-belts",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-clamps",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-prongs",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "shield-backs",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "shield-runes",
+              "deltaE": 21.04
+            },
+            {
+              "componentId": "focal-crystal",
+              "deltaE": 16.29
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: 5.9% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured",
+        "render: 4.7% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured"
+      ],
+      "renderHash": "386ba98702627443",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_crystal_totem\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8933,
+        "aspectRatioDelta": 0.044,
+        "scaleDelta": 0.0461,
+        "bilateralSymmetryError": 0.0153,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 16.29,
+          "perComponent": [
+            {
+              "componentId": "foundation",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "plinth-courses",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "stone-scrolls",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "timber-staves",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "wood-wheat",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "bronze-belts",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-clamps",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-prongs",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "shield-backs",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "shield-runes",
+              "deltaE": 8.62
+            },
+            {
+              "componentId": "focal-crystal",
+              "deltaE": 16.29
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "shield-runes": {
+            "cropNormalized": [
+              0.38,
+              0.39,
+              0.59,
+              0.56
+            ],
+            "sampleCounts": [
+              2333,
+              2320
+            ],
+            "medianCyanRGB": [
+              [
+                56,
+                134,
+                142
+              ],
+              [
+                90,
+                134,
+                140
+              ]
+            ],
+            "deltaE": 8.62,
+            "limit": 20,
+            "wholeFrameDeltaE": 21.04
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: 5.9% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured",
+        "render: 4.7% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured"
+      ],
+      "renderHash": "386ba98702627443",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8933,
+        "aspectRatioDelta": 0.044,
+        "scaleDelta": 0.0461,
+        "bilateralSymmetryError": 0.0153,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 16.29,
+          "perComponent": [
+            {
+              "componentId": "foundation",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "plinth-courses",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "stone-scrolls",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "timber-staves",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "wood-wheat",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "bronze-belts",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-clamps",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-prongs",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "shield-backs",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "shield-runes",
+              "deltaE": 8.62
+            },
+            {
+              "componentId": "focal-crystal",
+              "deltaE": 16.29
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "shield-runes": {
+            "cropNormalized": [
+              0.38,
+              0.39,
+              0.59,
+              0.56
+            ],
+            "sampleCounts": [
+              2333,
+              2320
+            ],
+            "medianCyanRGB": [
+              [
+                56,
+                134,
+                142
+              ],
+              [
+                90,
+                134,
+                140
+              ]
+            ],
+            "deltaE": 8.62,
+            "limit": 20,
+            "wholeFrameDeltaE": 21.04
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: 5.9% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured",
+        "render: 4.7% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured"
+      ],
+      "renderHash": "386ba98702627443",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8933,
+        "aspectRatioDelta": 0.044,
+        "scaleDelta": 0.0461,
+        "bilateralSymmetryError": 0.0153,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 16.29,
+          "perComponent": [
+            {
+              "componentId": "foundation",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "plinth-courses",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "stone-scrolls",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "timber-staves",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "wood-wheat",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "bronze-belts",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-clamps",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-prongs",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "shield-backs",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "shield-runes",
+              "deltaE": 8.62
+            },
+            {
+              "componentId": "focal-crystal",
+              "deltaE": 16.29
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "shield-runes": {
+            "cropNormalized": [
+              0.38,
+              0.39,
+              0.59,
+              0.56
+            ],
+            "sampleCounts": [
+              2333,
+              2320
+            ],
+            "medianCyanRGB": [
+              [
+                56,
+                134,
+                142
+              ],
+              [
+                90,
+                134,
+                140
+              ]
+            ],
+            "deltaE": 8.62,
+            "limit": 20,
+            "wholeFrameDeltaE": 21.04
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: 5.9% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured",
+        "render: 4.7% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured"
+      ],
+      "renderHash": "386ba98702627443",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8933,
+        "aspectRatioDelta": 0.044,
+        "scaleDelta": 0.0461,
+        "bilateralSymmetryError": 0.0153,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 16.29,
+          "perComponent": [
+            {
+              "componentId": "foundation",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "plinth-courses",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "stone-scrolls",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "timber-staves",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "wood-wheat",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "bronze-belts",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-clamps",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-prongs",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "shield-backs",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "shield-runes",
+              "deltaE": 8.62
+            },
+            {
+              "componentId": "focal-crystal",
+              "deltaE": 16.29
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "shield-runes": {
+            "cropNormalized": [
+              0.38,
+              0.39,
+              0.59,
+              0.56
+            ],
+            "sampleCounts": [
+              2333,
+              2320
+            ],
+            "medianCyanRGB": [
+              [
+                56,
+                134,
+                142
+              ],
+              [
+                90,
+                134,
+                140
+              ]
+            ],
+            "deltaE": 8.62,
+            "limit": 20,
+            "wholeFrameDeltaE": 21.04
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: 5.9% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured",
+        "render: 4.7% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured"
+      ],
+      "renderHash": "386ba98702627443",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8933,
+        "aspectRatioDelta": 0.044,
+        "scaleDelta": 0.0461,
+        "bilateralSymmetryError": 0.0153,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 16.29,
+          "perComponent": [
+            {
+              "componentId": "foundation",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "plinth-courses",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "stone-scrolls",
+              "deltaE": 7.65
+            },
+            {
+              "componentId": "timber-staves",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "wood-wheat",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "bronze-belts",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-clamps",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "cradle-prongs",
+              "deltaE": 3.41
+            },
+            {
+              "componentId": "shield-backs",
+              "deltaE": 12.72
+            },
+            {
+              "componentId": "shield-runes",
+              "deltaE": 8.62
+            },
+            {
+              "componentId": "focal-crystal",
+              "deltaE": 16.29
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "shield-runes": {
+            "cropNormalized": [
+              0.38,
+              0.39,
+              0.59,
+              0.56
+            ],
+            "sampleCounts": [
+              2333,
+              2320
+            ],
+            "medianCyanRGB": [
+              [
+                56,
+                134,
+                142
+              ],
+              [
+                90,
+                134,
+                140
+              ]
+            ],
+            "deltaE": 8.62,
+            "limit": 20,
+            "wholeFrameDeltaE": 21.04
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: 5.9% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured",
+        "render: 4.7% of foreground cells lie outside the largest connected blob and were excluded from the bounding box; if the subject really has separated parts in this projection, they are not being measured"
+      ],
+      "renderHash": "386ba98702627443",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "blue",
+      "file": "../../../../tools/map_generation/harvest_valley/struct_crystal_totem_blue.glb",
+      "meshCount": 5,
+      "triangleCount": 8776,
+      "sha256": "8dda948f1eb7bdf0dfdd6eabf8d8b623cafa6de9d349b47c974d5ebb5dd479d4"
+    },
+    {
+      "variant": "red",
+      "file": "../../../../tools/map_generation/harvest_valley/struct_crystal_totem_red.glb",
+      "meshCount": 5,
+      "triangleCount": 8776,
+      "sha256": "f45e7b31831e2e383eaf0f5324dfc41d2aa82b6763848998dc0354a5af4e2354"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      4.4,
+      7.2,
+      4.4
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8933,
+      "aspectRatioDelta": 0.044,
+      "scaleDelta": 0.0461,
+      "bilateralSymmetryError": 0.0153,
+      "colorDelta": {
+        "checked": 11,
+        "maxDeltaE": 16.29,
+        "perComponent": [
+          {
+            "componentId": "foundation",
+            "deltaE": 7.65
+          },
+          {
+            "componentId": "plinth-courses",
+            "deltaE": 7.65
+          },
+          {
+            "componentId": "stone-scrolls",
+            "deltaE": 7.65
+          },
+          {
+            "componentId": "timber-staves",
+            "deltaE": 3.41
+          },
+          {
+            "componentId": "wood-wheat",
+            "deltaE": 3.41
+          },
+          {
+            "componentId": "bronze-belts",
+            "deltaE": 12.72
+          },
+          {
+            "componentId": "cradle-clamps",
+            "deltaE": 12.72
+          },
+          {
+            "componentId": "cradle-prongs",
+            "deltaE": 3.41
+          },
+          {
+            "componentId": "shield-backs",
+            "deltaE": 12.72
+          },
+          {
+            "componentId": "shield-runes",
+            "deltaE": 8.62
+          },
+          {
+            "componentId": "focal-crystal",
+            "deltaE": 16.29
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "shield-runes": {
+          "cropNormalized": [
+            0.38,
+            0.39,
+            0.59,
+            0.56
+          ],
+          "sampleCounts": [
+            2333,
+            2320
+          ],
+          "medianCyanRGB": [
+            [
+              56,
+              134,
+              142
+            ],
+            [
+              90,
+              134,
+              140
+            ]
+          ],
+          "deltaE": 8.62,
+          "limit": 20,
+          "wholeFrameDeltaE": 21.04
+        }
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The floating crystal has independent idle bob and spin, and a short fire flare and recoil. The static shield gives the team cue.",
+    "animationSamples": {
+      "struct_crystal_totem_blue.glb": [
+        {
+          "clip": "idle",
+          "displacement": 0.09999990463256836,
+          "flare": 0,
+          "spin": 0.7653668581808317,
+          "poseReturn": 0
+        },
+        {
+          "clip": "fire",
+          "displacement": 0.2376973415871933,
+          "flare": 0.27712813732930724,
+          "spin": 0,
+          "poseReturn": 0
+        }
+      ],
+      "struct_crystal_totem_red.glb": [
+        {
+          "clip": "idle",
+          "displacement": 0.09999990463256836,
+          "flare": 0,
+          "spin": 0.7653668581808317,
+          "poseReturn": 0
+        },
+        {
+          "clip": "fire",
+          "displacement": 0.2376973415871933,
+          "flare": 0.27712813732930724,
+          "spin": 0,
+          "poseReturn": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,827 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Bramblehorn boulder pumpkin",
+  "targetId": "projectile_bramblehorn_boulder_pumpkin",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Landscape orthographic production sheet for one isolated storybook fantasy-farm MOBA projectile. Show three evenly spaced, equally scaled full views of the SAME object: looking directly at the tip, exact side with tip facing right, and directly at the rear. Stylized chunky hand-painted 3D game model aesthetic, bold readable forms, soft even studio lighting, solid light warm gray backdrop. Wide margins, no captions, trails, people or scenery. One irregular very heavy boulder pumpkin made of large faceted rust-orange rind segments and dark earthen facets, cinched by exactly two thick dark green thorn vines. Restrained emerald gold glyphs and one narrow glowing jagged inner seam. Strong angled asymmetry."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Centered around origin with the angled, fractured nose toward +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "An asymmetric wedge of rust-orange rind and earth facets bound by two thorned vines.",
+    "dimensionsMeters": [
+      0.54,
+      0.48,
+      0.73
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "An asymmetric wedge of rust-orange rind and earth facets bound by two thorned vines.",
+      "Angular rust rind lobes, with earth-toned rear and basal facets",
+      "Jagged thin emissive fissure crossing an exposed face",
+      "Thorned dark olive binding around the broad rear shoulder",
+      "Second thorned binding near the tapered front",
+      "Restrained green and gold relief marks on exposed rind",
+      "Centered visual bounds and a clear +Z travel orientation."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 5,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "rind",
+        "name": "Rind",
+        "required": true,
+        "qualityCriteria": [
+          "Angular rust rind lobes, with earth-toned rear and basal facets"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "inner_seam",
+        "name": "Inner seam",
+        "required": true,
+        "qualityCriteria": [
+          "Jagged thin emissive fissure crossing an exposed face"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "binding_vine_rear",
+        "name": "Binding vine rear",
+        "required": true,
+        "qualityCriteria": [
+          "Thorned dark olive binding around the broad rear shoulder"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "binding_vine_front",
+        "name": "Binding vine front",
+        "required": true,
+        "qualityCriteria": [
+          "Second thorned binding near the tapered front"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "glyphs",
+        "name": "Glyphs",
+        "required": true,
+        "qualityCriteria": [
+          "Restrained green and gold relief marks on exposed rind"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "rind",
+      "level": "macro",
+      "role": "Angular rust rind lobes, with earth-toned rear and basal facets",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Angular rust rind lobes, with earth-toned rear and basal facets.",
+      "localFeatures": [
+        {
+          "id": "rind_detail_1",
+          "description": "offset wedge nose"
+        },
+        {
+          "id": "rind_detail_2",
+          "description": "large rust-orange faces"
+        },
+        {
+          "id": "rind_detail_3",
+          "description": "dark earthen underside"
+        }
+      ],
+      "material": "rust_rind",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(160, 75, 45, 1)",
+        "secondaryAlbedo": "rgba(102, 69, 50, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "inner_seam",
+      "level": "macro",
+      "role": "Jagged thin emissive fissure crossing an exposed face",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Jagged thin emissive fissure crossing an exposed face.",
+      "localFeatures": [
+        {
+          "id": "inner_seam_detail_1",
+          "description": "angular lit fracture"
+        },
+        {
+          "id": "inner_seam_detail_2",
+          "description": "warm amber light"
+        }
+      ],
+      "material": "ember_fissure",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(255, 191, 81, 1)",
+        "secondaryAlbedo": "rgba(255, 191, 81, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "binding_vine_rear",
+      "level": "macro",
+      "role": "Thorned dark olive binding around the broad rear shoulder",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Thorned dark olive binding around the broad rear shoulder.",
+      "localFeatures": [
+        {
+          "id": "binding_vine_rear_detail_1",
+          "description": "rear olive loop"
+        },
+        {
+          "id": "binding_vine_rear_detail_2",
+          "description": "small rear-facing thorns"
+        }
+      ],
+      "material": "dark_olive_bramble",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(77, 87, 48, 1)",
+        "secondaryAlbedo": "rgba(129, 128, 67, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "binding_vine_front",
+      "level": "macro",
+      "role": "Second thorned binding near the tapered front",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Second thorned binding near the tapered front.",
+      "localFeatures": [
+        {
+          "id": "binding_vine_front_detail_1",
+          "description": "front olive loop"
+        },
+        {
+          "id": "binding_vine_front_detail_2",
+          "description": "small rear-facing thorns"
+        }
+      ],
+      "material": "dark_olive_bramble",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(77, 87, 48, 1)",
+        "secondaryAlbedo": "rgba(129, 128, 67, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "glyphs",
+      "level": "macro",
+      "role": "Restrained green and gold relief marks on exposed rind",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Restrained green and gold relief marks on exposed rind.",
+      "localFeatures": [
+        {
+          "id": "glyphs_detail_1",
+          "description": "three restrained foliage engravings"
+        },
+        {
+          "id": "glyphs_detail_2",
+          "description": "contrast on upper rind"
+        }
+      ],
+      "material": "emerald_glyph",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(122, 155, 64, 1)",
+        "secondaryAlbedo": "rgba(122, 155, 64, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability."
+  ],
+  "anchors": [],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_bramblehorn_boulder_pumpkin.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "dark_earth",
+      "name": "Dark earth",
+      "type": "standard",
+      "baseColor": "#664532",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#664532",
+          "#c36a32",
+          "#a04b2d",
+          "#4d5730",
+          "#818043",
+          "#ffbf51",
+          "#7a9b40"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "orange_rind",
+      "name": "Orange rind",
+      "type": "standard",
+      "baseColor": "#c36a32",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "rust_rind",
+      "name": "Rust rind",
+      "type": "standard",
+      "baseColor": "#a04b2d",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "dark_olive_bramble",
+      "name": "Dark olive bramble",
+      "type": "standard",
+      "baseColor": "#4d5730",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "thorn_young_tip",
+      "name": "Thorn young tip",
+      "type": "standard",
+      "baseColor": "#818043",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "ember_fissure",
+      "name": "Ember fissure",
+      "type": "standard",
+      "baseColor": "#ffbf51",
+      "roughness": {
+        "base": 0.56
+      },
+      "metalness": 0,
+      "notes": "Separate visible emissive surface in the model."
+    },
+    {
+      "id": "emerald_glyph",
+      "name": "Emerald glyph",
+      "type": "standard",
+      "baseColor": "#7a9b40",
+      "roughness": {
+        "base": 0.73
+      },
+      "metalness": 0,
+      "notes": "Separate visible emissive surface in the model."
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Bramblehorn boulder pumpkin",
+      "formLanguage": [
+        "organic",
+        "faceted"
+      ],
+      "structureKind": [
+        "compound object",
+        "layered shell"
+      ],
+      "motionPotential": [
+        "whole-object transform"
+      ],
+      "materialFamilies": [
+        "stone",
+        "botanical"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 0
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "microFeatureGroups": 11,
+        "materialLayers": 7
+      },
+      "reasoning": [
+        "An asymmetric wedge of rust-orange rind and earth facets bound by two thorned vines."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": false,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "rind_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rind_detail_1"
+          }
+        },
+        {
+          "id": "rind_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rind_detail_2"
+          }
+        },
+        {
+          "id": "rind_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rind_detail_3"
+          }
+        },
+        {
+          "id": "inner_seam_detail_1",
+          "kind": "emissive",
+          "mapsTo": {
+            "ref": "inner_seam_detail_1"
+          }
+        },
+        {
+          "id": "inner_seam_detail_2",
+          "kind": "emissive",
+          "mapsTo": {
+            "ref": "inner_seam_detail_2"
+          }
+        },
+        {
+          "id": "binding_vine_rear_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "binding_vine_rear_detail_1"
+          }
+        },
+        {
+          "id": "binding_vine_rear_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "binding_vine_rear_detail_2"
+          }
+        },
+        {
+          "id": "binding_vine_front_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "binding_vine_front_detail_1"
+          }
+        },
+        {
+          "id": "binding_vine_front_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "binding_vine_front_detail_2"
+          }
+        },
+        {
+          "id": "glyphs_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "glyphs_detail_1"
+          }
+        },
+        {
+          "id": "glyphs_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "glyphs_detail_2"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "An asymmetric wedge of rust-orange rind and earth facets bound by two thorned vines.",
+      "Centered around origin with the angled, fractured nose toward +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "rind",
+      "name": "Angular rust rind lobes, with earth-toned rear and basal facets",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "rind"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "inner_seam",
+      "name": "Jagged thin emissive fissure crossing an exposed face",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "inner_seam"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "binding_vine_rear",
+      "name": "Thorned dark olive binding around the broad rear shoulder",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "binding_vine_rear"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "binding_vine_front",
+      "name": "Second thorned binding near the tapered front",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "binding_vine_front"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "glyphs",
+      "name": "Restrained green and gold relief marks on exposed rind",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "glyphs"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "rind",
+        "inner_seam",
+        "binding_vine_rear",
+        "binding_vine_front",
+        "glyphs"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "rind",
+        "inner_seam",
+        "binding_vine_rear",
+        "binding_vine_front",
+        "glyphs"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "rind",
+        "inner_seam",
+        "binding_vine_rear",
+        "binding_vine_front",
+        "glyphs"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "rind",
+        "inner_seam",
+        "binding_vine_rear",
+        "binding_vine_front",
+        "glyphs"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "rind",
+        "inner_seam",
+        "binding_vine_rear",
+        "binding_vine_front",
+        "glyphs"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "rind",
+        "inner_seam",
+        "binding_vine_rear",
+        "binding_vine_front",
+        "glyphs"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "rind",
+        "inner_seam",
+        "binding_vine_rear",
+        "binding_vine_front",
+        "glyphs"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "rind",
+        "inner_seam",
+        "binding_vine_rear",
+        "binding_vine_front",
+        "glyphs"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Standalone flight visual",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "projectile_bramblehorn_boulder_pumpkin",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Centered around origin with the angled, fractured nose toward +Z."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build rind with extrude geometry and assign separately named surfaces.",
+    "Build inner seam with curve-sweep geometry and assign separately named surfaces.",
+    "Build binding vine rear with curve-sweep geometry and assign separately named surfaces.",
+    "Build binding vine front with curve-sweep geometry and assign separately named surfaces.",
+    "Build glyphs with extrude geometry and assign separately named surfaces.",
+    "Normalize the bounds about the flight origin and combine static mesh primitives by material on export."
+  ]
+}

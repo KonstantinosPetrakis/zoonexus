@@ -1,0 +1,612 @@
+/* ==================== VIEW 4: IN-GAME OVERLAY (HARVEST VALLEY) ==================== */
+#renderCanvas {
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  outline: none;
+  display: block;
+  cursor: var(--hv-cursor-default);
+}
+
+#renderCanvas[data-cursor='attack'] {
+  cursor: var(--hv-cursor-attack);
+}
+
+#renderCanvas[data-cursor='item-target'] {
+  cursor: crosshair;
+}
+
+#renderCanvas[data-cursor='shop'] {
+  cursor: var(--hv-cursor-default);
+}
+
+.game-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  font-family: var(--hv-font-ui);
+  cursor: var(--hv-cursor-default);
+}
+
+.arena-loading {
+  position: absolute;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at center, #1b140e 0%, #0b0907 100%);
+  color: var(--hv-ink-cream);
+  font-family: var(--hv-font-display);
+  font-size: 1.2rem;
+  letter-spacing: 0.06em;
+  cursor: var(--hv-cursor-default);
+}
+
+.arena-loading-card {
+  width: min(420px, 84vw);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-align: center;
+}
+
+.arena-loading-title {
+  font-size: 1.25rem;
+  letter-spacing: 0.07em;
+}
+
+.arena-loading-bar-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 244, 224, 0.12);
+  border: 1px solid rgba(255, 214, 140, 0.28);
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.arena-loading-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #c98a2c 0%, #f3c46b 100%);
+  transition: width 140ms ease-out;
+}
+
+.arena-loading-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--hv-font-ui);
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  color: rgba(255, 244, 224, 0.78);
+}
+
+.arena-loading-percent {
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 14px 18px;
+}
+
+/* ==================== TOP BAR HANGING WOOD PLAQUES ==================== */
+.hud-header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.hud-header-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  justify-self: start;
+  pointer-events: auto;
+}
+
+.hud-header-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  justify-self: center;
+  pointer-events: auto;
+}
+
+.hud-header-right {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: 10px;
+  justify-self: end;
+  pointer-events: auto;
+}
+
+.badge {
+  background: var(--hv-wood-tile) center / 256px repeat, var(--hv-wood-bg);
+  border: 2px solid var(--hv-wood-border);
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.72),
+    inset 0 1px 0 rgba(254, 240, 138, 0.16),
+    inset 0 0 16px rgba(0, 0, 0, 0.6);
+  color: var(--hv-ink-cream);
+  padding: 7px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.hv-sign-plaque {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background:
+    linear-gradient(180deg, rgba(24, 17, 11, 0.35), rgba(14, 10, 7, 0.62)),
+    var(--hv-wood-tile) center / 240px repeat,
+    var(--hv-wood-bg);
+  border: 2px solid var(--hv-wood-border);
+  box-shadow:
+    0 8px 22px rgba(0, 0, 0, 0.78),
+    inset 0 0 0 1px rgba(234, 179, 8, 0.22),
+    inset 0 2px 10px rgba(0, 0, 0, 0.65);
+  border-radius: 7px;
+}
+
+.hv-sign-plaque::before,
+.hv-sign-plaque::after {
+  content: '';
+  position: absolute;
+  top: -12px;
+  width: 3px;
+  height: 12px;
+  background: linear-gradient(180deg, #8b6c46, #c9a772);
+  border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.hv-sign-plaque::before {
+  left: 16px;
+}
+
+.hv-sign-plaque::after {
+  right: 16px;
+}
+
+.hv-team-plaque {
+  border-color: var(--hv-team-border);
+  box-shadow:
+    0 8px 22px rgba(0, 0, 0, 0.78),
+    0 0 14px var(--hv-team-glow),
+    inset 0 0 16px rgba(0, 0, 0, 0.65);
+}
+
+.hv-brand {
+  font-family: var(--hv-font-display);
+  letter-spacing: 0.08em;
+  color: var(--hv-gold-bright);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.hv-plaque-sep {
+  color: var(--hv-gold-dim);
+}
+
+.hv-team-label {
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--hv-team-accent-soft);
+}
+
+.camera-status-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--hv-ink-warm);
+}
+
+.hv-key-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #434952, #23272d);
+  border: 1px solid var(--hv-iron-light);
+  color: var(--hv-gold-bright);
+  font-family: var(--hv-font-num);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.hv-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-fullscreen-toggle,
+.hv-action-btn {
+  cursor: var(--hv-cursor-default);
+  background:
+    linear-gradient(180deg, rgba(64, 46, 30, 0.92), rgba(33, 23, 15, 0.96));
+  border: 1.5px solid var(--hv-wood-border);
+  color: var(--hv-ink-warm);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 11px;
+  transition: border-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+}
+
+.btn-fullscreen-toggle:hover,
+.hv-action-btn:hover {
+  border-color: var(--hv-gold);
+  color: var(--hv-gold-bright);
+  transform: translateY(-1px);
+}
+
+.game-clock-badge {
+  min-width: 112px;
+  justify-content: center;
+  padding: 7px 22px;
+  border-color: rgba(234, 179, 8, 0.68);
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.8),
+    0 0 16px rgba(234, 179, 8, 0.16),
+    inset 0 0 18px rgba(0, 0, 0, 0.65);
+}
+
+.hv-clock-time {
+  font-family: var(--hv-font-display);
+  font-variant-numeric: tabular-nums;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--hv-gold-bright);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.95);
+}
+
+/* Harvest Valley Objective Timers Strip */
+.hv-objectives-strip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(20, 14, 10, 0.88);
+  border: 1px solid rgba(114, 81, 52, 0.68);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
+}
+
+.hv-obj-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(34, 24, 17, 0.85);
+  border: 1px solid rgba(124, 133, 145, 0.28);
+  font-size: 11px;
+  color: var(--hv-ink-muted);
+}
+
+.hv-obj-pill.is-ready {
+  border-color: rgba(74, 222, 128, 0.52);
+  color: var(--hv-ink-cream);
+}
+
+.hv-obj-pill.well-blue {
+  border-color: rgba(56, 189, 248, 0.6);
+}
+
+.hv-obj-pill.well-red {
+  border-color: rgba(244, 114, 182, 0.6);
+}
+
+.hv-obj-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.hv-obj-dot.well {
+  background: #fbbf24;
+  box-shadow: 0 0 5px rgba(251, 191, 36, 0.7);
+}
+
+.well-blue .hv-obj-dot.well {
+  background: #38bdf8;
+  box-shadow: 0 0 6px #38bdf8;
+}
+
+.well-red .hv-obj-dot.well {
+  background: #f472b6;
+  box-shadow: 0 0 6px #f472b6;
+}
+
+.hv-obj-dot.relic {
+  background: #2dd4bf;
+  box-shadow: 0 0 6px rgba(45, 212, 191, 0.75);
+}
+
+.hv-obj-dot.boss {
+  background: #fb923c;
+  box-shadow: 0 0 6px rgba(251, 146, 60, 0.75);
+}
+
+.hv-obj-name {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.hv-obj-val {
+  font-family: var(--hv-font-num);
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  color: var(--hv-gold-bright);
+}
+
+/* Player KDA & CS Plaque */
+.player-combat-stats-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 14px;
+  min-height: 44px;
+  border-color: var(--hv-wood-border);
+}
+
+.combat-stat-group {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  font-family: var(--hv-font-num);
+  font-variant-numeric: tabular-nums;
+}
+
+.combat-stat-icon {
+  font-size: 13px;
+  line-height: 1;
+}
+
+.combat-stat-kda,
+.combat-stat-cs {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--hv-ink-cream);
+  letter-spacing: 0.02em;
+}
+
+.combat-stat-kda {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.combat-stat-kda .kda-k,
+.scoreboard-stat-val .kda-k {
+  color: var(--hv-gold-bright);
+}
+
+.combat-stat-kda .kda-d,
+.scoreboard-stat-val .kda-d {
+  color: #fca5a5;
+}
+
+.combat-stat-kda .kda-a,
+.scoreboard-stat-val .kda-a {
+  color: #bae6fd;
+}
+
+.combat-stat-kda .kda-sep,
+.scoreboard-stat-val .kda-sep {
+  color: var(--hv-ink-subtle);
+  font-weight: 600;
+}
+
+.combat-stat-cs {
+  color: var(--hv-gold-bright);
+}
+
+.combat-stat-label {
+  font-family: var(--hv-font-ui);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--hv-ink-muted);
+}
+
+.combat-stat-divider {
+  width: 1px;
+  height: 18px;
+  background: rgba(114, 81, 52, 0.72);
+}
+
+/* Location Shield Plaque */
+.location-caption-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 7px 16px;
+  border-color: var(--hv-team-border);
+  box-shadow:
+    0 8px 22px rgba(0, 0, 0, 0.78),
+    0 0 14px var(--hv-team-glow),
+    inset 0 0 18px rgba(0, 0, 0, 0.65);
+}
+
+.location-badge-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.location-name {
+  font-family: var(--hv-font-display);
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--hv-ink-cream);
+  letter-spacing: 0.04em;
+}
+
+.location-floor {
+  background: var(--hv-team-crest-bg);
+  color: var(--hv-team-accent-soft);
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 4px;
+  border: 1px solid var(--hv-team-border);
+}
+
+.location-badge-coords {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-family: var(--hv-font-num);
+  font-variant-numeric: tabular-nums;
+  color: var(--hv-ink-muted);
+}
+
+.location-badge-coords strong {
+  color: var(--hv-team-accent-soft);
+}
+
+.location-badge-coords .bullet {
+  color: var(--hv-ink-subtle);
+}
+
+.ramp-indicator {
+  background: linear-gradient(180deg, #d97706, #92400e);
+  border: 1px solid #fbbf24;
+  color: #fef3c7;
+  font-size: 9px;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 3px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.65; }
+}
+
+/* ==================== IN-GAME CHAT ==================== */
+.in-game-chat {
+  position: absolute;
+  bottom: 168px;
+  left: 24px;
+  width: 380px;
+  max-width: calc(100vw - 80px);
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: rgba(19, 13, 9, 0.28);
+  opacity: 0;
+  pointer-events: none;
+  overflow: hidden;
+  transition: opacity 0.3s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.in-game-chat.visible {
+  opacity: 1;
+}
+
+.in-game-chat.input-open {
+  opacity: 1;
+  pointer-events: auto;
+  background:
+    linear-gradient(180deg, rgba(24, 17, 11, 0.86), rgba(16, 11, 8, 0.92)),
+    var(--hv-wood-tile) center / 240px repeat;
+  border: 2px solid var(--hv-wood-border);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.72);
+}
+
+.in-game-chat-messages {
+  max-height: 180px;
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: hidden;
+  font-size: 13px;
+}
+
+.in-game-chat.input-open .in-game-chat-messages {
+  min-height: 74px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--hv-wood-border) transparent;
+}
+
+.in-game-chat-spacer {
+  margin-top: auto;
+}
+
+.in-game-chat .chat-line {
+  line-height: 1.4;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 0 6px rgba(0, 0, 0, 0.8);
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.in-game-chat.input-open .chat-line {
+  user-select: text;
+}
+
+.in-game-chat .chat-system {
+  color: var(--hv-ink-warm);
+}
+
+.in-game-chat .chat-text {
+  color: var(--hv-ink-cream);
+}
+
+.in-game-chat-input-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  background: rgba(15, 10, 7, 0.78);
+  border-top: 1px solid rgba(114, 81, 52, 0.55);
+}
+
+.in-game-chat-prompt {
+  color: var(--hv-gold-bright);
+  font-weight: 800;
+  font-size: 13px;
+  font-family: var(--hv-font-num);
+}
+
+.in-game-chat-input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--hv-ink-cream);
+  font-size: 13px;
+  user-select: text;
+}
+
+.in-game-chat-input::placeholder {
+  color: var(--hv-ink-subtle);
+}

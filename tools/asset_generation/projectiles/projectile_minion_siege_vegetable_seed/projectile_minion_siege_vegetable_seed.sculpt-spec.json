@@ -1,0 +1,625 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Vegetable seed projectile",
+  "targetId": "projectile_minion_siege_vegetable_seed",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Landscape orthographic production sheet for one isolated storybook fantasy-farm MOBA projectile. Show three evenly spaced, equally scaled full views of the SAME object: looking directly at the tip, exact side with tip facing right, and directly at the rear. Stylized chunky hand-painted 3D game model aesthetic, bold readable forms, soft even studio lighting, solid light warm gray backdrop. Wide margins, no captions, trails, people or scenery. One toasted orange vegetable seed. Flattened teardrop hull, faint rough husk grooves and pointed nose. Two clear neutral pale ivory inlays set into each broad face. Both wide faces use the same pattern."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Centered around origin with the tapered nose toward +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "An orange flattened teardrop with two pale inlays on each broad face.",
+    "dimensionsMeters": [
+      0.23,
+      0.105,
+      0.37
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "simple",
+    "definitionOfDone": [
+      "An orange flattened teardrop with two pale inlays on each broad face.",
+      "Faceted taper loft with a rounded rear shoulder",
+      "Mirrored pair on both faces in neutral team_tint",
+      "Fine warm brown grain stripes sweeping toward the nose",
+      "Centered visual bounds and a clear +Z travel orientation."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "microFeatureGroups": 9,
+      "materialLayers": 3,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "husk",
+        "name": "Husk",
+        "required": true,
+        "qualityCriteria": [
+          "Faceted taper loft with a rounded rear shoulder"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "inlays",
+        "name": "Inlays",
+        "required": true,
+        "qualityCriteria": [
+          "Mirrored pair on both faces in neutral team_tint"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "husk_ridges",
+        "name": "Husk ridges",
+        "required": true,
+        "qualityCriteria": [
+          "Fine warm brown grain stripes sweeping toward the nose"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "husk",
+      "level": "macro",
+      "role": "Faceted taper loft with a rounded rear shoulder",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Faceted taper loft with a rounded rear shoulder.",
+      "localFeatures": [
+        {
+          "id": "husk_detail_1",
+          "description": "shallow crown"
+        },
+        {
+          "id": "husk_detail_2",
+          "description": "rounded aft end"
+        },
+        {
+          "id": "husk_detail_3",
+          "description": "forward taper"
+        },
+        {
+          "id": "husk_detail_4",
+          "description": "flattened faces"
+        }
+      ],
+      "material": "toasted_husk",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(202, 108, 41, 1)",
+        "secondaryAlbedo": "rgba(174, 93, 41, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "inlays",
+      "level": "macro",
+      "role": "Mirrored pair on both faces in neutral team_tint",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "surface-relief",
+      "topologyRationale": "Mirrored pair on both faces in neutral team_tint.",
+      "localFeatures": [
+        {
+          "id": "inlays_detail_1",
+          "description": "two panels per broad face"
+        },
+        {
+          "id": "inlays_detail_2",
+          "description": "leaf spindle outline"
+        },
+        {
+          "id": "inlays_detail_3",
+          "description": "neutral pale finish"
+        }
+      ],
+      "material": "team_tint",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(255, 240, 201, 1)",
+        "secondaryAlbedo": "rgba(255, 240, 201, 1)",
+        "materialClassConfidence": 0.3
+      }
+    },
+    {
+      "id": "husk_ridges",
+      "level": "macro",
+      "role": "Fine warm brown grain stripes sweeping toward the nose",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Fine warm brown grain stripes sweeping toward the nose.",
+      "localFeatures": [
+        {
+          "id": "husk_ridges_detail_1",
+          "description": "long central grain pair"
+        },
+        {
+          "id": "husk_ridges_detail_2",
+          "description": "tapering relief ends"
+        }
+      ],
+      "material": "husk_grain",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(174, 93, 41, 1)",
+        "secondaryAlbedo": "rgba(174, 93, 41, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability."
+  ],
+  "anchors": [],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_minion_siege_vegetable_seed.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "toasted_husk",
+      "name": "Toasted husk",
+      "type": "standard",
+      "baseColor": "#ca6c29",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#ca6c29",
+          "#fff0c9",
+          "#ae5d29"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "team_tint",
+      "name": "Team tint",
+      "type": "standard",
+      "baseColor": "#fff0c9",
+      "roughness": {
+        "base": 0.67
+      },
+      "metalness": 0,
+      "notes": "Separate visible emissive surface in the model."
+    },
+    {
+      "id": "husk_grain",
+      "name": "Husk grain",
+      "type": "standard",
+      "baseColor": "#ae5d29",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Vegetable seed projectile",
+      "formLanguage": [
+        "organic",
+        "faceted"
+      ],
+      "structureKind": [
+        "compound object",
+        "layered shell"
+      ],
+      "motionPotential": [
+        "whole-object transform"
+      ],
+      "materialFamilies": [
+        "botanical"
+      ]
+    },
+    "complexity": {
+      "tier": "simple",
+      "scores": {
+        "silhouetteComplexity": 1,
+        "componentCount": 1,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 1,
+        "materialLayerCount": 2,
+        "localDetailDensity": 1,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 0
+      },
+      "estimatedCounts": {
+        "macroComponents": 3,
+        "microFeatureGroups": 9,
+        "materialLayers": 3
+      },
+      "reasoning": [
+        "An orange flattened teardrop with two pale inlays on each broad face."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "simple",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": false,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "husk_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "husk_detail_1"
+          }
+        },
+        {
+          "id": "husk_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "husk_detail_2"
+          }
+        },
+        {
+          "id": "husk_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "husk_detail_3"
+          }
+        },
+        {
+          "id": "husk_detail_4",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "husk_detail_4"
+          }
+        },
+        {
+          "id": "inlays_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "inlays_detail_1"
+          }
+        },
+        {
+          "id": "inlays_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "inlays_detail_2"
+          }
+        },
+        {
+          "id": "inlays_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "inlays_detail_3"
+          }
+        },
+        {
+          "id": "husk_ridges_detail_1",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "husk_ridges_detail_1"
+          }
+        },
+        {
+          "id": "husk_ridges_detail_2",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "husk_ridges_detail_2"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "An orange flattened teardrop with two pale inlays on each broad face.",
+      "Centered around origin with the tapered nose toward +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "husk",
+      "name": "Faceted taper loft with a rounded rear shoulder",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "husk"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "inlays",
+      "name": "Mirrored pair on both faces in neutral team_tint",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "inlays"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "husk_ridges",
+      "name": "Fine warm brown grain stripes sweeping toward the nose",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "husk_ridges"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "husk",
+        "inlays",
+        "husk_ridges"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "husk",
+        "inlays",
+        "husk_ridges"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "husk",
+        "inlays",
+        "husk_ridges"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "husk",
+        "inlays",
+        "husk_ridges"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "husk",
+        "inlays",
+        "husk_ridges"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "husk",
+        "inlays",
+        "husk_ridges"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "husk",
+        "inlays",
+        "husk_ridges"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "husk",
+        "inlays",
+        "husk_ridges"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Standalone flight visual",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "projectile_minion_siege_vegetable_seed",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Centered around origin with the tapered nose toward +Z."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build husk with lathe geometry and assign separately named surfaces.",
+    "Build inlays with extrude geometry and assign separately named surfaces.",
+    "Build husk ridges with curve-sweep geometry and assign separately named surfaces.",
+    "Normalize the bounds about the flight origin and combine static mesh primitives by material on export."
+  ]
+}

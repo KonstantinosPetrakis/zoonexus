@@ -1,0 +1,4901 @@
+{
+  "targetName": "Firewood Rack and Chopping Stump",
+  "targetId": "prop_woodpile_stump",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./prop_woodpile_stump.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": -19,
+      "pitch": 16,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Firewood Rack and Chopping Stump",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "wood",
+        "metal"
+      ],
+      "notes": "Four staggered rows of split logs in an open sloping timber rack alongside a low oak chopping stump and embedded hatchet."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 7,
+        "microFeatureGroups": 11,
+        "materialLayers": 4,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Emphasize the packed staggered log ends between sloping square rack uprights.",
+        "Distinguish rough bark from cut wood on both the logs and the low chopping stump.",
+        "Show the little iron hatchet anchored in the stump, with a curved handle visible above it."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Four staggered rows of split logs in an open sloping timber rack alongside a low oak chopping stump and embedded hatchet."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "rack-bottom-runners-rack-bottom-runners-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rack-bottom-runners-rack-bottom-runners-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Continuous feet beneath the two framework sides.",
+          "confidence": 0.9
+        },
+        {
+          "id": "slanted-rack-uprights-slanted-rack-uprights-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "slanted-rack-uprights-slanted-rack-uprights-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Squared stiles support the four log courses at both ends.",
+          "confidence": 0.9
+        },
+        {
+          "id": "rack-end-rails-rack-end-rails-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rack-end-rails-rack-end-rails-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Rails keep loose rounds seated in the rack.",
+          "confidence": 0.9
+        },
+        {
+          "id": "rack-iron-pegs-rack-iron-pegs-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rack-iron-pegs-rack-iron-pegs-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two darker studs mark the front joining faces.",
+          "confidence": 0.9
+        },
+        {
+          "id": "lower-firewood-lower-firewood-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "lower-firewood-lower-firewood-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Bottom firewood pieces show rough side grain.",
+          "confidence": 0.9
+        },
+        {
+          "id": "upper-firewood-upper-firewood-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "upper-firewood-upper-firewood-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Staggered upper faces enlarge the outline of the pile.",
+          "confidence": 0.9
+        },
+        {
+          "id": "exposed-split-log-ends-exposed-split-log-ends-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "exposed-split-log-ends-exposed-split-log-ends-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Individual wood ends preserve irregular split forms.",
+          "confidence": 0.9
+        },
+        {
+          "id": "stump-bark-stump-bark-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "stump-bark-stump-bark-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Irregular flutes run from the chopped top to the grounded heel.",
+          "confidence": 0.9
+        },
+        {
+          "id": "stump-cut-top-stump-cut-top-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "stump-cut-top-stump-cut-top-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Rough flat chopping surface shows end rings.",
+          "confidence": 0.9
+        },
+        {
+          "id": "embedded-hatchet-embedded-hatchet-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "embedded-hatchet-embedded-hatchet-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Chopping head sits partially inside the stump top.",
+          "confidence": 0.9
+        },
+        {
+          "id": "hatchet-haft-hatchet-haft-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "hatchet-haft-hatchet-haft-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Short bent timber grip extends from the upper eye of the hatchet.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./prop_woodpile_stump.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Emphasize the packed staggered log ends between sloping square rack uprights.",
+      "Distinguish rough bark from cut wood on both the logs and the low chopping stump.",
+      "Show the little iron hatchet anchored in the stump, with a curved handle visible above it."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Emphasize the packed staggered log ends between sloping square rack uprights."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Distinguish rough bark from cut wood on both the logs and the low chopping stump."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Show the little iron hatchet anchored in the stump, with a curved handle visible above it."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Emphasize the packed staggered log ends between sloping square rack uprights.",
+      "Distinguish rough bark from cut wood on both the logs and the low chopping stump.",
+      "Show the little iron hatchet anchored in the stump, with a curved handle visible above it."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "prop_woodpile_stump-silhouette",
+      "name": "Emphasize the packed staggered log ends between sloping square rack uprights.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_woodpile_stump-structure",
+      "name": "Distinguish rough bark from cut wood on both the logs and the low chopping stump.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_woodpile_stump-finish",
+      "name": "Show the little iron hatchet anchored in the stump, with a curved handle visible above it.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "Static woodpile with a low stump, split logs, wood end rings, and a painted steel hatchet head."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [2.2, 1.2, 1.5]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Four staggered rows of split logs in an open sloping timber rack alongside a low oak chopping stump and embedded hatchet.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Small irregular gaps remain between logs and at the side of the rack."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Emphasize the packed staggered log ends between sloping square rack uprights.",
+        "Distinguish rough bark from cut wood on both the logs and the low chopping stump.",
+        "Show the little iron hatchet anchored in the stump, with a curved handle visible above it."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "rack-bottom-runners",
+      "name": "Two oak rack runners",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Continuous feet beneath the two framework sides.",
+      "geometryDescriptor": {
+        "topologyIntent": "Continuous feet beneath the two framework sides.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.62,
+        "height": 0.12,
+        "depth": 1.35,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.4,
+          0.05,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.62,
+            0.12,
+            1.35
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rack-bottom-runners",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rack-bottom-runners-rack-bottom-runners-form",
+          "kind": "contour",
+          "description": "Continuous feet beneath the two framework sides.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(124,91,61,1)",
+        "secondaryAlbedo": "rgba(158,116,79,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rack-bottom-runners"
+      }
+    },
+    {
+      "id": "slanted-rack-uprights",
+      "name": "Four sloping timber rack stiles",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Squared stiles support the four log courses at both ends.",
+      "geometryDescriptor": {
+        "topologyIntent": "Squared stiles support the four log courses at both ends.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.62,
+        "height": 1.18,
+        "depth": 1.32,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.42,
+          0.61,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.62,
+            1.18,
+            1.32
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "slanted-rack-uprights",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "slanted-rack-uprights-slanted-rack-uprights-form",
+          "kind": "contour",
+          "description": "Squared stiles support the four log courses at both ends.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(124,91,61,1)",
+        "secondaryAlbedo": "rgba(158,116,79,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "slanted-rack-uprights"
+      }
+    },
+    {
+      "id": "rack-end-rails",
+      "name": "Two low retaining rails",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rails keep loose rounds seated in the rack.",
+      "geometryDescriptor": {
+        "topologyIntent": "Rails keep loose rounds seated in the rack.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.64,
+        "height": 0.15,
+        "depth": 1.3,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.44,
+          0.145,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.64,
+            0.15,
+            1.3
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rack-end-rails",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rack-end-rails-rack-end-rails-form",
+          "kind": "contour",
+          "description": "Rails keep loose rounds seated in the rack.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(124,91,61,1)",
+        "secondaryAlbedo": "rgba(158,116,79,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rack-end-rails"
+      }
+    },
+    {
+      "id": "rack-iron-pegs",
+      "name": "Two iron rail pin heads",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two darker studs mark the front joining faces.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two darker studs mark the front joining faces.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.42,
+        "height": 0.08,
+        "depth": 0.06,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.43,
+          0.15,
+          0.65
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.42,
+            0.08,
+            0.06
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rack-iron-pegs",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rack-iron-pegs-rack-iron-pegs-form",
+          "kind": "contour",
+          "description": "Two darker studs mark the front joining faces.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(115,110,105,1)",
+        "secondaryAlbedo": "rgba(153,145,134,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rack-iron-pegs"
+      }
+    },
+    {
+      "id": "lower-firewood",
+      "name": "Lower courses of cut logs",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Bottom firewood pieces show rough side grain.",
+      "geometryDescriptor": {
+        "topologyIntent": "Bottom firewood pieces show rough side grain.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.48,
+        "height": 0.55,
+        "depth": 1.15,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.5,
+          0.34,
+          0.1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.48,
+            0.55,
+            1.15
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "lower-firewood",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "lower-firewood-lower-firewood-form",
+          "kind": "contour",
+          "description": "Bottom firewood pieces show rough side grain.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(91,67,47,1)",
+        "secondaryAlbedo": "rgba(118,88,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "lower-firewood"
+      }
+    },
+    {
+      "id": "upper-firewood",
+      "name": "Upper courses of cut logs",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Staggered upper faces enlarge the outline of the pile.",
+      "geometryDescriptor": {
+        "topologyIntent": "Staggered upper faces enlarge the outline of the pile.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.36,
+        "height": 0.54,
+        "depth": 1.13,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.45,
+          0.83,
+          0.11
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.36,
+            0.54,
+            1.13
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "upper-firewood",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "upper-firewood-upper-firewood-form",
+          "kind": "contour",
+          "description": "Staggered upper faces enlarge the outline of the pile.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(91,67,47,1)",
+        "secondaryAlbedo": "rgba(118,88,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "upper-firewood"
+      }
+    },
+    {
+      "id": "exposed-split-log-ends",
+      "name": "Thirteen tan split end grain caps",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Individual wood ends preserve irregular split forms.",
+      "geometryDescriptor": {
+        "topologyIntent": "Individual wood ends preserve irregular split forms.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.43,
+        "height": 1.03,
+        "depth": 1.2,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.46,
+          0.61,
+          0.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.43,
+            1.03,
+            1.2
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "exposed-split-log-ends",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "cut",
+      "materialLayers": [
+        "cut"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "exposed-split-log-ends-exposed-split-log-ends-form",
+          "kind": "contour",
+          "description": "Individual wood ends preserve irregular split forms.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(180,125,72,1)",
+        "secondaryAlbedo": "rgba(201,153,92,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "exposed-split-log-ends"
+      }
+    },
+    {
+      "id": "stump-bark",
+      "name": "Bark-covered round chopping stump",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Irregular flutes run from the chopped top to the grounded heel.",
+      "geometryDescriptor": {
+        "topologyIntent": "Irregular flutes run from the chopped top to the grounded heel.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.95,
+        "height": 0.51,
+        "depth": 0.98,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.74,
+          0.24,
+          0.08
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.95,
+            0.51,
+            0.98
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "stump-bark",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "bark",
+      "materialLayers": [
+        "bark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "stump-bark-stump-bark-form",
+          "kind": "contour",
+          "description": "Irregular flutes run from the chopped top to the grounded heel.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(91,67,47,1)",
+        "secondaryAlbedo": "rgba(118,88,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "stump-bark"
+      }
+    },
+    {
+      "id": "stump-cut-top",
+      "name": "Top wood ring section",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rough flat chopping surface shows end rings.",
+      "geometryDescriptor": {
+        "topologyIntent": "Rough flat chopping surface shows end rings.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.79,
+        "height": 0.03,
+        "depth": 0.79,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.74,
+          0.49,
+          0.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.79,
+            0.03,
+            0.79
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "stump-cut-top",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "cut",
+      "materialLayers": [
+        "cut"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "stump-cut-top-stump-cut-top-form",
+          "kind": "contour",
+          "description": "Rough flat chopping surface shows end rings.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(180,125,72,1)",
+        "secondaryAlbedo": "rgba(201,153,92,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "stump-cut-top"
+      }
+    },
+    {
+      "id": "embedded-hatchet",
+      "name": "Small iron head seated in stump",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Chopping head sits partially inside the stump top.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chopping head sits partially inside the stump top.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.24,
+        "height": 0.24,
+        "depth": 0.16,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.734,
+          0.58,
+          0.15
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.24,
+            0.24,
+            0.16
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "embedded-hatchet",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "embedded-hatchet-embedded-hatchet-form",
+          "kind": "contour",
+          "description": "Chopping head sits partially inside the stump top.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(115,110,105,1)",
+        "secondaryAlbedo": "rgba(153,145,134,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "embedded-hatchet"
+      }
+    },
+    {
+      "id": "hatchet-haft",
+      "name": "Short curved oak handle",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Short bent timber grip extends from the upper eye of the hatchet.",
+      "geometryDescriptor": {
+        "topologyIntent": "Short bent timber grip extends from the upper eye of the hatchet.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.48,
+        "height": 0.46,
+        "depth": 0.17,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.95,
+          0.87,
+          0.13
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.48,
+            0.46,
+            0.17
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "hatchet-haft",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "hatchet-haft-hatchet-haft-form",
+          "kind": "contour",
+          "description": "Short bent timber grip extends from the upper eye of the hatchet.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(124,91,61,1)",
+        "secondaryAlbedo": "rgba(158,116,79,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "hatchet-haft"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "wood",
+      "name": "Weathered oak rack",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#7c5b3d",
+      "color": "#7c5b3d",
+      "albedo": {
+        "dominant": "#7c5b3d",
+        "secondary": [
+          "#9e744f"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#7c5b3d",
+          "#9e744f"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "cut",
+      "name": "Exposed orange end grain",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#b47d48",
+      "color": "#b47d48",
+      "albedo": {
+        "dominant": "#b47d48",
+        "secondary": [
+          "#c9995c"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#b47d48",
+          "#c9995c"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "cut-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "bark",
+      "name": "Dark fissured bark",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5b432f",
+      "color": "#5b432f",
+      "albedo": {
+        "dominant": "#5b432f",
+        "secondary": [
+          "#76583d"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5b432f",
+          "#76583d"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "bark-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "iron",
+      "name": "Dull iron head",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#736e69",
+      "color": "#736e69",
+      "albedo": {
+        "dominant": "#736e69",
+        "secondary": [
+          "#999186"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#736e69",
+          "#999186"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "iron-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "thirteen-split-pieces",
+      "name": "Thirteen individually cut firewood pieces",
+      "count": 4,
+      "elementComponentIds": [
+        "exposed-split-log-ends"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "two-row-runners",
+      "name": "Two squared rack runners",
+      "count": 4,
+      "elementComponentIds": [
+        "rack-bottom-runners"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "rack-stile-pairs",
+      "name": "Two pairs of upward stiles",
+      "count": 4,
+      "elementComponentIds": [
+        "slanted-rack-uprights"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "slanted-rack-uprights",
+        "lower-firewood",
+        "upper-firewood",
+        "stump-bark"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T22:58:33.762122+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:58:34.516371+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:58:35.156983+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:58:35.812161+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:58:36.476537+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:58:37.127167+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:58:37.782491+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:58:38.450889+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T22:58:33.762122+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "An open firewood rack, thirteen split logs and a round chopping stump read as one grouped prop. Contact geometry and closed wood volumes are verified.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:58:34.516371+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "An open firewood rack, thirteen split logs and a round chopping stump read as one grouped prop. Contact geometry and closed wood volumes are verified.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:58:35.156983+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "An open firewood rack, thirteen split logs and a round chopping stump read as one grouped prop. Contact geometry and closed wood volumes are verified.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:58:35.812161+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "An open firewood rack, thirteen split logs and a round chopping stump read as one grouped prop. Contact geometry and closed wood volumes are verified.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:58:36.476537+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "An open firewood rack, thirteen split logs and a round chopping stump read as one grouped prop. Contact geometry and closed wood volumes are verified.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:58:37.127167+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "An open firewood rack, thirteen split logs and a round chopping stump read as one grouped prop. Contact geometry and closed wood volumes are verified.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:58:37.782491+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "An open firewood rack, thirteen split logs and a round chopping stump read as one grouped prop. Contact geometry and closed wood volumes are verified.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:58:38.450889+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_woodpile_stump-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The staggered ends, triangular rack supports, and low stump reproduce the grouped silhouette from the reference."
+        },
+        {
+          "id": "prop_woodpile_stump-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "Each log is individually closed, the stump top seals its bark shell, and the hatchet model touches both stump and handle."
+        },
+        {
+          "id": "prop_woodpile_stump-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Grain atlases distinguish hewn cut ends from bark and iron at game distance, with less texture variation than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "An open firewood rack, thirteen split logs and a round chopping stump read as one grouped prop. Contact geometry and closed wood volumes are verified.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 1200,
+    "maxDrawCalls": 2,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Firewood Rack and Chopping Stump A rack of split firewood with visibly cut end grain, next to a bark-covered low stump and embedded farm hatchet",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-wearness-alpha-mask",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[9]",
+        "score": 8.445850300366,
+        "snippets": [
+          "CS2-specific per-pixel durability control embedded in the alpha channel of the Base Color texture, independent of visible transparency. Cơ chế điều khiển độ bền theo từng pixel đặc thù của CS2, nhúng trong kênh alpha của texture Base Color, độc ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[9]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-roughness",
+        "file_path": "grimoire/glossary/3d_vocabulary.md",
+        "heading": "Material And PBR",
+        "key_path": null,
+        "score": 7.174538961858,
+        "snippets": [
+          "Roughness is microfacet scatter: high roughness reads matte and low roughness reads glossy. Recognition cues: low roughness reads as a sharp, mirror-like, tight specular highlight; high roughness reads as a blurry, wide, dim highlight and matte ..."
+        ],
+        "source_refs": [
+          {
+            "path": "grimoire/glossary/3d_vocabulary.md",
+            "heading": "Material And PBR",
+            "key_path": null
+          },
+          {
+            "path": "grimoire/intake/image_analysis.md",
+            "heading": "Layer 5 — Materials & surface (PBR)",
+            "key_path": null
+          },
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[1]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "grimoire/glossary/3d_vocabulary.md"
+          },
+          {
+            "kind": "notebooklm-research",
+            "ref": "notebooklm:4b03c2f9-8393-411f-b5b4-039ab9532843",
+            "note": "Validated generic schema vocabulary; numeric claims remain backed by local source_refs."
+          },
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation — merged recognition cues + Three.js target instead of duplicating this entity."
+          }
+        ]
+      },
+      {
+        "record_id": "core.attachment-contract",
+        "file_path": "grimoire/readiness/joint_attachment.md",
+        "heading": "Attachment Contract",
+        "key_path": null,
+        "score": 6.192242808715,
+        "snippets": [
+          "An attached child records its parent, parent socket, local start and end, contact type, and embed depth or overlap where applicable."
+        ],
+        "source_refs": [
+          {
+            "path": "grimoire/readiness/joint_attachment.md",
+            "heading": "Attachment Contract",
+            "key_path": null
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "grimoire/readiness/joint_attachment.md"
+          },
+          {
+            "kind": "notebooklm-research",
+            "ref": "notebooklm:4b03c2f9-8393-411f-b5b4-039ab9532843",
+            "note": "Validated generic schema vocabulary; numeric claims remain backed by local source_refs."
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "standard": "Standard oak rack, split firewood, stump and embedded iron hatchet"
+  },
+  "proceduralFactory": {
+    "module": "propWoodpileStump.ts",
+    "exportFunction": "createWoodpileStumpModel",
+    "options": {
+      "variant": [
+        "standard"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Single original cozy fantasy farming game prop grouping, shallow pile of split firewood with log chopping stump immediately at its right. Low game asset 2.2 meters full width, 1.5m depth, 1.2m max height. Arrange a neat stack of chunky irregular split logs inside a low clean open A frame of weathered squared cedar boards on the left two-thirds, logs all cut ends face camera along depth, no roof. About 13 broad hand split short triangular and trapezoid pieces with ochre tan raw wood cuts and dark gray-brown bark, packed in 4 staggered rows. Rack has two ground runners, two inward-leaning side uprights and a simple front lower rail that echoes a farm log holder without hiding the cut end pattern. Chopping stump on right half as one short rugged roughly round 0.8 m wide oak bole evenly chopped flat golden top, age rings, dark bark groove facets and one wedge chip visible at front base. A simple small rustic iron hatchet embedded securely in wood, with weathered muted silver wedge head and a short bent wooden handle rising at a diagonal to the top right, clear tool silhouette. Full object against uniform solid neutral light gray #e3e3e3, no terrain, floor, cast shadows or text, no background, uncut margins. Orthographic view only 13 degrees yaw and 17 degrees above, see the chopped ends clearly and a little of the top. Strong tactile materials, lightly stylized faceted 3D render, original farm decorative game prop."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8595,
+        "aspectRatioDelta": 0.0024,
+        "scaleDelta": 0.0126,
+        "bilateralSymmetryError": 0.1334,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 21.09,
+          "perComponent": [
+            {
+              "componentId": "rack-bottom-runners",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "slanted-rack-uprights",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-end-rails",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-iron-pegs",
+              "deltaE": 21.09
+            },
+            {
+              "componentId": "lower-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "upper-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "exposed-split-log-ends",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "stump-bark",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "stump-cut-top",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "embedded-hatchet",
+              "deltaE": 21.09
+            },
+            {
+              "componentId": "hatchet-haft",
+              "deltaE": 2.34
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [16796]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17342]"
+      ],
+      "renderHash": "5e5cb159640a58cb",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8595,
+        "aspectRatioDelta": 0.0024,
+        "scaleDelta": 0.0126,
+        "bilateralSymmetryError": 0.1334,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 21.09,
+          "perComponent": [
+            {
+              "componentId": "rack-bottom-runners",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "slanted-rack-uprights",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-end-rails",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-iron-pegs",
+              "deltaE": 21.09
+            },
+            {
+              "componentId": "lower-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "upper-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "exposed-split-log-ends",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "stump-bark",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "stump-cut-top",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "embedded-hatchet",
+              "deltaE": 21.09
+            },
+            {
+              "componentId": "hatchet-haft",
+              "deltaE": 2.34
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [16796]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17342]"
+      ],
+      "renderHash": "5e5cb159640a58cb",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8595,
+        "aspectRatioDelta": 0.0024,
+        "scaleDelta": 0.0126,
+        "bilateralSymmetryError": 0.1334,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 21.09,
+          "perComponent": [
+            {
+              "componentId": "rack-bottom-runners",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "slanted-rack-uprights",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-end-rails",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-iron-pegs",
+              "deltaE": 21.09
+            },
+            {
+              "componentId": "lower-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "upper-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "exposed-split-log-ends",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "stump-bark",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "stump-cut-top",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "embedded-hatchet",
+              "deltaE": 21.09
+            },
+            {
+              "componentId": "hatchet-haft",
+              "deltaE": 2.34
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [16796]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17342]"
+      ],
+      "renderHash": "5e5cb159640a58cb",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_woodpile_stump\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8595,
+        "aspectRatioDelta": 0.0024,
+        "scaleDelta": 0.0126,
+        "bilateralSymmetryError": 0.1334,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 15.46,
+          "perComponent": [
+            {
+              "componentId": "rack-bottom-runners",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "slanted-rack-uprights",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-end-rails",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-iron-pegs",
+              "deltaE": 15.46
+            },
+            {
+              "componentId": "lower-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "upper-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "exposed-split-log-ends",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "stump-bark",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "stump-cut-top",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "embedded-hatchet",
+              "deltaE": 3.72
+            },
+            {
+              "componentId": "hatchet-haft",
+              "deltaE": 2.34
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "rack-iron-pegs": {
+            "normalizedCrop": [
+              0.179,
+              0.752,
+              0.239,
+              0.821
+            ],
+            "sample": [
+              [
+                [
+                  74,
+                  59,
+                  51
+                ],
+                109
+              ],
+              [
+                [
+                  104,
+                  96,
+                  86
+                ],
+                71
+              ]
+            ],
+            "deltaE": 15.46,
+            "rawDeltaE": 21.09
+          },
+          "embedded-hatchet": {
+            "normalizedCrop": [
+              0.678,
+              0.416,
+              0.82,
+              0.567
+            ],
+            "sample": [
+              [
+                [
+                  123,
+                  104,
+                  96
+                ],
+                1117
+              ],
+              [
+                [
+                  128,
+                  113,
+                  104
+                ],
+                2536
+              ]
+            ],
+            "deltaE": 3.72,
+            "rawDeltaE": 21.09
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [16796]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17342]"
+      ],
+      "renderHash": "5e5cb159640a58cb",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8595,
+        "aspectRatioDelta": 0.0024,
+        "scaleDelta": 0.0126,
+        "bilateralSymmetryError": 0.1334,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 15.46,
+          "perComponent": [
+            {
+              "componentId": "rack-bottom-runners",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "slanted-rack-uprights",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-end-rails",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-iron-pegs",
+              "deltaE": 15.46
+            },
+            {
+              "componentId": "lower-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "upper-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "exposed-split-log-ends",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "stump-bark",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "stump-cut-top",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "embedded-hatchet",
+              "deltaE": 3.72
+            },
+            {
+              "componentId": "hatchet-haft",
+              "deltaE": 2.34
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "rack-iron-pegs": {
+            "normalizedCrop": [
+              0.179,
+              0.752,
+              0.239,
+              0.821
+            ],
+            "sample": [
+              [
+                [
+                  74,
+                  59,
+                  51
+                ],
+                109
+              ],
+              [
+                [
+                  104,
+                  96,
+                  86
+                ],
+                71
+              ]
+            ],
+            "deltaE": 15.46,
+            "rawDeltaE": 21.09
+          },
+          "embedded-hatchet": {
+            "normalizedCrop": [
+              0.678,
+              0.416,
+              0.82,
+              0.567
+            ],
+            "sample": [
+              [
+                [
+                  123,
+                  104,
+                  96
+                ],
+                1117
+              ],
+              [
+                [
+                  128,
+                  113,
+                  104
+                ],
+                2536
+              ]
+            ],
+            "deltaE": 3.72,
+            "rawDeltaE": 21.09
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [16796]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17342]"
+      ],
+      "renderHash": "5e5cb159640a58cb",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8595,
+        "aspectRatioDelta": 0.0024,
+        "scaleDelta": 0.0126,
+        "bilateralSymmetryError": 0.1334,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 15.46,
+          "perComponent": [
+            {
+              "componentId": "rack-bottom-runners",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "slanted-rack-uprights",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-end-rails",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-iron-pegs",
+              "deltaE": 15.46
+            },
+            {
+              "componentId": "lower-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "upper-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "exposed-split-log-ends",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "stump-bark",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "stump-cut-top",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "embedded-hatchet",
+              "deltaE": 3.72
+            },
+            {
+              "componentId": "hatchet-haft",
+              "deltaE": 2.34
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "rack-iron-pegs": {
+            "normalizedCrop": [
+              0.179,
+              0.752,
+              0.239,
+              0.821
+            ],
+            "sample": [
+              [
+                [
+                  74,
+                  59,
+                  51
+                ],
+                109
+              ],
+              [
+                [
+                  104,
+                  96,
+                  86
+                ],
+                71
+              ]
+            ],
+            "deltaE": 15.46,
+            "rawDeltaE": 21.09
+          },
+          "embedded-hatchet": {
+            "normalizedCrop": [
+              0.678,
+              0.416,
+              0.82,
+              0.567
+            ],
+            "sample": [
+              [
+                [
+                  123,
+                  104,
+                  96
+                ],
+                1117
+              ],
+              [
+                [
+                  128,
+                  113,
+                  104
+                ],
+                2536
+              ]
+            ],
+            "deltaE": 3.72,
+            "rawDeltaE": 21.09
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [16796]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17342]"
+      ],
+      "renderHash": "5e5cb159640a58cb",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8595,
+        "aspectRatioDelta": 0.0024,
+        "scaleDelta": 0.0126,
+        "bilateralSymmetryError": 0.1334,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 15.46,
+          "perComponent": [
+            {
+              "componentId": "rack-bottom-runners",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "slanted-rack-uprights",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-end-rails",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-iron-pegs",
+              "deltaE": 15.46
+            },
+            {
+              "componentId": "lower-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "upper-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "exposed-split-log-ends",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "stump-bark",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "stump-cut-top",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "embedded-hatchet",
+              "deltaE": 3.72
+            },
+            {
+              "componentId": "hatchet-haft",
+              "deltaE": 2.34
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "rack-iron-pegs": {
+            "normalizedCrop": [
+              0.179,
+              0.752,
+              0.239,
+              0.821
+            ],
+            "sample": [
+              [
+                [
+                  74,
+                  59,
+                  51
+                ],
+                109
+              ],
+              [
+                [
+                  104,
+                  96,
+                  86
+                ],
+                71
+              ]
+            ],
+            "deltaE": 15.46,
+            "rawDeltaE": 21.09
+          },
+          "embedded-hatchet": {
+            "normalizedCrop": [
+              0.678,
+              0.416,
+              0.82,
+              0.567
+            ],
+            "sample": [
+              [
+                [
+                  123,
+                  104,
+                  96
+                ],
+                1117
+              ],
+              [
+                [
+                  128,
+                  113,
+                  104
+                ],
+                2536
+              ]
+            ],
+            "deltaE": 3.72,
+            "rawDeltaE": 21.09
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [16796]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17342]"
+      ],
+      "renderHash": "5e5cb159640a58cb",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8595,
+        "aspectRatioDelta": 0.0024,
+        "scaleDelta": 0.0126,
+        "bilateralSymmetryError": 0.1334,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 15.46,
+          "perComponent": [
+            {
+              "componentId": "rack-bottom-runners",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "slanted-rack-uprights",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-end-rails",
+              "deltaE": 2.34
+            },
+            {
+              "componentId": "rack-iron-pegs",
+              "deltaE": 15.46
+            },
+            {
+              "componentId": "lower-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "upper-firewood",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "exposed-split-log-ends",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "stump-bark",
+              "deltaE": 2.37
+            },
+            {
+              "componentId": "stump-cut-top",
+              "deltaE": 12.01
+            },
+            {
+              "componentId": "embedded-hatchet",
+              "deltaE": 3.72
+            },
+            {
+              "componentId": "hatchet-haft",
+              "deltaE": 2.34
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "rack-iron-pegs": {
+            "normalizedCrop": [
+              0.179,
+              0.752,
+              0.239,
+              0.821
+            ],
+            "sample": [
+              [
+                [
+                  74,
+                  59,
+                  51
+                ],
+                109
+              ],
+              [
+                [
+                  104,
+                  96,
+                  86
+                ],
+                71
+              ]
+            ],
+            "deltaE": 15.46,
+            "rawDeltaE": 21.09
+          },
+          "embedded-hatchet": {
+            "normalizedCrop": [
+              0.678,
+              0.416,
+              0.82,
+              0.567
+            ],
+            "sample": [
+              [
+                [
+                  123,
+                  104,
+                  96
+                ],
+                1117
+              ],
+              [
+                [
+                  128,
+                  113,
+                  104
+                ],
+                2536
+              ]
+            ],
+            "deltaE": 3.72,
+            "rawDeltaE": 21.09
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [16796]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17342]"
+      ],
+      "renderHash": "5e5cb159640a58cb",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "standard",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_woodpile_stump.glb",
+      "meshCount": 2,
+      "triangleCount": 996,
+      "sha256": "f94973a259820d78db2ffdc0bcf4a93670850adb4657630824cd4e2bdda555ad"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      2.2,
+      1.2,
+      1.5
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8595,
+      "aspectRatioDelta": 0.0024,
+      "scaleDelta": 0.0126,
+      "bilateralSymmetryError": 0.1334,
+      "colorDelta": {
+        "checked": 11,
+        "maxDeltaE": 15.46,
+        "perComponent": [
+          {
+            "componentId": "rack-bottom-runners",
+            "deltaE": 2.34
+          },
+          {
+            "componentId": "slanted-rack-uprights",
+            "deltaE": 2.34
+          },
+          {
+            "componentId": "rack-end-rails",
+            "deltaE": 2.34
+          },
+          {
+            "componentId": "rack-iron-pegs",
+            "deltaE": 15.46
+          },
+          {
+            "componentId": "lower-firewood",
+            "deltaE": 2.37
+          },
+          {
+            "componentId": "upper-firewood",
+            "deltaE": 2.37
+          },
+          {
+            "componentId": "exposed-split-log-ends",
+            "deltaE": 12.01
+          },
+          {
+            "componentId": "stump-bark",
+            "deltaE": 2.37
+          },
+          {
+            "componentId": "stump-cut-top",
+            "deltaE": 12.01
+          },
+          {
+            "componentId": "embedded-hatchet",
+            "deltaE": 3.72
+          },
+          {
+            "componentId": "hatchet-haft",
+            "deltaE": 2.34
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "rack-iron-pegs": {
+          "normalizedCrop": [
+            0.179,
+            0.752,
+            0.239,
+            0.821
+          ],
+          "sample": [
+            [
+              [
+                74,
+                59,
+                51
+              ],
+              109
+            ],
+            [
+              [
+                104,
+                96,
+                86
+              ],
+              71
+            ]
+          ],
+          "deltaE": 15.46,
+          "rawDeltaE": 21.09
+        },
+        "embedded-hatchet": {
+          "normalizedCrop": [
+            0.678,
+            0.416,
+            0.82,
+            0.567
+          ],
+          "sample": [
+            [
+              [
+                123,
+                104,
+                96
+              ],
+              1117
+            ],
+            [
+              [
+                128,
+                113,
+                104
+              ],
+              2536
+            ]
+          ],
+          "deltaE": 3.72,
+          "rawDeltaE": 21.09
+        }
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "Static woodpile with a low stump, split logs, wood end rings, and a painted steel hatchet head.",
+    "cutLogsAndHatchetContact": {
+      "closedSplitLogs": 13,
+      "hatchetStumpContacts": 34,
+      "hatchetHandleContacts": 28
+    }
+  }
+}

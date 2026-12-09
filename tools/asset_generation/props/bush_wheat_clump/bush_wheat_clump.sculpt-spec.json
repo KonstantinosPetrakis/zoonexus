@@ -1,0 +1,3906 @@
+{
+  "targetName": "Golden Orchard Wheat Clump",
+  "targetId": "bush_wheat_clump",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./bush_wheat_clump.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 0,
+      "pitch": 14,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Golden Orchard Wheat Clump",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "unknown"
+      ],
+      "notes": "Wheat that spreads upward from a narrow rooted base into a dense group of amber blades and yellow grain ears."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "mesoComponents": 4,
+        "microFeatureGroups": 9,
+        "materialLayers": 2,
+        "repetitionSystems": 2
+      },
+      "reasoning": [
+        "Keep the canopy readable as a thick radial clump with upright grain at the crown and bent shorter stalks around the sides.",
+        "Build end-to-end stalks, folding lanceolate leaves, and compact heads made from paired golden kernels with pointed terminal tips.",
+        "Use gold and ochre for the standard wheat and a muted sage-gold treatment for the moonlit version."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Wheat that spreads upward from a narrow rooted base into a dense group of amber blades and yellow grain ears."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "inner-stems-base-cluster",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "inner-stems-base-cluster"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Three neighboring curved tall culms provide the crown",
+          "confidence": 0.9
+        },
+        {
+          "id": "outer-stems-stalk-width",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "outer-stems-stalk-width"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Several smooth amber stalks widen from the common base",
+          "confidence": 0.9
+        },
+        {
+          "id": "lower-leaves-arched-sapwood",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "lower-leaves-arched-sapwood"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Ochre blades arch away from mid-shaft anchors",
+          "confidence": 0.9
+        },
+        {
+          "id": "upper-leaves-tapered-tips",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "upper-leaves-tapered-tips"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "The leaf ribbons narrow toward pointed tops",
+          "confidence": 0.9
+        },
+        {
+          "id": "central-ears-kernel-pairs",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "central-ears-kernel-pairs"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Kernels swell around the spine and narrow at the top",
+          "confidence": 0.9
+        },
+        {
+          "id": "middle-ears-middle-spine",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "middle-ears-middle-spine"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Grain repeats along its angled axis",
+          "confidence": 0.9
+        },
+        {
+          "id": "outer-ears-peripheral-spread",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "outer-ears-peripheral-spread"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Shorter ears extend the gold canopy at the edges",
+          "confidence": 0.9
+        },
+        {
+          "id": "pointed-awn-tips-terminal-taper",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "pointed-awn-tips-terminal-taper"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Visible pointed ends define the heads from the side",
+          "confidence": 0.9
+        },
+        {
+          "id": "stem-collars-node-bands",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "stem-collars-node-bands"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Slight raised ochre bands articulate the shaft",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./bush_wheat_clump.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Keep the canopy readable as a thick radial clump with upright grain at the crown and bent shorter stalks around the sides.",
+      "Build end-to-end stalks, folding lanceolate leaves, and compact heads made from paired golden kernels with pointed terminal tips.",
+      "Use gold and ochre for the standard wheat and a muted sage-gold treatment for the moonlit version."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the canopy readable as a thick radial clump with upright grain at the crown and bent shorter stalks around the sides."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Build end-to-end stalks, folding lanceolate leaves, and compact heads made from paired golden kernels with pointed terminal tips."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Use gold and ochre for the standard wheat and a muted sage-gold treatment for the moonlit version."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Keep the canopy readable as a thick radial clump with upright grain at the crown and bent shorter stalks around the sides.",
+      "Build end-to-end stalks, folding lanceolate leaves, and compact heads made from paired golden kernels with pointed terminal tips.",
+      "Use gold and ochre for the standard wheat and a muted sage-gold treatment for the moonlit version."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "bush_wheat_clump-silhouette",
+      "name": "Keep the canopy readable as a thick radial clump with upright grain at the crown and bent shorter stalks around the sides.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "bush_wheat_clump-structure",
+      "name": "Build end-to-end stalks, folding lanceolate leaves, and compact heads made from paired golden kernels with pointed terminal tips.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "bush_wheat_clump-finish",
+      "name": "Use gold and ochre for the standard wheat and a muted sage-gold treatment for the moonlit version.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "Static foliage mesh with optional sway left to the game vegetation path. Canonical map obstacle geometry governs gameplay."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [1.8, 2.4, 1.8]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Wheat that spreads upward from a narrow rooted base into a dense group of amber blades and yellow grain ears.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Small irregular gaps among the leaves and heads. The core is predominantly dense."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Keep the canopy readable as a thick radial clump with upright grain at the crown and bent shorter stalks around the sides.",
+        "Build end-to-end stalks, folding lanceolate leaves, and compact heads made from paired golden kernels with pointed terminal tips.",
+        "Use gold and ochre for the standard wheat and a muted sage-gold treatment for the moonlit version."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "inner-stems",
+      "name": "Inner rooted stems",
+      "level": "macro",
+      "role": "culm",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Three neighboring curved tall culms provide the crown",
+      "geometryDescriptor": {
+        "topologyIntent": "Three neighboring curved tall culms provide the crown",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.5,
+        "height": 1.96,
+        "depth": 0.5,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.85,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.5,
+            1.96,
+            0.5
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "inner-stems",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stem",
+      "materialLayers": [
+        "stem"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "inner-stems-base-cluster",
+          "kind": "seam",
+          "description": "Three neighboring curved tall culms provide the crown",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(165,117,40,1)",
+        "secondaryAlbedo": "rgba(198,144,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "inner-stems"
+      }
+    },
+    {
+      "id": "outer-stems",
+      "name": "Fanning outer stems",
+      "level": "macro",
+      "role": "culm",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Several smooth amber stalks widen from the common base",
+      "geometryDescriptor": {
+        "topologyIntent": "Several smooth amber stalks widen from the common base",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.4,
+        "height": 1.85,
+        "depth": 1.4,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.68,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.4,
+            1.85,
+            1.4
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "outer-stems",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stem",
+      "materialLayers": [
+        "stem"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "outer-stems-stalk-width",
+          "kind": "bevel",
+          "description": "Several smooth amber stalks widen from the common base",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(165,117,40,1)",
+        "secondaryAlbedo": "rgba(198,144,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "outer-stems"
+      }
+    },
+    {
+      "id": "lower-leaves",
+      "name": "Layered lower leaf blades",
+      "level": "meso",
+      "role": "foliage",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "plane-card",
+      "topologyClass": "open-shell",
+      "topologyRationale": "Folded double-sided leaf ribbon with no enclosed volume.",
+      "geometryDescriptor": {
+        "topologyIntent": "Ochre blades arch away from mid-shaft anchors",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.7,
+        "height": 1.23,
+        "depth": 1.7,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.83,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.7,
+            1.23,
+            1.7
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "lower-leaves",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stem",
+      "materialLayers": [
+        "stem"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "lower-leaves-arched-sapwood",
+          "kind": "ridge",
+          "description": "Ochre blades arch away from mid-shaft anchors",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(165,117,40,1)",
+        "secondaryAlbedo": "rgba(198,144,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "lower-leaves"
+      }
+    },
+    {
+      "id": "upper-leaves",
+      "name": "Upper lanceolate leaves",
+      "level": "meso",
+      "role": "foliage",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "plane-card",
+      "topologyClass": "open-shell",
+      "topologyRationale": "Folded double-sided leaf ribbon with no enclosed volume.",
+      "geometryDescriptor": {
+        "topologyIntent": "The leaf ribbons narrow toward pointed tops",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.8,
+        "height": 1.35,
+        "depth": 1.8,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.33,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.8,
+            1.35,
+            1.8
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "upper-leaves",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stem",
+      "materialLayers": [
+        "stem"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "upper-leaves-tapered-tips",
+          "kind": "contour",
+          "description": "The leaf ribbons narrow toward pointed tops",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(165,117,40,1)",
+        "secondaryAlbedo": "rgba(198,144,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "upper-leaves"
+      }
+    },
+    {
+      "id": "central-ears",
+      "name": "Tall kernel ears",
+      "level": "macro",
+      "role": "grain heads",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Kernels swell around the spine and narrow at the top",
+      "geometryDescriptor": {
+        "topologyIntent": "Kernels swell around the spine and narrow at the top",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.7,
+        "height": 0.63,
+        "depth": 0.7,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.03,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.7,
+            0.63,
+            0.7
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "central-ears",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "grain",
+      "materialLayers": [
+        "grain"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "central-ears-kernel-pairs",
+          "kind": "bevel",
+          "description": "Kernels swell around the spine and narrow at the top",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(224,160,50,1)",
+        "secondaryAlbedo": "rgba(230,181,70,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "central-ears"
+      }
+    },
+    {
+      "id": "middle-ears",
+      "name": "Middle ring of tan ears",
+      "level": "macro",
+      "role": "grain heads",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Grain repeats along its angled axis",
+      "geometryDescriptor": {
+        "topologyIntent": "Grain repeats along its angled axis",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.35,
+        "height": 0.7,
+        "depth": 1.35,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.76,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.35,
+            0.7,
+            1.35
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "middle-ears",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "grain",
+      "materialLayers": [
+        "grain"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "middle-ears-middle-spine",
+          "kind": "ridge",
+          "description": "Grain repeats along its angled axis",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(224,160,50,1)",
+        "secondaryAlbedo": "rgba(230,181,70,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "middle-ears"
+      }
+    },
+    {
+      "id": "outer-ears",
+      "name": "Short peripheral wheat ears",
+      "level": "macro",
+      "role": "grain heads",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Shorter ears extend the gold canopy at the edges",
+      "geometryDescriptor": {
+        "topologyIntent": "Shorter ears extend the gold canopy at the edges",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.75,
+        "height": 0.6,
+        "depth": 1.75,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.56,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.75,
+            0.6,
+            1.75
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "outer-ears",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "grain",
+      "materialLayers": [
+        "grain"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "outer-ears-peripheral-spread",
+          "kind": "contour",
+          "description": "Shorter ears extend the gold canopy at the edges",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(224,160,50,1)",
+        "secondaryAlbedo": "rgba(230,181,70,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "outer-ears"
+      }
+    },
+    {
+      "id": "pointed-awn-tips",
+      "name": "Pointed terminal awns",
+      "level": "meso",
+      "role": "grain tips",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Visible pointed ends define the heads from the side",
+      "geometryDescriptor": {
+        "topologyIntent": "Visible pointed ends define the heads from the side",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.7,
+        "height": 0.78,
+        "depth": 1.7,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.89,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.7,
+            0.78,
+            1.7
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "pointed-awn-tips",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "grain",
+      "materialLayers": [
+        "grain"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "pointed-awn-tips-terminal-taper",
+          "kind": "ridge",
+          "description": "Visible pointed ends define the heads from the side",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(224,160,50,1)",
+        "secondaryAlbedo": "rgba(230,181,70,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "pointed-awn-tips"
+      }
+    },
+    {
+      "id": "stem-collars",
+      "name": "Visible lower stem nodes",
+      "level": "meso",
+      "role": "stalk rings",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Slight raised ochre bands articulate the shaft",
+      "geometryDescriptor": {
+        "topologyIntent": "Slight raised ochre bands articulate the shaft",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.2,
+        "height": 0.81,
+        "depth": 1.2,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.78,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.2,
+            0.81,
+            1.2
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "stem-collars",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stem",
+      "materialLayers": [
+        "stem"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "stem-collars-node-bands",
+          "kind": "seam",
+          "description": "Slight raised ochre bands articulate the shaft",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(165,117,40,1)",
+        "secondaryAlbedo": "rgba(198,144,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "stem-collars"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "stem",
+      "name": "Ochre stalks and leaves",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#a57528",
+      "color": "#a57528",
+      "albedo": {
+        "dominant": "#a57528",
+        "secondary": [
+          "#c69035"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#a57528",
+          "#c69035"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "stem-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction.",
+      "doubleSided": true
+    },
+    {
+      "id": "grain",
+      "name": "Golden kernels",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#e0a032",
+      "color": "#e0a032",
+      "albedo": {
+        "dominant": "#e0a032",
+        "secondary": [
+          "#e6b546"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#e0a032",
+          "#e6b546"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "grain-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "stems",
+      "name": "Sixteen rooted culms",
+      "count": 4,
+      "elementComponentIds": [
+        "inner-stems"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "grains",
+      "name": "Five pairs of seeds per grain ear",
+      "count": 4,
+      "elementComponentIds": [
+        "central-ears"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "inner-stems",
+        "outer-stems",
+        "central-ears",
+        "middle-ears",
+        "outer-ears"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-23T17:23:11.608410+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:23:12.316906+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:23:13.105398+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:23:13.831730+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:23:14.551790+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:23:15.250667+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:23:15.982037+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:23:16.700075+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-23T17:23:11.608410+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "action": "continue",
+      "summary": "An upright radial clump with low rooted stems, overlapping lanceolate leaves, and a fan of ripe grain. Color variants share geometry.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:23:12.316906+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "action": "continue",
+      "summary": "An upright radial clump with low rooted stems, overlapping lanceolate leaves, and a fan of ripe grain. Color variants share geometry.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:23:13.105398+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "action": "continue",
+      "summary": "An upright radial clump with low rooted stems, overlapping lanceolate leaves, and a fan of ripe grain. Color variants share geometry.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:23:13.831730+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "action": "continue",
+      "summary": "An upright radial clump with low rooted stems, overlapping lanceolate leaves, and a fan of ripe grain. Color variants share geometry.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:23:14.551790+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "action": "continue",
+      "summary": "An upright radial clump with low rooted stems, overlapping lanceolate leaves, and a fan of ripe grain. Color variants share geometry.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:23:15.250667+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "action": "continue",
+      "summary": "An upright radial clump with low rooted stems, overlapping lanceolate leaves, and a fan of ripe grain. Color variants share geometry.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:23:15.982037+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "action": "continue",
+      "summary": "An upright radial clump with low rooted stems, overlapping lanceolate leaves, and a fan of ripe grain. Color variants share geometry.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:23:16.700075+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.87,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "bush_wheat_clump-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The stalks fan from one tight root to a gold canopy. Added upper and lower leaves make the center more solid when seen from above."
+        },
+        {
+          "id": "bush_wheat_clump-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Sixteen stalks are seated close to ground. Each ear has a pointed spine, paired kernels, and attached terminal tip."
+        },
+        {
+          "id": "bush_wheat_clump-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Vertex colors keep distinct amber foliage and golden kernels. The updated concept has finer painterly blade veins and kernel facets."
+        }
+      ],
+      "action": "continue",
+      "summary": "An upright radial clump with low rooted stems, overlapping lanceolate leaves, and a fan of ripe grain. Color variants share geometry.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Golden Orchard Wheat Clump wheat awn cereal grain ear alternate kernel botanical stem curved leaves golden grain cluster",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.topology-intent",
+        "file_path": "grimoire/glossary/3d_vocabulary.md",
+        "heading": "Geometry And Topology",
+        "key_path": null,
+        "score": 5.143858634031,
+        "snippets": [
+          "Topology intent classifies a surface as hard-surface blockout, subdivision-ready, low-poly prop, organic deformed mesh, or alpha-card cluster."
+        ],
+        "source_refs": [
+          {
+            "path": "grimoire/glossary/3d_vocabulary.md",
+            "heading": "Geometry And Topology",
+            "key_path": null
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "grimoire/glossary/3d_vocabulary.md"
+          },
+          {
+            "kind": "notebooklm-research",
+            "ref": "notebooklm:4b03c2f9-8393-411f-b5b4-039ab9532843",
+            "note": "Validated generic schema vocabulary; numeric claims remain backed by local source_refs."
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-extrudegeometry-custom-bladesilhouette-profiles",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[7]",
+        "score": 4.101873035347,
+        "snippets": [
+          "... đẩy vào chiều sâu 3D với cạnh vát. Recognition cues: Blade shape that doesn't match a simple primitive — distinctive curved hook (Karambit), curved clip point (Bowie), or other custom silhouette Dấu hiệu nhận diện: Hình dạng lưỡi dao ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[7]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-anisotropy",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[6]",
+        "score": 3.232282713169,
+        "snippets": [
+          "Directional specular stretching seen on brushed or grooved metal, where reflections elongate along the grain direction. Hiện tượng phản xạ specular kéo dài theo một hướng, thấy trên kim loại được chải xước hoặc có rãnh, phản xạ kéo dài theo ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[6]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "golden": "Ripe golden wheat",
+    "moonlit": "Cool sage-gold wheat"
+  },
+  "proceduralFactory": {
+    "module": "bushWheatClump.ts",
+    "exportFunction": "createWheatClumpModel",
+    "options": {
+      "variant": [
+        "golden",
+        "moonlit"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "One isolated dense golden wheat clump for a stylized hand-painted fantasy farm MOBA map. A square studio asset reference, camera looking almost straight at the front with mild 16 degree elevation, orthographic, entirely visible with consistent margins. Solid neutral cool light gray backdrop, zero ground plane or cast shadow, no pot, basket, string tie, tied sheaf, separate terrain or characters, and no text. Exact ground footprint 1.8 m wide by 1.8 m deep and height 2.4 m. Tall free-standing group of about eighteen thick honey-gold wheat stems rooted close together at ground level, built as a single dense clump. Stems fan out modestly from the base and reach varied heights. Each thick grain head is elongated and chunky with staggered pairs of golden kernels, broad enough to read from overhead. Olive-ochre lanceolate leaves overlap in the central and lower body to make a dense occluding volume with a narrowing stem base. Rounded triangular canopy silhouette with irregular grain head tips and only small gaps. Keep the plants fully botanical and uniformly golden, with darker ochre stalks and warm highlights. Grounded, chunky game prop art with crisp surfaces.",
+    "proportionAlignedImage": "./bush_wheat_clump_aligned.jpg",
+    "alignmentReason": "The supplemental illustration uses the exact sized, denser game blockout for botanical materials and fixed-view comparisons."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9635,
+        "aspectRatioDelta": 0.0074,
+        "scaleDelta": 0.0074,
+        "bilateralSymmetryError": 0.078,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.96,
+          "perComponent": [
+            {
+              "componentId": "inner-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "lower-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "upper-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "central-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "middle-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "outer-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "pointed-awn-tips",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "stem-collars",
+              "deltaE": 4.46
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "087a05d2b4494e0a",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9635,
+        "aspectRatioDelta": 0.0074,
+        "scaleDelta": 0.0074,
+        "bilateralSymmetryError": 0.078,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.96,
+          "perComponent": [
+            {
+              "componentId": "inner-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "lower-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "upper-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "central-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "middle-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "outer-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "pointed-awn-tips",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "stem-collars",
+              "deltaE": 4.46
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "087a05d2b4494e0a",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9635,
+        "aspectRatioDelta": 0.0074,
+        "scaleDelta": 0.0074,
+        "bilateralSymmetryError": 0.078,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.96,
+          "perComponent": [
+            {
+              "componentId": "inner-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "lower-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "upper-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "central-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "middle-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "outer-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "pointed-awn-tips",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "stem-collars",
+              "deltaE": 4.46
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "087a05d2b4494e0a",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_wheat_clump\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9635,
+        "aspectRatioDelta": 0.0074,
+        "scaleDelta": 0.0074,
+        "bilateralSymmetryError": 0.078,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.96,
+          "perComponent": [
+            {
+              "componentId": "inner-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "lower-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "upper-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "central-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "middle-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "outer-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "pointed-awn-tips",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "stem-collars",
+              "deltaE": 4.46
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "087a05d2b4494e0a",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9635,
+        "aspectRatioDelta": 0.0074,
+        "scaleDelta": 0.0074,
+        "bilateralSymmetryError": 0.078,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.96,
+          "perComponent": [
+            {
+              "componentId": "inner-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "lower-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "upper-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "central-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "middle-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "outer-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "pointed-awn-tips",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "stem-collars",
+              "deltaE": 4.46
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "087a05d2b4494e0a",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9635,
+        "aspectRatioDelta": 0.0074,
+        "scaleDelta": 0.0074,
+        "bilateralSymmetryError": 0.078,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.96,
+          "perComponent": [
+            {
+              "componentId": "inner-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "lower-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "upper-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "central-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "middle-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "outer-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "pointed-awn-tips",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "stem-collars",
+              "deltaE": 4.46
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "087a05d2b4494e0a",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9635,
+        "aspectRatioDelta": 0.0074,
+        "scaleDelta": 0.0074,
+        "bilateralSymmetryError": 0.078,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.96,
+          "perComponent": [
+            {
+              "componentId": "inner-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "lower-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "upper-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "central-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "middle-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "outer-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "pointed-awn-tips",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "stem-collars",
+              "deltaE": 4.46
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "087a05d2b4494e0a",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9635,
+        "aspectRatioDelta": 0.0074,
+        "scaleDelta": 0.0074,
+        "bilateralSymmetryError": 0.078,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.96,
+          "perComponent": [
+            {
+              "componentId": "inner-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "lower-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "upper-leaves",
+              "deltaE": 4.46
+            },
+            {
+              "componentId": "central-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "middle-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "outer-ears",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "pointed-awn-tips",
+              "deltaE": 14.96
+            },
+            {
+              "componentId": "stem-collars",
+              "deltaE": 4.46
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "087a05d2b4494e0a",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "golden",
+      "file": "../../../../tools/map_generation/harvest_valley/bush_wheat_clump.glb",
+      "meshCount": 2,
+      "triangleCount": 6000,
+      "sha256": "6f2a0c3ede967712cc324643d18325173b91ccf80de4583e5d151738b9649166"
+    },
+    {
+      "variant": "moonlit",
+      "file": "../../../../tools/map_generation/harvest_valley/bush_wheat_clump_moonlit.glb",
+      "meshCount": 2,
+      "triangleCount": 6000,
+      "sha256": "1cfb5ea4e490a1fa0f6669491892dc8994c92266a8cf1339a5a67434f533ff7e"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      1.8,
+      2.4,
+      1.8
+    ],
+    "palette": {
+      "silhouetteIoU": 0.9635,
+      "aspectRatioDelta": 0.0074,
+      "scaleDelta": 0.0074,
+      "bilateralSymmetryError": 0.078,
+      "colorDelta": {
+        "checked": 9,
+        "maxDeltaE": 14.96,
+        "perComponent": [
+          {
+            "componentId": "inner-stems",
+            "deltaE": 4.46
+          },
+          {
+            "componentId": "outer-stems",
+            "deltaE": 4.46
+          },
+          {
+            "componentId": "lower-leaves",
+            "deltaE": 4.46
+          },
+          {
+            "componentId": "upper-leaves",
+            "deltaE": 4.46
+          },
+          {
+            "componentId": "central-ears",
+            "deltaE": 14.96
+          },
+          {
+            "componentId": "middle-ears",
+            "deltaE": 14.96
+          },
+          {
+            "componentId": "outer-ears",
+            "deltaE": 14.96
+          },
+          {
+            "componentId": "pointed-awn-tips",
+            "deltaE": 14.96
+          },
+          {
+            "componentId": "stem-collars",
+            "deltaE": 4.46
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "Static foliage mesh with optional sway left to the game vegetation path. Canonical map obstacle geometry governs gameplay."
+  }
+}

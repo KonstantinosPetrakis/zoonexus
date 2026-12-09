@@ -1,0 +1,5444 @@
+{
+  "targetName": "Rooted Badger Burrow Camp",
+  "targetId": "camp_badger_burrow",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./camp_badger_burrow.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 6,
+      "pitch": 11,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Rooted Badger Burrow Camp",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "stone",
+        "wood",
+        "unknown",
+        "metal"
+      ],
+      "notes": "A broad arched excavation in a warm clay mound surrounded by long root branches, irregular moss and scattered cobbles, with a dented iron kettle and leaning lid on the right."
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 10,
+        "microFeatureGroups": 14,
+        "materialLayers": 5,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Preserve the low dome and unobstructed arched entrance with real clay depth and a walkable-looking ramp floor.",
+        "Branch gnarled roots outward around the soil lip and over visible crown and shoulder faces.",
+        "Keep the corroded vessel, spout, bail, and tilted loose lid distinct in silhouette and materials."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A broad arched excavation in a warm clay mound surrounded by long root branches, irregular moss and scattered cobbles, with a dented iron kettle and leaning lid on the right."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "broad-dirt-mound-broad-dirt-mound-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "broad-dirt-mound-broad-dirt-mound-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Irregular low dome forms the main camp silhouette.",
+          "confidence": 0.9
+        },
+        {
+          "id": "carved-earthen-lip-carved-earthen-lip-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "carved-earthen-lip-carved-earthen-lip-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Clay lip meets the tunnel walls and low outside floor.",
+          "confidence": 0.9
+        },
+        {
+          "id": "arched-entrance-roots-arched-entrance-roots-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "arched-entrance-roots-arched-entrance-roots-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Gnarled crooked roots frame the arch from both sides.",
+          "confidence": 0.9
+        },
+        {
+          "id": "interior-tunnel-throat-interior-tunnel-throat-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "interior-tunnel-throat-interior-tunnel-throat-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "True cave opens from the rim into a gently tapering passage.",
+          "confidence": 0.9
+        },
+        {
+          "id": "far-tunnel-and-floor-far-tunnel-and-floor-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "far-tunnel-and-floor-far-tunnel-and-floor-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "The tunnel extends inward to a solid rear wall.",
+          "confidence": 0.9
+        },
+        {
+          "id": "long-root-branches-long-root-branches-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "long-root-branches-long-root-branches-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Four long branches break the contour of the clay shoulders.",
+          "confidence": 0.9
+        },
+        {
+          "id": "smaller-root-tips-smaller-root-tips-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "smaller-root-tips-smaller-root-tips-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Individually tapered forks curve around the ground arch.",
+          "confidence": 0.9
+        },
+        {
+          "id": "patches-of-moss-patches-of-moss-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "patches-of-moss-patches-of-moss-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Small worn moss pads cluster unevenly over the crown.",
+          "confidence": 0.9
+        },
+        {
+          "id": "scattered-entry-cobbles-scattered-entry-cobbles-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "scattered-entry-cobbles-scattered-entry-cobbles-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Separate obstacles sit at the foot and inside the arch.",
+          "confidence": 0.9
+        },
+        {
+          "id": "dented-kettle-shell-dented-kettle-shell-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "dented-kettle-shell-dented-kettle-shell-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Closed-mesh iron vessel encloses an open top.",
+          "confidence": 0.9
+        },
+        {
+          "id": "kettle-lip-and-strap-hinges-kettle-lip-and-strap-hinges-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "kettle-lip-and-strap-hinges-kettle-lip-and-strap-hinges-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A round lip and side hinges frame the kettle rim.",
+          "confidence": 0.9
+        },
+        {
+          "id": "kettle-bail-handle-kettle-bail-handle-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "kettle-bail-handle-kettle-bail-handle-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Tall curved handle meets two visible hinges on the kettle.",
+          "confidence": 0.9
+        },
+        {
+          "id": "kettle-spout-kettle-spout-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "kettle-spout-kettle-spout-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Poured iron spout rises from the left vessel shoulder.",
+          "confidence": 0.9
+        },
+        {
+          "id": "leaning-scrap-lid-leaning-scrap-lid-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "leaning-scrap-lid-leaning-scrap-lid-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A loose round shallow lid rests tilted beside the kettle.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./camp_badger_burrow.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Preserve the low dome and unobstructed arched entrance with real clay depth and a walkable-looking ramp floor.",
+      "Branch gnarled roots outward around the soil lip and over visible crown and shoulder faces.",
+      "Keep the corroded vessel, spout, bail, and tilted loose lid distinct in silhouette and materials."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "mesoComponents": 8,
+      "microFeatureGroups": 5,
+      "materialLayers": 3,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Preserve the low dome and unobstructed arched entrance with real clay depth and a walkable-looking ramp floor."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Branch gnarled roots outward around the soil lip and over visible crown and shoulder faces."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the corroded vessel, spout, bail, and tilted loose lid distinct in silhouette and materials."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Preserve the low dome and unobstructed arched entrance with real clay depth and a walkable-looking ramp floor.",
+      "Branch gnarled roots outward around the soil lip and over visible crown and shoulder faces.",
+      "Keep the corroded vessel, spout, bail, and tilted loose lid distinct in silhouette and materials."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "camp_badger_burrow-silhouette",
+      "name": "Preserve the low dome and unobstructed arched entrance with real clay depth and a walkable-looking ramp floor.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "camp_badger_burrow-structure",
+      "name": "Branch gnarled roots outward around the soil lip and over visible crown and shoulder faces.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "camp_badger_burrow-finish",
+      "name": "Keep the corroded vessel, spout, bail, and tilted loose lid distinct in silhouette and materials.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The arched cavity uses continuous closed geometry with a separate open vessel and lid. All parts are static."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [3.2, 1.6, 2.8]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A broad arched excavation in a warm clay mound surrounded by long root branches, irregular moss and scattered cobbles, with a dented iron kettle and leaning lid on the right.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "A continuous three-dimensional clay cavity follows the arch from the rim to its deep enclosed rear wall. The iron kettle has an open mouth and interior bowl."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Preserve the low dome and unobstructed arched entrance with real clay depth and a walkable-looking ramp floor.",
+        "Branch gnarled roots outward around the soil lip and over visible crown and shoulder faces.",
+        "Keep the corroded vessel, spout, bail, and tilted loose lid distinct in silhouette and materials."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "broad-dirt-mound",
+      "name": "Broad mounded earthen clay",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Irregular low dome forms the main camp silhouette.",
+      "geometryDescriptor": {
+        "topologyIntent": "Irregular low dome forms the main camp silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.1,
+        "height": 1.58,
+        "depth": 2.58,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.75,
+          -0.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.1,
+            1.58,
+            2.58
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "broad-dirt-mound",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "loam",
+      "materialLayers": [
+        "loam"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "broad-dirt-mound-broad-dirt-mound-form",
+          "kind": "contour",
+          "description": "Irregular low dome forms the main camp silhouette.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(134,82,50,1)",
+        "secondaryAlbedo": "rgba(157,100,67,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "broad-dirt-mound"
+      }
+    },
+    {
+      "id": "carved-earthen-lip",
+      "name": "Complete arching loam collar",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Clay lip meets the tunnel walls and low outside floor.",
+      "geometryDescriptor": {
+        "topologyIntent": "Clay lip meets the tunnel walls and low outside floor.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.6,
+        "height": 1.4,
+        "depth": 0.55,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.05,
+          0.61,
+          0.79
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.6,
+            1.4,
+            0.55
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "carved-earthen-lip",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "loam",
+      "materialLayers": [
+        "loam"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "carved-earthen-lip-carved-earthen-lip-form",
+          "kind": "contour",
+          "description": "Clay lip meets the tunnel walls and low outside floor.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(134,82,50,1)",
+        "secondaryAlbedo": "rgba(157,100,67,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "carved-earthen-lip"
+      }
+    },
+    {
+      "id": "arched-entrance-roots",
+      "name": "Two large interlocking roots above the arch",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Gnarled crooked roots frame the arch from both sides.",
+      "geometryDescriptor": {
+        "topologyIntent": "Gnarled crooked roots frame the arch from both sides.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.14,
+        "height": 1.37,
+        "depth": 0.52,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.09,
+          0.71,
+          1.03
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.14,
+            1.37,
+            0.52
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "arched-entrance-roots",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "roots",
+      "materialLayers": [
+        "roots"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "arched-entrance-roots-arched-entrance-roots-form",
+          "kind": "contour",
+          "description": "Gnarled crooked roots frame the arch from both sides.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(140,91,55,1)",
+        "secondaryAlbedo": "rgba(164,111,68,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "arched-entrance-roots"
+      }
+    },
+    {
+      "id": "interior-tunnel-throat",
+      "name": "Deep arched tunnel sidewalls",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "True cave opens from the rim into a gently tapering passage.",
+      "geometryDescriptor": {
+        "topologyIntent": "True cave opens from the rim into a gently tapering passage.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.43,
+        "height": 0.95,
+        "depth": 0.73,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.11,
+          0.46,
+          0.64
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.43,
+            0.95,
+            0.73
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "interior-tunnel-throat",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "inner",
+      "materialLayers": [
+        "inner"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "interior-tunnel-throat-interior-tunnel-throat-form",
+          "kind": "contour",
+          "description": "True cave opens from the rim into a gently tapering passage.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(65,42,27,1)",
+        "secondaryAlbedo": "rgba(98,62,38,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "interior-tunnel-throat"
+      }
+    },
+    {
+      "id": "far-tunnel-and-floor",
+      "name": "Continuous inner floor and blocking rear wall",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The tunnel extends inward to a solid rear wall.",
+      "geometryDescriptor": {
+        "topologyIntent": "The tunnel extends inward to a solid rear wall.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.14,
+        "height": 0.77,
+        "depth": 1.01,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.19,
+          0.3,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.14,
+            0.77,
+            1.01
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "far-tunnel-and-floor",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "inner",
+      "materialLayers": [
+        "inner"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "far-tunnel-and-floor-far-tunnel-and-floor-form",
+          "kind": "contour",
+          "description": "The tunnel extends inward to a solid rear wall.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(65,42,27,1)",
+        "secondaryAlbedo": "rgba(98,62,38,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "far-tunnel-and-floor"
+      }
+    },
+    {
+      "id": "long-root-branches",
+      "name": "Long lateral roots over mound",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four long branches break the contour of the clay shoulders.",
+      "geometryDescriptor": {
+        "topologyIntent": "Four long branches break the contour of the clay shoulders.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.99,
+        "height": 1.11,
+        "depth": 0.74,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.48,
+          0.72
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.99,
+            1.11,
+            0.74
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "long-root-branches",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "roots",
+      "materialLayers": [
+        "roots"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "long-root-branches-long-root-branches-form",
+          "kind": "contour",
+          "description": "Four long branches break the contour of the clay shoulders.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(140,91,55,1)",
+        "secondaryAlbedo": "rgba(164,111,68,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "long-root-branches"
+      }
+    },
+    {
+      "id": "smaller-root-tips",
+      "name": "Forking crown and flank root tips",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Individually tapered forks curve around the ground arch.",
+      "geometryDescriptor": {
+        "topologyIntent": "Individually tapered forks curve around the ground arch.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.87,
+        "height": 1.58,
+        "depth": 0.87,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.65,
+          0.78
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.87,
+            1.58,
+            0.87
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "smaller-root-tips",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "roots",
+      "materialLayers": [
+        "roots"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "smaller-root-tips-smaller-root-tips-form",
+          "kind": "contour",
+          "description": "Individually tapered forks curve around the ground arch.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(140,91,55,1)",
+        "secondaryAlbedo": "rgba(164,111,68,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "smaller-root-tips"
+      }
+    },
+    {
+      "id": "patches-of-moss",
+      "name": "Four dry olive moss pads",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Small worn moss pads cluster unevenly over the crown.",
+      "geometryDescriptor": {
+        "topologyIntent": "Small worn moss pads cluster unevenly over the crown.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.25,
+        "height": 0.56,
+        "depth": 1.22,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.11,
+          1.26,
+          0.02
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.25,
+            0.56,
+            1.22
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "patches-of-moss",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "moss",
+      "materialLayers": [
+        "moss"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "patches-of-moss-patches-of-moss-form",
+          "kind": "contour",
+          "description": "Small worn moss pads cluster unevenly over the crown.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(104,98,49,1)",
+        "secondaryAlbedo": "rgba(126,115,62,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "patches-of-moss"
+      }
+    },
+    {
+      "id": "scattered-entry-cobbles",
+      "name": "Low cobbles around entry",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Separate obstacles sit at the foot and inside the arch.",
+      "geometryDescriptor": {
+        "topologyIntent": "Separate obstacles sit at the foot and inside the arch.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3,
+        "height": 0.47,
+        "depth": 1.04,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.22,
+          0.84
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3,
+            0.47,
+            1.04
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "scattered-entry-cobbles",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "loam",
+      "materialLayers": [
+        "loam"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "scattered-entry-cobbles-scattered-entry-cobbles-form",
+          "kind": "contour",
+          "description": "Separate obstacles sit at the foot and inside the arch.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(134,82,50,1)",
+        "secondaryAlbedo": "rgba(157,100,67,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "scattered-entry-cobbles"
+      }
+    },
+    {
+      "id": "dented-kettle-shell",
+      "name": "Dented iron kettle vessel",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Closed-mesh iron vessel encloses an open top.",
+      "geometryDescriptor": {
+        "topologyIntent": "Closed-mesh iron vessel encloses an open top.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.46,
+        "height": 0.35,
+        "depth": 0.46,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.925,
+          0.18,
+          1.245
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.46,
+            0.35,
+            0.46
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "dented-kettle-shell",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "dented-kettle-shell-dented-kettle-shell-form",
+          "kind": "contour",
+          "description": "Closed-mesh iron vessel encloses an open top.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(84,76,68,1)",
+        "secondaryAlbedo": "rgba(112,94,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "dented-kettle-shell"
+      }
+    },
+    {
+      "id": "kettle-lip-and-strap-hinges",
+      "name": "Rolled kettle lip and two hinges",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A round lip and side hinges frame the kettle rim.",
+      "geometryDescriptor": {
+        "topologyIntent": "A round lip and side hinges frame the kettle rim.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.41,
+        "height": 0.15,
+        "depth": 0.37,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.925,
+          0.31,
+          1.244
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.41,
+            0.15,
+            0.37
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "kettle-lip-and-strap-hinges",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "kettle-lip-and-strap-hinges-kettle-lip-and-strap-hinges-form",
+          "kind": "contour",
+          "description": "A round lip and side hinges frame the kettle rim.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(84,76,68,1)",
+        "secondaryAlbedo": "rgba(112,94,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "kettle-lip-and-strap-hinges"
+      }
+    },
+    {
+      "id": "kettle-bail-handle",
+      "name": "Curved wire bail and wooden grip",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tall curved handle meets two visible hinges on the kettle.",
+      "geometryDescriptor": {
+        "topologyIntent": "Tall curved handle meets two visible hinges on the kettle.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.42,
+        "height": 0.3,
+        "depth": 0.15,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.927,
+          0.438,
+          1.24
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.42,
+            0.3,
+            0.15
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "kettle-bail-handle",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "kettle-bail-handle-kettle-bail-handle-form",
+          "kind": "contour",
+          "description": "Tall curved handle meets two visible hinges on the kettle.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(84,76,68,1)",
+        "secondaryAlbedo": "rgba(112,94,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "kettle-bail-handle"
+      }
+    },
+    {
+      "id": "kettle-spout",
+      "name": "Bent old metal spout",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Poured iron spout rises from the left vessel shoulder.",
+      "geometryDescriptor": {
+        "topologyIntent": "Poured iron spout rises from the left vessel shoulder.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.26,
+        "height": 0.17,
+        "depth": 0.17,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.652,
+          0.244,
+          1.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.26,
+            0.17,
+            0.17
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "kettle-spout",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "kettle-spout-kettle-spout-form",
+          "kind": "contour",
+          "description": "Poured iron spout rises from the left vessel shoulder.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(84,76,68,1)",
+        "secondaryAlbedo": "rgba(112,94,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "kettle-spout"
+      }
+    },
+    {
+      "id": "leaning-scrap-lid",
+      "name": "Separate leaning iron lid and grip",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A loose round shallow lid rests tilted beside the kettle.",
+      "geometryDescriptor": {
+        "topologyIntent": "A loose round shallow lid rests tilted beside the kettle.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.47,
+        "height": 0.46,
+        "depth": 0.29,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          1.27,
+          0.25,
+          1.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.47,
+            0.46,
+            0.29
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "leaning-scrap-lid",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "leaning-scrap-lid-leaning-scrap-lid-form",
+          "kind": "contour",
+          "description": "A loose round shallow lid rests tilted beside the kettle.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(84,76,68,1)",
+        "secondaryAlbedo": "rgba(112,94,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "leaning-scrap-lid"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "loam",
+      "name": "Warm weathered red clay",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#865232",
+      "color": "#865232",
+      "albedo": {
+        "dominant": "#865232",
+        "secondary": [
+          "#9d6443"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#865232",
+          "#9d6443"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "loam-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "inner",
+      "name": "Deep tunnel earth",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#412a1b",
+      "color": "#412a1b",
+      "albedo": {
+        "dominant": "#412a1b",
+        "secondary": [
+          "#623e26"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#412a1b",
+          "#623e26"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "inner-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "roots",
+      "name": "Weathered root wood",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#8c5b37",
+      "color": "#8c5b37",
+      "albedo": {
+        "dominant": "#8c5b37",
+        "secondary": [
+          "#a46f44"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#8c5b37",
+          "#a46f44"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "roots-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "moss",
+      "name": "Dry olive moss",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#686231",
+      "color": "#686231",
+      "albedo": {
+        "dominant": "#686231",
+        "secondary": [
+          "#7e733e"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#686231",
+          "#7e733e"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "moss-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "iron",
+      "name": "Dulled black iron and oxidation",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#544c44",
+      "color": "#544c44",
+      "albedo": {
+        "dominant": "#544c44",
+        "secondary": [
+          "#705e4d"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#544c44",
+          "#705e4d"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "iron-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "multiple-gnarled-forks",
+      "name": "Tapered roots around both mound sides",
+      "count": 4,
+      "elementComponentIds": [
+        "smaller-root-tips"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "moss-pad-series",
+      "name": "Four separate low moss pads",
+      "count": 4,
+      "elementComponentIds": [
+        "patches-of-moss"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "threshold-cobbles",
+      "name": "Separate stones near inner and outer tunnel edges",
+      "count": 4,
+      "elementComponentIds": [
+        "scattered-entry-cobbles"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "broad-dirt-mound",
+        "carved-earthen-lip",
+        "arched-entrance-roots",
+        "interior-tunnel-throat"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T23:23:04.305079+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:23:04.985829+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:23:05.647138+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:23:06.306960+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:23:06.957341+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:23:07.609306+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:23:08.285147+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:23:08.943872+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T23:23:04.305079+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp is a rooted earth mound with a deep draped tunnel and separate battered cookware. Root curves and matte dirt reinforce the entrance at game distance.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:23:04.985829+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp is a rooted earth mound with a deep draped tunnel and separate battered cookware. Root curves and matte dirt reinforce the entrance at game distance.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:23:05.647138+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp is a rooted earth mound with a deep draped tunnel and separate battered cookware. Root curves and matte dirt reinforce the entrance at game distance.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:23:06.306960+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp is a rooted earth mound with a deep draped tunnel and separate battered cookware. Root curves and matte dirt reinforce the entrance at game distance.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:23:06.957341+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp is a rooted earth mound with a deep draped tunnel and separate battered cookware. Root curves and matte dirt reinforce the entrance at game distance.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:23:07.609306+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp is a rooted earth mound with a deep draped tunnel and separate battered cookware. Root curves and matte dirt reinforce the entrance at game distance.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:23:08.285147+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp is a rooted earth mound with a deep draped tunnel and separate battered cookware. Root curves and matte dirt reinforce the entrance at game distance.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:23:08.943872+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.94,
+        "formDetail": 0.88,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_badger_burrow-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Low broad clay mound and framing roots preserve the intended camp silhouette, including separate kettle and leaning lid."
+        },
+        {
+          "id": "camp_badger_burrow-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "A closed clay shell surrounds the real tunnel. Twenty probes confirm 1–1.6 m cavity depth from the entrance, and the kettle has a separate open vessel interior."
+        },
+        {
+          "id": "camp_badger_burrow-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Tapered roots and muted slate iron approximate the concept. The moss pads use a low, uneven sculpted envelope."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp is a rooted earth mound with a deep draped tunnel and separate battered cookware. Root curves and matte dirt reinforce the entrance at game distance.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Rooted Badger Burrow Camp Rough domed earthen mound with a physical arched tunnel cavity, weathered wood root framing, dented kettle and separate leaning iron lid",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.runtime-hierarchy",
+        "file_path": "grimoire/readiness/action_rigging.md",
+        "heading": "Hierarchy Pattern",
+        "key_path": null,
+        "score": 7.969528700833,
+        "snippets": [
+          "An action-ready model uses a root, component pivot groups, visual meshes, sockets, collider metadata or proxies, and destruction-group metadata."
+        ],
+        "source_refs": [
+          {
+            "path": "grimoire/readiness/action_rigging.md",
+            "heading": "Hierarchy Pattern",
+            "key_path": null
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "grimoire/readiness/action_rigging.md"
+          },
+          {
+            "kind": "notebooklm-research",
+            "ref": "notebooklm:4b03c2f9-8393-411f-b5b4-039ab9532843",
+            "note": "Validated generic schema vocabulary; numeric claims remain backed by local source_refs."
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-tsl-node-functions-for-weathering",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[2]",
+        "score": 5.475514515246,
+        "snippets": [
+          "... Language (WebGPU) node-graph functions used to build procedural PBR materials, especially for blending pristine vs. weathered states. Các hàm đồ thị nút của Three.js Shading Language (WebGPU) dùng để xây dựng vật liệu PBR thủ tục, đặc ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[2]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.measurement-source-text",
+        "file_path": "grimoire/intake/image_analysis.md",
+        "heading": "Layer 2 — Overall form & silhouette",
+        "key_path": null,
+        "score": 5.162488705704,
+        "snippets": [
+          "Record proportions relative to a named reference dimension and keep observations separate from inference."
+        ],
+        "source_refs": [
+          {
+            "path": "grimoire/intake/image_analysis.md",
+            "heading": "Layer 2 — Overall form & silhouette",
+            "key_path": null
+          },
+          {
+            "path": "grimoire/intake/image_analysis.md",
+            "heading": "The Rule",
+            "key_path": null
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "grimoire/intake/image_analysis.md"
+          },
+          {
+            "kind": "notebooklm-research",
+            "ref": "notebooklm:4b03c2f9-8393-411f-b5b4-039ab9532843",
+            "note": "Validated generic schema vocabulary; numeric claims remain backed by local source_refs."
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "neutral": "Weathered clay, roots, iron kettle and separate lid"
+  },
+  "proceduralFactory": {
+    "module": "campBadgerBurrow.ts",
+    "exportFunction": "createBadgerBurrowCampModel",
+    "options": {
+      "variant": [
+        "neutral"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "One original stylized fantasy farming game badger burrow camp prop, 3.2m wide by 2.8m deep by 1.6m tall. A low broad earthen dirt mound with a visibly deep open arched tunnel in the middle of its front, excavated entrance about a third of total width, floor just above the ground. Main silhouette gently irregular and round, like a domed loam bank. Chunky sculpted brown clay facets, weathered stacked earth, a few low moss pads on top. Gnarled weathered roots wrap around the opening from above and diverge down both shoulders at the sides, spreading in irregular grounded limbs, ochre dark brown against warm dark earth. A visibly dented old dark cast iron kettle with a small pouring spout and wire bail handle beside the opening on the front right, nearby a visibly separate round metal scrap pot lid leaned upright against the right mound, beside kettle. Small low stones but no ground plane, no shadow beyond the object, no foliage outside the mound, no badger or other animals, no text. Centered isolated cutout on flat neutral light gray #e3e3e3, enough space around all components. Near frontal orthographic game concept angled yaw 7 degrees and 12 degrees above to reveal tunnel depth, attractive original matte low polygon clay shaping and stylized readable structures."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8514,
+        "aspectRatioDelta": 0.0053,
+        "scaleDelta": 0.0053,
+        "bilateralSymmetryError": 0.0397,
+        "colorDelta": {
+          "checked": 14,
+          "maxDeltaE": 20.03,
+          "perComponent": [
+            {
+              "componentId": "broad-dirt-mound",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "carved-earthen-lip",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "arched-entrance-roots",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "interior-tunnel-throat",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "far-tunnel-and-floor",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "long-root-branches",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "smaller-root-tips",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "patches-of-moss",
+              "deltaE": 20.03
+            },
+            {
+              "componentId": "scattered-entry-cobbles",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "dented-kettle-shell",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-lip-and-strap-hinges",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-bail-handle",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-spout",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "leaning-scrap-lid",
+              "deltaE": 13.79
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17554]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [18152]"
+      ],
+      "renderHash": "984943f91eaa90ff",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8514,
+        "aspectRatioDelta": 0.0053,
+        "scaleDelta": 0.0053,
+        "bilateralSymmetryError": 0.0397,
+        "colorDelta": {
+          "checked": 14,
+          "maxDeltaE": 20.03,
+          "perComponent": [
+            {
+              "componentId": "broad-dirt-mound",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "carved-earthen-lip",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "arched-entrance-roots",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "interior-tunnel-throat",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "far-tunnel-and-floor",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "long-root-branches",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "smaller-root-tips",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "patches-of-moss",
+              "deltaE": 20.03
+            },
+            {
+              "componentId": "scattered-entry-cobbles",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "dented-kettle-shell",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-lip-and-strap-hinges",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-bail-handle",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-spout",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "leaning-scrap-lid",
+              "deltaE": 13.79
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17554]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [18152]"
+      ],
+      "renderHash": "984943f91eaa90ff",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8514,
+        "aspectRatioDelta": 0.0053,
+        "scaleDelta": 0.0053,
+        "bilateralSymmetryError": 0.0397,
+        "colorDelta": {
+          "checked": 14,
+          "maxDeltaE": 20.03,
+          "perComponent": [
+            {
+              "componentId": "broad-dirt-mound",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "carved-earthen-lip",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "arched-entrance-roots",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "interior-tunnel-throat",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "far-tunnel-and-floor",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "long-root-branches",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "smaller-root-tips",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "patches-of-moss",
+              "deltaE": 20.03
+            },
+            {
+              "componentId": "scattered-entry-cobbles",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "dented-kettle-shell",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-lip-and-strap-hinges",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-bail-handle",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-spout",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "leaning-scrap-lid",
+              "deltaE": 13.79
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17554]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [18152]"
+      ],
+      "renderHash": "984943f91eaa90ff",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_badger_burrow\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8514,
+        "aspectRatioDelta": 0.0053,
+        "scaleDelta": 0.0053,
+        "bilateralSymmetryError": 0.0397,
+        "colorDelta": {
+          "checked": 14,
+          "maxDeltaE": 13.79,
+          "perComponent": [
+            {
+              "componentId": "broad-dirt-mound",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "carved-earthen-lip",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "arched-entrance-roots",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "interior-tunnel-throat",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "far-tunnel-and-floor",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "long-root-branches",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "smaller-root-tips",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "patches-of-moss",
+              "deltaE": 8.91
+            },
+            {
+              "componentId": "scattered-entry-cobbles",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "dented-kettle-shell",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-lip-and-strap-hinges",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-bail-handle",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-spout",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "leaning-scrap-lid",
+              "deltaE": 13.79
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "patches-of-moss": {
+            "normalizedCrop": [
+              0.127,
+              0.245,
+              0.791,
+              0.512
+            ],
+            "sample": [
+              [
+                [
+                  172,
+                  152,
+                  103
+                ],
+                75
+              ],
+              [
+                [
+                  155,
+                  147,
+                  85
+                ],
+                12680
+              ]
+            ],
+            "deltaE": 8.91,
+            "rawDeltaE": 20.03
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17554]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [18152]"
+      ],
+      "renderHash": "984943f91eaa90ff",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8514,
+        "aspectRatioDelta": 0.0053,
+        "scaleDelta": 0.0053,
+        "bilateralSymmetryError": 0.0397,
+        "colorDelta": {
+          "checked": 14,
+          "maxDeltaE": 13.79,
+          "perComponent": [
+            {
+              "componentId": "broad-dirt-mound",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "carved-earthen-lip",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "arched-entrance-roots",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "interior-tunnel-throat",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "far-tunnel-and-floor",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "long-root-branches",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "smaller-root-tips",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "patches-of-moss",
+              "deltaE": 8.91
+            },
+            {
+              "componentId": "scattered-entry-cobbles",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "dented-kettle-shell",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-lip-and-strap-hinges",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-bail-handle",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-spout",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "leaning-scrap-lid",
+              "deltaE": 13.79
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "patches-of-moss": {
+            "normalizedCrop": [
+              0.127,
+              0.245,
+              0.791,
+              0.512
+            ],
+            "sample": [
+              [
+                [
+                  172,
+                  152,
+                  103
+                ],
+                75
+              ],
+              [
+                [
+                  155,
+                  147,
+                  85
+                ],
+                12680
+              ]
+            ],
+            "deltaE": 8.91,
+            "rawDeltaE": 20.03
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17554]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [18152]"
+      ],
+      "renderHash": "984943f91eaa90ff",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8514,
+        "aspectRatioDelta": 0.0053,
+        "scaleDelta": 0.0053,
+        "bilateralSymmetryError": 0.0397,
+        "colorDelta": {
+          "checked": 14,
+          "maxDeltaE": 13.79,
+          "perComponent": [
+            {
+              "componentId": "broad-dirt-mound",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "carved-earthen-lip",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "arched-entrance-roots",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "interior-tunnel-throat",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "far-tunnel-and-floor",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "long-root-branches",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "smaller-root-tips",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "patches-of-moss",
+              "deltaE": 8.91
+            },
+            {
+              "componentId": "scattered-entry-cobbles",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "dented-kettle-shell",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-lip-and-strap-hinges",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-bail-handle",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-spout",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "leaning-scrap-lid",
+              "deltaE": 13.79
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "patches-of-moss": {
+            "normalizedCrop": [
+              0.127,
+              0.245,
+              0.791,
+              0.512
+            ],
+            "sample": [
+              [
+                [
+                  172,
+                  152,
+                  103
+                ],
+                75
+              ],
+              [
+                [
+                  155,
+                  147,
+                  85
+                ],
+                12680
+              ]
+            ],
+            "deltaE": 8.91,
+            "rawDeltaE": 20.03
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17554]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [18152]"
+      ],
+      "renderHash": "984943f91eaa90ff",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8514,
+        "aspectRatioDelta": 0.0053,
+        "scaleDelta": 0.0053,
+        "bilateralSymmetryError": 0.0397,
+        "colorDelta": {
+          "checked": 14,
+          "maxDeltaE": 13.79,
+          "perComponent": [
+            {
+              "componentId": "broad-dirt-mound",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "carved-earthen-lip",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "arched-entrance-roots",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "interior-tunnel-throat",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "far-tunnel-and-floor",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "long-root-branches",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "smaller-root-tips",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "patches-of-moss",
+              "deltaE": 8.91
+            },
+            {
+              "componentId": "scattered-entry-cobbles",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "dented-kettle-shell",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-lip-and-strap-hinges",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-bail-handle",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-spout",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "leaning-scrap-lid",
+              "deltaE": 13.79
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "patches-of-moss": {
+            "normalizedCrop": [
+              0.127,
+              0.245,
+              0.791,
+              0.512
+            ],
+            "sample": [
+              [
+                [
+                  172,
+                  152,
+                  103
+                ],
+                75
+              ],
+              [
+                [
+                  155,
+                  147,
+                  85
+                ],
+                12680
+              ]
+            ],
+            "deltaE": 8.91,
+            "rawDeltaE": 20.03
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17554]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [18152]"
+      ],
+      "renderHash": "984943f91eaa90ff",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8514,
+        "aspectRatioDelta": 0.0053,
+        "scaleDelta": 0.0053,
+        "bilateralSymmetryError": 0.0397,
+        "colorDelta": {
+          "checked": 14,
+          "maxDeltaE": 13.79,
+          "perComponent": [
+            {
+              "componentId": "broad-dirt-mound",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "carved-earthen-lip",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "arched-entrance-roots",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "interior-tunnel-throat",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "far-tunnel-and-floor",
+              "deltaE": 11.97
+            },
+            {
+              "componentId": "long-root-branches",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "smaller-root-tips",
+              "deltaE": 5.19
+            },
+            {
+              "componentId": "patches-of-moss",
+              "deltaE": 8.91
+            },
+            {
+              "componentId": "scattered-entry-cobbles",
+              "deltaE": 5.26
+            },
+            {
+              "componentId": "dented-kettle-shell",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-lip-and-strap-hinges",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-bail-handle",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "kettle-spout",
+              "deltaE": 13.79
+            },
+            {
+              "componentId": "leaning-scrap-lid",
+              "deltaE": 13.79
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "patches-of-moss": {
+            "normalizedCrop": [
+              0.127,
+              0.245,
+              0.791,
+              0.512
+            ],
+            "sample": [
+              [
+                [
+                  172,
+                  152,
+                  103
+                ],
+                75
+              ],
+              [
+                [
+                  155,
+                  147,
+                  85
+                ],
+                12680
+              ]
+            ],
+            "deltaE": 8.91,
+            "rawDeltaE": 20.03
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [17554]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [18152]"
+      ],
+      "renderHash": "984943f91eaa90ff",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "neutral",
+      "file": "../../../../tools/map_generation/harvest_valley/camp_badger_burrow.glb",
+      "meshCount": 3,
+      "triangleCount": 5674,
+      "sha256": "53eb42aff2960c477a70264b6b08e80c6041d7025951176c1f3b7761af01324e"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      3.2,
+      1.6,
+      2.8
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8514,
+      "aspectRatioDelta": 0.0053,
+      "scaleDelta": 0.0053,
+      "bilateralSymmetryError": 0.0397,
+      "colorDelta": {
+        "checked": 14,
+        "maxDeltaE": 13.79,
+        "perComponent": [
+          {
+            "componentId": "broad-dirt-mound",
+            "deltaE": 5.26
+          },
+          {
+            "componentId": "carved-earthen-lip",
+            "deltaE": 5.26
+          },
+          {
+            "componentId": "arched-entrance-roots",
+            "deltaE": 5.19
+          },
+          {
+            "componentId": "interior-tunnel-throat",
+            "deltaE": 11.97
+          },
+          {
+            "componentId": "far-tunnel-and-floor",
+            "deltaE": 11.97
+          },
+          {
+            "componentId": "long-root-branches",
+            "deltaE": 5.19
+          },
+          {
+            "componentId": "smaller-root-tips",
+            "deltaE": 5.19
+          },
+          {
+            "componentId": "patches-of-moss",
+            "deltaE": 8.91
+          },
+          {
+            "componentId": "scattered-entry-cobbles",
+            "deltaE": 5.26
+          },
+          {
+            "componentId": "dented-kettle-shell",
+            "deltaE": 13.79
+          },
+          {
+            "componentId": "kettle-lip-and-strap-hinges",
+            "deltaE": 13.79
+          },
+          {
+            "componentId": "kettle-bail-handle",
+            "deltaE": 13.79
+          },
+          {
+            "componentId": "kettle-spout",
+            "deltaE": 13.79
+          },
+          {
+            "componentId": "leaning-scrap-lid",
+            "deltaE": 13.79
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "patches-of-moss": {
+          "normalizedCrop": [
+            0.127,
+            0.245,
+            0.791,
+            0.512
+          ],
+          "sample": [
+            [
+              [
+                172,
+                152,
+                103
+              ],
+              75
+            ],
+            [
+              [
+                155,
+                147,
+                85
+              ],
+              12680
+            ]
+          ],
+          "deltaE": 8.91,
+          "rawDeltaE": 20.03
+        }
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The arched cavity uses continuous closed geometry with a separate open vessel and lid. All parts are static.",
+    "tunnelAndKettleDepth": {
+      "throughClayArch": [
+        1.5444,
+        1.5444,
+        1.5444,
+        1.2966,
+        1.5444,
+        1.5444,
+        1.5444,
+        1.4163,
+        1.5444,
+        1.5444,
+        1.5444,
+        1.2702,
+        1.5444,
+        1.5444,
+        1.4279,
+        1.209,
+        1.3863,
+        1.2301,
+        1.1725,
+        1.0331
+      ],
+      "kettleInteriorDepth": [
+        0.2783,
+        0.2784,
+        0.2783,
+        0.2784,
+        0.2787,
+        0.2784,
+        0.2782,
+        0.2784,
+        0.2783
+      ]
+    }
+  }
+}

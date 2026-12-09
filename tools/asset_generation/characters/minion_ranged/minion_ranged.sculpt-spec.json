@@ -1,0 +1,693 @@
+{
+  "targetName": "Acorn Slinger",
+  "targetId": "minion_ranged",
+  "schemaVersion": "2.1",
+  "sourceImage": "./minion_ranged_turnaround.jpg",
+  "references": [
+    {"file": "./minion_ranged_turnaround.jpg", "role": "base", "panelBoundariesPx": [723, 1449]},
+    {"file": "./minion_ranged_primal_harvest_turnaround.jpg", "role": "primal_harvest", "panelBoundariesPx": [723, 1449]}
+  ],
+  "suitability": "conditional",
+  "coordinateFrame": {"up": "+Y", "forward": "+Z", "handedness": "right", "units": "meters", "origin": "Ground plane beneath torso"},
+  "referenceCamera": {
+    "projection": "orthographic",
+    "width": 2172,
+    "height": 724,
+    "views": {
+      "front": {"eye": [0, 0, 1], "panel": 0, "cropBoundsPx": [0, 0, 723, 724]},
+      "profile": {"eye": [1, 0, 0], "panel": 1, "cropBoundsPx": [723, 0, 1449, 724]},
+      "rear": {"eye": [0, 0, -1], "panel": 2, "cropBoundsPx": [1449, 0, 2172, 724]}
+    }
+  },
+  "silhouette": {"pose": "T-pose", "widthToHeight": 0.98, "proportionSource": "Read from the turnaround panels"},
+  "preSpecAssessment": {
+    "objectClass": {"primaryType": "Acorn Slinger", "primaryDomain": "character"},
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 3,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 3,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {"macroComponents": 4, "mesoComponents": 4, "microFeatureGroups": 8, "materialLayers": 5, "repetitionSystems": 1}
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 4.0,
+      "proportions": {"headUnit": 0.25, "legs": 2.12, "torso": 1.88, "shoulderWidth": 1.04, "hipWidth": 1.2},
+      "pose": {"type": "T-pose"},
+      "source": "Approximate landmarks from the front and profile drawings",
+      "faceLandmarks": {"eyeLine": 0.59, "noseBase": 0.73, "mouthLine": 0.86, "source": "Approximate positions relative to skull extents"}
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": ["macro", "meso", "micro"],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Moderate depth beneath clothing, with more detail where repeated meshes define the silhouette."
+    },
+    "detailInventory": {
+      "details": [
+        {
+          "id": "body-form",
+          "name": "Slender cinched vest and pale belly",
+          "kind": "contour",
+          "description": "Slender cinched vest and pale belly",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "body",
+          "mapsTo": {"ref": "body/body-form"}
+        },
+        {
+          "id": "head-form",
+          "name": "Cream cheeks and paired tufted ears",
+          "kind": "contour",
+          "description": "Cream cheeks and paired tufted ears",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "head",
+          "mapsTo": {"ref": "head/head-form"}
+        },
+        {
+          "id": "legs-form",
+          "name": "Angular hocks and cream toes",
+          "kind": "contour",
+          "description": "Angular hocks and cream toes",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "legs",
+          "mapsTo": {"ref": "legs/legs-form"}
+        },
+        {
+          "id": "arms-form",
+          "name": "Narrow straight arms in rolled oat sleeves",
+          "kind": "contour",
+          "description": "Narrow straight arms in rolled oat sleeves",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "arms",
+          "mapsTo": {"ref": "arms/arms-form"}
+        },
+        {
+          "id": "tail-form",
+          "name": "Thick rising tail with inward curled tip",
+          "kind": "contour",
+          "description": "Thick rising tail with inward curled tip",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "tail",
+          "mapsTo": {"ref": "tail/tail-form"}
+        },
+        {
+          "id": "scarf-form",
+          "name": "Indigo triangular scarf and cyan edge",
+          "kind": "contour",
+          "description": "Indigo triangular scarf and cyan edge",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "scarf",
+          "mapsTo": {"ref": "scarf/scarf-form"}
+        },
+        {
+          "id": "pouch-form",
+          "name": "Single leather pouch on right hip",
+          "kind": "contour",
+          "description": "Single leather pouch on right hip",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "pouch",
+          "mapsTo": {"ref": "pouch/pouch-form"}
+        },
+        {
+          "id": "primal-form",
+          "name": "Leaf collar and compact bark vest plates",
+          "kind": "contour",
+          "description": "Leaf collar and compact bark vest plates",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "primal",
+          "mapsTo": {"ref": "primal/primal-form"}
+        }
+      ],
+      "targetMinDetails": 8
+    }
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Standalone bind-pose GLB at the entity visual height, with a grounded feet or hoof baseline.",
+      "The silhouette and the named character features read from front, profile, rear and three-quarter views.",
+      "Keep the base joints and body geometry shared with any Primal Harvest variant."
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "mesoComponents": 4,
+      "microFeatureGroups": 8,
+      "materialLayers": 3,
+      "repetitionSystems": 1,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "tail",
+        "name": "Thick rising tail with inward curled tip",
+        "required": true,
+        "qualityCriteria": ["Thick rising tail with inward curled tip"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "scarf",
+        "name": "Indigo triangular scarf and cyan edge",
+        "required": true,
+        "qualityCriteria": ["Indigo triangular scarf and cyan edge"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "pouch",
+        "name": "Single leather pouch on right hip",
+        "required": true,
+        "qualityCriteria": ["Single leather pouch on right hip"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "primal",
+        "name": "Leaf collar and compact bark vest plates",
+        "required": true,
+        "qualityCriteria": ["Leaf collar and compact bark vest plates"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      }
+    ],
+    "requiredRepeatedSystems": ["Thick rising tail with inward curled tip"],
+    "requiredMaterialLayers": ["coat", "cream", "vest", "scarf", "leather"],
+    "blockerConditions": ["An appendage floats, intersects visibly or breaks its bind-pose silhouette."]
+  },
+  "componentTree": [
+    {
+      "id": "body",
+      "name": "Slender cinched vest and pale belly",
+      "parent": null,
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Slender cinched vest and pale belly",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#ab532d"],
+        "finish": "opaque",
+        "notes": "Slender cinched vest and pale belly",
+        "dominantAlbedo": "rgba(171, 83, 45, 1)",
+        "secondaryAlbedo": "rgba(232, 189, 133, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "body-form", "name": "Slender cinched vest and pale belly", "evidenceRefs": ["front", "profile", "rear"]}],
+      "actionProfile": {"animationRole": "root", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "head",
+      "name": "Cream cheeks and paired tufted ears",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Cream cheeks and paired tufted ears",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#ab532d"],
+        "finish": "opaque",
+        "notes": "Cream cheeks and paired tufted ears",
+        "dominantAlbedo": "rgba(171, 83, 45, 1)",
+        "secondaryAlbedo": "rgba(232, 189, 133, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "head-form", "name": "Cream cheeks and paired tufted ears", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-head",
+        "localStart": [0, 0.242, 0.018],
+        "localEnd": [0, 0.242, 0.018],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "legs",
+      "name": "Angular hocks and cream toes",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Angular hocks and cream toes",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#ab532d"],
+        "finish": "opaque",
+        "notes": "Angular hocks and cream toes",
+        "dominantAlbedo": "rgba(171, 83, 45, 1)",
+        "secondaryAlbedo": "rgba(232, 189, 133, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "legs-form", "name": "Angular hocks and cream toes", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-legs",
+        "localStart": [0.079, -0.039, -0.008],
+        "localEnd": [0.079, -0.039, -0.008],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "arms",
+      "name": "Narrow straight arms in rolled oat sleeves",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Narrow straight arms in rolled oat sleeves",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#ab532d"],
+        "finish": "opaque",
+        "notes": "Narrow straight arms in rolled oat sleeves",
+        "dominantAlbedo": "rgba(171, 83, 45, 1)",
+        "secondaryAlbedo": "rgba(232, 189, 133, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "arms-form",
+          "name": "Narrow straight arms in rolled oat sleeves",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-arms",
+        "localStart": [0.104, 0.177, 0],
+        "localEnd": [0.104, 0.177, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "tail",
+      "name": "Thick rising tail with inward curled tip",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Thick rising tail with inward curled tip",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "cream",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#e8bd85"],
+        "finish": "opaque",
+        "notes": "Thick rising tail with inward curled tip",
+        "dominantAlbedo": "rgba(232, 189, 133, 1)",
+        "secondaryAlbedo": "rgba(113, 102, 69, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "tail-form",
+          "name": "Thick rising tail with inward curled tip",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-tail",
+        "localStart": [0, -0.081, -0.092],
+        "localEnd": [0, -0.081, -0.092],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "scarf",
+      "name": "Indigo triangular scarf and cyan edge",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Indigo triangular scarf and cyan edge",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "vest",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#716645"],
+        "finish": "opaque",
+        "notes": "Indigo triangular scarf and cyan edge",
+        "dominantAlbedo": "rgba(113, 102, 69, 1)",
+        "secondaryAlbedo": "rgba(61, 70, 127, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "scarf-form",
+          "name": "Indigo triangular scarf and cyan edge",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-scarf",
+        "localStart": [0, 0.237, 0.106],
+        "localEnd": [0, 0.237, 0.106],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "pouch",
+      "name": "Single leather pouch on right hip",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Single leather pouch on right hip",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "scarf",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#3d467f"],
+        "finish": "opaque",
+        "notes": "Single leather pouch on right hip",
+        "dominantAlbedo": "rgba(61, 70, 127, 1)",
+        "secondaryAlbedo": "rgba(117, 70, 33, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "pouch-form", "name": "Single leather pouch on right hip", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-pouch",
+        "localStart": [0.106, -0.091, 0.09],
+        "localEnd": [0.106, -0.091, 0.09],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "primal",
+      "name": "Leaf collar and compact bark vest plates",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Leaf collar and compact bark vest plates",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "leather",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#754621"],
+        "finish": "opaque",
+        "notes": "Leaf collar and compact bark vest plates",
+        "dominantAlbedo": "rgba(117, 70, 33, 1)",
+        "secondaryAlbedo": "rgba(171, 83, 45, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "primal-form",
+          "name": "Leaf collar and compact bark vest plates",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-primal",
+        "localStart": [0, 0.11, 0],
+        "localEnd": [0, 0.11, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    }
+  ],
+  "materials": [
+    {
+      "id": "coat",
+      "color": "#ab532d",
+      "roughness": {"base": 0.85, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#ab532d", "secondary": ["#e8bd85"]},
+      "localOverrides": [{"id": "coat-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "cream",
+      "color": "#e8bd85",
+      "roughness": {"base": 0.88, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#e8bd85", "secondary": ["#716645"]},
+      "localOverrides": [{"id": "cream-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "vest",
+      "color": "#716645",
+      "roughness": {"base": 0.86, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#716645", "secondary": ["#3d467f"]},
+      "localOverrides": [{"id": "vest-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "scarf",
+      "color": "#3d467f",
+      "roughness": {"base": 0.86, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#3d467f", "secondary": ["#754621"]},
+      "localOverrides": [{"id": "scarf-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "leather",
+      "color": "#754621",
+      "roughness": {"base": 0.76, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#754621", "secondary": ["#ab532d"]},
+      "localOverrides": [{"id": "leather-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    }
+  ],
+  "performanceBudget": {"targetTriangles": 9200},
+  "proceduralStrategy": [
+    "Build closed local forms with rounded lofts, tapered sweeps and separate fitted shells.",
+    "Use broad vertex-color albedo and standard roughness/metalness. Infer the underside and hidden surfaces."
+  ],
+  "teamMaterials": {
+    "team_trim": "Kerchief wrap",
+    "team_accent": "Kerchief bib"
+  },
+  "glbExports": [
+    {"variant": "base", "file": "minion_ranged.glb"},
+    {"variant": "primal_harvest", "file": "minion_ranged_primal_harvest.glb"}
+  ],
+  "assumptions": ["Underside, occluded mating surfaces and depth between panels are inferred."],
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": ["key light", "fill light", "rim light", "HDRI/environment reflection", "contact shadow"],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Slender cinched vest and pale belly",
+      "Cream cheeks and paired tufted ears",
+      "Angular hocks and cream toes",
+      "Narrow straight arms in rolled oat sleeves",
+      "Thick rising tail with inward curled tip",
+      "Indigo triangular scarf and cyan edge",
+      "Single leather pouch on right hip",
+      "Leaf collar and compact bark vest plates"
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"]
+  },
+  "actionReadiness": {"contract": "Named transform groups with stable rest pivots. Bind-pose draft for downstream skinning."},
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "featureReviewPolicy": {"enabled": true, "maxCriticalFeaturesPerPass": 5, "maxImportantFeaturesPerPass": 3}
+    }
+  },
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Set orthographic proportions and bind-pose footprint.",
+      "componentRefs": ["body", "head", "legs", "arms"],
+      "acceptance": ["Set orthographic proportions and bind-pose footprint."]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Fit appendage roots, joints and shells to the body.",
+      "componentRefs": ["body", "head", "legs", "arms", "tail", "scarf", "pouch", "primal"],
+      "acceptance": ["Fit appendage roots, joints and shells to the body."]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Block PBR finishes and silhouette-defining color regions.",
+      "componentRefs": ["body", "head", "legs", "arms", "tail", "scarf", "pouch", "primal"],
+      "acceptance": ["Block PBR finishes and silhouette-defining color regions."]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Check dark and light values under soft neutral light.",
+      "componentRefs": ["body", "head", "legs", "arms", "tail", "scarf", "pouch", "primal"],
+      "acceptance": ["Check dark and light values under soft neutral light."]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Preserve independent anatomical groups when merging by finish.",
+      "componentRefs": ["body", "head", "legs", "arms", "tail", "scarf", "pouch", "primal"],
+      "acceptance": ["Preserve independent anatomical groups when merging by finish."]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Verify the merged export against its triangle budget.",
+      "componentRefs": ["body", "head", "legs", "arms", "tail", "scarf", "pouch", "primal"],
+      "acceptance": ["Verify the merged export against its triangle budget."]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": ["blockout", "structural-pass", "material-pass", "lighting-pass", "interaction-pass", "optimization-pass"],
+    "currentPass": "blockout",
+    "completedPasses": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-real-time",
+    "materialPass": {
+      "albedo": "broad palette bands and shape-directed vertex tones",
+      "reflectance": "opaque glTF PBR with per-finish roughness and metalness",
+      "source": "front, profile and rear painted panels. Occluded colors inferred from adjacent panels."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "anatomy-proportion",
+      "name": "T-pose proportions",
+      "tier": "critical",
+      "passIds": ["blockout"],
+      "componentRefs": ["body", "head", "legs", "arms"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "face-landmark-placement",
+      "name": "Cream cheeks and paired tufted ears",
+      "tier": "critical",
+      "passIds": ["structural-pass"],
+      "componentRefs": ["head"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "pose-silhouette",
+      "name": "Thick rising tail with inward curled tip",
+      "tier": "critical",
+      "passIds": ["blockout", "structural-pass"],
+      "componentRefs": ["legs", "arms", "tail"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "outfit-and-palette",
+      "name": "scarf, pouch, primal",
+      "tier": "critical",
+      "passIds": ["material-pass"],
+      "componentRefs": ["tail", "scarf", "pouch", "primal"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    }
+  ],
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "imageRegion": {"x": 0.0, "y": 0, "width": 0.3328729281767956, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Thick rising tail with inward curled tip"],
+      "confidence": 0.85
+    },
+    {
+      "id": "profile",
+      "view": "profile",
+      "imageRegion": {"x": 0.3328729281767956, "y": 0, "width": 0.3342541436464088, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Thick rising tail with inward curled tip"],
+      "confidence": 0.85
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "imageRegion": {"x": 0.6671270718232044, "y": 0, "width": 0.3328729281767956, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Thick rising tail with inward curled tip"],
+      "confidence": 0.85
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "head-repeat",
+      "name": "Repeat tapered cheek tufts and crown clumps. Mirror the cheek tufts across X.",
+      "componentRefs": ["head"],
+      "distribution": "Repeat tapered cheek tufts and crown clumps. Mirror the cheek tufts across X.",
+      "evidenceRefs": ["front", "profile", "rear"]
+    }
+  ],
+  "lightingFromPhoto": [
+    "Large neutral area key above and forward.",
+    "Soft opposing fill with even exposure.",
+    "Soft rear edge light, neutral tone mapping and an orthographic ground-contact check. Inspect the foot contact shadow."
+  ]
+}

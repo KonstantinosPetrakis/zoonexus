@@ -1,0 +1,4644 @@
+{
+  "targetName": "Fountain Obelisk",
+  "targetId": "struct_fountain_obelisk",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./struct_fountain_obelisk.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 8,
+      "pitch": 9,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "Neutral dark backdrop segmented by a background flood fill and seeded connected regions for the solid obelisk and apex stone."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Fountain Obelisk",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "stone",
+        "metal",
+        "unknown"
+      ],
+      "notes": "Three broad octagonal foundation steps support a carved tapered square stone pier with chamfered iron ribs and a massive hovering crystal above a flared capital."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "mesoComponents": 6,
+        "microFeatureGroups": 11,
+        "materialLayers": 5,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Hold the isolated stepped dais, tapering square pier and airborne diamond silhouette at the catalog dimensions.",
+        "Build distinct iron ribs and collars, carved ashlar panels, and a flared metal cup under the separate apex stone.",
+        "Resolve large cool gray slate massing against iron with bronze fasteners, colored wheat inlay, and readable jewel facets."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Three broad octagonal foundation steps support a carved tapered square stone pier with chamfered iron ribs and a massive hovering crystal above a flared capital."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "dais-ground-footing-bevel",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "dais-ground-footing-bevel"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Broaden the ground contact into a stepped dark ashlar ring",
+          "confidence": 0.9
+        },
+        {
+          "id": "dais-risers-block-joints",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "dais-risers-block-joints"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two further concentric octagonal slates have chamfered faces with tread breaks",
+          "confidence": 0.9
+        },
+        {
+          "id": "tapered-pier-taper",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tapered-pier-taper"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Chamfered masonry narrows from the foot to the top capital",
+          "confidence": 0.9
+        },
+        {
+          "id": "pier-blocks-coursing",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "pier-blocks-coursing"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Staggered gray stone blocks with controlled edge texture",
+          "confidence": 0.9
+        },
+        {
+          "id": "corner-ribs-vertical-ribs",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "corner-ribs-vertical-ribs"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Narrow tapered strips of iron run along the shaft corners",
+          "confidence": 0.9
+        },
+        {
+          "id": "compression-collars-bronze-rivets",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "compression-collars-bronze-rivets"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two heavy collars and a narrow upper clamping collar with bronze bolt faces",
+          "confidence": 0.9
+        },
+        {
+          "id": "harvest-panel-wheat-sheaf",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "harvest-panel-wheat-sheaf"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Rounded shaft panels feature shallow raised wheat sheaves in neutral warm slate",
+          "confidence": 0.9
+        },
+        {
+          "id": "rune-settings-inlay-bezel",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "rune-settings-inlay-bezel"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Inset beveled diamond mount in the upper stone shaft",
+          "confidence": 0.9
+        },
+        {
+          "id": "wheat-glyphs-grain-inlay",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "wheat-glyphs-grain-inlay"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Small cyan or pink grains along a thin glowing wheat stem",
+          "confidence": 0.9
+        },
+        {
+          "id": "capital-rim-rivets",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "capital-rim-rivets"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Wide shallow cup crown supporting the hovering crystal, with a lit inset",
+          "confidence": 0.9
+        },
+        {
+          "id": "apex-crystal-crown-facets",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "apex-crystal-crown-facets"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Broad faceted jewel hovers above the raised metal lip",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./struct_fountain_obelisk.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Hold the isolated stepped dais, tapering square pier and airborne diamond silhouette at the catalog dimensions.",
+      "Build distinct iron ribs and collars, carved ashlar panels, and a flared metal cup under the separate apex stone.",
+      "Resolve large cool gray slate massing against iron with bronze fasteners, colored wheat inlay, and readable jewel facets."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Hold the isolated stepped dais, tapering square pier and airborne diamond silhouette at the catalog dimensions."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Build distinct iron ribs and collars, carved ashlar panels, and a flared metal cup under the separate apex stone."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Resolve large cool gray slate massing against iron with bronze fasteners, colored wheat inlay, and readable jewel facets."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Hold the isolated stepped dais, tapering square pier and airborne diamond silhouette at the catalog dimensions.",
+      "Build distinct iron ribs and collars, carved ashlar panels, and a flared metal cup under the separate apex stone.",
+      "Resolve large cool gray slate massing against iron with bronze fasteners, colored wheat inlay, and readable jewel facets."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "struct_fountain_obelisk-silhouette",
+      "name": "Hold the isolated stepped dais, tapering square pier and airborne diamond silhouette at the catalog dimensions.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "struct_fountain_obelisk-structure",
+      "name": "Build distinct iron ribs and collars, carved ashlar panels, and a flared metal cup under the separate apex stone.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "struct_fountain_obelisk-finish",
+      "name": "Resolve large cool gray slate massing against iron with bronze fasteners, colored wheat inlay, and readable jewel facets.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "Idle hovers and spins the independent crown jewel. Fire applies a short flare and releases to the rest size."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [4.6, 7.6, 4.6]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Three broad octagonal foundation steps support a carved tapered square stone pier with chamfered iron ribs and a massive hovering crystal above a flared capital.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Narrow daylight gap between the crystal bottom tip and the iron rim of the column."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Hold the isolated stepped dais, tapering square pier and airborne diamond silhouette at the catalog dimensions.",
+        "Build distinct iron ribs and collars, carved ashlar panels, and a flared metal cup under the separate apex stone.",
+        "Resolve large cool gray slate massing against iron with bronze fasteners, colored wheat inlay, and readable jewel facets."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "dais-ground",
+      "name": "Octagonal ground course",
+      "level": "macro",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Broaden the ground contact into a stepped dark ashlar ring",
+      "geometryDescriptor": {
+        "topologyIntent": "Broaden the ground contact into a stepped dark ashlar ring",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 4.6,
+        "height": 0.44,
+        "depth": 4.6,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.23,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            4.6,
+            0.44,
+            4.6
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "dais-ground",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "slate",
+      "materialLayers": [
+        "slate"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "dais-ground-footing-bevel",
+          "kind": "bevel",
+          "description": "Broaden the ground contact into a stepped dark ashlar ring",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(74,86,97,1)",
+        "secondaryAlbedo": "rgba(97,110,117,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "dais-ground"
+      }
+    },
+    {
+      "id": "dais-risers",
+      "name": "Two raised circular treads",
+      "level": "macro",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two further concentric octagonal slates have chamfered faces with tread breaks",
+      "geometryDescriptor": {
+        "topologyIntent": "Two further concentric octagonal slates have chamfered faces with tread breaks",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 4,
+        "height": 0.84,
+        "depth": 4,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.86,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            4,
+            0.84,
+            4
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "dais-risers",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "slate",
+      "materialLayers": [
+        "slate"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "dais-risers-block-joints",
+          "kind": "seam",
+          "description": "Two further concentric octagonal slates have chamfered faces with tread breaks",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(74,86,97,1)",
+        "secondaryAlbedo": "rgba(97,110,117,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "dais-risers"
+      }
+    },
+    {
+      "id": "tapered-pier",
+      "name": "Tapered square pier",
+      "level": "macro",
+      "role": "body",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Chamfered masonry narrows from the foot to the top capital",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered masonry narrows from the foot to the top capital",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.18,
+        "height": 4.19,
+        "depth": 2.18,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.3,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.18,
+            4.19,
+            2.18
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "tapered-pier",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "pier",
+      "materialLayers": [
+        "pier"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "tapered-pier-taper",
+          "kind": "contour",
+          "description": "Chamfered masonry narrows from the foot to the top capital",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(113,110,99,1)",
+        "secondaryAlbedo": "rgba(145,135,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "tapered-pier"
+      }
+    },
+    {
+      "id": "pier-blocks",
+      "name": "Staggered facing stones",
+      "level": "meso",
+      "role": "facing",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Staggered gray stone blocks with controlled edge texture",
+      "geometryDescriptor": {
+        "topologyIntent": "Staggered gray stone blocks with controlled edge texture",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.08,
+        "height": 3.8,
+        "depth": 2.08,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.46,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.08,
+            3.8,
+            2.08
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "pier-blocks",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "pier",
+      "materialLayers": [
+        "pier"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "pier-blocks-coursing",
+          "kind": "seam",
+          "description": "Staggered gray stone blocks with controlled edge texture",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(113,110,99,1)",
+        "secondaryAlbedo": "rgba(145,135,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "pier-blocks"
+      }
+    },
+    {
+      "id": "corner-ribs",
+      "name": "Long iron edge ribs",
+      "level": "meso",
+      "role": "hardware",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Narrow tapered strips of iron run along the shaft corners",
+      "geometryDescriptor": {
+        "topologyIntent": "Narrow tapered strips of iron run along the shaft corners",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.1,
+        "height": 4.14,
+        "depth": 2.1,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.38,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.1,
+            4.14,
+            2.1
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "corner-ribs",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "corner-ribs-vertical-ribs",
+          "kind": "ridge",
+          "description": "Narrow tapered strips of iron run along the shaft corners",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(70,74,77,1)",
+        "secondaryAlbedo": "rgba(153,124,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "corner-ribs"
+      }
+    },
+    {
+      "id": "compression-collars",
+      "name": "Riveted iron bands",
+      "level": "meso",
+      "role": "hardware",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two heavy collars and a narrow upper clamping collar with bronze bolt faces",
+      "geometryDescriptor": {
+        "topologyIntent": "Two heavy collars and a narrow upper clamping collar with bronze bolt faces",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.9,
+        "height": 2.72,
+        "depth": 1.9,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          4.11,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.9,
+            2.72,
+            1.9
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "compression-collars",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "compression-collars-bronze-rivets",
+          "kind": "ridge",
+          "description": "Two heavy collars and a narrow upper clamping collar with bronze bolt faces",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(70,74,77,1)",
+        "secondaryAlbedo": "rgba(153,124,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "compression-collars"
+      }
+    },
+    {
+      "id": "harvest-panel",
+      "name": "Carved arched wheat sheaves",
+      "level": "meso",
+      "role": "detail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rounded shaft panels feature shallow raised wheat sheaves in neutral warm slate",
+      "geometryDescriptor": {
+        "topologyIntent": "Rounded shaft panels feature shallow raised wheat sheaves in neutral warm slate",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.22,
+        "height": 1.1,
+        "depth": 2.22,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.13,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.22,
+            1.1,
+            2.22
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "harvest-panel",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "pier",
+      "materialLayers": [
+        "pier"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "harvest-panel-wheat-sheaf",
+          "kind": "ridge",
+          "description": "Rounded shaft panels feature shallow raised wheat sheaves in neutral warm slate",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(113,110,99,1)",
+        "secondaryAlbedo": "rgba(145,135,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "harvest-panel"
+      }
+    },
+    {
+      "id": "rune-settings",
+      "name": "Iron diamond seals",
+      "level": "meso",
+      "role": "detail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Inset beveled diamond mount in the upper stone shaft",
+      "geometryDescriptor": {
+        "topologyIntent": "Inset beveled diamond mount in the upper stone shaft",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.55,
+        "height": 0.74,
+        "depth": 1.55,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          4.78,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.55,
+            0.74,
+            1.55
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rune-settings",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rune-settings-inlay-bezel",
+          "kind": "bevel",
+          "description": "Inset beveled diamond mount in the upper stone shaft",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(70,74,77,1)",
+        "secondaryAlbedo": "rgba(153,124,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rune-settings"
+      }
+    },
+    {
+      "id": "wheat-glyphs",
+      "name": "Glowing wheat grains",
+      "level": "meso",
+      "role": "team marker",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Small cyan or pink grains along a thin glowing wheat stem",
+      "geometryDescriptor": {
+        "topologyIntent": "Small cyan or pink grains along a thin glowing wheat stem",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.48,
+        "height": 0.42,
+        "depth": 1.48,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          4.77,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.48,
+            0.42,
+            1.48
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "wheat-glyphs",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "rune",
+      "materialLayers": [
+        "rune"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "wheat-glyphs-grain-inlay",
+          "kind": "ridge",
+          "description": "Small cyan or pink grains along a thin glowing wheat stem",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(30,172,193,1)",
+        "secondaryAlbedo": "rgba(76,225,235,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "wheat-glyphs"
+      }
+    },
+    {
+      "id": "capital",
+      "name": "Flaring iron capital",
+      "level": "macro",
+      "role": "cradle",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Wide shallow cup crown supporting the hovering crystal, with a lit inset",
+      "geometryDescriptor": {
+        "topologyIntent": "Wide shallow cup crown supporting the hovering crystal, with a lit inset",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.85,
+        "height": 0.52,
+        "depth": 1.85,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          5.66,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.85,
+            0.52,
+            1.85
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "capital",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "capital-rim-rivets",
+          "kind": "seam",
+          "description": "Wide shallow cup crown supporting the hovering crystal, with a lit inset",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(70,74,77,1)",
+        "secondaryAlbedo": "rgba(153,124,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "capital"
+      }
+    },
+    {
+      "id": "apex-crystal",
+      "name": "Large hovering diamond",
+      "level": "macro",
+      "role": "animation",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Broad faceted jewel hovers above the raised metal lip",
+      "geometryDescriptor": {
+        "topologyIntent": "Broad faceted jewel hovers above the raised metal lip",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.36,
+        "height": 1.64,
+        "depth": 1.36,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          6.78,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "Rigid levitating prism with a continuous idle and vertical fire pulse.",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.36,
+            1.64,
+            1.36
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "apex-crystal",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "gem",
+      "materialLayers": [
+        "gem"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "apex-crystal-crown-facets",
+          "kind": "contour",
+          "description": "Broad faceted jewel hovers above the raised metal lip",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(38,192,200,1)",
+        "secondaryAlbedo": "rgba(90,225,236,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "apex-crystal"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "slate",
+      "name": "Blued footing slate",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#4a5661",
+      "color": "#4a5661",
+      "albedo": {
+        "dominant": "#4a5661",
+        "secondary": [
+          "#616e75"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#4a5661",
+          "#616e75"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "slate-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "pier",
+      "name": "Warm dressed slate",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#716e63",
+      "color": "#716e63",
+      "albedo": {
+        "dominant": "#716e63",
+        "secondary": [
+          "#918773"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#716e63",
+          "#918773"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "pier-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "iron",
+      "name": "Iron and bronze fasteners",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#464a4d",
+      "color": "#464a4d",
+      "albedo": {
+        "dominant": "#464a4d",
+        "secondary": [
+          "#997c52"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#464a4d",
+          "#997c52"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "iron-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "rune",
+      "name": "Cyan wheat inlay",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#1eacc1",
+      "color": "#1eacc1",
+      "albedo": {
+        "dominant": "#1eacc1",
+        "secondary": [
+          "#4ce1eb"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#1eacc1",
+          "#4ce1eb"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "rune-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "gem",
+      "name": "Teal crystal",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#26c0c8",
+      "color": "#26c0c8",
+      "albedo": {
+        "dominant": "#26c0c8",
+        "secondary": [
+          "#5ae1ec"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#26c0c8",
+          "#5ae1ec"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "gem-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "dais-treads",
+      "name": "Repeating octagonal tread blocks",
+      "count": 4,
+      "elementComponentIds": [
+        "dais-risers"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "course-faces",
+      "name": "Staggered beveled masonry faces",
+      "count": 4,
+      "elementComponentIds": [
+        "pier-blocks"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "cap-fasteners",
+      "name": "Repeated small crown rim rivets",
+      "count": 4,
+      "elementComponentIds": [
+        "capital"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "dais-ground",
+        "dais-risers",
+        "tapered-pier",
+        "capital",
+        "apex-crystal"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-23T22:42:35.320539+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:42:36.006168+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:42:36.675675+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:42:37.370722+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:42:38.076822+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:42:38.760641+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:42:39.460758+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T22:42:40.142331+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-23T22:42:35.320539+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "action": "continue",
+      "summary": "A chamfered masonry obelisk, storm-gray steps and forward readable crystal. Both colors preserve the same exact dimensions.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:42:36.006168+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "action": "continue",
+      "summary": "A chamfered masonry obelisk, storm-gray steps and forward readable crystal. Both colors preserve the same exact dimensions.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:42:36.675675+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "action": "continue",
+      "summary": "A chamfered masonry obelisk, storm-gray steps and forward readable crystal. Both colors preserve the same exact dimensions.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:42:37.370722+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "action": "continue",
+      "summary": "A chamfered masonry obelisk, storm-gray steps and forward readable crystal. Both colors preserve the same exact dimensions.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:42:38.076822+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "action": "continue",
+      "summary": "A chamfered masonry obelisk, storm-gray steps and forward readable crystal. Both colors preserve the same exact dimensions.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:42:38.760641+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "action": "continue",
+      "summary": "A chamfered masonry obelisk, storm-gray steps and forward readable crystal. Both colors preserve the same exact dimensions.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:42:39.460758+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "action": "continue",
+      "summary": "A chamfered masonry obelisk, storm-gray steps and forward readable crystal. Both colors preserve the same exact dimensions.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T22:42:40.142331+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.87,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "struct_fountain_obelisk-silhouette",
+          "score": 0.87,
+          "visible": true,
+          "notes": "The lower octagonal steps, tall stone pier and hovering jewel form distinct silhouette blocks."
+        },
+        {
+          "id": "struct_fountain_obelisk-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "The arched sheaf panels and repeated iron bands remain visible around the four complete stone faces."
+        },
+        {
+          "id": "struct_fountain_obelisk-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Blue slate and bronze fasteners add quieter color to the colored diamond and wheat seal. Carvings are shallower than the design."
+        }
+      ],
+      "action": "continue",
+      "summary": "A chamfered masonry obelisk, storm-gray steps and forward readable crystal. Both colors preserve the same exact dimensions.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 11500,
+    "maxDrawCalls": 5,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Fountain Obelisk stepped octagonal slate dais tapering masonry square tower iron corner ribs bronze rivets carved wheat relief diamond crystal",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-normal-map",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[2]",
+        "score": 2.934232368741,
+        "snippets": [
+          "... mô phỏng chi tiết hình học nhỏ (khắc chữ, vết trầy, dệt vải) mà không tăng số đa giác. Recognition cues: Fine surface relief (engraving, stippling, fabric weave, edge chips) visible under raking light but absent from the silhouette; ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[2]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "blue": "Blue fountain with luminous cyan crest and gem",
+    "red": "Red fountain with luminous pink crest and gem"
+  },
+  "proceduralFactory": {
+    "module": "structFountainObelisk.ts",
+    "exportFunction": "createFountainObeliskModel",
+    "options": {
+      "variant": [
+        "blue",
+        "red"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169",
+    "animationClips": [
+      {
+        "name": "idle",
+        "durationSeconds": 7.2,
+        "binding": "ObeliskCrystal",
+        "tracks": [
+          "quaternion",
+          "position"
+        ]
+      },
+      {
+        "name": "fire",
+        "durationSeconds": 0.8,
+        "binding": "ObeliskCrystal",
+        "tracks": [
+          "scale",
+          "position"
+        ]
+      }
+    ]
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "One original Zoonexus Harvest Valley fantasy farm game asset, a grand archaic fountain obelisk spire, isolated on a uniform flat gray studio background, no ground shadows, fully visible with margins. Low-perspective orthographic front from a 12-degree azimuth and 13-degree elevation. World dimensions 4.6 meters widest across the foot and 7.6m overall height. Strict proportions and three easy-to-read shapes: (1) A broad dark blue-gray beveled octagonal step dais with exactly three tiered concentric stone steps reaching just 1.5m off the floor. Flat dry steps, no pool. (2) An uninterrupted tapered square section stone monolith from 1.5m ground height to 5.8m, with chamfered vertical edges, warm grayed slate masonry, narrow dark iron edge strips, two heavy riveted iron compression collars and a tiny inset ancient diamond wheat rune in cyan in the upper middle height, and chest-high lower relief panels. Thick foot about 2.15m wide at its lowest, narrowing up to a 1.3m wide cup-like iron capital, no horns or wooden prongs. (3) Over a clearly visible narrow gap, levitate one enormous saturated cyan-teal 1.35m-by-1.65m faceted lantern diamond at the top, tapered jewel with offset dark and light facets, cool emissive turquoise reflection with clean surfaces. Calm diffuse studio illumination and readable silhouette, grounded elder-stone feeling, limited desaturated blue gray, brighter edge highlights, warm understated bronze rivets. No hero character, smoke, curtains, water, platforms around the monument, text or logo. Dramatic stylized stylized game ready 3D concept, weathered classic orchard-era stonemasonry."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8829,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0091,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.14,
+          "perComponent": [
+            {
+              "componentId": "dais-ground",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "dais-risers",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "tapered-pier",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "pier-blocks",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "corner-ribs",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "compression-collars",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "harvest-panel",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "rune-settings",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "wheat-glyphs",
+              "deltaE": 18.14
+            },
+            {
+              "componentId": "capital",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "apex-crystal",
+              "deltaE": 16.08
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "edc73f187e389d19",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8829,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0091,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.14,
+          "perComponent": [
+            {
+              "componentId": "dais-ground",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "dais-risers",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "tapered-pier",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "pier-blocks",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "corner-ribs",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "compression-collars",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "harvest-panel",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "rune-settings",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "wheat-glyphs",
+              "deltaE": 18.14
+            },
+            {
+              "componentId": "capital",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "apex-crystal",
+              "deltaE": 16.08
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "edc73f187e389d19",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8829,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0091,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.14,
+          "perComponent": [
+            {
+              "componentId": "dais-ground",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "dais-risers",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "tapered-pier",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "pier-blocks",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "corner-ribs",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "compression-collars",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "harvest-panel",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "rune-settings",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "wheat-glyphs",
+              "deltaE": 18.14
+            },
+            {
+              "componentId": "capital",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "apex-crystal",
+              "deltaE": 16.08
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "edc73f187e389d19",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\struct_fountain_obelisk\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8829,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0091,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.14,
+          "perComponent": [
+            {
+              "componentId": "dais-ground",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "dais-risers",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "tapered-pier",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "pier-blocks",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "corner-ribs",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "compression-collars",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "harvest-panel",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "rune-settings",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "wheat-glyphs",
+              "deltaE": 18.14
+            },
+            {
+              "componentId": "capital",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "apex-crystal",
+              "deltaE": 16.08
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "edc73f187e389d19",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8829,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0091,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.14,
+          "perComponent": [
+            {
+              "componentId": "dais-ground",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "dais-risers",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "tapered-pier",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "pier-blocks",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "corner-ribs",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "compression-collars",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "harvest-panel",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "rune-settings",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "wheat-glyphs",
+              "deltaE": 18.14
+            },
+            {
+              "componentId": "capital",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "apex-crystal",
+              "deltaE": 16.08
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "edc73f187e389d19",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8829,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0091,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.14,
+          "perComponent": [
+            {
+              "componentId": "dais-ground",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "dais-risers",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "tapered-pier",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "pier-blocks",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "corner-ribs",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "compression-collars",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "harvest-panel",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "rune-settings",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "wheat-glyphs",
+              "deltaE": 18.14
+            },
+            {
+              "componentId": "capital",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "apex-crystal",
+              "deltaE": 16.08
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "edc73f187e389d19",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8829,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0091,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.14,
+          "perComponent": [
+            {
+              "componentId": "dais-ground",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "dais-risers",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "tapered-pier",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "pier-blocks",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "corner-ribs",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "compression-collars",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "harvest-panel",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "rune-settings",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "wheat-glyphs",
+              "deltaE": 18.14
+            },
+            {
+              "componentId": "capital",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "apex-crystal",
+              "deltaE": 16.08
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "edc73f187e389d19",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8829,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0091,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.14,
+          "perComponent": [
+            {
+              "componentId": "dais-ground",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "dais-risers",
+              "deltaE": 5.5
+            },
+            {
+              "componentId": "tapered-pier",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "pier-blocks",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "corner-ribs",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "compression-collars",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "harvest-panel",
+              "deltaE": 12.46
+            },
+            {
+              "componentId": "rune-settings",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "wheat-glyphs",
+              "deltaE": 18.14
+            },
+            {
+              "componentId": "capital",
+              "deltaE": 7.13
+            },
+            {
+              "componentId": "apex-crystal",
+              "deltaE": 16.08
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "edc73f187e389d19",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "blue",
+      "file": "../../../../tools/map_generation/harvest_valley/struct_fountain_obelisk_blue.glb",
+      "meshCount": 4,
+      "triangleCount": 10840,
+      "sha256": "6a703b0a0d810b338650c4138669b272e402b681df45978a14377cd07670a8ca"
+    },
+    {
+      "variant": "red",
+      "file": "../../../../tools/map_generation/harvest_valley/struct_fountain_obelisk_red.glb",
+      "meshCount": 4,
+      "triangleCount": 10840,
+      "sha256": "0c980715df995434c6fc458346f7668676e26132a230f5009551053caa54d568"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      4.6,
+      7.6,
+      4.6
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8829,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.0091,
+      "colorDelta": {
+        "checked": 11,
+        "maxDeltaE": 18.14,
+        "perComponent": [
+          {
+            "componentId": "dais-ground",
+            "deltaE": 5.5
+          },
+          {
+            "componentId": "dais-risers",
+            "deltaE": 5.5
+          },
+          {
+            "componentId": "tapered-pier",
+            "deltaE": 12.46
+          },
+          {
+            "componentId": "pier-blocks",
+            "deltaE": 12.46
+          },
+          {
+            "componentId": "corner-ribs",
+            "deltaE": 7.13
+          },
+          {
+            "componentId": "compression-collars",
+            "deltaE": 7.13
+          },
+          {
+            "componentId": "harvest-panel",
+            "deltaE": 12.46
+          },
+          {
+            "componentId": "rune-settings",
+            "deltaE": 7.13
+          },
+          {
+            "componentId": "wheat-glyphs",
+            "deltaE": 18.14
+          },
+          {
+            "componentId": "capital",
+            "deltaE": 7.13
+          },
+          {
+            "componentId": "apex-crystal",
+            "deltaE": 16.08
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "Idle hovers and spins the independent crown jewel. Fire applies a short flare and releases to the rest size.",
+    "animationSamples": {
+      "struct_fountain_obelisk_blue.glb": [
+        {
+          "clip": "idle",
+          "displacement": 0.09999990463256836,
+          "flare": 0,
+          "spin": 0.7653668581808317,
+          "poseReturn": 0,
+          "minClearance": 0.017000090599060158
+        },
+        {
+          "clip": "fire",
+          "displacement": 0.15999984687024948,
+          "flare": 0.2368543661041233,
+          "spin": 0,
+          "poseReturn": 0,
+          "minClearance": 0.017000090599060158
+        }
+      ],
+      "struct_fountain_obelisk_red.glb": [
+        {
+          "clip": "idle",
+          "displacement": 0.09999990463256836,
+          "flare": 0,
+          "spin": 0.7653668581808317,
+          "poseReturn": 0,
+          "minClearance": 0.017000090599060158
+        },
+        {
+          "clip": "fire",
+          "displacement": 0.15999984687024948,
+          "flare": 0.2368543661041233,
+          "spin": 0,
+          "poseReturn": 0,
+          "minClearance": 0.017000090599060158
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,704 @@
+{
+  "targetName": "Elder Briar-Crow",
+  "targetId": "monster_big_wraith",
+  "schemaVersion": "2.1",
+  "sourceImage": "./monster_big_wraith_turnaround.jpg",
+  "references": [{"file": "./monster_big_wraith_turnaround.jpg", "role": "base", "panelBoundariesPx": [858, 1320]}],
+  "suitability": "conditional",
+  "coordinateFrame": {"up": "+Y", "forward": "+Z", "handedness": "right", "units": "meters", "origin": "Ground plane beneath torso"},
+  "referenceCamera": {
+    "projection": "orthographic",
+    "width": 2172,
+    "height": 724,
+    "views": {
+      "front": {"eye": [0, 0, 1], "panel": 0, "cropBoundsPx": [0, 0, 858, 724]},
+      "profile": {"eye": [1, 0, 0], "panel": 1, "cropBoundsPx": [858, 0, 1320, 724]},
+      "rear": {"eye": [0, 0, -1], "panel": 2, "cropBoundsPx": [1320, 0, 2172, 724]}
+    }
+  },
+  "silhouette": {"pose": "Level wing spread", "widthToHeight": 1.59, "proportionSource": "Read from the turnaround panels"},
+  "preSpecAssessment": {
+    "objectClass": {"primaryType": "Elder Briar-Crow", "primaryDomain": "character"},
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 3,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 3,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {"macroComponents": 4, "mesoComponents": 4, "microFeatureGroups": 8, "materialLayers": 5, "repetitionSystems": 1}
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 3.85,
+      "proportions": {"headUnit": 0.26, "legs": 1.23, "torso": 2.62, "shoulderWidth": 1.23, "hipWidth": 0.85},
+      "pose": {"type": "Level wing spread"},
+      "source": "Approximate landmarks from the front and profile drawings",
+      "faceLandmarks": {"eyeLine": 0.51, "noseBase": 0.67, "mouthLine": 0.82, "source": "Approximate positions relative to skull extents"}
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": ["macro", "meso", "micro"],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Moderate depth beneath clothing, with more detail where repeated meshes define the silhouette."
+    },
+    "detailInventory": {
+      "details": [
+        {
+          "id": "body-form",
+          "name": "Deep violet breast with pointed overlapping feathers",
+          "kind": "contour",
+          "description": "Deep violet breast with pointed overlapping feathers",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "body",
+          "mapsTo": {"ref": "body/body-form"}
+        },
+        {
+          "id": "head-form",
+          "name": "Hooked black upper bill and glowing amber eyes",
+          "kind": "contour",
+          "description": "Hooked black upper bill and glowing amber eyes",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "head",
+          "mapsTo": {"ref": "head/head-form"}
+        },
+        {
+          "id": "legs-form",
+          "name": "Band-scaled legs with olive talons",
+          "kind": "contour",
+          "description": "Band-scaled legs with olive talons",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "legs",
+          "mapsTo": {"ref": "legs/legs-form"}
+        },
+        {
+          "id": "wings-form",
+          "name": "Broad mirrored wings with separate outer sections",
+          "kind": "contour",
+          "description": "Broad mirrored wings with separate outer sections",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "wings",
+          "mapsTo": {"ref": "wings/wings-form"}
+        },
+        {
+          "id": "crest-form",
+          "name": "Three swept and recurved blue crest feathers",
+          "kind": "contour",
+          "description": "Three swept and recurved blue crest feathers",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "crest",
+          "mapsTo": {"ref": "crest/crest-form"}
+        },
+        {
+          "id": "tail-form",
+          "name": "Broad layered wedge fan",
+          "kind": "contour",
+          "description": "Broad layered wedge fan",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "tail",
+          "mapsTo": {"ref": "tail/tail-form"}
+        },
+        {
+          "id": "collar-form",
+          "name": "Dry twisted vine collar",
+          "kind": "contour",
+          "description": "Dry twisted vine collar",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "collar",
+          "mapsTo": {"ref": "collar/collar-form"}
+        },
+        {
+          "id": "coverts-form",
+          "name": "Alternating scalloped indigo feather rows",
+          "kind": "contour",
+          "description": "Alternating scalloped indigo feather rows",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "coverts",
+          "mapsTo": {"ref": "coverts/coverts-form"}
+        }
+      ],
+      "targetMinDetails": 8
+    }
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Standalone bind-pose GLB at the entity visual height, with a grounded feet or hoof baseline.",
+      "The silhouette and the named character features read from front, profile, rear and three-quarter views.",
+      "Keep the base joints and body geometry shared with any Primal Harvest variant."
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "mesoComponents": 4,
+      "microFeatureGroups": 8,
+      "materialLayers": 3,
+      "repetitionSystems": 1,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "crest",
+        "name": "Three swept and recurved blue crest feathers",
+        "required": true,
+        "qualityCriteria": ["Three swept and recurved blue crest feathers"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "tail",
+        "name": "Broad layered wedge fan",
+        "required": true,
+        "qualityCriteria": ["Broad layered wedge fan"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "collar",
+        "name": "Dry twisted vine collar",
+        "required": true,
+        "qualityCriteria": ["Dry twisted vine collar"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "coverts",
+        "name": "Alternating scalloped indigo feather rows",
+        "required": true,
+        "qualityCriteria": ["Alternating scalloped indigo feather rows"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      }
+    ],
+    "requiredRepeatedSystems": ["Three swept and recurved blue crest feathers"],
+    "requiredMaterialLayers": ["plum", "covert", "beak", "talon", "briar"],
+    "blockerConditions": ["An appendage floats, intersects visibly or breaks its bind-pose silhouette."]
+  },
+  "componentTree": [
+    {
+      "id": "body",
+      "name": "Deep violet breast with pointed overlapping feathers",
+      "parent": null,
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Deep violet breast with pointed overlapping feathers",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "plum",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#333658"],
+        "finish": "opaque",
+        "notes": "Deep violet breast with pointed overlapping feathers",
+        "dominantAlbedo": "rgba(51, 54, 88, 1)",
+        "secondaryAlbedo": "rgba(75, 82, 145, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "body-form",
+          "name": "Deep violet breast with pointed overlapping feathers",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "actionProfile": {"animationRole": "root", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "head",
+      "name": "Hooked black upper bill and glowing amber eyes",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Hooked black upper bill and glowing amber eyes",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "plum",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#333658"],
+        "finish": "opaque",
+        "notes": "Hooked black upper bill and glowing amber eyes",
+        "dominantAlbedo": "rgba(51, 54, 88, 1)",
+        "secondaryAlbedo": "rgba(75, 82, 145, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "head-form",
+          "name": "Hooked black upper bill and glowing amber eyes",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-head",
+        "localStart": [0, 0.24, 0.028],
+        "localEnd": [0, 0.24, 0.028],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "legs",
+      "name": "Band-scaled legs with olive talons",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Band-scaled legs with olive talons",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "plum",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#333658"],
+        "finish": "opaque",
+        "notes": "Band-scaled legs with olive talons",
+        "dominantAlbedo": "rgba(51, 54, 88, 1)",
+        "secondaryAlbedo": "rgba(75, 82, 145, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "legs-form", "name": "Band-scaled legs with olive talons", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-legs",
+        "localStart": [0.076, -0.155, -0.004],
+        "localEnd": [0.076, -0.155, -0.004],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "wings",
+      "name": "Broad mirrored wings with separate outer sections",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Broad mirrored wings with separate outer sections",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "plum",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#333658"],
+        "finish": "opaque",
+        "notes": "Broad mirrored wings with separate outer sections",
+        "dominantAlbedo": "rgba(51, 54, 88, 1)",
+        "secondaryAlbedo": "rgba(75, 82, 145, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "wings-form",
+          "name": "Broad mirrored wings with separate outer sections",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-wings",
+        "localStart": [0.115, 0.145, -0.023],
+        "localEnd": [0.115, 0.145, -0.023],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "crest",
+      "name": "Three swept and recurved blue crest feathers",
+      "parent": "head",
+      "level": "meso",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Three swept and recurved blue crest feathers",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "covert",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#4b5291"],
+        "finish": "opaque",
+        "notes": "Three swept and recurved blue crest feathers",
+        "dominantAlbedo": "rgba(75, 82, 145, 1)",
+        "secondaryAlbedo": "rgba(33, 36, 42, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "crest-form",
+          "name": "Three swept and recurved blue crest feathers",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "head-crest",
+        "localStart": [-0.017, 0.129, 0.072],
+        "localEnd": [-0.017, 0.129, 0.072],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "tail",
+      "name": "Broad layered wedge fan",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Broad layered wedge fan",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "beak",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#21242a"],
+        "finish": "opaque",
+        "notes": "Broad layered wedge fan",
+        "dominantAlbedo": "rgba(33, 36, 42, 1)",
+        "secondaryAlbedo": "rgba(73, 70, 55, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "tail-form", "name": "Broad layered wedge fan", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-tail",
+        "localStart": [0, -0.053, -0.1],
+        "localEnd": [0, -0.053, -0.1],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "collar",
+      "name": "Dry twisted vine collar",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "tube",
+      "topologyClass": "fiber-strand",
+      "topologyRationale": "Dry twisted vine collar",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "talon",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#494637"],
+        "finish": "opaque",
+        "notes": "Dry twisted vine collar",
+        "dominantAlbedo": "rgba(73, 70, 55, 1)",
+        "secondaryAlbedo": "rgba(137, 102, 68, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "collar-form", "name": "Dry twisted vine collar", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-collar",
+        "localStart": [0, 0.206, 0.026],
+        "localEnd": [0, 0.206, 0.026],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "coverts",
+      "name": "Alternating scalloped indigo feather rows",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Alternating scalloped indigo feather rows",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "briar",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#896644"],
+        "finish": "opaque",
+        "notes": "Alternating scalloped indigo feather rows",
+        "dominantAlbedo": "rgba(137, 102, 68, 1)",
+        "secondaryAlbedo": "rgba(51, 54, 88, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "coverts-form",
+          "name": "Alternating scalloped indigo feather rows",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-coverts",
+        "localStart": [0.13, 0.178, -0.018],
+        "localEnd": [0.13, 0.178, -0.018],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    }
+  ],
+  "materials": [
+    {
+      "id": "plum",
+      "color": "#333658",
+      "roughness": {"base": 0.84, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#333658", "secondary": ["#4b5291"]},
+      "localOverrides": [{"id": "plum-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "covert",
+      "color": "#4b5291",
+      "roughness": {"base": 0.82, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#4b5291", "secondary": ["#21242a"]},
+      "localOverrides": [{"id": "covert-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "beak",
+      "color": "#21242a",
+      "roughness": {"base": 0.61, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#21242a", "secondary": ["#494637"]},
+      "localOverrides": [{"id": "beak-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "talon",
+      "color": "#494637",
+      "roughness": {"base": 0.77, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#494637", "secondary": ["#896644"]},
+      "localOverrides": [{"id": "talon-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "briar",
+      "color": "#896644",
+      "roughness": {"base": 0.89, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#896644", "secondary": ["#333658"]},
+      "localOverrides": [{"id": "briar-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    }
+  ],
+  "performanceBudget": {"targetTriangles": 14000},
+  "proceduralStrategy": [
+    "Build closed local forms with rounded lofts, tapered sweeps and separate fitted shells.",
+    "Use broad vertex-color albedo and standard roughness/metalness. Infer the underside and hidden surfaces."
+  ],
+  "glbExports": [
+    {"variant": "base", "file": "monster_big_wraith.glb"},
+    {"variant": "animated", "file": "monster_big_wraith_animated.glb"}
+  ],
+  "animation": {
+    "rig": "Perching and flying poses with independent wing segments, head, mandible, crest, tail and feet.",
+    "clips": {
+      "idle": "Slow scan and breast puff.",
+      "move": "In-place low flight with deep wingbeats.",
+      "attack": "Wing flare and beak release at 0.25 s.",
+      "death": "Heavy drop with uneven wing folding."
+    },
+    "markers": {
+      "projectile_origin": "Elder corn seed launch point attached to the head."
+    }
+  },
+  "assumptions": ["Underside, occluded mating surfaces and depth between panels are inferred."],
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": ["key light", "fill light", "rim light", "HDRI/environment reflection", "contact shadow"],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Deep violet breast with pointed overlapping feathers",
+      "Hooked black upper bill and glowing amber eyes",
+      "Band-scaled legs with olive talons",
+      "Broad mirrored wings with separate outer sections",
+      "Three swept and recurved blue crest feathers",
+      "Broad layered wedge fan",
+      "Dry twisted vine collar",
+      "Alternating scalloped indigo feather rows"
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"]
+  },
+  "actionReadiness": {"contract": "Named transform groups with stable rest pivots. Bind-pose draft for downstream skinning."},
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "featureReviewPolicy": {"enabled": true, "maxCriticalFeaturesPerPass": 5, "maxImportantFeaturesPerPass": 3}
+    }
+  },
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Set orthographic proportions and bind-pose footprint.",
+      "componentRefs": ["body", "head", "legs", "wings"],
+      "acceptance": ["Set orthographic proportions and bind-pose footprint."]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Fit appendage roots, joints and shells to the body.",
+      "componentRefs": ["body", "head", "legs", "wings", "crest", "tail", "collar", "coverts"],
+      "acceptance": ["Fit appendage roots, joints and shells to the body."]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Block PBR finishes and silhouette-defining color regions.",
+      "componentRefs": ["body", "head", "legs", "wings", "crest", "tail", "collar", "coverts"],
+      "acceptance": ["Block PBR finishes and silhouette-defining color regions."]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Check dark and light values under soft neutral light.",
+      "componentRefs": ["body", "head", "legs", "wings", "crest", "tail", "collar", "coverts"],
+      "acceptance": ["Check dark and light values under soft neutral light."]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Preserve independent anatomical groups when merging by finish.",
+      "componentRefs": ["body", "head", "legs", "wings", "crest", "tail", "collar", "coverts"],
+      "acceptance": ["Preserve independent anatomical groups when merging by finish."]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Verify the merged export against its triangle budget.",
+      "componentRefs": ["body", "head", "legs", "wings", "crest", "tail", "collar", "coverts"],
+      "acceptance": ["Verify the merged export against its triangle budget."]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": ["blockout", "structural-pass", "material-pass", "lighting-pass", "interaction-pass", "optimization-pass"],
+    "currentPass": "blockout",
+    "completedPasses": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-real-time",
+    "materialPass": {
+      "albedo": "broad palette bands and shape-directed vertex tones",
+      "reflectance": "opaque glTF PBR with per-finish roughness and metalness",
+      "source": "front, profile and rear painted panels. Occluded colors inferred from adjacent panels."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "anatomy-proportion",
+      "name": "Level wing spread proportions",
+      "tier": "critical",
+      "passIds": ["blockout"],
+      "componentRefs": ["body", "head", "legs", "wings"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "face-landmark-placement",
+      "name": "Hooked black upper bill and glowing amber eyes",
+      "tier": "critical",
+      "passIds": ["structural-pass"],
+      "componentRefs": ["head"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "pose-silhouette",
+      "name": "Three swept and recurved blue crest feathers",
+      "tier": "critical",
+      "passIds": ["blockout", "structural-pass"],
+      "componentRefs": ["legs", "wings", "crest"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "outfit-and-palette",
+      "name": "tail, collar, coverts",
+      "tier": "critical",
+      "passIds": ["material-pass"],
+      "componentRefs": ["crest", "tail", "collar", "coverts"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    }
+  ],
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "imageRegion": {"x": 0.0, "y": 0, "width": 0.39502762430939226, "height": 1, "units": "normalized"},
+      "observations": ["Level wing spread", "Three swept and recurved blue crest feathers"],
+      "confidence": 0.85
+    },
+    {
+      "id": "profile",
+      "view": "profile",
+      "imageRegion": {"x": 0.39502762430939226, "y": 0, "width": 0.212707182320442, "height": 1, "units": "normalized"},
+      "observations": ["Level wing spread", "Three swept and recurved blue crest feathers"],
+      "confidence": 0.85
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "imageRegion": {"x": 0.6077348066298343, "y": 0, "width": 0.39226519337016574, "height": 1, "units": "normalized"},
+      "observations": ["Level wing spread", "Three swept and recurved blue crest feathers"],
+      "confidence": 0.85
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "wings-repeat",
+      "name": "Fan nine flight feathers per wing. Layer coverts above both faces, nesting their bases near the leading edge.",
+      "componentRefs": ["wings"],
+      "distribution": "Fan nine flight feathers per wing. Layer coverts above both faces, nesting their bases near the leading edge.",
+      "evidenceRefs": ["front", "profile", "rear"]
+    }
+  ],
+  "lightingFromPhoto": [
+    "Large neutral area key above and forward.",
+    "Soft opposing fill with even exposure.",
+    "Soft rear edge light, neutral tone mapping and an orthographic ground-contact check. Inspect the foot contact shadow."
+  ]
+}

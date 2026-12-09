@@ -1,0 +1,4564 @@
+{
+  "targetName": "Milk Churns and Water Bucket",
+  "targetId": "prop_milk_cans_buckets",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./prop_milk_cans_buckets.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 17,
+      "pitch": 15,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Milk Churns and Water Bucket",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "metal",
+        "wood",
+        "unknown"
+      ],
+      "notes": "Two galvanized old farm churns with broadened drums, tapered shoulders, capped lids and hanging loop grips stand behind one tapered oak bucket with a tan raised rope and a dark waterline."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 5,
+        "microFeatureGroups": 9,
+        "materialLayers": 5,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Use softly faceted lathed shoulders and simple brushed metal for the two churn cans.",
+        "Keep both handle loops and the rope arch geometrically open.",
+        "Build a genuinely hollow tapered bucket with two dark bands and low opaque blue-gray water."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Two galvanized old farm churns with broadened drums, tapered shoulders, capped lids and hanging loop grips stand behind one tapered oak bucket with a tan raised rope and a dark waterline."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "large-galvanized-churn-tall-metal-can-body",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "large-galvanized-churn-tall-metal-can-body"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Stout tapered shoulders join a broad cylinder and closed capped neck.",
+          "confidence": 0.9
+        },
+        {
+          "id": "short-galvanized-churn-short-metal-can-body",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "short-galvanized-churn-short-metal-can-body"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A slightly shorter copy of the milk can profile stands adjacent.",
+          "confidence": 0.9
+        },
+        {
+          "id": "galvanized-seated-lids-double-metal-lid",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "galvanized-seated-lids-double-metal-lid"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Two separate capped top plates with a narrow forged polished edge.",
+          "confidence": 0.9
+        },
+        {
+          "id": "can-lid-and-side-handles-forged-lift-loops",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "can-lid-and-side-handles-forged-lift-loops"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Six visible bent strap grips have real negative space.",
+          "confidence": 0.9
+        },
+        {
+          "id": "tapered-hollow-wood-bucket-wood-stave-bucket",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tapered-hollow-wood-bucket-wood-stave-bucket"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Tapered slat wall wraps a shallow bucket with closed base and visible interior.",
+          "confidence": 0.9
+        },
+        {
+          "id": "bucket-retaining-hoops-paired-hoop-bands",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "bucket-retaining-hoops-paired-hoop-bands"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Two dark iron hoops wrap the wood staves.",
+          "confidence": 0.9
+        },
+        {
+          "id": "raised-hemp-bucket-bail-arched-rope-lift",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "raised-hemp-bucket-bail-arched-rope-lift"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "The braided rope handle arches visibly above the mouth.",
+          "confidence": 0.9
+        },
+        {
+          "id": "knotted-bucket-anchors-rough-hemp-knot-pair",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "knotted-bucket-anchors-rough-hemp-knot-pair"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Rope ends knot around short opposing wood tabs.",
+          "confidence": 0.9
+        },
+        {
+          "id": "low-blue-water-surface-below-rim-water-disc",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "low-blue-water-surface-below-rim-water-disc"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A low opaque blue surface preserves the darker exposed inner rim.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./prop_milk_cans_buckets.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Use softly faceted lathed shoulders and simple brushed metal for the two churn cans.",
+      "Keep both handle loops and the rope arch geometrically open.",
+      "Build a genuinely hollow tapered bucket with two dark bands and low opaque blue-gray water."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Use softly faceted lathed shoulders and simple brushed metal for the two churn cans."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Keep both handle loops and the rope arch geometrically open."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Build a genuinely hollow tapered bucket with two dark bands and low opaque blue-gray water."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Use softly faceted lathed shoulders and simple brushed metal for the two churn cans.",
+      "Keep both handle loops and the rope arch geometrically open.",
+      "Build a genuinely hollow tapered bucket with two dark bands and low opaque blue-gray water."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "prop_milk_cans_buckets-silhouette",
+      "name": "Use softly faceted lathed shoulders and simple brushed metal for the two churn cans.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_milk_cans_buckets-structure",
+      "name": "Keep both handle loops and the rope arch geometrically open.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_milk_cans_buckets-finish",
+      "name": "Build a genuinely hollow tapered bucket with two dark bands and low opaque blue-gray water.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "All hardware is static. The visible bucket water is an opaque disc below the wood rim."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [1.5, 1, 1.1]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Two galvanized old farm churns with broadened drums, tapered shoulders, capped lids and hanging loop grips stand behind one tapered oak bucket with a tan raised rope and a dark waterline.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Side grip openings, open spaces beneath the grooved lid handles, and the clear bucket interior beneath the large rope arch."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Use softly faceted lathed shoulders and simple brushed metal for the two churn cans.",
+        "Keep both handle loops and the rope arch geometrically open.",
+        "Build a genuinely hollow tapered bucket with two dark bands and low opaque blue-gray water."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "large-galvanized-churn",
+      "name": "Tall brushed old galvanized can",
+      "level": "macro",
+      "role": "milk vessel",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Stout tapered shoulders join a broad cylinder and closed capped neck.",
+      "geometryDescriptor": {
+        "topologyIntent": "Stout tapered shoulders join a broad cylinder and closed capped neck.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.62,
+        "height": 0.88,
+        "depth": 0.56,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.42,
+          0.44,
+          -0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.62,
+            0.88,
+            0.56
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "large-galvanized-churn",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "large-galvanized-churn-tall-metal-can-body",
+          "kind": "contour",
+          "description": "Stout tapered shoulders join a broad cylinder and closed capped neck.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(136,139,139,1)",
+        "secondaryAlbedo": "rgba(164,166,166,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "large-galvanized-churn"
+      }
+    },
+    {
+      "id": "short-galvanized-churn",
+      "name": "Smaller brushed galvanized can",
+      "level": "macro",
+      "role": "milk vessel",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A slightly shorter copy of the milk can profile stands adjacent.",
+      "geometryDescriptor": {
+        "topologyIntent": "A slightly shorter copy of the milk can profile stands adjacent.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.55,
+        "height": 0.73,
+        "depth": 0.49,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.1,
+          0.37,
+          -0.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.55,
+            0.73,
+            0.49
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "short-galvanized-churn",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "short-galvanized-churn-short-metal-can-body",
+          "kind": "contour",
+          "description": "A slightly shorter copy of the milk can profile stands adjacent.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(136,139,139,1)",
+        "secondaryAlbedo": "rgba(164,166,166,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "short-galvanized-churn"
+      }
+    },
+    {
+      "id": "galvanized-seated-lids",
+      "name": "Two beveled lid plates",
+      "level": "meso",
+      "role": "closure",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two separate capped top plates with a narrow forged polished edge.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two separate capped top plates with a narrow forged polished edge.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.85,
+        "height": 0.17,
+        "depth": 0.45,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.15,
+          0.807,
+          -0.12
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.85,
+            0.17,
+            0.45
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "galvanized-seated-lids",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "galvanized-seated-lids-double-metal-lid",
+          "kind": "bevel",
+          "description": "Two separate capped top plates with a narrow forged polished edge.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(136,139,139,1)",
+        "secondaryAlbedo": "rgba(164,166,166,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "galvanized-seated-lids"
+      }
+    },
+    {
+      "id": "can-lid-and-side-handles",
+      "name": "Two lid lifts and four side loops",
+      "level": "meso",
+      "role": "hardware",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Six visible bent strap grips have real negative space.",
+      "geometryDescriptor": {
+        "topologyIntent": "Six visible bent strap grips have real negative space.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.31,
+        "height": 0.57,
+        "depth": 0.43,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.17,
+          0.693,
+          -0.12
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.31,
+            0.57,
+            0.43
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "can-lid-and-side-handles",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "dark",
+      "materialLayers": [
+        "dark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "can-lid-and-side-handles-forged-lift-loops",
+          "kind": "contour",
+          "description": "Six visible bent strap grips have real negative space.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(91,82,70,1)",
+        "secondaryAlbedo": "rgba(122,111,97,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "can-lid-and-side-handles"
+      }
+    },
+    {
+      "id": "tapered-hollow-wood-bucket",
+      "name": "Hollow cedar bucket stave shell",
+      "level": "macro",
+      "role": "water vessel",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tapered slat wall wraps a shallow bucket with closed base and visible interior.",
+      "geometryDescriptor": {
+        "topologyIntent": "Tapered slat wall wraps a shallow bucket with closed base and visible interior.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.49,
+        "height": 0.49,
+        "depth": 0.46,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.444,
+          0.245,
+          0.249
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.49,
+            0.49,
+            0.46
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "tapered-hollow-wood-bucket",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "tapered-hollow-wood-bucket-wood-stave-bucket",
+          "kind": "contour",
+          "description": "Tapered slat wall wraps a shallow bucket with closed base and visible interior.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(114,76,46,1)",
+        "secondaryAlbedo": "rgba(144,97,59,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "tapered-hollow-wood-bucket"
+      }
+    },
+    {
+      "id": "bucket-retaining-hoops",
+      "name": "Dark upper and lower bands",
+      "level": "meso",
+      "role": "bucket bands",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two dark iron hoops wrap the wood staves.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two dark iron hoops wrap the wood staves.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.51,
+        "height": 0.35,
+        "depth": 0.48,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.441,
+          0.238,
+          0.248
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.51,
+            0.35,
+            0.48
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "bucket-retaining-hoops",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "dark",
+      "materialLayers": [
+        "dark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "bucket-retaining-hoops-paired-hoop-bands",
+          "kind": "bevel",
+          "description": "Two dark iron hoops wrap the wood staves.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(91,82,70,1)",
+        "secondaryAlbedo": "rgba(122,111,97,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "bucket-retaining-hoops"
+      }
+    },
+    {
+      "id": "raised-hemp-bucket-bail",
+      "name": "Thick tan rope arch",
+      "level": "macro",
+      "role": "bucket handle",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The braided rope handle arches visibly above the mouth.",
+      "geometryDescriptor": {
+        "topologyIntent": "The braided rope handle arches visibly above the mouth.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.47,
+        "height": 0.29,
+        "depth": 0.12,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.439,
+          0.577,
+          0.237
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.47,
+            0.29,
+            0.12
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "raised-hemp-bucket-bail",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "rope",
+      "materialLayers": [
+        "rope"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "raised-hemp-bucket-bail-arched-rope-lift",
+          "kind": "contour",
+          "description": "The braided rope handle arches visibly above the mouth.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(167,126,82,1)",
+        "secondaryAlbedo": "rgba(195,152,100,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "raised-hemp-bucket-bail"
+      }
+    },
+    {
+      "id": "knotted-bucket-anchors",
+      "name": "Two tied rope knots at the rim",
+      "level": "meso",
+      "role": "handle anchors",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rope ends knot around short opposing wood tabs.",
+      "geometryDescriptor": {
+        "topologyIntent": "Rope ends knot around short opposing wood tabs.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.54,
+        "height": 0.09,
+        "depth": 0.09,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.442,
+          0.437,
+          0.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.54,
+            0.09,
+            0.09
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "knotted-bucket-anchors",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "rope",
+      "materialLayers": [
+        "rope"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "knotted-bucket-anchors-rough-hemp-knot-pair",
+          "kind": "ridge",
+          "description": "Rope ends knot around short opposing wood tabs.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(167,126,82,1)",
+        "secondaryAlbedo": "rgba(195,152,100,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "knotted-bucket-anchors"
+      }
+    },
+    {
+      "id": "low-blue-water-surface",
+      "name": "Still surface of water below rim",
+      "level": "meso",
+      "role": "waterline",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A low opaque blue surface preserves the darker exposed inner rim.",
+      "geometryDescriptor": {
+        "topologyIntent": "A low opaque blue surface preserves the darker exposed inner rim.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.37,
+        "height": 0.03,
+        "depth": 0.35,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.44,
+          0.322,
+          0.25
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.37,
+            0.03,
+            0.35
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "low-blue-water-surface",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "water",
+      "materialLayers": [
+        "water"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "low-blue-water-surface-below-rim-water-disc",
+          "kind": "contour",
+          "description": "A low opaque blue surface preserves the darker exposed inner rim.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(48,73,86,1)",
+        "secondaryAlbedo": "rgba(69,99,114,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "low-blue-water-surface"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "metal",
+      "name": "Muted galvanized tin",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#888b8b",
+      "color": "#888b8b",
+      "albedo": {
+        "dominant": "#888b8b",
+        "secondary": [
+          "#a4a6a6"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#888b8b",
+          "#a4a6a6"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "metal-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "dark",
+      "name": "Forged gray collars",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5b5246",
+      "color": "#5b5246",
+      "albedo": {
+        "dominant": "#5b5246",
+        "secondary": [
+          "#7a6f61"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5b5246",
+          "#7a6f61"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "dark-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "wood",
+      "name": "Dark warm stave oak",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#724c2e",
+      "color": "#724c2e",
+      "albedo": {
+        "dominant": "#724c2e",
+        "secondary": [
+          "#90613b"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#724c2e",
+          "#90613b"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "rope",
+      "name": "Golden tan hemp",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#a77e52",
+      "color": "#a77e52",
+      "albedo": {
+        "dominant": "#a77e52",
+        "secondary": [
+          "#c39864"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#a77e52",
+          "#c39864"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "rope-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "water",
+      "name": "Opaque slate blue water",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#304956",
+      "color": "#304956",
+      "albedo": {
+        "dominant": "#304956",
+        "secondary": [
+          "#456372"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#304956",
+          "#456372"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "water-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "two-tin-drums",
+      "name": "Two repeated churn shapes",
+      "count": 4,
+      "elementComponentIds": [
+        "short-galvanized-churn"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "loop-handles",
+      "name": "Four side handles and two lid grips",
+      "count": 4,
+      "elementComponentIds": [
+        "can-lid-and-side-handles"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "bucket-hoop-pair",
+      "name": "Two dark iron bands around the oak bucket",
+      "count": 4,
+      "elementComponentIds": [
+        "bucket-retaining-hoops"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "large-galvanized-churn",
+        "short-galvanized-churn",
+        "tapered-hollow-wood-bucket",
+        "raised-hemp-bucket-bail"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T21:52:58.603922+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T21:52:59.247432+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T21:52:59.901243+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T21:53:00.794462+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T21:53:01.431726+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T21:53:02.081501+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T21:53:02.730314+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T21:53:03.379507+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T21:52:58.603922+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two galvanized farm churns and one tapered wooden water bucket with a bent hemp lift.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T21:52:59.247432+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two galvanized farm churns and one tapered wooden water bucket with a bent hemp lift.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T21:52:59.901243+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two galvanized farm churns and one tapered wooden water bucket with a bent hemp lift.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T21:53:00.794462+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two galvanized farm churns and one tapered wooden water bucket with a bent hemp lift.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T21:53:01.431726+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two galvanized farm churns and one tapered wooden water bucket with a bent hemp lift.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T21:53:02.081501+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two galvanized farm churns and one tapered wooden water bucket with a bent hemp lift.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T21:53:02.730314+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two galvanized farm churns and one tapered wooden water bucket with a bent hemp lift.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T21:53:03.379507+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.85,
+      "aiVisionScore": 0.85,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "materialSurface": 0.82,
+        "formDetail": 0.86,
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_milk_cans_buckets-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two separate metal churns and one short oak bucket keep distinct silhouettes."
+        },
+        {
+          "id": "prop_milk_cans_buckets-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The raised bail, smaller lid lifts, and side loops retain open space. The water sits visibly below the stave rim."
+        },
+        {
+          "id": "prop_milk_cans_buckets-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Mottled zinc, dark damp wood and tan rope preserve the neutral farm palette."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two galvanized farm churns and one tapered wooden water bucket with a bent hemp lift.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 1200,
+    "maxDrawCalls": 2,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Milk Churns and Water Bucket two vintage standing galvanized milk churns with heavy seams, oak water bucket with rope handle",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-ambient-occlusion-ao",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[3]",
+        "score": 7.02629437096,
+        "snippets": [
+          "Baked grayscale map darkening indirect light in crevices, seams, and recesses. Bản đồ grayscale được nướng sẵn làm tối ánh sáng gián tiếp tại các khe, rãnh và chỗ lõm. Recognition cues: Soft, contact-shadow-like darkening in grooves, screw ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[3]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-torusgeometry-rings-loops",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[8]",
+        "score": 3.760685282793,
+        "snippets": [
+          "... circular features. Ánh xạ tới các chi tiết hình vòng tròn kiểu donut. Recognition cues: Circular loop feature — bayonet handle ring, finger loop on a Talon knife, trigger guard loop, carrying handle Dấu hiệu nhận diện: Chi tiết vòng tròn — ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[8]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-metalness",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[0]",
+        "score": 3.710908598261,
+        "snippets": [
+          "... scalar property defining whether a surface is dielectric (0.0) or conductive metal (1.0); intermediate values blend the two. Thuộc tính nhị phân hoặc vô hướng xác định bề mặt là điện môi (0.0) hay kim loại dẫn điện (1.0); giá trị trung gian ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[0]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "standard": "Two metal milk churns and one water bucket"
+  },
+  "proceduralFactory": {
+    "module": "propMilkCansBuckets.ts",
+    "exportFunction": "createMilkChurnsBucketModel",
+    "options": {
+      "variant": [
+        "standard"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Two brushed gray galvanized milk churns with fitted lids and loops, tightly placed alongside one much shorter dark cedar water bucket with raised tan rope bail. Isolated clean pale gray studio model."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8632,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1352,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 23.2,
+          "perComponent": [
+            {
+              "componentId": "large-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "short-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "galvanized-seated-lids",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "can-lid-and-side-handles",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "tapered-hollow-wood-bucket",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "bucket-retaining-hoops",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "raised-hemp-bucket-bail",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "knotted-bucket-anchors",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "low-blue-water-surface",
+              "deltaE": 23.2
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [262, 12430]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [14471]"
+      ],
+      "renderHash": "239bd4215e121ac0",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8632,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1352,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 23.2,
+          "perComponent": [
+            {
+              "componentId": "large-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "short-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "galvanized-seated-lids",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "can-lid-and-side-handles",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "tapered-hollow-wood-bucket",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "bucket-retaining-hoops",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "raised-hemp-bucket-bail",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "knotted-bucket-anchors",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "low-blue-water-surface",
+              "deltaE": 23.2
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [262, 12430]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [14471]"
+      ],
+      "renderHash": "239bd4215e121ac0",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8632,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1352,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 23.2,
+          "perComponent": [
+            {
+              "componentId": "large-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "short-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "galvanized-seated-lids",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "can-lid-and-side-handles",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "tapered-hollow-wood-bucket",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "bucket-retaining-hoops",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "raised-hemp-bucket-bail",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "knotted-bucket-anchors",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "low-blue-water-surface",
+              "deltaE": 23.2
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [262, 12430]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [14471]"
+      ],
+      "renderHash": "239bd4215e121ac0",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_milk_cans_buckets\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8632,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1352,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 11.87,
+          "perComponent": [
+            {
+              "componentId": "large-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "short-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "galvanized-seated-lids",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "can-lid-and-side-handles",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "tapered-hollow-wood-bucket",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "bucket-retaining-hoops",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "raised-hemp-bucket-bail",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "knotted-bucket-anchors",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "low-blue-water-surface",
+              "deltaE": 6.44
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "blue-gray water below the bucket lip",
+          "mask": "Blue-gray water pixels inside the bucket",
+          "medianRGB": [
+            [
+              46,
+              66,
+              76
+            ],
+            [
+              62,
+              73,
+              76
+            ]
+          ],
+          "sampleCounts": [
+            228,
+            334
+          ],
+          "deltaE": 6.44,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.2
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [262, 12430]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [14471]"
+      ],
+      "renderHash": "239bd4215e121ac0",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8632,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1352,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 11.87,
+          "perComponent": [
+            {
+              "componentId": "large-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "short-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "galvanized-seated-lids",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "can-lid-and-side-handles",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "tapered-hollow-wood-bucket",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "bucket-retaining-hoops",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "raised-hemp-bucket-bail",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "knotted-bucket-anchors",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "low-blue-water-surface",
+              "deltaE": 6.44
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "blue-gray water below the bucket lip",
+          "mask": "Blue-gray water pixels inside the bucket",
+          "medianRGB": [
+            [
+              46,
+              66,
+              76
+            ],
+            [
+              62,
+              73,
+              76
+            ]
+          ],
+          "sampleCounts": [
+            228,
+            334
+          ],
+          "deltaE": 6.44,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.2
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [262, 12430]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [14471]"
+      ],
+      "renderHash": "239bd4215e121ac0",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8632,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1352,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 11.87,
+          "perComponent": [
+            {
+              "componentId": "large-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "short-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "galvanized-seated-lids",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "can-lid-and-side-handles",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "tapered-hollow-wood-bucket",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "bucket-retaining-hoops",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "raised-hemp-bucket-bail",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "knotted-bucket-anchors",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "low-blue-water-surface",
+              "deltaE": 6.44
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "blue-gray water below the bucket lip",
+          "mask": "Blue-gray water pixels inside the bucket",
+          "medianRGB": [
+            [
+              46,
+              66,
+              76
+            ],
+            [
+              62,
+              73,
+              76
+            ]
+          ],
+          "sampleCounts": [
+            228,
+            334
+          ],
+          "deltaE": 6.44,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.2
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [262, 12430]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [14471]"
+      ],
+      "renderHash": "239bd4215e121ac0",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8632,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1352,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 11.87,
+          "perComponent": [
+            {
+              "componentId": "large-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "short-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "galvanized-seated-lids",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "can-lid-and-side-handles",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "tapered-hollow-wood-bucket",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "bucket-retaining-hoops",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "raised-hemp-bucket-bail",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "knotted-bucket-anchors",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "low-blue-water-surface",
+              "deltaE": 6.44
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "blue-gray water below the bucket lip",
+          "mask": "Blue-gray water pixels inside the bucket",
+          "medianRGB": [
+            [
+              46,
+              66,
+              76
+            ],
+            [
+              62,
+              73,
+              76
+            ]
+          ],
+          "sampleCounts": [
+            228,
+            334
+          ],
+          "deltaE": 6.44,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.2
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [262, 12430]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [14471]"
+      ],
+      "renderHash": "239bd4215e121ac0",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8632,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1352,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 11.87,
+          "perComponent": [
+            {
+              "componentId": "large-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "short-galvanized-churn",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "galvanized-seated-lids",
+              "deltaE": 6.28
+            },
+            {
+              "componentId": "can-lid-and-side-handles",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "tapered-hollow-wood-bucket",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "bucket-retaining-hoops",
+              "deltaE": 8.07
+            },
+            {
+              "componentId": "raised-hemp-bucket-bail",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "knotted-bucket-anchors",
+              "deltaE": 11.87
+            },
+            {
+              "componentId": "low-blue-water-surface",
+              "deltaE": 6.44
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "blue-gray water below the bucket lip",
+          "mask": "Blue-gray water pixels inside the bucket",
+          "medianRGB": [
+            [
+              46,
+              66,
+              76
+            ],
+            [
+              62,
+              73,
+              76
+            ]
+          ],
+          "sampleCounts": [
+            228,
+            334
+          ],
+          "deltaE": 6.44,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.2
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [262, 12430]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [14471]"
+      ],
+      "renderHash": "239bd4215e121ac0",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "standard",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_milk_cans_buckets.glb",
+      "meshCount": 2,
+      "triangleCount": 1174,
+      "sha256": "690676c76d002893db6eb31b7e1e08a4741ca190738dbe05e2b5bc04a07a314e"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      1.5,
+      1,
+      1.1
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8632,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.1352,
+      "colorDelta": {
+        "checked": 9,
+        "maxDeltaE": 11.87,
+        "perComponent": [
+          {
+            "componentId": "large-galvanized-churn",
+            "deltaE": 6.28
+          },
+          {
+            "componentId": "short-galvanized-churn",
+            "deltaE": 6.28
+          },
+          {
+            "componentId": "galvanized-seated-lids",
+            "deltaE": 6.28
+          },
+          {
+            "componentId": "can-lid-and-side-handles",
+            "deltaE": 8.07
+          },
+          {
+            "componentId": "tapered-hollow-wood-bucket",
+            "deltaE": 9.47
+          },
+          {
+            "componentId": "bucket-retaining-hoops",
+            "deltaE": 8.07
+          },
+          {
+            "componentId": "raised-hemp-bucket-bail",
+            "deltaE": 11.87
+          },
+          {
+            "componentId": "knotted-bucket-anchors",
+            "deltaE": 11.87
+          },
+          {
+            "componentId": "low-blue-water-surface",
+            "deltaE": 6.44
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "component": "blue-gray water below the bucket lip",
+        "mask": "Blue-gray water pixels inside the bucket",
+        "medianRGB": [
+          [
+            46,
+            66,
+            76
+          ],
+          [
+            62,
+            73,
+            76
+          ]
+        ],
+        "sampleCounts": [
+          228,
+          334
+        ],
+        "deltaE": 6.44,
+        "limit": 20,
+        "wholeFrameDeltaE": 23.2
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "All hardware is static. The visible bucket water is an opaque disc below the wood rim.",
+    "closedHandlesAndBucket": [
+      {
+        "part": "Square lifted lid strap",
+        "vertices": 24,
+        "edges": 66,
+        "triangles": 44,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Bent side carry loop",
+        "vertices": 28,
+        "edges": 78,
+        "triangles": 52,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Bent side carry loop",
+        "vertices": 28,
+        "edges": 78,
+        "triangles": 52,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Square lifted lid strap",
+        "vertices": 24,
+        "edges": 66,
+        "triangles": 44,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Bent side carry loop",
+        "vertices": 28,
+        "edges": 78,
+        "triangles": 52,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Bent side carry loop",
+        "vertices": 28,
+        "edges": 78,
+        "triangles": 52,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Hollow cedar bucket staves and floor",
+        "vertices": 83,
+        "edges": 243,
+        "triangles": 162,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Curved hemp rope arch with round cross section",
+        "vertices": 55,
+        "edges": 159,
+        "triangles": 106,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      }
+    ],
+    "bucketWaterlineSamples": [
+      {
+        "floor": 0.093946,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      },
+      {
+        "floor": 0.092657,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      },
+      {
+        "floor": 0.093984,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      },
+      {
+        "floor": 0.091998,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      },
+      {
+        "floor": 0.088672,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      },
+      {
+        "floor": 0.092211,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      },
+      {
+        "floor": 0.093946,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      },
+      {
+        "floor": 0.092657,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      },
+      {
+        "floor": 0.093984,
+        "water": 0.353692,
+        "rimClearance": 0.104613
+      }
+    ],
+    "ropeBailArc": {
+      "component": "Bucket rope bail",
+      "measured": {
+        "sampledVertexCount": 11,
+        "planeNormal": [
+          0.00054,
+          -0.16107,
+          0.98694
+        ],
+        "planarity": 0.99992,
+        "maxOffPlaneDistance": 0.001195,
+        "bendRadius": 0.20518,
+        "radiusSpread": 0.005112,
+        "radiusSpreadOverBendRadius": 0.02491,
+        "angularSpanDeg": 202.67,
+        "centreDistanceOverExtent": 0.23836,
+        "planarExtent": 0.414387,
+        "tubeRadius": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "bins": []
+        }
+      },
+      "evaluation": {
+        "failures": 0,
+        "checks": [
+          {
+            "check": "planeDetermined",
+            "value": 0.99992,
+            "status": "pass",
+            "detail": "the sweep must actually determine a plane; a short sweep of a thick tube is a rod, whose two smaller covariance eigenvalues are both its cross-section, so any plane fitted through it is arbitrary"
+          },
+          {
+            "check": "angularSpan",
+            "value": 202.67,
+            "status": "pass",
+            "detail": "a hook must subtend at least 147 degrees at its fitted centre; a straight cone cannot"
+          },
+          {
+            "check": "arcResidual",
+            "value": 0.02491,
+            "status": "pass",
+            "detail": "radial spread relative to the bend radius; a sweep that is not close to a circular arc will exceed this"
+          }
+        ]
+      },
+      "exitCode": 0
+    },
+    "reviewReference": "./prop_milk_cans_buckets_aligned.jpg",
+    "referenceNotes": "The model follows the catalog footprint with two offset churns and a low bucket. The original concept is retained alongside the camera-matched color study."
+  }
+}

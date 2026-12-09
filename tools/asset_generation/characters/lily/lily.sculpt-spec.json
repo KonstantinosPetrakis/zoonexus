@@ -1,0 +1,214 @@
+{
+  "targetName": "Lily — The Verdant Sharpshooter",
+  "targetId": "lily",
+  "schemaVersion": "2.1",
+  "sourceImage": "./lily_front.jpg",
+  "suitability": "conditional",
+  "glbExports": [
+    { "variant": "default", "file": "lily.glb" },
+    { "variant": "mixamo", "file": "lily_mixamo.glb" }
+  ],
+  "referenceCamera": {
+    "projection": "orthographic",
+    "width": 2400,
+    "height": 1792,
+    "views": {
+      "front": { "file": "./lily_front.jpg", "eye": [0, 0, 1] },
+      "side": { "file": "./lily_side.jpg", "eye": [-1, 0, 0] },
+      "back": { "file": "./lily_back.jpg", "eye": [0, 0, -1] }
+    }
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [0, 0, 0]
+  },
+  "silhouette": {
+    "boundingShape": "Humanoid T-pose with lop-sided ear silhouette, broad gathered sleeves, a flared skirt and tall narrow boots.",
+    "symmetry": "Bilateral body with asymmetric rabbit ears, fringe, and quiver.",
+    "dimensionsMeters": [1.79, 2.4, 0.59],
+    "negativeSpaces": ["Between the boots", "Under the arms", "Between the asymmetric ears"]
+  },
+  "viewEvidence": [
+    { "id": "front", "view": "front", "file": "./lily_front.jpg", "notes": "T-pose, open face, front closures, sleeve gathers, boot laces." },
+    { "id": "side", "view": "side", "file": "./lily_side.jpg", "notes": "Nose and boot projection, curled hair, folded ear, profile depth." },
+    { "id": "back", "view": "back", "file": "./lily_back.jpg", "notes": "Bodice closure line, cottontail, rear hair locks and skirt." }
+  ],
+  "proportionGuide": {
+    "drawingWidth": 760,
+    "frontCenter": 380,
+    "ground": 557,
+    "uprightEarTip": 7,
+    "hairCrown": 80,
+    "chin": 156,
+    "eyeLine": 124,
+    "noseBase": 135,
+    "mouthLine": 142,
+    "shoulders": 194,
+    "hipLine": 292,
+    "knees": 418,
+    "ankles": 518,
+    "standingHeight": 2.4
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Front, profile and rear silhouettes preserve the bent right ear, upright left ear, copper bob, off-shoulder blouse, three-tier skirt and tall boots.",
+      "Rigging pose preserves open space at wrists, below the arms and between the legs. Ears, tail and equipment have independent reattachment paths.",
+      "PBR color and relief survive glTF export. Eyes and expression remain readable without relying on the turnaround background."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "mesoComponents": 6,
+      "microFeatureGroups": 19,
+      "materialLayers": 5,
+      "repetitionSystems": 3,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      { "id": "profile", "name": "Turnaround proportions", "required": true, "qualityCriteria": ["Match the shoulders, hips, leg length and crown proportions."], "evidenceRefs": ["front", "side"] },
+      { "id": "expression", "name": "Face, fringe and ears", "required": true, "qualityCriteria": ["Keep the green irises, short smile and opposite ear poses readable."], "evidenceRefs": ["front", "side", "back"] },
+      { "id": "costume", "name": "Layered costume", "required": true, "qualityCriteria": ["Keep the three skirt layers, boot cuff leaves and corset closures distinct."], "evidenceRefs": ["front", "back"] }
+    ]
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Stylized humanoid archer with rabbit ears and petal skirt",
+      "primaryDomain": "character",
+      "formLanguage": ["Organic face and ears", "Cross-sectional costume volumes"],
+      "structureKind": ["Head and body", "Cross-joint garments", "Detachable ears and tail"],
+      "motionPotential": ["Humanoid skeleton", "Secondary ear motion", "Hand and hip sockets"],
+      "materialFamilies": ["Skin", "Hair", "Linen", "Leather", "Woven leaf panels"]
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": { "silhouetteComplexity": 3, "componentCount": 3, "hierarchyDepth": 2, "repetitionDensity": 3, "materialLayerCount": 2, "localDetailDensity": 3, "occlusionRisk": 1, "actionReadinessNeed": 2 },
+      "estimatedCounts": { "macroComponents": 3, "mesoComponents": 7, "microFeatureGroups": 25, "materialLayers": 7, "repetitionSystems": 4 }
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": ["macro", "meso", "micro"],
+      "needsRepetitionSystems": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true
+    },
+    "detailInventory": {
+      "scanMethod": "Component regions across the three turnaround views",
+      "targetMinDetails": 19,
+      "details": [
+        {"id":"head-1","kind":"linework","name":"green irises","evidenceRefs":["front","side"],"mapsTo":{"ref":"head/green irises"}},
+        {"id":"head-2","kind":"linework","name":"arched brows","evidenceRefs":["front","side"],"mapsTo":{"ref":"head/arched brows"}},
+        {"id":"head-3","kind":"linework","name":"cheek markings","evidenceRefs":["front","side"],"mapsTo":{"ref":"head/cheek markings"}},
+        {"id":"head-4","kind":"linework","name":"smile","evidenceRefs":["front","side"],"mapsTo":{"ref":"head/smile"}},
+        {"id":"ear_left-1","kind":"contour","name":"upright helix","evidenceRefs":["front","back"],"mapsTo":{"ref":"ear_left/upright helix"}},
+        {"id":"ear_left-2","kind":"linework","name":"salmon concha","evidenceRefs":["front","back"],"mapsTo":{"ref":"ear_left/salmon concha"}},
+        {"id":"ear_right-1","kind":"contour","name":"folded tip","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"ear_right/folded tip"}},
+        {"id":"ear_right-2","kind":"linework","name":"salmon concha","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"ear_right/salmon concha"}},
+        {"id":"hair-1","kind":"contour","name":"side-swept fringe","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"hair/side-swept fringe"}},
+        {"id":"hair-2","kind":"contour","name":"temple curls","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"hair/temple curls"}},
+        {"id":"hair-3","kind":"linework","name":"rear wave groups","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"hair/rear wave groups"}},
+        {"id":"hair-4","kind":"linework","name":"olive band","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"hair/olive band"}},
+        {"id":"blouse-1","kind":"linework","name":"scalloped neckline","evidenceRefs":["front","back"],"mapsTo":{"ref":"blouse/scalloped neckline"}},
+        {"id":"blouse-2","kind":"linework","name":"green binding","evidenceRefs":["front","back"],"mapsTo":{"ref":"blouse/green binding"}},
+        {"id":"blouse-3","kind":"contour","name":"gathered ivory sleeves","evidenceRefs":["front","back"],"mapsTo":{"ref":"blouse/gathered ivory sleeves"}},
+        {"id":"blouse-4","kind":"linework","name":"wrist cuffs","evidenceRefs":["front","back"],"mapsTo":{"ref":"blouse/wrist cuffs"}},
+        {"id":"corset-1","kind":"linework","name":"olive panels","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"corset/olive panels"}},
+        {"id":"corset-2","kind":"linework","name":"boning","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"corset/boning"}},
+        {"id":"corset-3","kind":"fastener","name":"three carrot closures","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"corset/three carrot closures"}},
+        {"id":"skirt-1","kind":"contour","name":"ivory underskirt","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"skirt/ivory underskirt"}},
+        {"id":"skirt-2","kind":"contour","name":"burnt-orange ruffles","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"skirt/burnt-orange ruffles"}},
+        {"id":"skirt-3","kind":"contour","name":"scalloped leaf overskirt","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"skirt/scalloped leaf overskirt"}},
+        {"id":"skirt-4","kind":"linework","name":"leaf midribs","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"skirt/leaf midribs"}},
+        {"id":"tail-1","kind":"contour","name":"ivory cottontail","evidenceRefs":["side","back"],"mapsTo":{"ref":"tail/ivory cottontail"}},
+        {"id":"stockings-1","kind":"contour","name":"brown stocking shape","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"stockings/brown stocking shape"}},
+        {"id":"boots-1","kind":"contour","name":"rolled leather collars","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"boots/rolled leather collars"}},
+        {"id":"boots-2","kind":"linework","name":"leaf frills","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"boots/leaf frills"}},
+        {"id":"boots-3","kind":"stitch","name":"tangerine cross-laces","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"boots/tangerine cross-laces"}},
+        {"id":"boots-4","kind":"linework","name":"layered soles","evidenceRefs":["front","side","back"],"mapsTo":{"ref":"boots/layered soles"}}
+      ]
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 6.28,
+      "proportions": { "headUnit": 0.159, "torso": 2.79, "legs": 3.49, "shoulderWidth": 1.53, "hipWidth": 1.19 },
+      "pose": { "type": "Neutral T-pose", "evidenceRefs": ["front", "side", "back"] },
+      "faceLandmarks": { "hairline": 0.21, "eyeLine": 0.58, "eyeSpacing": 0.34, "noseBase": 0.72, "mouthLine": 0.82 },
+      "confidence": 0.81
+    }
+  },
+  "qualityTargets": {
+    "mustMatch": ["Asymmetric ear tips", "Copper bob", "Warm smiling face", "Leaf panels over orange and ivory hems", "Leather boots with laces"],
+    "reviewViewpoints": ["front", "side", "back", "three-quarter", "match"]
+  },
+  "materials": [
+    { "id": "warm_skin", "baseColor": "#e7ac86", "roughness": 0.74, "metalness": 0 },
+    {"id":"painted_face","baseColor":"#ffffff","roughness":0.74,"metalness":0,"textureResolution":512,"albedo":{"source":"./lily_face_albedo.png","method":"De-lit front projection baked into angular UVs","secondary":["#607438","#d48068"]},"localOverrides":[{"id":"face-markings","region":"frontal facial landmarks","source":"./lily_face_albedo.png"}]},
+    { "id": "copper_hair", "baseColor": "#a94b17", "roughness": 0.67, "metalness": 0 },
+    { "id": "ivory_linen", "baseColor": "#f5dfb1", "roughness": 0.92, "metalness": 0, "doubleSided": true },
+    { "id": "olive_corset", "baseColor": "#4b642a", "roughness": 0.86, "metalness": 0 },
+    { "id": "tangerine_skirt", "baseColor": "#d97523", "roughness": 0.88, "metalness": 0, "doubleSided": true },
+    { "id": "walnut_leather", "baseColor": "#633b2c", "roughness": 0.82, "metalness": 0 },
+    { "id": "ear_fur", "baseColor": "#e4aa71", "roughness": 0.87, "metalness": 0 }
+  ],
+  "proceduralStrategy": [
+    "Fit angular head sections and bake the de-lit facial crop into its UVs.",
+    "Generate tapered spline sections for hair locks, ears, sleeves and legs.",
+    "Loft separate ruffled skirt layers and attach the leaf overskirt and stitched hems.",
+    "Keep the ears and tail addressable for the stripped Mixamo variant."
+  ],
+  "componentTree": [
+    {"id":"head","level":"macro","primitive":"tapered-sweep","topologyClass":"continuous-sculpt","topologyRationale":"A continuous temple-to-jaw surface supports facial projection.","material":"painted_face","localFeatures":["green irises","arched brows","cheek markings","smile"],"evidenceRefs":["front","side"],"colorMaterialRecipe":{"materialClass":"skin","dominantAlbedo":"rgba(231, 172, 134, 1)","secondaryAlbedo":"rgba(96, 116, 56, 1)","materialClassConfidence":0.83}},
+    {"id":"ear_left","level":"meso","parent":"head","primitive":"tapered-sweep","topologyClass":"continuous-sculpt","topologyRationale":"Upright curved outer rim around a shallow inner concha.","material":"ear_fur","localFeatures":["upright helix","salmon concha"],"evidenceRefs":["front","back"],"colorMaterialRecipe":{"materialClass":"skin","dominantAlbedo":"rgba(228, 170, 113, 1)","secondaryAlbedo":"rgba(201, 108, 83, 1)","materialClassConfidence":0.83}},
+    {"id":"ear_right","level":"meso","parent":"head","primitive":"tapered-sweep","topologyClass":"continuous-sculpt","topologyRationale":"The longitudinal ear axis hooks down sharply at the tip.","material":"ear_fur","localFeatures":["folded tip","salmon concha"],"evidenceRefs":["front","side","back"],"colorMaterialRecipe":{"materialClass":"skin","dominantAlbedo":"rgba(228, 170, 113, 1)","secondaryAlbedo":"rgba(201, 108, 83, 1)","materialClassConfidence":0.83}},
+    {"id":"hair","level":"meso","parent":"head","primitive":"tapered-sweep","topologyClass":"assembled-solid","topologyRationale":"Several overlapping locks branch from the close-fitting crown.","material":"copper_hair","localFeatures":["side-swept fringe","temple curls","rear wave groups","olive band"],"evidenceRefs":["front","side","back"],"colorMaterialRecipe":{"materialClass":"unknown","dominantAlbedo":"rgba(169, 75, 23, 1)","secondaryAlbedo":"rgba(218, 124, 39, 1)","materialClassConfidence":0.47}},
+    {"id":"blouse","level":"macro","primitive":"tapered-sweep","topologyClass":"conforming-shell","topologyRationale":"Linen gathers across the shoulders and around the forearms.","material":"ivory_linen","localFeatures":["scalloped neckline","green binding","gathered ivory sleeves","wrist cuffs"],"evidenceRefs":["front","back"],"colorMaterialRecipe":{"materialClass":"fabric","dominantAlbedo":"rgba(245, 223, 177, 1)","secondaryAlbedo":"rgba(218, 189, 141, 1)","materialClassConfidence":0.83}},
+    {"id":"corset","level":"meso","parent":"blouse","primitive":"lathe","topologyClass":"conforming-shell","topologyRationale":"Close-fitting cross sections transition from the rib cage to the pelvis.","material":"olive_corset","localFeatures":["olive panels","boning","three carrot closures"],"evidenceRefs":["front","side","back"],"colorMaterialRecipe":{"materialClass":"fabric","dominantAlbedo":"rgba(75, 100, 42, 1)","secondaryAlbedo":"rgba(217, 117, 35, 1)","materialClassConfidence":0.83}},
+    {"id":"skirt","level":"meso","parent":"corset","primitive":"lathe","topologyClass":"open-shell","topologyRationale":"Two cloth shells flare into an open hem beneath the individual leaf pieces.","material":"tangerine_skirt","localFeatures":["ivory underskirt","burnt-orange ruffles","scalloped leaf overskirt","leaf midribs"],"evidenceRefs":["front","side","back"],"colorMaterialRecipe":{"materialClass":"fabric","dominantAlbedo":"rgba(217, 117, 35, 1)","secondaryAlbedo":"rgba(101, 130, 52, 1)","materialClassConfidence":0.83}},
+    {"id":"tail","level":"meso","parent":"corset","primitive":"instanced-cluster","topologyClass":"assembled-solid","topologyRationale":"Short rounded fur volumes overlap at the pelvis attachment.","material":"ivory_linen","localFeatures":["ivory cottontail"],"evidenceRefs":["side","back"],"colorMaterialRecipe":{"materialClass":"unknown","dominantAlbedo":"rgba(245, 223, 177, 1)","secondaryAlbedo":"rgba(218, 189, 141, 1)","materialClassConfidence":0.47},"attachment":{"parentSocket":"pelvis_rear","localStart":[0,1.25,-0.09],"localEnd":[0,1.25,-0.21],"contactType":"overlap","embedDepth":0.015,"gapTolerance":0.004,"evidenceRefs":["side","back"]}},
+    {"id":"stockings","level":"macro","primitive":"tapered-sweep","topologyClass":"continuous-sculpt","topologyRationale":"Thigh and calf volumes connect through the knee underneath the dress.","localFeatures":["brown stocking shape"],"evidenceRefs":["front","side","back"],"colorMaterialRecipe":{"materialClass":"fabric","dominantAlbedo":"rgba(71, 56, 49, 1)","secondaryAlbedo":"rgba(71, 56, 49, 1)","materialClassConfidence":0.83}},
+    {"id":"boots","level":"meso","parent":"stockings","primitive":"tapered-sweep","topologyClass":"assembled-solid","topologyRationale":"The boot shaft and toe overlap above the outsole and beneath the turned cuff.","material":"walnut_leather","localFeatures":["rolled leather collars","leaf frills","tangerine cross-laces","layered soles"],"evidenceRefs":["front","side","back"],"colorMaterialRecipe":{"materialClass":"unknown","dominantAlbedo":"rgba(99, 59, 44, 1)","secondaryAlbedo":"rgba(223, 124, 45, 1)","materialClassConfidence":0.47}}
+  ],
+  "repetitionSystems": [
+    { "id": "sleeve-folds", "component": "blouse", "count": 7 },
+    { "id": "skirt-panels", "component": "skirt", "count": 10 },
+    { "id": "boot-lace-crossings", "component": "boots", "count": 5, "buildsGeometry": true },
+    { "id": "rear-hair-locks", "component": "hair", "count": 9 }
+  ],
+  "actionReadiness": {
+    "contract": "Static drafts with a separate upload variant for Mixamo",
+    "defaultRigType": "humanoid",
+    "rootMotionNode": "Hips",
+    "authoringRules": ["Reattach the ears at the head and the tail at the pelvis after rigging.", "Add the bow and quiver where their mesh-specific anchors meet the rig."]
+  },
+  "featureReviewTargets": [
+    {"id":"anatomy-proportion","name":"Turnaround proportions","tier":"critical","passIds":["blockout","proportion-lock"],"componentRefs":["head","blouse","stockings","boots"],"evidenceRefs":["front","side"]},
+    {"id":"face-landmark-placement","name":"Green irises and smile","tier":"critical","passIds":["feature-placement","material-pass"],"componentRefs":["head"],"evidenceRefs":["front","side"]},
+    {"id":"pose-silhouette","name":"T-pose and asymmetric ears","tier":"critical","passIds":["blockout","structural-pass","form-refinement"],"componentRefs":["ear_left","ear_right","hair","blouse","stockings"],"evidenceRefs":["front","side","back"]},
+    {"id":"outfit-and-palette","name":"Olive bodice, three hem layers and lace-up boots","tier":"critical","passIds":["form-refinement","material-pass","lighting-pass"],"componentRefs":["corset","skirt","boots"],"evidenceRefs":["front","side","back"]}
+  ],
+  "lookDevTargets": {"materialPass":{"notes":"Use the front projection for face markings and material zones for linen, fabric and leather."},"lightingPass":{"notes":"Inspect silhouette and modest occlusion contrast under a neutral environment."}},
+  "lightingFromPhoto": [
+    {"role":"key","description":"Broad warm area key above and to camera left."},
+    {"role":"fill","description":"Cool area fill from the opposite side to soften contact shadows."},
+    {"role":"rim","description":"Soft neutral rim light with moderate exposure and AgX tone mapping in offline review."}
+  ],
+  "buildPasses": [
+    {"id":"blockout","goal":"Set the ground-facing T-pose and establish the major volumes."},
+    {"id":"proportion-lock","goal":"Use the measured crown, shoulder, hip, knee and toe lines."},
+    {"id":"structural-pass","goal":"Separate ears, tail, garment layers and limb groups."},
+    {"id":"form-refinement","goal":"Refine the asymmetric ears, copper locks, sleeves and skirt folds."},
+    {"id":"feature-placement","goal":"Place the irises, nose and smile with the front projection."},
+    {"id":"material-pass","goal":"Establish the linen, leather, skin and olive fabric responses."},
+    {"id":"lighting-pass","goal":"Review the draft under the orthographic three-point studio rig."},
+    {"id":"interaction-pass","goal":"Keep appendage and accessory placement addressable for rigging."},
+    {"id":"optimization-pass","goal":"Batch geometry by material and keep the full draft below 60,000 triangles."}
+  ],
+  "sculptPipeline": {"passGateMode":"locked-sequential","passOrder":["blockout","proportion-lock","structural-pass","form-refinement","feature-placement","material-pass","lighting-pass","interaction-pass","optimization-pass"]},
+  "performanceBudget": { "targetTriangles": 60000, "maxTextureResolution": 512 },
+  "assumptions": [
+    "The turnaround gives body profiles but does not show the bow or the inside of the clothing. The bow is an original recurve design using the illustrated leather, wood and leaf motif.",
+    "The standard export includes the ears and tail. The Mixamo export omits both and keeps the core body in a neutral T-pose.",
+    "The separate hip quiver includes the shoulder strap and waist pouch. It will need rig attachment after the Mixamo round trip."
+  ]
+}

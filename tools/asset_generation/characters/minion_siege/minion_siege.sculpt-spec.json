@@ -1,0 +1,711 @@
+{
+  "targetName": "Seedcart Engineer",
+  "targetId": "minion_siege",
+  "schemaVersion": "2.1",
+  "sourceImage": "./minion_siege_rider_turnaround.jpg",
+  "references": [
+    {"file": "./minion_siege_rider_turnaround.jpg", "role": "base", "panelBoundariesPx": [684, 1071]},
+    {
+      "file": "./minion_siege_primal_harvest_rider_turnaround.jpg",
+      "role": "primal_harvest",
+      "panelBoundariesPx": [678, 1095]
+    }
+  ],
+  "suitability": "conditional",
+  "coordinateFrame": {"up": "+Y", "forward": "+Z", "handedness": "right", "units": "meters", "origin": "Ground plane beneath torso"},
+  "referenceCamera": {
+    "projection": "orthographic",
+    "width": 1774,
+    "height": 887,
+    "views": {
+      "front": {"eye": [0, 0, 1], "panel": 0, "cropBoundsPx": [0, 0, 684, 887]},
+      "profile": {"eye": [1, 0, 0], "panel": 1, "cropBoundsPx": [684, 0, 1071, 887]},
+      "rear": {"eye": [0, 0, -1], "panel": 2, "cropBoundsPx": [1071, 0, 1774, 887]}
+    }
+  },
+  "silhouette": {"pose": "T-pose", "widthToHeight": 0.93, "proportionSource": "Read from the turnaround panels"},
+  "preSpecAssessment": {
+    "objectClass": {"primaryType": "Seedcart Engineer", "primaryDomain": "character"},
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 3,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 3,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {"macroComponents": 4, "mesoComponents": 4, "microFeatureGroups": 8, "materialLayers": 6, "repetitionSystems": 1}
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 4.17,
+      "proportions": {"headUnit": 0.24, "legs": 2.33, "torso": 1.83, "shoulderWidth": 1.29, "hipWidth": 1.54},
+      "pose": {"type": "T-pose"},
+      "source": "Approximate landmarks from the front and profile drawings",
+      "faceLandmarks": {"eyeLine": 0.52, "noseBase": 0.65, "mouthLine": 0.78, "source": "Approximate positions relative to skull extents"}
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": ["macro", "meso", "micro"],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Moderate depth beneath clothing, with more detail where repeated meshes define the silhouette."
+    },
+    "detailInventory": {
+      "details": [
+        {
+          "id": "body-form",
+          "name": "Short indigo vest over cream torso",
+          "kind": "contour",
+          "description": "Short indigo vest over cream torso",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "body",
+          "mapsTo": {"ref": "body/body-form"}
+        },
+        {
+          "id": "head-form",
+          "name": "Toast patches, rounded erect ears and pale muzzle",
+          "kind": "contour",
+          "description": "Toast patches, rounded erect ears and pale muzzle",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "head",
+          "mapsTo": {"ref": "head/head-form"}
+        },
+        {
+          "id": "legs-form",
+          "name": "Rolled russet trousers and broad toes",
+          "kind": "contour",
+          "description": "Rolled russet trousers and broad toes",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "legs",
+          "mapsTo": {"ref": "legs/legs-form"}
+        },
+        {
+          "id": "arms-form",
+          "name": "Bare arms with toast patches",
+          "kind": "contour",
+          "description": "Bare arms with toast patches",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "arms",
+          "mapsTo": {"ref": "arms/arms-form"}
+        },
+        {
+          "id": "goggles-form",
+          "name": "Two brass rings on brow with leather strap",
+          "kind": "contour",
+          "description": "Two brass rings on brow with leather strap",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "goggles",
+          "mapsTo": {"ref": "goggles/goggles-form"}
+        },
+        {
+          "id": "scarf-form",
+          "name": "Cyan kerchief and side knot",
+          "kind": "contour",
+          "description": "Cyan kerchief and side knot",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "scarf",
+          "mapsTo": {"ref": "scarf/scarf-form"}
+        },
+        {
+          "id": "pouches-form",
+          "name": "Paired belt pouches and rear pom tail",
+          "kind": "contour",
+          "description": "Paired belt pouches and rear pom tail",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "pouches",
+          "mapsTo": {"ref": "pouches/pouches-form"}
+        },
+        {
+          "id": "primal-form",
+          "name": "Short leaf cuirass and amber brooch",
+          "kind": "contour",
+          "description": "Short leaf cuirass and amber brooch",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "primal",
+          "mapsTo": {"ref": "primal/primal-form"}
+        }
+      ],
+      "targetMinDetails": 8
+    }
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Standalone bind-pose GLB at the entity visual height, with a grounded feet or hoof baseline.",
+      "The silhouette and the named character features read from front, profile, rear and three-quarter views.",
+      "Keep the base joints and body geometry shared with any Primal Harvest variant."
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "mesoComponents": 4,
+      "microFeatureGroups": 8,
+      "materialLayers": 3,
+      "repetitionSystems": 1,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "goggles",
+        "name": "Two brass rings on brow with leather strap",
+        "required": true,
+        "qualityCriteria": ["Two brass rings on brow with leather strap"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "scarf",
+        "name": "Cyan kerchief and side knot",
+        "required": true,
+        "qualityCriteria": ["Cyan kerchief and side knot"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "pouches",
+        "name": "Paired belt pouches and rear pom tail",
+        "required": true,
+        "qualityCriteria": ["Paired belt pouches and rear pom tail"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "primal",
+        "name": "Short leaf cuirass and amber brooch",
+        "required": true,
+        "qualityCriteria": ["Short leaf cuirass and amber brooch"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      }
+    ],
+    "requiredRepeatedSystems": ["Two brass rings on brow with leather strap"],
+    "requiredMaterialLayers": ["cream", "fur", "indigo", "cyan", "leather", "brass"],
+    "blockerConditions": ["An appendage floats, intersects visibly or breaks its bind-pose silhouette."]
+  },
+  "componentTree": [
+    {
+      "id": "body",
+      "name": "Short indigo vest over cream torso",
+      "parent": null,
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Short indigo vest over cream torso",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "cream",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#edc99d"],
+        "finish": "opaque",
+        "notes": "Short indigo vest over cream torso",
+        "dominantAlbedo": "rgba(237, 201, 157, 1)",
+        "secondaryAlbedo": "rgba(183, 120, 67, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "body-form", "name": "Short indigo vest over cream torso", "evidenceRefs": ["front", "profile", "rear"]}],
+      "actionProfile": {"animationRole": "root", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "head",
+      "name": "Toast patches, rounded erect ears and pale muzzle",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Toast patches, rounded erect ears and pale muzzle",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "cream",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#edc99d"],
+        "finish": "opaque",
+        "notes": "Toast patches, rounded erect ears and pale muzzle",
+        "dominantAlbedo": "rgba(237, 201, 157, 1)",
+        "secondaryAlbedo": "rgba(183, 120, 67, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "head-form",
+          "name": "Toast patches, rounded erect ears and pale muzzle",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-head",
+        "localStart": [0, 0.233, 0.016],
+        "localEnd": [0, 0.233, 0.016],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "legs",
+      "name": "Rolled russet trousers and broad toes",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Rolled russet trousers and broad toes",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "cream",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#edc99d"],
+        "finish": "opaque",
+        "notes": "Rolled russet trousers and broad toes",
+        "dominantAlbedo": "rgba(237, 201, 157, 1)",
+        "secondaryAlbedo": "rgba(183, 120, 67, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "legs-form",
+          "name": "Rolled russet trousers and broad toes",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-legs",
+        "localStart": [0.097, -0.147, 0],
+        "localEnd": [0.097, -0.147, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "arms",
+      "name": "Bare arms with toast patches",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Bare arms with toast patches",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "cream",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#edc99d"],
+        "finish": "opaque",
+        "notes": "Bare arms with toast patches",
+        "dominantAlbedo": "rgba(237, 201, 157, 1)",
+        "secondaryAlbedo": "rgba(183, 120, 67, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "arms-form", "name": "Bare arms with toast patches", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-arms",
+        "localStart": [0.13, 0.143, 0],
+        "localEnd": [0.13, 0.143, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "goggles",
+      "name": "Two brass rings on brow with leather strap",
+      "parent": "head",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two brass rings on brow with leather strap",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "fur",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#b77843"],
+        "finish": "opaque",
+        "notes": "Two brass rings on brow with leather strap",
+        "dominantAlbedo": "rgba(183, 120, 67, 1)",
+        "secondaryAlbedo": "rgba(73, 69, 105, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "goggles-form",
+          "name": "Two brass rings on brow with leather strap",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "head-goggles",
+        "localStart": [0, 0.192, 0.081],
+        "localEnd": [0, 0.192, 0.081],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "scarf",
+      "name": "Cyan kerchief and side knot",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Cyan kerchief and side knot",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "indigo",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#494569"],
+        "finish": "opaque",
+        "notes": "Cyan kerchief and side knot",
+        "dominantAlbedo": "rgba(73, 69, 105, 1)",
+        "secondaryAlbedo": "rgba(39, 139, 155, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "scarf-form", "name": "Cyan kerchief and side knot", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-scarf",
+        "localStart": [0, 0.239, 0.111],
+        "localEnd": [0, 0.239, 0.111],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "pouches",
+      "name": "Paired belt pouches and rear pom tail",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Paired belt pouches and rear pom tail",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "cyan",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#278b9b"],
+        "finish": "opaque",
+        "notes": "Paired belt pouches and rear pom tail",
+        "dominantAlbedo": "rgba(39, 139, 155, 1)",
+        "secondaryAlbedo": "rgba(120, 73, 46, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "pouches-form",
+          "name": "Paired belt pouches and rear pom tail",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-pouches",
+        "localStart": [0.133, -0.122, 0.082],
+        "localEnd": [0.133, -0.122, 0.082],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "primal",
+      "name": "Short leaf cuirass and amber brooch",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Short leaf cuirass and amber brooch",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "leather",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#78492e"],
+        "finish": "opaque",
+        "notes": "Short leaf cuirass and amber brooch",
+        "dominantAlbedo": "rgba(120, 73, 46, 1)",
+        "secondaryAlbedo": "rgba(197, 138, 55, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "primal-form",
+          "name": "Short leaf cuirass and amber brooch",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-primal",
+        "localStart": [0, 0.121, 0],
+        "localEnd": [0, 0.121, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    }
+  ],
+  "materials": [
+    {
+      "id": "cream",
+      "color": "#edc99d",
+      "roughness": {"base": 0.84, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#edc99d", "secondary": ["#b77843"]},
+      "localOverrides": [{"id": "cream-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "fur",
+      "color": "#b77843",
+      "roughness": {"base": 0.86, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#b77843", "secondary": ["#494569"]},
+      "localOverrides": [{"id": "fur-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "indigo",
+      "color": "#494569",
+      "roughness": {"base": 0.84, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#494569", "secondary": ["#278b9b"]},
+      "localOverrides": [{"id": "indigo-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "cyan",
+      "color": "#278b9b",
+      "roughness": {"base": 0.82, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#278b9b", "secondary": ["#78492e"]},
+      "localOverrides": [{"id": "cyan-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "leather",
+      "color": "#78492e",
+      "roughness": {"base": 0.76, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#78492e", "secondary": ["#c58a37"]},
+      "localOverrides": [{"id": "leather-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "brass",
+      "color": "#c58a37",
+      "roughness": {"base": 0.46, "variation": 0.08},
+      "metalness": {"base": 0.64, "variation": 0},
+      "albedo": {"dominant": "#c58a37", "secondary": ["#edc99d"]},
+      "localOverrides": [{"id": "brass-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    }
+  ],
+  "performanceBudget": {"targetTriangles": 12000},
+  "proceduralStrategy": [
+    "Build closed local forms with rounded lofts, tapered sweeps and separate fitted shells.",
+    "Use broad vertex-color albedo and standard roughness/metalness. Infer the underside and hidden surfaces."
+  ],
+  "teamMaterials": {
+    "team_trim": "Vest panels and pockets",
+    "team_accent": "Kerchief wrap, bib, and knot"
+  },
+  "glbExports": [
+    {"variant": "base", "file": "minion_siege.glb"},
+    {"variant": "primal_harvest", "file": "minion_siege_primal_harvest.glb"}
+  ],
+  "assumptions": ["Underside, occluded mating surfaces and depth between panels are inferred."],
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": ["key light", "fill light", "rim light", "HDRI/environment reflection", "contact shadow"],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Short indigo vest over cream torso",
+      "Toast patches, rounded erect ears and pale muzzle",
+      "Rolled russet trousers and broad toes",
+      "Bare arms with toast patches",
+      "Two brass rings on brow with leather strap",
+      "Cyan kerchief and side knot",
+      "Paired belt pouches and rear pom tail",
+      "Short leaf cuirass and amber brooch"
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"]
+  },
+  "actionReadiness": {"contract": "Named transform groups with stable rest pivots. Bind-pose draft for downstream skinning."},
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "featureReviewPolicy": {"enabled": true, "maxCriticalFeaturesPerPass": 5, "maxImportantFeaturesPerPass": 3}
+    }
+  },
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Set orthographic proportions and bind-pose footprint.",
+      "componentRefs": ["body", "head", "legs", "arms"],
+      "acceptance": ["Set orthographic proportions and bind-pose footprint."]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Fit appendage roots, joints and shells to the body.",
+      "componentRefs": ["body", "head", "legs", "arms", "goggles", "scarf", "pouches", "primal"],
+      "acceptance": ["Fit appendage roots, joints and shells to the body."]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Block PBR finishes and silhouette-defining color regions.",
+      "componentRefs": ["body", "head", "legs", "arms", "goggles", "scarf", "pouches", "primal"],
+      "acceptance": ["Block PBR finishes and silhouette-defining color regions."]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Check dark and light values under soft neutral light.",
+      "componentRefs": ["body", "head", "legs", "arms", "goggles", "scarf", "pouches", "primal"],
+      "acceptance": ["Check dark and light values under soft neutral light."]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Preserve independent anatomical groups when merging by finish.",
+      "componentRefs": ["body", "head", "legs", "arms", "goggles", "scarf", "pouches", "primal"],
+      "acceptance": ["Preserve independent anatomical groups when merging by finish."]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Verify the merged export against its triangle budget.",
+      "componentRefs": ["body", "head", "legs", "arms", "goggles", "scarf", "pouches", "primal"],
+      "acceptance": ["Verify the merged export against its triangle budget."]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": ["blockout", "structural-pass", "material-pass", "lighting-pass", "interaction-pass", "optimization-pass"],
+    "currentPass": "blockout",
+    "completedPasses": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-real-time",
+    "materialPass": {
+      "albedo": "broad palette bands and shape-directed vertex tones",
+      "reflectance": "opaque glTF PBR with per-finish roughness and metalness",
+      "source": "front, profile and rear painted panels. Occluded colors inferred from adjacent panels."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "anatomy-proportion",
+      "name": "T-pose proportions",
+      "tier": "critical",
+      "passIds": ["blockout"],
+      "componentRefs": ["body", "head", "legs", "arms"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "face-landmark-placement",
+      "name": "Toast patches, rounded erect ears and pale muzzle",
+      "tier": "critical",
+      "passIds": ["structural-pass"],
+      "componentRefs": ["head"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "pose-silhouette",
+      "name": "Two brass rings on brow with leather strap",
+      "tier": "critical",
+      "passIds": ["blockout", "structural-pass"],
+      "componentRefs": ["legs", "arms", "goggles"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "outfit-and-palette",
+      "name": "scarf, pouches, primal",
+      "tier": "critical",
+      "passIds": ["material-pass"],
+      "componentRefs": ["goggles", "scarf", "pouches", "primal"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    }
+  ],
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "imageRegion": {"x": 0.0, "y": 0, "width": 0.3855693348365276, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Two brass rings on brow with leather strap"],
+      "confidence": 0.85
+    },
+    {
+      "id": "profile",
+      "view": "profile",
+      "imageRegion": {"x": 0.3855693348365276, "y": 0, "width": 0.2181510710259301, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Two brass rings on brow with leather strap"],
+      "confidence": 0.85
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "imageRegion": {"x": 0.6037204058624577, "y": 0, "width": 0.39627959413754227, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Two brass rings on brow with leather strap"],
+      "confidence": 0.85
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "goggles-repeat",
+      "name": "Pair bronze rings and dark lenses under the vertical ear silhouettes.",
+      "componentRefs": ["goggles"],
+      "distribution": "Pair bronze rings and dark lenses under the vertical ear silhouettes.",
+      "evidenceRefs": ["front", "profile", "rear"]
+    }
+  ],
+  "lightingFromPhoto": [
+    "Large neutral area key above and forward.",
+    "Soft opposing fill with even exposure.",
+    "Soft rear edge light, neutral tone mapping and an orthographic ground-contact check. Inspect the foot contact shadow."
+  ]
+}

@@ -1,0 +1,5243 @@
+{
+  "targetName": "Orchard Split-Rail Fence",
+  "targetId": "wall_split_rail_fence",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./wall_split_rail_fence.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 2,
+    "orientation": {
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "Generated stylized reference has a wider silhouette than the catalog proportions. Use a proportion-normalized copy only for fixed-view silhouette diagnostics, and compare unscaled gameplay views separately.",
+    "yaw": 0
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "two-tier split-rail fence module",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "repeated modules",
+        "compound object"
+      ],
+      "motionPotential": [
+        "static prop",
+        "detachable"
+      ],
+      "materialFamilies": [
+        "wood",
+        "stone",
+        "moss"
+      ],
+      "notes": "Three spaced posts with independent two-course stone footings, two tiers of rails mortised into the posts."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 3,
+        "mesoComponents": 7,
+        "microFeatureGroups": 3,
+        "materialLayers": 3,
+        "repetitionSystems": 2
+      },
+      "reasoning": [
+        "Five open silhouette gaps across the upright and rail assembly when seen at a grazing elevation.",
+        "Three repeated piers with segmented ashlar courses and four hand-hewn beams, all static."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Repeated stone courses and rail spans, with wood and stone close-up details and modest uncertainty at the rear."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "cap-left",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "cap-1-cut-bevel"
+          },
+          "region": {
+            "x": 0.02,
+            "y": 0.16,
+            "width": 0.105,
+            "height": 0.14
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Angled top left edge.",
+          "confidence": 0.9
+        },
+        {
+          "id": "cap-center",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "cap-2-cut-bevel"
+          },
+          "region": {
+            "x": 0.44,
+            "y": 0.16,
+            "width": 0.115,
+            "height": 0.15
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Pitched facets around the central crown.",
+          "confidence": 0.9
+        },
+        {
+          "id": "cap-right",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "cap-3-cut-bevel"
+          },
+          "region": {
+            "x": 0.87,
+            "y": 0.16,
+            "width": 0.105,
+            "height": 0.15
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Split tail on the right crown.",
+          "confidence": 0.9
+        },
+        {
+          "id": "left-base",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "footing-1-stone-courses"
+          },
+          "region": {
+            "x": 0.02,
+            "y": 0.69,
+            "width": 0.11,
+            "height": 0.17
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Dark seam between courses.",
+          "confidence": 0.9
+        },
+        {
+          "id": "center-base",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "footing-2-stone-courses"
+          },
+          "region": {
+            "x": 0.44,
+            "y": 0.69,
+            "width": 0.11,
+            "height": 0.17
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Staggered ashlar seams.",
+          "confidence": 0.9
+        },
+        {
+          "id": "right-base",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "footing-3-stone-courses"
+          },
+          "region": {
+            "x": 0.86,
+            "y": 0.69,
+            "width": 0.11,
+            "height": 0.17
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Dark seam and varied block height.",
+          "confidence": 0.9
+        },
+        {
+          "id": "upper-edge",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "rail-1-upper-split-edge"
+          },
+          "region": {
+            "x": 0.12,
+            "y": 0.33,
+            "width": 0.32,
+            "height": 0.12
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Upper rail broad exposed chamfer.",
+          "confidence": 0.9
+        },
+        {
+          "id": "knot",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "wood-weathering"
+          },
+          "region": {
+            "x": 0.49,
+            "y": 0.47,
+            "width": 0.05,
+            "height": 0.12
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Dark tapered wood knot and grain bands.",
+          "confidence": 0.9
+        },
+        {
+          "id": "moss",
+          "kind": "stain",
+          "mapsTo": {
+            "ref": "green-weathering"
+          },
+          "region": {
+            "x": 0.45,
+            "y": 0.7,
+            "width": 0.1,
+            "height": 0.07
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Muted green where central timber meets stone.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./wall_split_rail_fence.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Three clearly grounded piers and two rails across each bay, with visible open gaps.",
+      "A 4.0 x 0.8 x 2.2 meter module grounded at Y=0 with capped X ends.",
+      "Warm amber wood grain and separate matte cool-stone courses, plus an ivy-wrapped weathered option within the same footprint."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Grounded silhouette",
+        "required": true,
+        "qualityCriteria": [
+          "Exactly three posts at X=-1.76, 0 and 1.76 before fitting the asset footprint, with two open bays."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Rail construction",
+        "required": true,
+        "qualityCriteria": [
+          "Four thick hewn beams run between three distinct stone-footed upright assemblies."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Mortises and footings",
+        "required": true,
+        "qualityCriteria": [
+          "Each rail penetrates its adjoining posts and each post is socketed into its two-course base."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Timber, stone and moss",
+        "required": true,
+        "qualityCriteria": [
+          "Wood grain follows length, while gray ashlar facets and localized moss remain separable."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Camera and finish",
+        "required": true,
+        "qualityCriteria": [
+          "Review near frontal, diagonal, reverse, and grazing views. Procedural grain approximates the generated studio image."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Three upright piers on two courses of stone and two open rail tiers across two bays.",
+      "A grounded 4.0 by 0.8 by 2.2 m reusable module.",
+      "Split amber timber and cool faceted stone with localized moss."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "rear",
+      "side",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "two-open-rail-tiers",
+      "name": "Three pier and two rail silhouette",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "post-1",
+        "post-2",
+        "post-3",
+        "rail-1-upper",
+        "footing-2"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "three-grounded-piers",
+      "name": "Mortised beams and double-course stone piers",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "post-1",
+        "post-2",
+        "post-3",
+        "rail-1-upper",
+        "footing-2"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "painted-grain-and-ashlar",
+      "name": "Warm split timber against cool stone",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "post-1",
+        "post-2",
+        "post-3",
+        "rail-1-upper",
+        "footing-2"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Generated concept pixels include stylized directional lighting. The 256px procedural surface is the intended game material."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "The other side repeats the reference joinery and grain.",
+    "The weathered variant is a new treatment of the intact reference, with a localized lean and ivy.",
+    "Catalog scale takes precedence over the generated image's compressed vertical proportions."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Zoonexus catalog meters. Length along X, bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "4.0 m X by 2.2 m Y by 0.8 m Z",
+    "aspectRatios": [
+      1.818,
+      5.0
+    ],
+    "symmetry": "Three post centers with near bilateral macro symmetry and intentionally irregular local facets.",
+    "dominantCurves": [
+      "Rough-hewn horizontal timber and bevelled square posts"
+    ],
+    "negativeSpaces": [
+      "Two rectangular openings between rail tiers",
+      "Open areas under each lower rail"
+    ],
+    "landmarks": [
+      "Three continuous posts and paired footing courses"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Three posts, two tiers, split edges and multi-stone plinths over a blank gray backdrop."
+      ],
+      "confidence": 0.96
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "post-1",
+      "name": "Timber post 1",
+      "level": "macro",
+      "role": "post",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.44,
+        "height": 1.85,
+        "depth": 0.48,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          -1.76,
+          1.275,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [
+          {
+            "id": "footing",
+            "name": "Footing contact",
+            "localPosition": [
+              0,
+              -0.875,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "rail-lower",
+            "name": "Lower mortise",
+            "localPosition": [
+              0,
+              0.41,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "rail-upper",
+            "name": "Upper mortise",
+            "localPosition": [
+              0,
+              1.14,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "crown-seat",
+            "name": "Crown seat",
+            "localPosition": [
+              0,
+              0.72,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44,
+            1.85,
+            0.48
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "post-1",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "footing-1",
+      "name": "Stone footing 1",
+      "level": "macro",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.64,
+        "height": 0.41,
+        "depth": 0.8,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          -1.76,
+          0.205,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.64,
+            0.41,
+            0.8
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "footing-1",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "footing-1-stone-courses",
+          "kind": "seam",
+          "description": "Two staggered stone courses with a dark contact crevice.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominant": "rgba(130,123,108,1)",
+        "baseColor": "rgba(130,123,108,1)",
+        "secondary": [
+          "rgba(159,149,131,1)"
+        ],
+        "palette": [
+          "rgba(130,123,108,1)",
+          "rgba(159,149,131,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(130,123,108,1)",
+        "secondaryAlbedo": "rgba(159,149,131,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "cap-1",
+      "name": "Beveled crown 1",
+      "level": "meso",
+      "role": "crown",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": "post-1",
+      "attachment": {
+        "parentId": "post-1",
+        "parentSocket": "crown-seat",
+        "localStart": [
+          0,
+          0.72,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.925,
+          0
+        ],
+        "contactType": "embedded",
+        "embedDepth": 0.06,
+        "gapTolerance": 0.005,
+        "evidenceRefs": [
+          "full-object"
+        ]
+      },
+      "dimensions": {
+        "width": 0.48,
+        "height": 0.22,
+        "depth": 0.51,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0,
+          0.81,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.48,
+            0.22,
+            0.51
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "cap-1",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "cap-1-cut-bevel",
+          "kind": "bevel",
+          "description": "Drawknife chamfer around the chipped crown.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "post-2",
+      "name": "Timber post 2",
+      "level": "macro",
+      "role": "post",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.44,
+        "height": 1.85,
+        "depth": 0.48,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0,
+          1.275,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [
+          {
+            "id": "footing",
+            "name": "Footing contact",
+            "localPosition": [
+              0,
+              -0.875,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "rail-lower",
+            "name": "Lower mortise",
+            "localPosition": [
+              0,
+              0.41,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "rail-upper",
+            "name": "Upper mortise",
+            "localPosition": [
+              0,
+              1.14,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "crown-seat",
+            "name": "Crown seat",
+            "localPosition": [
+              0,
+              0.72,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44,
+            1.85,
+            0.48
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "post-2",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "footing-2",
+      "name": "Stone footing 2",
+      "level": "macro",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.64,
+        "height": 0.41,
+        "depth": 0.8,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0,
+          0.205,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.64,
+            0.41,
+            0.8
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "footing-2",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "footing-2-stone-courses",
+          "kind": "seam",
+          "description": "Two staggered stone courses with a dark contact crevice.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominant": "rgba(130,123,108,1)",
+        "baseColor": "rgba(130,123,108,1)",
+        "secondary": [
+          "rgba(159,149,131,1)"
+        ],
+        "palette": [
+          "rgba(130,123,108,1)",
+          "rgba(159,149,131,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(130,123,108,1)",
+        "secondaryAlbedo": "rgba(159,149,131,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "cap-2",
+      "name": "Beveled crown 2",
+      "level": "meso",
+      "role": "crown",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": "post-2",
+      "attachment": {
+        "parentId": "post-2",
+        "parentSocket": "crown-seat",
+        "localStart": [
+          0,
+          0.72,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.925,
+          0
+        ],
+        "contactType": "embedded",
+        "embedDepth": 0.06,
+        "gapTolerance": 0.005,
+        "evidenceRefs": [
+          "full-object"
+        ]
+      },
+      "dimensions": {
+        "width": 0.48,
+        "height": 0.22,
+        "depth": 0.51,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0,
+          0.81,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.48,
+            0.22,
+            0.51
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "cap-2",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "cap-2-cut-bevel",
+          "kind": "bevel",
+          "description": "Drawknife chamfer around the chipped crown.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "post-3",
+      "name": "Timber post 3",
+      "level": "macro",
+      "role": "post",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.44,
+        "height": 1.85,
+        "depth": 0.48,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          1.76,
+          1.275,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [
+          {
+            "id": "footing",
+            "name": "Footing contact",
+            "localPosition": [
+              0,
+              -0.875,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "rail-lower",
+            "name": "Lower mortise",
+            "localPosition": [
+              0,
+              0.41,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "rail-upper",
+            "name": "Upper mortise",
+            "localPosition": [
+              0,
+              1.14,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "id": "crown-seat",
+            "name": "Crown seat",
+            "localPosition": [
+              0,
+              0.72,
+              0
+            ],
+            "localRotation": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.44,
+            1.85,
+            0.48
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "post-3",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "footing-3",
+      "name": "Stone footing 3",
+      "level": "macro",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.64,
+        "height": 0.41,
+        "depth": 0.8,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          1.76,
+          0.205,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.64,
+            0.41,
+            0.8
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "footing-3",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "footing-3-stone-courses",
+          "kind": "seam",
+          "description": "Two staggered stone courses with a dark contact crevice.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominant": "rgba(130,123,108,1)",
+        "baseColor": "rgba(130,123,108,1)",
+        "secondary": [
+          "rgba(159,149,131,1)"
+        ],
+        "palette": [
+          "rgba(130,123,108,1)",
+          "rgba(159,149,131,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(130,123,108,1)",
+        "secondaryAlbedo": "rgba(159,149,131,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "cap-3",
+      "name": "Beveled crown 3",
+      "level": "meso",
+      "role": "crown",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": "post-3",
+      "attachment": {
+        "parentId": "post-3",
+        "parentSocket": "crown-seat",
+        "localStart": [
+          0,
+          0.72,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.925,
+          0
+        ],
+        "contactType": "embedded",
+        "embedDepth": 0.06,
+        "gapTolerance": 0.005,
+        "evidenceRefs": [
+          "full-object"
+        ]
+      },
+      "dimensions": {
+        "width": 0.48,
+        "height": 0.22,
+        "depth": 0.51,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0,
+          0.81,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.48,
+            0.22,
+            0.51
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "cap-3",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "cap-3-cut-bevel",
+          "kind": "bevel",
+          "description": "Drawknife chamfer around the chipped crown.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "rail-1-lower",
+      "name": "Lower rail, span 1",
+      "level": "macro",
+      "role": "rail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.845,
+        "height": 0.32,
+        "depth": 0.31,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          -0.88,
+          0.73,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.72,
+            0.32,
+            0.31
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rail-1-lower",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [
+        "Mortised between posts 1 and 2, with at least 0.05 m embedded."
+      ],
+      "localFeatures": [
+        {
+          "id": "rail-1-lower-split-edge",
+          "kind": "bevel",
+          "description": "Tapered long face chamfers retain visible hewing facets.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "rail-1-upper",
+      "name": "Upper rail, span 1",
+      "level": "macro",
+      "role": "rail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.845,
+        "height": 0.32,
+        "depth": 0.31,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          -0.88,
+          1.46,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.72,
+            0.32,
+            0.31
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rail-1-upper",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [
+        "Mortised between posts 1 and 2, with at least 0.05 m embedded."
+      ],
+      "localFeatures": [
+        {
+          "id": "rail-1-upper-split-edge",
+          "kind": "bevel",
+          "description": "Tapered long face chamfers retain visible hewing facets.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "rail-2-lower",
+      "name": "Lower rail, span 2",
+      "level": "macro",
+      "role": "rail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.845,
+        "height": 0.32,
+        "depth": 0.31,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0.88,
+          0.73,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.72,
+            0.32,
+            0.31
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rail-2-lower",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [
+        "Mortised between posts 2 and 3, with at least 0.05 m embedded."
+      ],
+      "localFeatures": [
+        {
+          "id": "rail-2-lower-split-edge",
+          "kind": "bevel",
+          "description": "Tapered long face chamfers retain visible hewing facets.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    },
+    {
+      "id": "rail-2-upper",
+      "name": "Upper rail, span 2",
+      "level": "macro",
+      "role": "rail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Discrete hard-surface construction with chamfered polygon faces and deliberate timber or stone arrises.",
+      "geometryDescriptor": {
+        "topologyIntent": "Chamfered faces, hand-worked silhouette.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.035,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.845,
+        "height": 0.32,
+        "depth": 0.31,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0.88,
+          1.46,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.72,
+            0.32,
+            0.31
+          ],
+          "isTrigger": false,
+          "notes": "Preview-only box proxy. Zoonexus map collision uses its existing obstacle definitions."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rail-2-upper",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [
+        "Mortised between posts 2 and 3, with at least 0.05 m embedded."
+      ],
+      "localFeatures": [
+        {
+          "id": "rail-2-upper-split-edge",
+          "kind": "bevel",
+          "description": "Tapered long face chamfers retain visible hewing facets.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.007,
+        "normalPattern": "grained along the beam or broken across the stone",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Stylized procedural microstructure."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominant": "rgba(161,104,50,1)",
+        "baseColor": "rgba(161,104,50,1)",
+        "secondary": [
+          "rgba(206,145,83,1)"
+        ],
+        "palette": [
+          "rgba(161,104,50,1)",
+          "rgba(206,145,83,1)"
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "notes": "Estimated diffuse color from illustrated near-facing surfaces.",
+        "dominantAlbedo": "rgba(161,104,50,1)",
+        "secondaryAlbedo": "rgba(206,145,83,1)",
+        "materialClassConfidence": 0.92
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "wood",
+      "name": "Hewn orchard timber",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#ad7138",
+      "color": "#ad7138",
+      "albedo": {
+        "dominant": "#ad7138",
+        "secondary": [
+          "#79451f",
+          "#db9d53"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#ad7138",
+          "#79451f",
+          "#db9d53"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.81,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural-grain-and-facet-normal",
+        "strength": 0.19,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-weathering",
+          "name": "wood tone and wear",
+          "pattern": "local edge whitening and dark contact seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Procedural, reference-directed palette. Surface microscale and roughness inferred from stylized artwork."
+    },
+    {
+      "id": "stone",
+      "name": "Gray ashlar",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#837d70",
+      "color": "#837d70",
+      "albedo": {
+        "dominant": "#837d70",
+        "secondary": [
+          "#59534b",
+          "#a59d8c"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#837d70",
+          "#59534b",
+          "#a59d8c"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.91,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural-grain-and-facet-normal",
+        "strength": 0.19,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "stone-weathering",
+          "name": "stone tone and wear",
+          "pattern": "local edge whitening and dark contact seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Procedural, reference-directed palette. Surface microscale and roughness inferred from stylized artwork."
+    },
+    {
+      "id": "green",
+      "name": "Moss and ivy",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#596837",
+      "color": "#596837",
+      "albedo": {
+        "dominant": "#596837",
+        "secondary": [
+          "#374725",
+          "#80934c"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#596837",
+          "#374725",
+          "#80934c"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.9,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural-grain-and-facet-normal",
+        "strength": 0.19,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "green-weathering",
+          "name": "green tone and wear",
+          "pattern": "local edge whitening and dark contact seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Procedural, reference-directed palette. Surface microscale and roughness inferred from stylized artwork."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "span-1-tiers",
+      "name": "Pair of rails in span 1",
+      "count": 2,
+      "elementComponentIds": [
+        "rail-1-lower",
+        "rail-1-upper"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.73
+      }
+    },
+    {
+      "id": "span-2-tiers",
+      "name": "Pair of rails in span 2",
+      "count": 2,
+      "elementComponentIds": [
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.73
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "post-1",
+        "footing-1",
+        "post-2",
+        "footing-2",
+        "post-3",
+        "footing-3",
+        "rail-1-lower",
+        "rail-1-upper",
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "post-1",
+        "footing-1",
+        "post-2",
+        "footing-2",
+        "post-3",
+        "footing-3",
+        "rail-1-lower",
+        "rail-1-upper",
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "post-1",
+        "footing-1",
+        "post-2",
+        "footing-2",
+        "post-3",
+        "footing-3",
+        "rail-1-lower",
+        "rail-1-upper",
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "post-1",
+        "footing-1",
+        "post-2",
+        "footing-2",
+        "post-3",
+        "footing-3",
+        "rail-1-lower",
+        "rail-1-upper",
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "acceptance": [
+        "Inspect the painted timber and segmented matte-stone material with a neutral comparison and grazing view.",
+        "Maintain independent relief geometry, albedo, and roughness. Use a 256px game texture.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "post-1",
+        "footing-1",
+        "post-2",
+        "footing-2",
+        "post-3",
+        "footing-3",
+        "rail-1-lower",
+        "rail-1-upper",
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "post-1",
+        "footing-1",
+        "post-2",
+        "footing-2",
+        "post-3",
+        "footing-3",
+        "rail-1-lower",
+        "rail-1-upper",
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "post-1",
+        "footing-1",
+        "post-2",
+        "footing-2",
+        "post-3",
+        "footing-3",
+        "rail-1-lower",
+        "rail-1-upper",
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "post-1",
+        "footing-1",
+        "post-2",
+        "footing-2",
+        "post-3",
+        "footing-3",
+        "rail-1-lower",
+        "rail-1-upper",
+        "rail-2-lower",
+        "rail-2-upper"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-23T16:23:58.533430+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T16:24:09.903616+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T16:24:21.115406+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T16:24:32.521166+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.81,
+      "aiVisionScore": 0.81,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T16:24:43.540573+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.8,
+      "aiVisionScore": 0.8,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T16:24:56.557490+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.81,
+      "aiVisionScore": 0.81,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T16:25:07.555876+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T16:25:18.795042+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-23T16:23:58.533430+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "Three posts, two rail tiers and stone base silhouettes read cleanly at the catalog scale.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T16:24:09.903616+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "Each rail seats in both carrying posts. All three stone footings contact the ground.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T16:24:21.115406+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "Hewn edges and caps hold up off-axis. The crown shape is flatter and the timber has less edge damage than the concept.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T16:24:32.521166+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.81,
+      "aiVisionScore": 0.81,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "Amber timber and gray ashlar are distinct. Procedural grain is smoother than the illustrated splits and the reference stone has more surface breakup.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T16:24:43.540573+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.8,
+      "aiVisionScore": 0.8,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grain follows the longitudinal axis and the geometric edges read under grazing illumination. Fine illustrated fissures are approximated.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T16:24:56.557490+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.81,
+      "aiVisionScore": 0.81,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The neutral gray backdrop and studio key preserve the wood, stone and ivy silhouettes. The game GLBs carry no preview illumination.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T16:25:07.555876+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "Named posts, rails, crowns and footings remain editable in the factory. Separate shipping batches group static features by material.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T16:25:18.795042+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.81,
+        "materialSurface": 0.79,
+        "lightingCamera": 0.82
+      },
+      "featureReviews": [
+        {
+          "id": "two-open-rail-tiers",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Both rectangular bays remain open between the upper and lower rails."
+        },
+        {
+          "id": "three-grounded-piers",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Three grounded piers with two visibly segmented stone courses."
+        },
+        {
+          "id": "painted-grain-and-ashlar",
+          "score": 0.79,
+          "visible": true,
+          "notes": "Warm grain versus gray ashlar is correct. Cut facets and cracks read smoother than the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "Both exports have three material batches and one embedded 256 pixel color image.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Catalog dimensions are authoritative. Used the bounding-box-normalized concept only for the fixed comparison. This game-ready direct build uses the same final render across applicable pass reviews.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Bake the static shipping GLB by material. Retain independently inspectable components in the factory preview."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff0d8",
+      "intensity": 2.5,
+      "notes": "Soft warm top/front key with contact shadow inside the joins and no exported ground plane."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Neutral hemisphere fill with warmer ground bounce."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.3,
+      "notes": "Rear rim. Match exposure with neutral tone mapping and a gray backdrop."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [
+    "This reference supports a stylized construction match. Surface lighting and rear color are inferred."
+  ],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Orchard Split-Rail Fence timber wood grain bevel split rail repeated ashlar stone footing moss curved sweep wear pbr roughness",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-hand-painted-vs-pbr-texture",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[12]",
+        "score": 7.017646984687,
+        "snippets": [
+          "... baked directly into color (static, stylized) from textures that respond dynamically to scene lighting via separate PBR channels. Phân biệt kết cấu có ánh sáng được nướng trực tiếp vào màu (tĩnh, cách điệu) với kết cấu phản hồi động ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[12]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-extrudegeometry-custom-bladesilhouette-profiles",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[7]",
+        "score": 6.92626224346,
+        "snippets": [
+          "Maps to any part defined by a unique 2D silhouette pushed into 3D depth with a bevel. Ánh xạ tới bất kỳ bộ phận nào được định nghĩa bằng đường viền 2D độc nhất, đẩy vào chiều sâu 3D với cạnh vát. Recognition cues: Blade shape that doesn't match ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[7]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.description-pbr-vocabulary-caption-calibration",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.description_conventions[7]",
+        "score": 6.262900465655,
+        "snippets": [
+          "Embedding a technical material-attribute block (Albedo, Metalness, Roughness, Normals) with measured reflectance ranges directly into the structured description, not just prose. Nhúng một khối thuộc tính vật liệu kỹ thuật (Albedo, Metalness, ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.description_conventions[7]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "intact": "Upright, warm finish and moss at the feet.",
+    "weathered": "Desaturated timber, lean of the center post, ivy along the wood. The stone footprint, module length and rail seating stay the same."
+  },
+  "proceduralFactory": {
+    "module": "wallSplitRailFence.ts",
+    "exportFunction": "createWallSplitRailFenceModel",
+    "options": {
+      "mergeForExport": true,
+      "variant": [
+        "intact",
+        "weathered"
+      ]
+    },
+    "previewThreeVersion": "0.169",
+    "notes": "Each variant uses the same semantic parts. The preview retains separate geometries and sockets. Export merges static geometry by material."
+  },
+  "tier1Results": [
+    {
+      "passed": false,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [
+        "blockout requires --map-stripped-render evidence"
+      ],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "blockout"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\wall_split_rail_fence\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "structural-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "form-refinement"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.885,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0306,
+        "colorDelta": {
+          "checked": 13,
+          "maxDeltaE": 10.33,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.32
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 10.33
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "5137105d98ef5fd6",
+      "passId": "optimization-pass"
+    }
+  ],
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Create a wide landscape reference image for reconstructing one modular wooden fence as a 3D game asset. Isolated single asset on uniform light neutral gray studio background with no ground plane, no cast shadow backdrop, centered with generous margins, entire model visible. Stylized hand-painted fantasy orchard MOBA environment art, chunky weathered forms, readable at a steep top-down gameplay angle. Use a nearly orthographic front three-quarter view, moderately elevated so the post caps and tops of the rails are clear, only mild yaw so the silhouette is wide. One sturdy rustic split-rail orchard fence segment, proportions 4.0 m wide, 0.8 m deep, 2.2 m tall. EXACTLY three thick squared-off hand-hewn timber posts at left end, middle and right end. Each post has a low individual gray stacked-stone footing with a lightly mossy seam. Exactly two uninterrupted horizontal tiers of thick split-hewn wood rails, one span between each pair of posts, seated in post slots. The posts are slightly taller than the upper rail, with irregular flat-cut beveled caps. Broad angular bevels, warm honey-brown wood with sparse carved splits and darker knots, cool gray stones. This is the intact variant, with upright posts and no hanging accessories. Modular flat ends, no extra rails, no diagonal braces, no gate, no grass base, no text or annotations. Large clean silhouette and visible open gaps for polygon modeling."
+  },
+  "glbExports": [
+    {
+      "variant": "intact",
+      "file": "../../../../tools/map_generation/harvest_valley/wall_split_rail_fence.glb",
+      "meshCount": 3,
+      "triangleCount": 3708
+    },
+    {
+      "variant": "weathered",
+      "file": "../../../../tools/map_generation/harvest_valley/wall_split_rail_fence_weathered.glb",
+      "meshCount": 3,
+      "triangleCount": 4074
+    }
+  ],
+  "pilotVerification": {
+    "validation": "Preview typecheck, deterministic re-export, GLB dimensions, Blender geometry import and Babylon.js WebGL render passed.",
+    "boundsMeters": [
+      4.0,
+      0.8,
+      2.2
+    ],
+    "minimumY": 0,
+    "fixedViewSilhouetteIoU": 0.885,
+    "comparisonMethod": "The generated reference was aligned to the game model's bounding box for the silhouette check. Raw reference texture is preserved separately.",
+    "previewEvidence": "Captured in the local img2threejs pilot run."
+  }
+}

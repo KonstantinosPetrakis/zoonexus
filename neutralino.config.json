@@ -1,0 +1,54 @@
+{
+  "$schema": "https://raw.githubusercontent.com/neutralinojs/neutralinojs/main/schemas/neutralino.config.schema.json",
+  "applicationId": "com.zoonexus.app",
+  "applicationName": "Zoonexus",
+  "applicationIcon": "packages/client/public/hud/zoonexus.png",
+  "version": "0.1.0",
+  "defaultMode": "window",
+  "port": 0,
+  "documentRoot": "/dist/web/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "nativeAllowList": [
+    "app.*",
+    "os.*",
+    "computer.*",
+    "window.*",
+    "events.*"
+  ],
+  "modes": {
+    "window": {
+      "title": "Zoonexus",
+      "icon": "/packages/client/public/hud/zoonexus.png",
+      "width": 1280,
+      "height": 720,
+      "minWidth": 960,
+      "minHeight": 540,
+      "fullScreen": true,
+      "alwaysOnTop": false,
+      "enableInspector": false,
+      "borderless": false,
+      "maximize": false,
+      "hidden": false,
+      "resizable": true,
+      "exitProcessOnClose": true,
+      "injectGlobals": true
+    }
+  },
+  "cli": {
+    "binaryName": "zoonexus",
+    "resourcesPath": "/dist/web/",
+    "extensionsPath": "/extensions/",
+    "binaryVersion": "6.10.0",
+    "clientVersion": "6.10.0",
+    "frontendLibrary": {
+      "patchFile": "/packages/client/index.html",
+      "projectPath": "/packages/client/",
+      "devUrl": "http://localhost:5180",
+      "devCommand": "pnpm --filter @zoonexus/client dev",
+      "buildCommand": "pnpm --filter @zoonexus/client build"
+    }
+  }
+}

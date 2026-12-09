@@ -1,0 +1,704 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Primal Harvest pumpkin projectile",
+  "targetId": "projectile_minion_primal_harvest_pumpkin",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Landscape orthographic production sheet for one isolated storybook fantasy-farm MOBA projectile. Show three evenly spaced, equally scaled full views of the SAME object: looking directly at the tip, exact side with tip facing right, and directly at the rear. Stylized chunky hand-painted 3D game model aesthetic, bold readable forms, soft even studio lighting, solid light warm gray backdrop. Wide margins, no captions, trails, people or scenery. One compact orange pumpkin with seven broad lobes, a hooked green stem and exactly two chunky leaves. Thin neutral pale ivory light from two or three curved carved seams. Keep broad areas of orange unbroken."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Centered around origin with the tapered nose toward +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "A small orange gourd with curved pale carved seams, a hooked stem and two leaves.",
+    "dimensionsMeters": [
+      0.25,
+      0.25,
+      0.29
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "A small orange gourd with curved pale carved seams, a hooked stem and two leaves.",
+      "Seven rounded lobes divided by narrow grooves",
+      "Pale strips following the major front grooves",
+      "Small recurved olive stem above the rear shoulder",
+      "Two thick folded green leaves at the stem base",
+      "Centered visual bounds and a clear +Z travel orientation."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "rind",
+        "name": "Rind",
+        "required": true,
+        "qualityCriteria": [
+          "Seven rounded lobes divided by narrow grooves"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "glowing_seams",
+        "name": "Glowing seams",
+        "required": true,
+        "qualityCriteria": [
+          "Pale strips following the major front grooves"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "stem",
+        "name": "Stem",
+        "required": true,
+        "qualityCriteria": [
+          "Small recurved olive stem above the rear shoulder"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "leaves",
+        "name": "Leaves",
+        "required": true,
+        "qualityCriteria": [
+          "Two thick folded green leaves at the stem base"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "rind",
+      "level": "macro",
+      "role": "Seven rounded lobes divided by narrow grooves",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Seven rounded lobes divided by narrow grooves.",
+      "localFeatures": [
+        {
+          "id": "rind_detail_1",
+          "description": "seven raised lobes"
+        },
+        {
+          "id": "rind_detail_2",
+          "description": "recessed radial grooves"
+        },
+        {
+          "id": "rind_detail_3",
+          "description": "orange hull"
+        }
+      ],
+      "material": "pumpkin_rind",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(224, 130, 37, 1)",
+        "secondaryAlbedo": "rgba(224, 130, 37, 1)",
+        "materialClassConfidence": 0.3
+      }
+    },
+    {
+      "id": "glowing_seams",
+      "level": "macro",
+      "role": "Pale strips following the major front grooves",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "surface-relief",
+      "topologyRationale": "Pale strips following the major front grooves.",
+      "localFeatures": [
+        {
+          "id": "glowing_seams_detail_1",
+          "description": "bright neutral edge strips"
+        },
+        {
+          "id": "glowing_seams_detail_2",
+          "description": "longitudinal taper"
+        }
+      ],
+      "material": "team_tint",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(255, 240, 213, 1)",
+        "secondaryAlbedo": "rgba(255, 240, 213, 1)",
+        "materialClassConfidence": 0.3
+      }
+    },
+    {
+      "id": "stem",
+      "level": "macro",
+      "role": "Small recurved olive stem above the rear shoulder",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Small recurved olive stem above the rear shoulder.",
+      "localFeatures": [
+        {
+          "id": "stem_detail_1",
+          "description": "hook silhouette"
+        },
+        {
+          "id": "stem_detail_2",
+          "description": "olive cross section"
+        }
+      ],
+      "material": "olive_stem",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(114, 105, 52, 1)",
+        "secondaryAlbedo": "rgba(114, 105, 52, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "leaves",
+      "level": "macro",
+      "role": "Two thick folded green leaves at the stem base",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two thick folded green leaves at the stem base.",
+      "localFeatures": [
+        {
+          "id": "leaves_detail_1",
+          "description": "two opposing leaves"
+        },
+        {
+          "id": "leaves_detail_2",
+          "description": "folded ridges"
+        }
+      ],
+      "material": "gourd_leaf",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(99, 130, 59, 1)",
+        "secondaryAlbedo": "rgba(99, 130, 59, 1)",
+        "materialClassConfidence": 0.3
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability.",
+    "One export is shared by the slingshot and the cannon. Its launch scale is a runtime choice."
+  ],
+  "anchors": [],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_minion_primal_harvest_pumpkin.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "pumpkin_rind",
+      "name": "Pumpkin rind",
+      "type": "standard",
+      "baseColor": "#e08225",
+      "roughness": {
+        "base": 0.67
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#e08225",
+          "#fff0d5",
+          "#726934",
+          "#63823b"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "team_tint",
+      "name": "Team tint",
+      "type": "standard",
+      "baseColor": "#fff0d5",
+      "roughness": {
+        "base": 0.51
+      },
+      "metalness": 0,
+      "notes": "Separate visible emissive surface in the model."
+    },
+    {
+      "id": "olive_stem",
+      "name": "Olive stem",
+      "type": "standard",
+      "baseColor": "#726934",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "gourd_leaf",
+      "name": "Gourd leaf",
+      "type": "standard",
+      "baseColor": "#63823b",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Primal Harvest pumpkin projectile",
+      "formLanguage": [
+        "organic",
+        "faceted"
+      ],
+      "structureKind": [
+        "compound object",
+        "layered shell"
+      ],
+      "motionPotential": [
+        "whole-object transform"
+      ],
+      "materialFamilies": [
+        "botanical"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 0
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "microFeatureGroups": 9,
+        "materialLayers": 4
+      },
+      "reasoning": [
+        "A small orange gourd with curved pale carved seams, a hooked stem and two leaves."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": false,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "rind_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rind_detail_1"
+          }
+        },
+        {
+          "id": "rind_detail_2",
+          "kind": "groove",
+          "mapsTo": {
+            "ref": "rind_detail_2"
+          }
+        },
+        {
+          "id": "rind_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rind_detail_3"
+          }
+        },
+        {
+          "id": "glowing_seams_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "glowing_seams_detail_1"
+          }
+        },
+        {
+          "id": "glowing_seams_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "glowing_seams_detail_2"
+          }
+        },
+        {
+          "id": "stem_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "stem_detail_1"
+          }
+        },
+        {
+          "id": "stem_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "stem_detail_2"
+          }
+        },
+        {
+          "id": "leaves_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "leaves_detail_1"
+          }
+        },
+        {
+          "id": "leaves_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "leaves_detail_2"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "A small orange gourd with curved pale carved seams, a hooked stem and two leaves.",
+      "Centered around origin with the tapered nose toward +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "rind",
+      "name": "Seven rounded lobes divided by narrow grooves",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "rind"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "glowing_seams",
+      "name": "Pale strips following the major front grooves",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "glowing_seams"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "stem",
+      "name": "Small recurved olive stem above the rear shoulder",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "stem"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "leaves",
+      "name": "Two thick folded green leaves at the stem base",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "leaves"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "rind",
+        "glowing_seams",
+        "stem",
+        "leaves"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "rind",
+        "glowing_seams",
+        "stem",
+        "leaves"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "rind",
+        "glowing_seams",
+        "stem",
+        "leaves"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "rind",
+        "glowing_seams",
+        "stem",
+        "leaves"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "rind",
+        "glowing_seams",
+        "stem",
+        "leaves"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "rind",
+        "glowing_seams",
+        "stem",
+        "leaves"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "rind",
+        "glowing_seams",
+        "stem",
+        "leaves"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "rind",
+        "glowing_seams",
+        "stem",
+        "leaves"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Standalone flight visual",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "projectile_minion_primal_harvest_pumpkin",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Centered around origin with the tapered nose toward +Z."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build rind with lathe geometry and assign separately named surfaces.",
+    "Build glowing seams with curve-sweep geometry and assign separately named surfaces.",
+    "Build stem with tapered-sweep geometry and assign separately named surfaces.",
+    "Build leaves with extrude geometry and assign separately named surfaces.",
+    "Normalize the bounds about the flight origin and combine static mesh primitives by material on export."
+  ]
+}

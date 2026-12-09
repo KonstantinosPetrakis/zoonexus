@@ -1,0 +1,4425 @@
+{
+  "targetName": "Golden Straw Beehive Skep",
+  "targetId": "prop_beehive_skep",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./prop_beehive_skep.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 14,
+      "pitch": 12,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Golden Straw Beehive Skep",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "wood",
+        "unknown"
+      ],
+      "notes": "A wide tapering coiled straw dome directly seated on a slatted square four-leg oak stand."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 7,
+        "microFeatureGroups": 11,
+        "materialLayers": 3,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Keep the round taper of the straw dome, crown loop and four open stool legs.",
+        "Form the bee entry as an actual shallow arch with shadow lining under the lower coils.",
+        "Use continuous ridged coils and a woven straw texture with alternating oak slats and pegged braces."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A wide tapering coiled straw dome directly seated on a slatted square four-leg oak stand."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "splayed-legs-splayed-legs-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "splayed-legs-splayed-legs-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Square legs flare away from frame underneath the stand.",
+          "confidence": 0.9
+        },
+        {
+          "id": "slatted-platform-slatted-platform-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "slatted-platform-slatted-platform-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Six close planks form the deck supporting the hive.",
+          "confidence": 0.9
+        },
+        {
+          "id": "lower-coils-lower-coils-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "lower-coils-lower-coils-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Rounded first coils rise over the bee entrance.",
+          "confidence": 0.9
+        },
+        {
+          "id": "middle-coils-middle-coils-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "middle-coils-middle-coils-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Layered tubing widens toward the base.",
+          "confidence": 0.9
+        },
+        {
+          "id": "upper-coils-upper-coils-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "upper-coils-upper-coils-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Tapering straw coiling closes the circular apex.",
+          "confidence": 0.9
+        },
+        {
+          "id": "front-rear-aprons-front-rear-aprons-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "front-rear-aprons-front-rear-aprons-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Upper oak apron connects the leg mounts.",
+          "confidence": 0.9
+        },
+        {
+          "id": "side-braces-side-braces-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "side-braces-side-braces-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Left and right stretchers brace the splayed legs.",
+          "confidence": 0.9
+        },
+        {
+          "id": "peg-heads-peg-heads-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "peg-heads-peg-heads-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Short wooden pins reinforce the outer joins.",
+          "confidence": 0.9
+        },
+        {
+          "id": "arched-bee-entry-arched-bee-entry-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "arched-bee-entry-arched-bee-entry-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Curved straw lip frames the physical opening underneath.",
+          "confidence": 0.9
+        },
+        {
+          "id": "entry-lining-entry-lining-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "entry-lining-entry-lining-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Dark lining climbs from the hive floor to the pierced front rim.",
+          "confidence": 0.9
+        },
+        {
+          "id": "straw-pull-loop-straw-pull-loop-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "straw-pull-loop-straw-pull-loop-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Closed vertical loop with a continuous braid and bound foot.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./prop_beehive_skep.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Keep the round taper of the straw dome, crown loop and four open stool legs.",
+      "Form the bee entry as an actual shallow arch with shadow lining under the lower coils.",
+      "Use continuous ridged coils and a woven straw texture with alternating oak slats and pegged braces."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the round taper of the straw dome, crown loop and four open stool legs."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Form the bee entry as an actual shallow arch with shadow lining under the lower coils."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Use continuous ridged coils and a woven straw texture with alternating oak slats and pegged braces."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Keep the round taper of the straw dome, crown loop and four open stool legs.",
+      "Form the bee entry as an actual shallow arch with shadow lining under the lower coils.",
+      "Use continuous ridged coils and a woven straw texture with alternating oak slats and pegged braces."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "prop_beehive_skep-silhouette",
+      "name": "Keep the round taper of the straw dome, crown loop and four open stool legs.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_beehive_skep-structure",
+      "name": "Form the bee entry as an actual shallow arch with shadow lining under the lower coils.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_beehive_skep-finish",
+      "name": "Use continuous ridged coils and a woven straw texture with alternating oak slats and pegged braces.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "Static skep. The seven stand gaps and the arched entrance use modeled geometry."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [1.1, 1.5, 1.1]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A wide tapering coiled straw dome directly seated on a slatted square four-leg oak stand.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Open space beneath and between the four stand legs. The straw dome has an arched, recessed entrance."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Keep the round taper of the straw dome, crown loop and four open stool legs.",
+        "Form the bee entry as an actual shallow arch with shadow lining under the lower coils.",
+        "Use continuous ridged coils and a woven straw texture with alternating oak slats and pegged braces."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "splayed-legs",
+      "name": "Four splayed oak legs",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Square legs flare away from frame underneath the stand.",
+      "geometryDescriptor": {
+        "topologyIntent": "Square legs flare away from frame underneath the stand.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.1,
+        "height": 0.53,
+        "depth": 1.1,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.25,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.1,
+            0.53,
+            1.1
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "splayed-legs",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "splayed-legs-splayed-legs-form",
+          "kind": "contour",
+          "description": "Square legs flare away from frame underneath the stand.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(137,93,52,1)",
+        "secondaryAlbedo": "rgba(172,125,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "splayed-legs"
+      }
+    },
+    {
+      "id": "slatted-platform",
+      "name": "Six top slats",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Six close planks form the deck supporting the hive.",
+      "geometryDescriptor": {
+        "topologyIntent": "Six close planks form the deck supporting the hive.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.01,
+        "height": 0.07,
+        "depth": 1.04,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.52,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.01,
+            0.07,
+            1.04
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "slatted-platform",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "slatted-platform-slatted-platform-form",
+          "kind": "contour",
+          "description": "Six close planks form the deck supporting the hive.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(137,93,52,1)",
+        "secondaryAlbedo": "rgba(172,125,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "slatted-platform"
+      }
+    },
+    {
+      "id": "lower-coils",
+      "name": "Broad lower dome coils",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rounded first coils rise over the bee entrance.",
+      "geometryDescriptor": {
+        "topologyIntent": "Rounded first coils rise over the bee entrance.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.92,
+        "height": 0.28,
+        "depth": 0.92,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.68,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.92,
+            0.28,
+            0.92
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "lower-coils",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "lower-coils-lower-coils-form",
+          "kind": "contour",
+          "description": "Rounded first coils rise over the bee entrance.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(181,126,54,1)",
+        "secondaryAlbedo": "rgba(216,160,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "lower-coils"
+      }
+    },
+    {
+      "id": "middle-coils",
+      "name": "Mid height straw coils",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Layered tubing widens toward the base.",
+      "geometryDescriptor": {
+        "topologyIntent": "Layered tubing widens toward the base.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.86,
+        "height": 0.32,
+        "depth": 0.86,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.95,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.86,
+            0.32,
+            0.86
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "middle-coils",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "middle-coils-middle-coils-form",
+          "kind": "contour",
+          "description": "Layered tubing widens toward the base.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(181,126,54,1)",
+        "secondaryAlbedo": "rgba(216,160,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "middle-coils"
+      }
+    },
+    {
+      "id": "upper-coils",
+      "name": "Tapered dome top",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tapering straw coiling closes the circular apex.",
+      "geometryDescriptor": {
+        "topologyIntent": "Tapering straw coiling closes the circular apex.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.61,
+        "height": 0.27,
+        "depth": 0.61,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.18,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.61,
+            0.27,
+            0.61
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "upper-coils",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "upper-coils-upper-coils-form",
+          "kind": "contour",
+          "description": "Tapering straw coiling closes the circular apex.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(181,126,54,1)",
+        "secondaryAlbedo": "rgba(216,160,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "upper-coils"
+      }
+    },
+    {
+      "id": "front-rear-aprons",
+      "name": "Two continuous upper aprons",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Upper oak apron connects the leg mounts.",
+      "geometryDescriptor": {
+        "topologyIntent": "Upper oak apron connects the leg mounts.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.93,
+        "height": 0.11,
+        "depth": 0.93,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.452,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.93,
+            0.11,
+            0.93
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "front-rear-aprons",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "front-rear-aprons-front-rear-aprons-form",
+          "kind": "contour",
+          "description": "Upper oak apron connects the leg mounts.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(137,93,52,1)",
+        "secondaryAlbedo": "rgba(172,125,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "front-rear-aprons"
+      }
+    },
+    {
+      "id": "side-braces",
+      "name": "Two side stretchers",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Left and right stretchers brace the splayed legs.",
+      "geometryDescriptor": {
+        "topologyIntent": "Left and right stretchers brace the splayed legs.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.98,
+        "height": 0.08,
+        "depth": 0.9,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.33,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.98,
+            0.08,
+            0.9
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "side-braces",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "side-braces-side-braces-form",
+          "kind": "contour",
+          "description": "Left and right stretchers brace the splayed legs.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(137,93,52,1)",
+        "secondaryAlbedo": "rgba(172,125,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "side-braces"
+      }
+    },
+    {
+      "id": "peg-heads",
+      "name": "Four projecting peg heads",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Short wooden pins reinforce the outer joins.",
+      "geometryDescriptor": {
+        "topologyIntent": "Short wooden pins reinforce the outer joins.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.86,
+        "height": 0.07,
+        "depth": 1,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.42,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.86,
+            0.07,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "peg-heads",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "peg-heads-peg-heads-form",
+          "kind": "contour",
+          "description": "Short wooden pins reinforce the outer joins.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(137,93,52,1)",
+        "secondaryAlbedo": "rgba(172,125,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "peg-heads"
+      }
+    },
+    {
+      "id": "arched-bee-entry",
+      "name": "Rounded straw door surround",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Curved straw lip frames the physical opening underneath.",
+      "geometryDescriptor": {
+        "topologyIntent": "Curved straw lip frames the physical opening underneath.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.34,
+        "height": 0.16,
+        "depth": 0.09,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.62,
+          0.425
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.34,
+            0.16,
+            0.09
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "arched-bee-entry",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "arched-bee-entry-arched-bee-entry-form",
+          "kind": "contour",
+          "description": "Curved straw lip frames the physical opening underneath.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(181,126,54,1)",
+        "secondaryAlbedo": "rgba(216,160,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "arched-bee-entry"
+      }
+    },
+    {
+      "id": "entry-lining",
+      "name": "Receding interior door liner",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Dark lining climbs from the hive floor to the pierced front rim.",
+      "geometryDescriptor": {
+        "topologyIntent": "Dark lining climbs from the hive floor to the pierced front rim.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.86,
+        "height": 0.15,
+        "depth": 0.88,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.576,
+          0.29
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.86,
+            0.15,
+            0.88
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "entry-lining",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "dark",
+      "materialLayers": [
+        "dark"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "entry-lining-entry-lining-form",
+          "kind": "contour",
+          "description": "Dark lining climbs from the hive floor to the pierced front rim.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(72,48,24,1)",
+        "secondaryAlbedo": "rgba(98,66,32,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "entry-lining"
+      }
+    },
+    {
+      "id": "straw-pull-loop",
+      "name": "Braided handle and tie",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Closed vertical loop with a continuous braid and bound foot.",
+      "geometryDescriptor": {
+        "topologyIntent": "Closed vertical loop with a continuous braid and bound foot.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.19,
+        "depth": 0.12,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.35,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.15,
+            0.19,
+            0.12
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "straw-pull-loop",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "straw-pull-loop-straw-pull-loop-form",
+          "kind": "contour",
+          "description": "Closed vertical loop with a continuous braid and bound foot.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(181,126,54,1)",
+        "secondaryAlbedo": "rgba(216,160,77,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "straw-pull-loop"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "wood",
+      "name": "Honey oak",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#895d34",
+      "color": "#895d34",
+      "albedo": {
+        "dominant": "#895d34",
+        "secondary": [
+          "#ac7d4d"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#895d34",
+          "#ac7d4d"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "straw",
+      "name": "Gold braided straw",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#b57e36",
+      "color": "#b57e36",
+      "albedo": {
+        "dominant": "#b57e36",
+        "secondary": [
+          "#d8a04d"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#b57e36",
+          "#d8a04d"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "straw-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "dark",
+      "name": "Interior shadowed straw",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#483018",
+      "color": "#483018",
+      "albedo": {
+        "dominant": "#483018",
+        "secondary": [
+          "#624220"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#483018",
+          "#624220"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "dark-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "basket-coiling",
+      "name": "Continuous horizontal straw coils",
+      "count": 4,
+      "elementComponentIds": [
+        "middle-coils"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "stool-stand-feet",
+      "name": "Four squared wooden feet",
+      "count": 4,
+      "elementComponentIds": [
+        "splayed-legs"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "deck-slats",
+      "name": "Parallel stool top slats",
+      "count": 4,
+      "elementComponentIds": [
+        "slatted-platform"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "splayed-legs",
+        "slatted-platform",
+        "lower-coils",
+        "middle-coils"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T22:46:08.795617+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:46:09.594186+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:46:10.245898+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:46:10.896651+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:46:11.547705+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:46:12.201606+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:46:12.865530+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:46:13.524201+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T22:46:08.795617+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "action": "continue",
+      "summary": "The match view captures the beehive skep and splayed four-leg stand. The second material study follows the modeled view, and the arch was independently measured for depth.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:46:09.594186+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "action": "continue",
+      "summary": "The match view captures the beehive skep and splayed four-leg stand. The second material study follows the modeled view, and the arch was independently measured for depth.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:46:10.245898+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "action": "continue",
+      "summary": "The match view captures the beehive skep and splayed four-leg stand. The second material study follows the modeled view, and the arch was independently measured for depth.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:46:10.896651+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "action": "continue",
+      "summary": "The match view captures the beehive skep and splayed four-leg stand. The second material study follows the modeled view, and the arch was independently measured for depth.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:46:11.547705+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "action": "continue",
+      "summary": "The match view captures the beehive skep and splayed four-leg stand. The second material study follows the modeled view, and the arch was independently measured for depth.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:46:12.201606+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "action": "continue",
+      "summary": "The match view captures the beehive skep and splayed four-leg stand. The second material study follows the modeled view, and the arch was independently measured for depth.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:46:12.865530+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "action": "continue",
+      "summary": "The match view captures the beehive skep and splayed four-leg stand. The second material study follows the modeled view, and the arch was independently measured for depth.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:46:13.524201+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.87,
+      "aiVisionScore": 0.87,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.9,
+        "formDetail": 0.84,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.86
+      },
+      "featureReviews": [
+        {
+          "id": "prop_beehive_skep-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Dome taper, handle and open stand read clearly at this angle. The game's coil shoulder is more angular."
+        },
+        {
+          "id": "prop_beehive_skep-structure",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The dark arched opening has a continuous sloped inner liner. All legs, panel slats and side braces are modeled."
+        },
+        {
+          "id": "prop_beehive_skep-finish",
+          "score": 0.84,
+          "visible": true,
+          "notes": "The top deck reads as weathered oak and the dome as woven straw. The reference uses finer fibers and more rounded bands."
+        }
+      ],
+      "action": "continue",
+      "summary": "The match view captures the beehive skep and splayed four-leg stand. The second material study follows the modeled view, and the arch was independently measured for depth.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original was used for the design and the view-matched material study for the measurements.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 1200,
+    "maxDrawCalls": 2,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Golden Straw Beehive Skep A coiled straw skep dome with a small arched bee entry and straw handle, sitting directly on a square four-leg oak stool",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-clearcoat",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[4]",
+        "score": 8.528854366191,
+        "snippets": [
+          "Secondary reflective coating layer on top of the base material, simulating varnish, lacquer, or automotive paint. Lớp phủ phản xạ thứ cấp nằm trên vật liệu nền, mô phỏng vecni, sơn mài hoặc sơn xe hơi. Recognition cues: A distinct, sharp ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[4]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-torusgeometry-rings-loops",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[8]",
+        "score": 6.434954750343,
+        "snippets": [
+          "... circular features. Ánh xạ tới các chi tiết hình vòng tròn kiểu donut. Recognition cues: Circular loop feature — bayonet handle ring, finger loop on a Talon knife, trigger guard loop, carrying handle Dấu hiệu nhận diện: Chi tiết vòng tròn — ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[8]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.description-pbr-vocabulary-caption-calibration",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.description_conventions[7]",
+        "score": 5.411435901341,
+        "snippets": [
+          "Embedding a technical material-attribute block (Albedo, Metalness, Roughness, Normals) with measured reflectance ranges directly into the structured description, not just prose. Nhúng một khối thuộc tính vật liệu kỹ thuật (Albedo, Metalness, ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.description_conventions[7]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "standard": "Honey gold straw skep with an oak stand"
+  },
+  "proceduralFactory": {
+    "module": "propBeehiveSkep.ts",
+    "exportFunction": "createBeehiveSkepModel",
+    "options": {
+      "variant": [
+        "standard"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Single stylized old-world farm prop, a 1.5 m traditional golden straw beehive skep on a sturdy four leg weathered wooden stand with straight slatted square top. The skep has a round straw dome with eight or nine thick horizontal contiguous golden straw coils tapering from a wide rounded low shoulder to a rounded top, with a tiny bundled straw loop handle at the very crown. One small dark recessed half-round/arched bee entry at the lower front of the dome above the tabletop. Four simple gently splayed chunky squared-oak legs, braces around upper underside, see the negative spaces through to the flat #e3e3e3 uniform background between the legs. Top deck approximately one plank wider than the bottom of the skep. Stand is about 37% of the full height, basket sits directly on deck. No scenery, external cast shadow, soil, lettering, distracting extra props, no hovering bees. Full view with a little room and a clear contour, orthographic at azimuth 13 degrees and elevation 12 degrees, warm matte studio light, original cozy fantasy mobile farming world asset with strong 3D shapes and lightly painted geometry."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9846,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0601,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 14.05,
+          "perComponent": [
+            {
+              "componentId": "splayed-legs",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "slatted-platform",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "lower-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "middle-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "upper-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "front-rear-aprons",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "side-braces",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "peg-heads",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "arched-bee-entry",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "entry-lining",
+              "deltaE": 14.05
+            },
+            {
+              "componentId": "straw-pull-loop",
+              "deltaE": 6.73
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13111]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13128]"
+      ],
+      "renderHash": "12a8479df0692e23",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9846,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0601,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 14.05,
+          "perComponent": [
+            {
+              "componentId": "splayed-legs",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "slatted-platform",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "lower-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "middle-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "upper-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "front-rear-aprons",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "side-braces",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "peg-heads",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "arched-bee-entry",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "entry-lining",
+              "deltaE": 14.05
+            },
+            {
+              "componentId": "straw-pull-loop",
+              "deltaE": 6.73
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13111]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13128]"
+      ],
+      "renderHash": "12a8479df0692e23",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9846,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0601,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 14.05,
+          "perComponent": [
+            {
+              "componentId": "splayed-legs",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "slatted-platform",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "lower-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "middle-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "upper-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "front-rear-aprons",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "side-braces",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "peg-heads",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "arched-bee-entry",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "entry-lining",
+              "deltaE": 14.05
+            },
+            {
+              "componentId": "straw-pull-loop",
+              "deltaE": 6.73
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13111]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13128]"
+      ],
+      "renderHash": "12a8479df0692e23",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_beehive_skep\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9846,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0601,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 14.05,
+          "perComponent": [
+            {
+              "componentId": "splayed-legs",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "slatted-platform",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "lower-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "middle-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "upper-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "front-rear-aprons",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "side-braces",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "peg-heads",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "arched-bee-entry",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "entry-lining",
+              "deltaE": 14.05
+            },
+            {
+              "componentId": "straw-pull-loop",
+              "deltaE": 6.73
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13111]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13128]"
+      ],
+      "renderHash": "12a8479df0692e23",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9846,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0601,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 14.05,
+          "perComponent": [
+            {
+              "componentId": "splayed-legs",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "slatted-platform",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "lower-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "middle-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "upper-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "front-rear-aprons",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "side-braces",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "peg-heads",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "arched-bee-entry",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "entry-lining",
+              "deltaE": 14.05
+            },
+            {
+              "componentId": "straw-pull-loop",
+              "deltaE": 6.73
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13111]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13128]"
+      ],
+      "renderHash": "12a8479df0692e23",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9846,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0601,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 14.05,
+          "perComponent": [
+            {
+              "componentId": "splayed-legs",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "slatted-platform",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "lower-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "middle-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "upper-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "front-rear-aprons",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "side-braces",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "peg-heads",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "arched-bee-entry",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "entry-lining",
+              "deltaE": 14.05
+            },
+            {
+              "componentId": "straw-pull-loop",
+              "deltaE": 6.73
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13111]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13128]"
+      ],
+      "renderHash": "12a8479df0692e23",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9846,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0601,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 14.05,
+          "perComponent": [
+            {
+              "componentId": "splayed-legs",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "slatted-platform",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "lower-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "middle-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "upper-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "front-rear-aprons",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "side-braces",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "peg-heads",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "arched-bee-entry",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "entry-lining",
+              "deltaE": 14.05
+            },
+            {
+              "componentId": "straw-pull-loop",
+              "deltaE": 6.73
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13111]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13128]"
+      ],
+      "renderHash": "12a8479df0692e23",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9846,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0601,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 14.05,
+          "perComponent": [
+            {
+              "componentId": "splayed-legs",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "slatted-platform",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "lower-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "middle-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "upper-coils",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "front-rear-aprons",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "side-braces",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "peg-heads",
+              "deltaE": 8.74
+            },
+            {
+              "componentId": "arched-bee-entry",
+              "deltaE": 6.73
+            },
+            {
+              "componentId": "entry-lining",
+              "deltaE": 14.05
+            },
+            {
+              "componentId": "straw-pull-loop",
+              "deltaE": 6.73
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13111]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [13128]"
+      ],
+      "renderHash": "12a8479df0692e23",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "standard",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_beehive_skep.glb",
+      "meshCount": 2,
+      "triangleCount": 1198,
+      "sha256": "28525cd8b11d26a25d42aa0dcf9119bae4336e31e9c3976b085475d4bd0b3c75"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      1.1,
+      1.5,
+      1.1
+    ],
+    "palette": {
+      "silhouetteIoU": 0.9846,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.0601,
+      "colorDelta": {
+        "checked": 11,
+        "maxDeltaE": 14.05,
+        "perComponent": [
+          {
+            "componentId": "splayed-legs",
+            "deltaE": 8.74
+          },
+          {
+            "componentId": "slatted-platform",
+            "deltaE": 8.74
+          },
+          {
+            "componentId": "lower-coils",
+            "deltaE": 6.73
+          },
+          {
+            "componentId": "middle-coils",
+            "deltaE": 6.73
+          },
+          {
+            "componentId": "upper-coils",
+            "deltaE": 6.73
+          },
+          {
+            "componentId": "front-rear-aprons",
+            "deltaE": 8.74
+          },
+          {
+            "componentId": "side-braces",
+            "deltaE": 8.74
+          },
+          {
+            "componentId": "peg-heads",
+            "deltaE": 8.74
+          },
+          {
+            "componentId": "arched-bee-entry",
+            "deltaE": 6.73
+          },
+          {
+            "componentId": "entry-lining",
+            "deltaE": 14.05
+          },
+          {
+            "componentId": "straw-pull-loop",
+            "deltaE": 6.73
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "Static skep with a real arch lip, sloped entry lining, and open stand.",
+    "entryDepth": {
+      "samples": 5,
+      "entryDepths": [
+        0.21082,
+        0.29837,
+        0.33728,
+        0.29837,
+        0.21082
+      ]
+    },
+    "reviewReference": "./prop_beehive_skep_aligned.jpg",
+    "reviewReferenceNote": "The original informed the design. Numerical review used the shape-aligned material study."
+  }
+}

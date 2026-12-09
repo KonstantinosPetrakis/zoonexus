@@ -1,0 +1,868 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Seedcart cannon",
+  "targetId": "weapon_minion_siege_seed_cannon",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Create a landscape production turnaround sheet for this single original Harvest Valley storybook fantasy-farm MOBA asset. Three equally spaced orthographic views of the identical object: front on the left, exact side in the middle, back on the right. Identical scale and colors across views, generous margins, whole silhouettes visible. Stylized chunky carved 3D game art with broad hand-painted color blocks, soft even studio lighting, solid light warm-gray background. No captions, logos, people, extra items, scenery, separate detail cutouts, or effect trails. Whimsical seed launcher for a toy farm cart: a short, wide slatted wood barrel with hammered iron hoops. Open empty square top hopper, broad circular open muzzle, side trunnions and detachable mounting foot. Sized to shoot magical vegetable seeds and tiny pumpkins. Indigo band and restrained cyan accents."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Mount foot rests at origin and the muzzle faces +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "Short swollen wooden barrel in an iron yoke, with an open muzzle and top seed hopper.",
+    "dimensionsMeters": [
+      0.37,
+      0.43,
+      0.39
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Short swollen wooden barrel in an iron yoke, with an open muzzle and top seed hopper.",
+      "Beveled detachable base sized for the wheelbarrow slot",
+      "Two thick pivot arms retaining the barrel",
+      "Rotating barrel group with separate interior bore and muzzle hoop",
+      "Open squared hopper with four beveled walls",
+      "Indigo ring with narrow cyan accent bands",
+      "Keep all declared attachment anchors as named transform nodes."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 5,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "cannon_mount_foot",
+        "name": "Cannon mount foot",
+        "required": true,
+        "qualityCriteria": [
+          "Beveled detachable base sized for the wheelbarrow slot"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "trunnion_yoke",
+        "name": "Trunnion yoke",
+        "required": true,
+        "qualityCriteria": [
+          "Two thick pivot arms retaining the barrel"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "cannon_recoil_pivot",
+        "name": "Cannon recoil pivot",
+        "required": true,
+        "qualityCriteria": [
+          "Rotating barrel group with separate interior bore and muzzle hoop"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "seed_hopper",
+        "name": "Seed hopper",
+        "required": true,
+        "qualityCriteria": [
+          "Open squared hopper with four beveled walls"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "barrel_trim",
+        "name": "Barrel trim",
+        "required": true,
+        "qualityCriteria": [
+          "Indigo ring with narrow cyan accent bands"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "cannon_mount_foot",
+      "level": "macro",
+      "role": "Beveled detachable base sized for the wheelbarrow slot",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Beveled detachable base sized for the wheelbarrow slot.",
+      "localFeatures": [
+        {
+          "id": "cannon_mount_foot_detail_1",
+          "description": "beveled base lip"
+        },
+        {
+          "id": "cannon_mount_foot_detail_2",
+          "description": "four round metal fasteners"
+        }
+      ],
+      "material": "hammered_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(104, 90, 88, 1)",
+        "secondaryAlbedo": "rgba(165, 121, 88, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "trunnion_yoke",
+      "level": "macro",
+      "role": "Two thick pivot arms retaining the barrel",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two thick pivot arms retaining the barrel.",
+      "localFeatures": [
+        {
+          "id": "trunnion_yoke_detail_1",
+          "description": "paired sloping cheeks"
+        },
+        {
+          "id": "trunnion_yoke_detail_2",
+          "description": "separate outboard trunnion caps"
+        }
+      ],
+      "material": "hammered_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(104, 90, 88, 1)",
+        "secondaryAlbedo": "rgba(165, 121, 88, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "cannon_recoil_pivot",
+      "level": "macro",
+      "role": "Rotating barrel group with separate interior bore and muzzle hoop",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rotating barrel group with separate interior bore and muzzle hoop.",
+      "localFeatures": [
+        {
+          "id": "cannon_recoil_pivot_detail_1",
+          "description": "hollow dark bore"
+        },
+        {
+          "id": "cannon_recoil_pivot_detail_2",
+          "description": "stave cuts"
+        },
+        {
+          "id": "cannon_recoil_pivot_detail_3",
+          "description": "swollen barrel"
+        },
+        {
+          "id": "cannon_recoil_pivot_detail_4",
+          "description": "thick muzzle hoop"
+        }
+      ],
+      "material": "barrel_oak_0",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(180, 118, 62, 1)",
+        "secondaryAlbedo": "rgba(51, 40, 39, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "seed_hopper",
+      "level": "macro",
+      "role": "Open squared hopper with four beveled walls",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Open squared hopper with four beveled walls.",
+      "localFeatures": [
+        {
+          "id": "seed_hopper_detail_1",
+          "description": "open tapered hopper"
+        },
+        {
+          "id": "seed_hopper_detail_2",
+          "description": "dark inset floor"
+        }
+      ],
+      "material": "barrel_oak_0",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(180, 118, 62, 1)",
+        "secondaryAlbedo": "rgba(51, 40, 39, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "barrel_trim",
+      "level": "macro",
+      "role": "Indigo ring with narrow cyan accent bands",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Indigo ring with narrow cyan accent bands.",
+      "localFeatures": [
+        {
+          "id": "barrel_trim_detail_1",
+          "description": "indigo belly band"
+        },
+        {
+          "id": "barrel_trim_detail_2",
+          "description": "cyan edge piping"
+        }
+      ],
+      "material": "team_trim",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(77, 62, 119, 1)",
+        "secondaryAlbedo": "rgba(100, 174, 190, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability.",
+    "The draft recoil peaks at the catalog's 0.25-second release cue."
+  ],
+  "anchors": [
+    "mount_anchor",
+    "muzzle"
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "weapon_minion_siege_seed_cannon.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "hammered_iron",
+      "name": "Hammered iron",
+      "type": "standard",
+      "baseColor": "#685a58",
+      "roughness": {
+        "base": 0.62
+      },
+      "metalness": 0.51,
+      "colorVariation": {
+        "palette": [
+          "#685a58",
+          "#a57958",
+          "#b4763e",
+          "#9f5d30",
+          "#c08349",
+          "#b06a35",
+          "#332827",
+          "#4d3e77",
+          "#64aebe"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "bronze_hardware",
+      "name": "Bronze hardware",
+      "type": "standard",
+      "baseColor": "#a57958",
+      "roughness": {
+        "base": 0.58
+      },
+      "metalness": 0.48
+    },
+    {
+      "id": "barrel_oak_0",
+      "name": "Barrel oak 0",
+      "type": "standard",
+      "baseColor": "#b4763e",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "barrel_oak_1",
+      "name": "Barrel oak 1",
+      "type": "standard",
+      "baseColor": "#9f5d30",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "barrel_oak_2",
+      "name": "Barrel oak 2",
+      "type": "standard",
+      "baseColor": "#c08349",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "barrel_oak_3",
+      "name": "Barrel oak 3",
+      "type": "standard",
+      "baseColor": "#b06a35",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "bore_iron",
+      "name": "Bore iron",
+      "type": "standard",
+      "baseColor": "#332827",
+      "roughness": {
+        "base": 0.88
+      },
+      "metalness": 0.18
+    },
+    {
+      "id": "team_trim",
+      "name": "Team trim",
+      "type": "standard",
+      "baseColor": "#4d3e77",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "team_accent",
+      "name": "Team accent",
+      "type": "standard",
+      "baseColor": "#64aebe",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Seedcart cannon",
+      "formLanguage": [
+        "hard-surface",
+        "carved"
+      ],
+      "structureKind": [
+        "compound object",
+        "articulated assembly"
+      ],
+      "motionPotential": [
+        "whole-object transform",
+        "part transform"
+      ],
+      "materialFamilies": [
+        "metal",
+        "wood",
+        "cloth",
+        "botanical"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 2
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "microFeatureGroups": 12,
+        "materialLayers": 9
+      },
+      "reasoning": [
+        "Short swollen wooden barrel in an iron yoke, with an open muzzle and top seed hopper."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "cannon_mount_foot_detail_1",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "cannon_mount_foot_detail_1"
+          }
+        },
+        {
+          "id": "cannon_mount_foot_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cannon_mount_foot_detail_2"
+          }
+        },
+        {
+          "id": "trunnion_yoke_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "trunnion_yoke_detail_1"
+          }
+        },
+        {
+          "id": "trunnion_yoke_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "trunnion_yoke_detail_2"
+          }
+        },
+        {
+          "id": "cannon_recoil_pivot_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cannon_recoil_pivot_detail_1"
+          }
+        },
+        {
+          "id": "cannon_recoil_pivot_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cannon_recoil_pivot_detail_2"
+          }
+        },
+        {
+          "id": "cannon_recoil_pivot_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cannon_recoil_pivot_detail_3"
+          }
+        },
+        {
+          "id": "cannon_recoil_pivot_detail_4",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cannon_recoil_pivot_detail_4"
+          }
+        },
+        {
+          "id": "seed_hopper_detail_1",
+          "kind": "hole",
+          "mapsTo": {
+            "ref": "seed_hopper_detail_1"
+          }
+        },
+        {
+          "id": "seed_hopper_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "seed_hopper_detail_2"
+          }
+        },
+        {
+          "id": "barrel_trim_detail_1",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "barrel_trim_detail_1"
+          }
+        },
+        {
+          "id": "barrel_trim_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "barrel_trim_detail_2"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "Short swollen wooden barrel in an iron yoke, with an open muzzle and top seed hopper.",
+      "Mount foot rests at origin and the muzzle faces +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "cannon_mount_foot",
+      "name": "Beveled detachable base sized for the wheelbarrow slot",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "cannon_mount_foot"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "trunnion_yoke",
+      "name": "Two thick pivot arms retaining the barrel",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "trunnion_yoke"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "cannon_recoil_pivot",
+      "name": "Rotating barrel group with separate interior bore and muzzle hoop",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "cannon_recoil_pivot"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "seed_hopper",
+      "name": "Open squared hopper with four beveled walls",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "seed_hopper"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "barrel_trim",
+      "name": "Indigo ring with narrow cyan accent bands",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "barrel_trim"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "cannon_mount_foot",
+        "trunnion_yoke",
+        "cannon_recoil_pivot",
+        "seed_hopper",
+        "barrel_trim"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "cannon_mount_foot",
+        "trunnion_yoke",
+        "cannon_recoil_pivot",
+        "seed_hopper",
+        "barrel_trim"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "cannon_mount_foot",
+        "trunnion_yoke",
+        "cannon_recoil_pivot",
+        "seed_hopper",
+        "barrel_trim"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "cannon_mount_foot",
+        "trunnion_yoke",
+        "cannon_recoil_pivot",
+        "seed_hopper",
+        "barrel_trim"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "cannon_mount_foot",
+        "trunnion_yoke",
+        "cannon_recoil_pivot",
+        "seed_hopper",
+        "barrel_trim"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "cannon_mount_foot",
+        "trunnion_yoke",
+        "cannon_recoil_pivot",
+        "seed_hopper",
+        "barrel_trim"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "cannon_mount_foot",
+        "trunnion_yoke",
+        "cannon_recoil_pivot",
+        "seed_hopper",
+        "barrel_trim"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "cannon_mount_foot",
+        "trunnion_yoke",
+        "cannon_recoil_pivot",
+        "seed_hopper",
+        "barrel_trim"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Editable rigid assembly for character attachment",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "weapon_minion_siege_seed_cannon",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Mount foot rests at origin and the muzzle faces +Z.",
+      "Keep declared anchors as named transforms."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build cannon mount foot with extrude geometry and assign separately named surfaces.",
+    "Build trunnion yoke with extrude geometry and assign separately named surfaces.",
+    "Build cannon recoil pivot with lathe geometry and assign separately named surfaces.",
+    "Build seed hopper with extrude geometry and assign separately named surfaces.",
+    "Build barrel trim with lathe geometry and assign separately named surfaces."
+  ],
+  "draftAnimations": [
+    "cannon_recoil"
+  ]
+}

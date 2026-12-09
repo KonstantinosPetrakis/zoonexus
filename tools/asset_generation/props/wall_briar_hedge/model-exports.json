@@ -1,0 +1,6 @@
+{
+  "glbExports": [
+    { "variant": "neutral", "file": "wall_briar_hedge.glb" },
+    { "variant": "flowering", "file": "wall_briar_hedge_flowering.glb" }
+  ]
+}

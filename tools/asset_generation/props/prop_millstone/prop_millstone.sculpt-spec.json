@@ -1,0 +1,4049 @@
+{
+  "targetName": "Carved Granite Millstone",
+  "targetId": "prop_millstone",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./prop_millstone.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 13,
+      "pitch": 8,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Carved Granite Millstone",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "stone"
+      ],
+      "notes": "A heavy circular granite wheel resting against a low mossy cobble with six shallow grinding channels and an open square bore."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 3,
+        "mesoComponents": 6,
+        "microFeatureGroups": 9,
+        "materialLayers": 3,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Keep the chipped round rim and thick sidewall of an upright stone wheel leaning against a mossy wedge.",
+        "Cut six radial grooves in the broad face and keep the square axle hole open through the stone.",
+        "Rotate the flat version onto its back and reduce exposed thickness for a partly buried footprint."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A heavy circular granite wheel resting against a low mossy cobble with six shallow grinding channels and an open square bore."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "cut-front-grinding-face-stone-grinding-face",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cut-front-grinding-face-stone-grinding-face"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Shallow uneven radial panels form the front grinding field.",
+          "confidence": 0.9
+        },
+        {
+          "id": "thick-wheel-rim-outer-rim-profile",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "thick-wheel-rim-outer-rim-profile"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Angular stone rim survives in front and back views.",
+          "confidence": 0.9
+        },
+        {
+          "id": "granite-back-face-rough-rear-face",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "granite-back-face-rough-rear-face"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Continuous rear stone reaches the square bore rim.",
+          "confidence": 0.9
+        },
+        {
+          "id": "radial-grinding-grooves-radial-engraving",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "radial-grinding-grooves-radial-engraving"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Narrow inset sidewalls and floors curve between the rough panels.",
+          "confidence": 0.9
+        },
+        {
+          "id": "front-rim-bevel-front-shoulder-break",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "front-rim-bevel-front-shoulder-break"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "The stepped outer edge breaks broad slabs into weathered facets.",
+          "confidence": 0.9
+        },
+        {
+          "id": "square-axle-walls-open-axle-bore",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "square-axle-walls-open-axle-bore"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Four internal walls make a through hole.",
+          "confidence": 0.9
+        },
+        {
+          "id": "square-axle-bevels-chamfered-axle-edge",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "square-axle-bevels-chamfered-axle-edge"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Small rim bevels frame either side of the actual axle aperture.",
+          "confidence": 0.9
+        },
+        {
+          "id": "mossy-stone-seat-angular-support-wedge",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "mossy-stone-seat-angular-support-wedge"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Grounded stones support the rear of the tilted wheel.",
+          "confidence": 0.9
+        },
+        {
+          "id": "scattered-rim-fragments-loose-stone-chips",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "scattered-rim-fragments-loose-stone-chips"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Low loose chips sit on the ground beside the wheel.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./prop_millstone.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Keep the chipped round rim and thick sidewall of an upright stone wheel leaning against a mossy wedge.",
+      "Cut six radial grooves in the broad face and keep the square axle hole open through the stone.",
+      "Rotate the flat version onto its back and reduce exposed thickness for a partly buried footprint."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the chipped round rim and thick sidewall of an upright stone wheel leaning against a mossy wedge."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Cut six radial grooves in the broad face and keep the square axle hole open through the stone."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Rotate the flat version onto its back and reduce exposed thickness for a partly buried footprint."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Keep the chipped round rim and thick sidewall of an upright stone wheel leaning against a mossy wedge.",
+      "Cut six radial grooves in the broad face and keep the square axle hole open through the stone.",
+      "Rotate the flat version onto its back and reduce exposed thickness for a partly buried footprint."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "prop_millstone-silhouette",
+      "name": "Keep the chipped round rim and thick sidewall of an upright stone wheel leaning against a mossy wedge.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_millstone-structure",
+      "name": "Cut six radial grooves in the broad face and keep the square axle hole open through the stone.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_millstone-finish",
+      "name": "Rotate the flat version onto its back and reduce exposed thickness for a partly buried footprint.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The leaning export matches the catalog dimensions. The half-buried version is 1.9 m × 1.8 m across and exposes 0.34 m of height."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [1.9, 1.8, 0.8]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A heavy circular granite wheel resting against a low mossy cobble with six shallow grinding channels and an open square bore.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "The central square axle bore remains open between front and rear chamfers. Six modeled radial furrows depress the front surface."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Keep the chipped round rim and thick sidewall of an upright stone wheel leaning against a mossy wedge.",
+        "Cut six radial grooves in the broad face and keep the square axle hole open through the stone.",
+        "Rotate the flat version onto its back and reduce exposed thickness for a partly buried footprint."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "cut-front-grinding-face",
+      "name": "Broad circular grinding sectors",
+      "level": "macro",
+      "role": "face",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Shallow uneven radial panels form the front grinding field.",
+      "geometryDescriptor": {
+        "topologyIntent": "Shallow uneven radial panels form the front grinding field.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.8,
+        "height": 1.8,
+        "depth": 0.24,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          0.23
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.8,
+            1.8,
+            0.24
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "cut-front-grinding-face",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "cut-front-grinding-face-stone-grinding-face",
+          "kind": "contour",
+          "description": "Shallow uneven radial panels form the front grinding field.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(122,113,103,1)",
+        "secondaryAlbedo": "rgba(149,133,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "cut-front-grinding-face"
+      }
+    },
+    {
+      "id": "thick-wheel-rim",
+      "name": "Thick chiseled circular shoulder",
+      "level": "macro",
+      "role": "body",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Angular stone rim survives in front and back views.",
+      "geometryDescriptor": {
+        "topologyIntent": "Angular stone rim survives in front and back views.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.8,
+        "height": 1.8,
+        "depth": 0.56,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.8,
+            1.8,
+            0.56
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "thick-wheel-rim",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "thick-wheel-rim-outer-rim-profile",
+          "kind": "bevel",
+          "description": "Angular stone rim survives in front and back views.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(122,113,103,1)",
+        "secondaryAlbedo": "rgba(149,133,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "thick-wheel-rim"
+      }
+    },
+    {
+      "id": "granite-back-face",
+      "name": "Coarse closed rear annulus",
+      "level": "macro",
+      "role": "shape",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Continuous rear stone reaches the square bore rim.",
+      "geometryDescriptor": {
+        "topologyIntent": "Continuous rear stone reaches the square bore rim.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.76,
+        "height": 1.76,
+        "depth": 0.28,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          -0.24
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.76,
+            1.76,
+            0.28
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "granite-back-face",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "granite-back-face-rough-rear-face",
+          "kind": "contour",
+          "description": "Continuous rear stone reaches the square bore rim.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(122,113,103,1)",
+        "secondaryAlbedo": "rgba(149,133,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "granite-back-face"
+      }
+    },
+    {
+      "id": "radial-grinding-grooves",
+      "name": "Six actual inset grinding channels",
+      "level": "meso",
+      "role": "face",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Narrow inset sidewalls and floors curve between the rough panels.",
+      "geometryDescriptor": {
+        "topologyIntent": "Narrow inset sidewalls and floors curve between the rough panels.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.59,
+        "height": 1.65,
+        "depth": 0.18,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          0.21
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.59,
+            1.65,
+            0.18
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "radial-grinding-grooves",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "groove",
+      "materialLayers": [
+        "groove"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "radial-grinding-grooves-radial-engraving",
+          "kind": "contour",
+          "description": "Narrow inset sidewalls and floors curve between the rough panels.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(91,83,72,1)",
+        "secondaryAlbedo": "rgba(115,104,91,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "radial-grinding-grooves"
+      }
+    },
+    {
+      "id": "front-rim-bevel",
+      "name": "Chipped front perimeter bevel",
+      "level": "meso",
+      "role": "face",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The stepped outer edge breaks broad slabs into weathered facets.",
+      "geometryDescriptor": {
+        "topologyIntent": "The stepped outer edge breaks broad slabs into weathered facets.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.8,
+        "height": 1.8,
+        "depth": 0.25,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          0.17
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.8,
+            1.8,
+            0.25
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "front-rim-bevel",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "front-rim-bevel-front-shoulder-break",
+          "kind": "bevel",
+          "description": "The stepped outer edge breaks broad slabs into weathered facets.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(122,113,103,1)",
+        "secondaryAlbedo": "rgba(149,133,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "front-rim-bevel"
+      }
+    },
+    {
+      "id": "square-axle-walls",
+      "name": "Square axle socket wall",
+      "level": "meso",
+      "role": "hole",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four internal walls make a through hole.",
+      "geometryDescriptor": {
+        "topologyIntent": "Four internal walls make a through hole.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.37,
+        "height": 0.37,
+        "depth": 0.47,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.37,
+            0.37,
+            0.47
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "square-axle-walls",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "groove",
+      "materialLayers": [
+        "groove"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "square-axle-walls-open-axle-bore",
+          "kind": "contour",
+          "description": "Four internal walls make a through hole.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(91,83,72,1)",
+        "secondaryAlbedo": "rgba(115,104,91,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "square-axle-walls"
+      }
+    },
+    {
+      "id": "square-axle-bevels",
+      "name": "Chamfered square axle edges",
+      "level": "meso",
+      "role": "shape",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Small rim bevels frame either side of the actual axle aperture.",
+      "geometryDescriptor": {
+        "topologyIntent": "Small rim bevels frame either side of the actual axle aperture.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.4,
+        "height": 0.42,
+        "depth": 0.52,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.4,
+            0.42,
+            0.52
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "square-axle-bevels",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "square-axle-bevels-chamfered-axle-edge",
+          "kind": "bevel",
+          "description": "Small rim bevels frame either side of the actual axle aperture.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(122,113,103,1)",
+        "secondaryAlbedo": "rgba(149,133,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "square-axle-bevels"
+      }
+    },
+    {
+      "id": "mossy-stone-seat",
+      "name": "Mossy wedge pair at the heel",
+      "level": "meso",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Grounded stones support the rear of the tilted wheel.",
+      "geometryDescriptor": {
+        "topologyIntent": "Grounded stones support the rear of the tilted wheel.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.52,
+        "height": 0.29,
+        "depth": 0.45,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.55,
+          0.13,
+          -0.23
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.52,
+            0.29,
+            0.45
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "mossy-stone-seat",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "moss",
+      "materialLayers": [
+        "moss"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "mossy-stone-seat-angular-support-wedge",
+          "kind": "bevel",
+          "description": "Grounded stones support the rear of the tilted wheel.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(91,90,66,1)",
+        "secondaryAlbedo": "rgba(112,108,81,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "mossy-stone-seat"
+      }
+    },
+    {
+      "id": "scattered-rim-fragments",
+      "name": "Lower granite heel chips",
+      "level": "meso",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Low loose chips sit on the ground beside the wheel.",
+      "geometryDescriptor": {
+        "topologyIntent": "Low loose chips sit on the ground beside the wheel.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.32,
+        "height": 0.18,
+        "depth": 0.57,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.09,
+          0.06,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.32,
+            0.18,
+            0.57
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "scattered-rim-fragments",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "scattered-rim-fragments-loose-stone-chips",
+          "kind": "bevel",
+          "description": "Low loose chips sit on the ground beside the wheel.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(122,113,103,1)",
+        "secondaryAlbedo": "rgba(149,133,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "scattered-rim-fragments"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "stone",
+      "name": "Warm gray granite",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#7a7167",
+      "color": "#7a7167",
+      "albedo": {
+        "dominant": "#7a7167",
+        "secondary": [
+          "#958573"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#7a7167",
+          "#958573"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "stone-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "groove",
+      "name": "Cut gray stone",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5b5348",
+      "color": "#5b5348",
+      "albedo": {
+        "dominant": "#5b5348",
+        "secondary": [
+          "#73685b"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5b5348",
+          "#73685b"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "groove-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "moss",
+      "name": "Moss-covered gray rock",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5b5a42",
+      "color": "#5b5a42",
+      "albedo": {
+        "dominant": "#5b5a42",
+        "secondary": [
+          "#706c51"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5b5a42",
+          "#706c51"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "moss-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "radial-channel-series",
+      "name": "Six evenly distributed curved grinding furrows",
+      "count": 4,
+      "elementComponentIds": [
+        "radial-grinding-grooves"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "square-chamfer-surfaces",
+      "name": "Two chamfered bore mouths",
+      "count": 4,
+      "elementComponentIds": [
+        "square-axle-bevels"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "granite-fragments",
+      "name": "Heel fragments with irregular silhouettes",
+      "count": 4,
+      "elementComponentIds": [
+        "scattered-rim-fragments"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "cut-front-grinding-face",
+        "thick-wheel-rim",
+        "granite-back-face"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T22:39:23.266798+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:39:23.924771+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:39:24.575470+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:39:25.231681+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:39:25.886286+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:39:26.538953+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:39:27.187669+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T22:39:27.847422+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T22:39:23.266798+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The wheel reads as heavy cut granite with an open square hub and six inset furrows. The alternate lies flat at the shortened exposed height expected for a half-buried stone.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:39:23.924771+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The wheel reads as heavy cut granite with an open square hub and six inset furrows. The alternate lies flat at the shortened exposed height expected for a half-buried stone.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:39:24.575470+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The wheel reads as heavy cut granite with an open square hub and six inset furrows. The alternate lies flat at the shortened exposed height expected for a half-buried stone.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:39:25.231681+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The wheel reads as heavy cut granite with an open square hub and six inset furrows. The alternate lies flat at the shortened exposed height expected for a half-buried stone.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:39:25.886286+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The wheel reads as heavy cut granite with an open square hub and six inset furrows. The alternate lies flat at the shortened exposed height expected for a half-buried stone.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:39:26.538953+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The wheel reads as heavy cut granite with an open square hub and six inset furrows. The alternate lies flat at the shortened exposed height expected for a half-buried stone.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:39:27.187669+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The wheel reads as heavy cut granite with an open square hub and six inset furrows. The alternate lies flat at the shortened exposed height expected for a half-buried stone.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T22:39:27.847422+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.9,
+      "aiVisionScore": 0.9,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.91,
+        "componentStructure": 0.93,
+        "formDetail": 0.88,
+        "materialSurface": 0.88,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "prop_millstone-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The upright wheel reads round with visible thickness and sits against a low wedge. The flat version keeps the axle bore visibly open at a lower height."
+        },
+        {
+          "id": "prop_millstone-structure",
+          "score": 0.93,
+          "visible": true,
+          "notes": "Six cut channels, the beveled axle bore and a chiseled exterior are continuous through the stone."
+        },
+        {
+          "id": "prop_millstone-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Stone grain and shading show warm granite with moss-green low stones. The procedural grain is simpler than the rock photographed in the concept."
+        }
+      ],
+      "action": "continue",
+      "summary": "The wheel reads as heavy cut granite with an open square hub and six inset furrows. The alternate lies flat at the shortened exposed height expected for a half-buried stone.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 1200,
+    "maxDrawCalls": 2,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Carved Granite Millstone A wheel of chipped granite with square axle aperture, six radial grind channels and a mossy support wedge",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-orm-channel-packing",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[10]",
+        "score": 5.143651541418,
+        "snippets": [
+          "Convention of packing AO, Roughness, and Metalness grayscale maps into the R, G, B channels of a single texture to cut texture-fetch and VRAM cost. Quy ước đóng gói ba bản đồ grayscale AO, Roughness, Metalness vào các kênh R, G, B của một ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[10]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-hand-painted-vs-pbr-texture",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[12]",
+        "score": 4.29615931919,
+        "snippets": [
+          "Distinguishes textures with lighting baked directly into color (static, stylized) from textures that respond dynamically to scene lighting via separate PBR channels. Phân biệt kết cấu có ánh sáng được nướng trực tiếp vào màu (tĩnh, cách điệu) ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[12]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-clearcoat",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[4]",
+        "score": 3.174942664723,
+        "snippets": [
+          "Secondary reflective coating layer on top of the base material, simulating varnish, lacquer, or automotive paint. Lớp phủ phản xạ thứ cấp nằm trên vật liệu nền, mô phỏng vecni, sơn mài hoặc sơn xe hơi. Recognition cues: A distinct, sharp ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[4]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "leaning": "Upright millstone held by a low support wedge",
+    "flat_half_buried": "Grinding face up and a low masonry collar along grade"
+  },
+  "proceduralFactory": {
+    "module": "propMillstone.ts",
+    "exportFunction": "createMillstoneModel",
+    "options": {
+      "variant": [
+        "leaning",
+        "flat_half_buried"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "An original rustic grist millstone game asset, one thick round large millstone wheel in mottled warm gray chipped granite, standing upright leaning very slightly back on a low small roughly triangular mossy gray cobble wedge behind its rear foot. Presented alone against a completely flat neutral light gray #e3e3e3 background, no shadow beyond the stone, no setting, no labels and no text, generous margins all sides. A real clear square axle hole entirely open through the middle, a few deep short radially organized grinding grooves carved in the broad flat front that radiate from just outside the square hole out toward rough chipped edges. Not a spoked wheel; solid heavy ancient circular stone. About 1.8 meter diameter, thick rim about 0.5m. Mottled gray weathered granite with a little olive moss at the ground and fine clearly modeled chipped bevels. Mostly upright, back edge visible a little on its right side. Orthographic game concept looking from only 12 degrees yaw and 9 degrees elevation, isolated low-poly chiseled form, detailed believable shading."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9348,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0398,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 12.21,
+          "perComponent": [
+            {
+              "componentId": "cut-front-grinding-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "thick-wheel-rim",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "granite-back-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "radial-grinding-grooves",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "front-rim-bevel",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "square-axle-walls",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "square-axle-bevels",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "mossy-stone-seat",
+              "deltaE": 12.21
+            },
+            {
+              "componentId": "scattered-rim-fragments",
+              "deltaE": 2.29
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [31599]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [30575]"
+      ],
+      "renderHash": "729316f26ee73c0f",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9348,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0398,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 12.21,
+          "perComponent": [
+            {
+              "componentId": "cut-front-grinding-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "thick-wheel-rim",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "granite-back-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "radial-grinding-grooves",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "front-rim-bevel",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "square-axle-walls",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "square-axle-bevels",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "mossy-stone-seat",
+              "deltaE": 12.21
+            },
+            {
+              "componentId": "scattered-rim-fragments",
+              "deltaE": 2.29
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [31599]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [30575]"
+      ],
+      "renderHash": "729316f26ee73c0f",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9348,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0398,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 12.21,
+          "perComponent": [
+            {
+              "componentId": "cut-front-grinding-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "thick-wheel-rim",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "granite-back-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "radial-grinding-grooves",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "front-rim-bevel",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "square-axle-walls",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "square-axle-bevels",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "mossy-stone-seat",
+              "deltaE": 12.21
+            },
+            {
+              "componentId": "scattered-rim-fragments",
+              "deltaE": 2.29
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [31599]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [30575]"
+      ],
+      "renderHash": "729316f26ee73c0f",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_millstone\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9348,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0398,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 12.21,
+          "perComponent": [
+            {
+              "componentId": "cut-front-grinding-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "thick-wheel-rim",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "granite-back-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "radial-grinding-grooves",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "front-rim-bevel",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "square-axle-walls",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "square-axle-bevels",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "mossy-stone-seat",
+              "deltaE": 12.21
+            },
+            {
+              "componentId": "scattered-rim-fragments",
+              "deltaE": 2.29
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [31599]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [30575]"
+      ],
+      "renderHash": "729316f26ee73c0f",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9348,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0398,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 12.21,
+          "perComponent": [
+            {
+              "componentId": "cut-front-grinding-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "thick-wheel-rim",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "granite-back-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "radial-grinding-grooves",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "front-rim-bevel",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "square-axle-walls",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "square-axle-bevels",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "mossy-stone-seat",
+              "deltaE": 12.21
+            },
+            {
+              "componentId": "scattered-rim-fragments",
+              "deltaE": 2.29
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [31599]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [30575]"
+      ],
+      "renderHash": "729316f26ee73c0f",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9348,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0398,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 12.21,
+          "perComponent": [
+            {
+              "componentId": "cut-front-grinding-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "thick-wheel-rim",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "granite-back-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "radial-grinding-grooves",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "front-rim-bevel",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "square-axle-walls",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "square-axle-bevels",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "mossy-stone-seat",
+              "deltaE": 12.21
+            },
+            {
+              "componentId": "scattered-rim-fragments",
+              "deltaE": 2.29
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [31599]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [30575]"
+      ],
+      "renderHash": "729316f26ee73c0f",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9348,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0398,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 12.21,
+          "perComponent": [
+            {
+              "componentId": "cut-front-grinding-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "thick-wheel-rim",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "granite-back-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "radial-grinding-grooves",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "front-rim-bevel",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "square-axle-walls",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "square-axle-bevels",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "mossy-stone-seat",
+              "deltaE": 12.21
+            },
+            {
+              "componentId": "scattered-rim-fragments",
+              "deltaE": 2.29
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [31599]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [30575]"
+      ],
+      "renderHash": "729316f26ee73c0f",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9348,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0398,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 12.21,
+          "perComponent": [
+            {
+              "componentId": "cut-front-grinding-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "thick-wheel-rim",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "granite-back-face",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "radial-grinding-grooves",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "front-rim-bevel",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "square-axle-walls",
+              "deltaE": 5.58
+            },
+            {
+              "componentId": "square-axle-bevels",
+              "deltaE": 2.29
+            },
+            {
+              "componentId": "mossy-stone-seat",
+              "deltaE": 12.21
+            },
+            {
+              "componentId": "scattered-rim-fragments",
+              "deltaE": 2.29
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [31599]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [30575]"
+      ],
+      "renderHash": "729316f26ee73c0f",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "leaning",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_millstone.glb",
+      "meshCount": 1,
+      "triangleCount": 1000,
+      "sha256": "61af1c3e6dc91cdb52ba0a362ecca96a370d41a41af3c62eae5bd2c045fc0a41"
+    },
+    {
+      "variant": "flat_half_buried",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_millstone_flat_half_buried.glb",
+      "meshCount": 1,
+      "triangleCount": 1000,
+      "sha256": "1d36dc832b81265ac06698b2332a343b28653ce24e41e12ee9ee80578046697c"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      1.9,
+      1.8,
+      0.8
+    ],
+    "palette": {
+      "silhouetteIoU": 0.9348,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.0398,
+      "colorDelta": {
+        "checked": 9,
+        "maxDeltaE": 12.21,
+        "perComponent": [
+          {
+            "componentId": "cut-front-grinding-face",
+            "deltaE": 2.29
+          },
+          {
+            "componentId": "thick-wheel-rim",
+            "deltaE": 2.29
+          },
+          {
+            "componentId": "granite-back-face",
+            "deltaE": 2.29
+          },
+          {
+            "componentId": "radial-grinding-grooves",
+            "deltaE": 5.58
+          },
+          {
+            "componentId": "front-rim-bevel",
+            "deltaE": 2.29
+          },
+          {
+            "componentId": "square-axle-walls",
+            "deltaE": 5.58
+          },
+          {
+            "componentId": "square-axle-bevels",
+            "deltaE": 2.29
+          },
+          {
+            "componentId": "mossy-stone-seat",
+            "deltaE": 12.21
+          },
+          {
+            "componentId": "scattered-rim-fragments",
+            "deltaE": 2.29
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The leaning export matches the catalog dimensions. The half-buried version is 1.9 m × 1.8 m across and exposes 0.34 m of height.",
+    "variantDimensionsXYZ": {
+      "leaning": [
+        1.9,
+        1.8,
+        0.8
+      ],
+      "flat_half_buried": [
+        1.9,
+        0.34,
+        1.8
+      ]
+    },
+    "axleBores": {
+      "leaning": {
+        "clear": 25,
+        "sampleCount": 25
+      },
+      "flat_half_buried": {
+        "clear": 25,
+        "sampleCount": 25
+      }
+    },
+    "heelWedgeContacts": 24
+  }
+}

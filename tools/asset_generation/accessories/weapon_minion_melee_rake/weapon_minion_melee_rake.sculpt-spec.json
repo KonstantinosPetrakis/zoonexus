@@ -1,0 +1,730 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Porcupine garden rake",
+  "targetId": "weapon_minion_melee_rake",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Create a landscape production turnaround sheet for this single original Harvest Valley storybook fantasy-farm MOBA asset. Three equally spaced orthographic views of the identical object: front on the left, exact side in the middle, back on the right. Identical scale and colors across views, generous margins, whole silhouettes visible. Stylized chunky carved 3D game art with broad hand-painted color blocks, soft even studio lighting, solid light warm-gray background. No captions, logos, people, extra items, scenery, separate detail cutouts, or effect trails. Miniature single-paw garden rake vertically aligned, precisely three blunt forged-iron tines on a short ashwood shaft, distinct indigo wrapped grip with cyan stitches. Show the ferrule seating the head."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Grip centered at origin, tines toward +Y, hooked tips toward +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "Short ash handle with an indigo grip and a broad three-tine forged head.",
+    "dimensionsMeters": [
+      0.18,
+      0.47,
+      0.09
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Short ash handle with an indigo grip and a broad three-tine forged head.",
+      "Tapered ash handle with a rounded butt",
+      "Raised crossed indigo windings and cyan stitches",
+      "Faceted iron collar socketing the shaft",
+      "Blunt three-tined head with forward-curving tips",
+      "Keep all declared attachment anchors as named transform nodes."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "shaft",
+        "name": "Shaft",
+        "required": true,
+        "qualityCriteria": [
+          "Tapered ash handle with a rounded butt"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "grip_wrap",
+        "name": "Grip wrap",
+        "required": true,
+        "qualityCriteria": [
+          "Raised crossed indigo windings and cyan stitches"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "ferrule",
+        "name": "Ferrule",
+        "required": true,
+        "qualityCriteria": [
+          "Faceted iron collar socketing the shaft"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "rake_head",
+        "name": "Rake head",
+        "required": true,
+        "qualityCriteria": [
+          "Blunt three-tined head with forward-curving tips"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "shaft",
+      "level": "macro",
+      "role": "Tapered ash handle with a rounded butt",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tapered ash handle with a rounded butt.",
+      "localFeatures": [
+        {
+          "id": "shaft_detail_1",
+          "description": "rounded butt"
+        },
+        {
+          "id": "shaft_detail_2",
+          "description": "taper below the collar"
+        }
+      ],
+      "material": "ash_wood",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(170, 108, 54, 1)",
+        "secondaryAlbedo": "rgba(170, 108, 54, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "grip_wrap",
+      "level": "macro",
+      "role": "Raised crossed indigo windings and cyan stitches",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Raised crossed indigo windings and cyan stitches.",
+      "localFeatures": [
+        {
+          "id": "grip_wrap_detail_1",
+          "description": "cross windings"
+        },
+        {
+          "id": "grip_wrap_detail_2",
+          "description": "cyan X pattern"
+        },
+        {
+          "id": "grip_wrap_detail_3",
+          "description": "short exposed heel"
+        }
+      ],
+      "material": "team_trim",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(64, 56, 108, 1)",
+        "secondaryAlbedo": "rgba(87, 184, 201, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "ferrule",
+      "level": "macro",
+      "role": "Faceted iron collar socketing the shaft",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Faceted iron collar socketing the shaft.",
+      "localFeatures": [
+        {
+          "id": "ferrule_detail_1",
+          "description": "flared top lip"
+        },
+        {
+          "id": "ferrule_detail_2",
+          "description": "forged collar bevel"
+        }
+      ],
+      "material": "forged_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(85, 90, 101, 1)",
+        "secondaryAlbedo": "rgba(85, 90, 101, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "rake_head",
+      "level": "macro",
+      "role": "Blunt three-tined head with forward-curving tips",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Blunt three-tined head with forward-curving tips.",
+      "localFeatures": [
+        {
+          "id": "rake_head_detail_1",
+          "description": "three prongs"
+        },
+        {
+          "id": "rake_head_detail_2",
+          "description": "forward hook"
+        },
+        {
+          "id": "rake_head_detail_3",
+          "description": "blunt tips"
+        },
+        {
+          "id": "rake_head_detail_4",
+          "description": "curved shoulder"
+        }
+      ],
+      "material": "forged_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(85, 90, 101, 1)",
+        "secondaryAlbedo": "rgba(85, 90, 101, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability."
+  ],
+  "anchors": [
+    "grip_anchor"
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "weapon_minion_melee_rake.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "ash_wood",
+      "name": "Ash wood",
+      "type": "standard",
+      "baseColor": "#aa6c36",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#aa6c36",
+          "#40386c",
+          "#57b8c9",
+          "#555a65"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "team_trim",
+      "name": "Team trim",
+      "type": "standard",
+      "baseColor": "#40386c",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "team_accent",
+      "name": "Team accent",
+      "type": "standard",
+      "baseColor": "#57b8c9",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "forged_iron",
+      "name": "Forged iron",
+      "type": "standard",
+      "baseColor": "#555a65",
+      "roughness": {
+        "base": 0.62
+      },
+      "metalness": 0.48
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Porcupine garden rake",
+      "formLanguage": [
+        "hard-surface",
+        "carved"
+      ],
+      "structureKind": [
+        "compound object",
+        "articulated assembly"
+      ],
+      "motionPotential": [
+        "whole-object transform",
+        "part transform"
+      ],
+      "materialFamilies": [
+        "wood",
+        "cloth",
+        "botanical",
+        "metal"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 2
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "microFeatureGroups": 11,
+        "materialLayers": 4
+      },
+      "reasoning": [
+        "Short ash handle with an indigo grip and a broad three-tine forged head."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "shaft_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "shaft_detail_1"
+          }
+        },
+        {
+          "id": "shaft_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "shaft_detail_2"
+          }
+        },
+        {
+          "id": "grip_wrap_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "grip_wrap_detail_1"
+          }
+        },
+        {
+          "id": "grip_wrap_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "grip_wrap_detail_2"
+          }
+        },
+        {
+          "id": "grip_wrap_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "grip_wrap_detail_3"
+          }
+        },
+        {
+          "id": "ferrule_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "ferrule_detail_1"
+          }
+        },
+        {
+          "id": "ferrule_detail_2",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "ferrule_detail_2"
+          }
+        },
+        {
+          "id": "rake_head_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rake_head_detail_1"
+          }
+        },
+        {
+          "id": "rake_head_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rake_head_detail_2"
+          }
+        },
+        {
+          "id": "rake_head_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rake_head_detail_3"
+          }
+        },
+        {
+          "id": "rake_head_detail_4",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rake_head_detail_4"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "Short ash handle with an indigo grip and a broad three-tine forged head.",
+      "Grip centered at origin, tines toward +Y, hooked tips toward +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "shaft",
+      "name": "Tapered ash handle with a rounded butt",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "shaft"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "grip_wrap",
+      "name": "Raised crossed indigo windings and cyan stitches",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "grip_wrap"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "ferrule",
+      "name": "Faceted iron collar socketing the shaft",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "ferrule"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "rake_head",
+      "name": "Blunt three-tined head with forward-curving tips",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "rake_head"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "rake_head"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "rake_head"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "rake_head"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "rake_head"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "rake_head"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "rake_head"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "rake_head"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "rake_head"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Editable rigid assembly for character attachment",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "weapon_minion_melee_rake",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Grip centered at origin, tines toward +Y, hooked tips toward +Z.",
+      "Keep declared anchors as named transforms."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build shaft with lathe geometry and assign separately named surfaces.",
+    "Build grip wrap with curve-sweep geometry and assign separately named surfaces.",
+    "Build ferrule with lathe geometry and assign separately named surfaces.",
+    "Build rake head with tapered-sweep geometry and assign separately named surfaces."
+  ]
+}

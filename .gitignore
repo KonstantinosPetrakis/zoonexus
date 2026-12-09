@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build artifacts
+dist/
+build/
+*.tsbuildinfo
+bin/
+.tmp/
+neutralinojs.log
+
+# Generated model exports
+/packages/client/public/models/harvest_valley.glb
+/packages/client/public/models/projectiles/*.glb
+/packages/client/public/models/vfx/*.glb
+/tools/map_generation/harvest_valley/*.glb
+/tools/asset_generation/characters/*/*.glb
+/tools/asset_generation/accessories/*/*.glb
+*.fbx
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE & OS
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Cache
+__pycache__/
+
+# Audio generation local telemetry
+tools/audio_generation/generation_log.json

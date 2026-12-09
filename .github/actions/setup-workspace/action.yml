@@ -1,0 +1,28 @@
+name: Setup Zoonexus Workspace
+description: Install pnpm, Node.js 22 LTS with pnpm store caching, and workspace dependencies
+
+outputs:
+  node-version:
+    description: Resolved Node.js version string (e.g. v22.x.y) for SEA binary cache keys
+    value: ${{ steps.node-ver.outputs.version }}
+
+runs:
+  using: composite
+  steps:
+    - name: Setup pnpm
+      uses: pnpm/action-setup@v4
+
+    - name: Setup Node.js 22
+      uses: actions/setup-node@v4
+      with:
+        node-version: 22
+        cache: pnpm
+
+    - name: Resolve Node.js version
+      id: node-ver
+      shell: bash
+      run: echo "version=$(node -v)" >> "$GITHUB_OUTPUT"
+
+    - name: Install dependencies
+      shell: bash
+      run: pnpm install --frozen-lockfile

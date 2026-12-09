@@ -1,0 +1,625 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Briar-Crow corn seed",
+  "targetId": "projectile_briar_crow_corn_seed",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Landscape orthographic production sheet for one isolated storybook fantasy-farm MOBA projectile. Show three evenly spaced, equally scaled full views of the SAME object: looking directly at the tip, exact side with tip facing right, and directly at the rear. Stylized chunky hand-painted 3D game model aesthetic, bold readable forms, soft even studio lighting, solid light warm gray backdrop. Wide margins, no captions, trails, people or scenery. One slim golden corn kernel with an exposed tapered gold nose, partially enclosed by a dark purple briar casing with exactly two stout backward-facing thorns. Clean narrow silhouette."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Centered around origin with the gold kernel tip toward +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "Slim exposed golden kernel tip with dark purple casing and two swept-back thorns.",
+    "dimensionsMeters": [
+      0.18,
+      0.2,
+      0.39
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Slim exposed golden kernel tip with dark purple casing and two swept-back thorns.",
+      "Tapered golden corn kernel exposed ahead of the wrap",
+      "Deep plum rear shell with raised side folds",
+      "Exactly two swept-back projections rooted in the casing",
+      "Centered visual bounds and a clear +Z travel orientation."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "microFeatureGroups": 9,
+      "materialLayers": 3,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "kernel",
+        "name": "Kernel",
+        "required": true,
+        "qualityCriteria": [
+          "Tapered golden corn kernel exposed ahead of the wrap"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "briar_casing",
+        "name": "Briar casing",
+        "required": true,
+        "qualityCriteria": [
+          "Deep plum rear shell with raised side folds"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "thorns",
+        "name": "Thorns",
+        "required": true,
+        "qualityCriteria": [
+          "Exactly two swept-back projections rooted in the casing"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "kernel",
+      "level": "macro",
+      "role": "Tapered golden corn kernel exposed ahead of the wrap",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tapered golden corn kernel exposed ahead of the wrap.",
+      "localFeatures": [
+        {
+          "id": "kernel_detail_1",
+          "description": "round rear body"
+        },
+        {
+          "id": "kernel_detail_2",
+          "description": "tapered golden nose"
+        },
+        {
+          "id": "kernel_detail_3",
+          "description": "broad planar highlights"
+        }
+      ],
+      "material": "golden_corn",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(234, 174, 63, 1)",
+        "secondaryAlbedo": "rgba(234, 174, 63, 1)",
+        "materialClassConfidence": 0.3
+      }
+    },
+    {
+      "id": "briar_casing",
+      "level": "macro",
+      "role": "Deep plum rear shell with raised side folds",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Deep plum rear shell with raised side folds.",
+      "localFeatures": [
+        {
+          "id": "briar_casing_detail_1",
+          "description": "deep plum rear boot"
+        },
+        {
+          "id": "briar_casing_detail_2",
+          "description": "two wrapped side folds"
+        },
+        {
+          "id": "briar_casing_detail_3",
+          "description": "exposed forward tip"
+        }
+      ],
+      "material": "dark_purple_briar",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(78, 49, 88, 1)",
+        "secondaryAlbedo": "rgba(118, 68, 93, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "thorns",
+      "level": "macro",
+      "role": "Exactly two swept-back projections rooted in the casing",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Exactly two swept-back projections rooted in the casing.",
+      "localFeatures": [
+        {
+          "id": "thorns_detail_1",
+          "description": "two thorns"
+        },
+        {
+          "id": "thorns_detail_2",
+          "description": "rearward sweep"
+        },
+        {
+          "id": "thorns_detail_3",
+          "description": "separate exposed tips"
+        }
+      ],
+      "material": "plum_thorn",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(118, 68, 93, 1)",
+        "secondaryAlbedo": "rgba(78, 49, 88, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability."
+  ],
+  "anchors": [],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_briar_crow_corn_seed.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "golden_corn",
+      "name": "Golden corn",
+      "type": "standard",
+      "baseColor": "#eaae3f",
+      "roughness": {
+        "base": 0.53
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#eaae3f",
+          "#4e3158",
+          "#76445d"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "dark_purple_briar",
+      "name": "Dark purple briar",
+      "type": "standard",
+      "baseColor": "#4e3158",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "plum_thorn",
+      "name": "Plum thorn",
+      "type": "standard",
+      "baseColor": "#76445d",
+      "roughness": {
+        "base": 0.59
+      },
+      "metalness": 0
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Briar-Crow corn seed",
+      "formLanguage": [
+        "organic",
+        "faceted"
+      ],
+      "structureKind": [
+        "compound object",
+        "layered shell"
+      ],
+      "motionPotential": [
+        "whole-object transform"
+      ],
+      "materialFamilies": [
+        "botanical",
+        "bark"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 1,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 0
+      },
+      "estimatedCounts": {
+        "macroComponents": 3,
+        "microFeatureGroups": 9,
+        "materialLayers": 3
+      },
+      "reasoning": [
+        "Slim exposed golden kernel tip with dark purple casing and two swept-back thorns."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": false,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "kernel_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "kernel_detail_1"
+          }
+        },
+        {
+          "id": "kernel_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "kernel_detail_2"
+          }
+        },
+        {
+          "id": "kernel_detail_3",
+          "kind": "emissive",
+          "mapsTo": {
+            "ref": "kernel_detail_3"
+          }
+        },
+        {
+          "id": "briar_casing_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "briar_casing_detail_1"
+          }
+        },
+        {
+          "id": "briar_casing_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "briar_casing_detail_2"
+          }
+        },
+        {
+          "id": "briar_casing_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "briar_casing_detail_3"
+          }
+        },
+        {
+          "id": "thorns_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "thorns_detail_1"
+          }
+        },
+        {
+          "id": "thorns_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "thorns_detail_2"
+          }
+        },
+        {
+          "id": "thorns_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "thorns_detail_3"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "Slim exposed golden kernel tip with dark purple casing and two swept-back thorns.",
+      "Centered around origin with the gold kernel tip toward +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "kernel",
+      "name": "Tapered golden corn kernel exposed ahead of the wrap",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "kernel"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "briar_casing",
+      "name": "Deep plum rear shell with raised side folds",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "briar_casing"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "thorns",
+      "name": "Exactly two swept-back projections rooted in the casing",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "thorns"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "kernel",
+        "briar_casing",
+        "thorns"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "kernel",
+        "briar_casing",
+        "thorns"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "kernel",
+        "briar_casing",
+        "thorns"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "kernel",
+        "briar_casing",
+        "thorns"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "kernel",
+        "briar_casing",
+        "thorns"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "kernel",
+        "briar_casing",
+        "thorns"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "kernel",
+        "briar_casing",
+        "thorns"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "kernel",
+        "briar_casing",
+        "thorns"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Standalone flight visual",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "projectile_briar_crow_corn_seed",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Centered around origin with the gold kernel tip toward +Z."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build kernel with lathe geometry and assign separately named surfaces.",
+    "Build briar casing with lathe geometry and assign separately named surfaces.",
+    "Build thorns with tapered-sweep geometry and assign separately named surfaces.",
+    "Normalize the bounds about the flight origin and combine static mesh primitives by material on export."
+  ]
+}

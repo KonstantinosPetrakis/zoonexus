@@ -1,0 +1,2515 @@
+{
+  "targetName": "Kikicha",
+  "targetId": "kikicha",
+  "schemaVersion": "2.1",
+  "sourceImage": "./kikicha_front.jpg",
+  "referenceCamera": {
+    "projection": "orthographic",
+    "width": 2400,
+    "height": 1792,
+    "frontOriginX": 1200,
+    "profileOriginX": 1200,
+    "groundY": 1752,
+    "crownY": 90,
+    "views": {
+      "front": {
+        "file": "./kikicha_front.jpg",
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      },
+      "side": {
+        "file": "./kikicha_side.jpg",
+        "eye": [
+          1,
+          0,
+          0
+        ]
+      },
+      "back": {
+        "file": "./kikicha_back.jpg",
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    "notes": "Horizontal and vertical scales shared across drawings. Front and rear have a slightly elevated view of the boots and skirt. Depth beneath the hair and clothes is inferred."
+  },
+  "suitability": "conditional",
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Stylized humanoid cat character in layered gothic dress",
+      "primaryDomain": "character"
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 3,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 3,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 6,
+        "mesoComponents": 6,
+        "microFeatureGroups": 32,
+        "materialLayers": 5,
+        "repetitionSystems": 3,
+        "reviewViewpoints": 5
+      }
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 7,
+      "proportions": {
+        "headUnit": 0.143,
+        "torso": 3.07,
+        "legs": 3.93,
+        "shoulderWidth": 1.61,
+        "hipWidth": 1.11
+      },
+      "pose": {
+        "type": "T-pose",
+        "centerline": 1200,
+        "shoulderY": 467,
+        "fingertipSpan": 1444,
+        "bootFloorY": 1752
+      },
+      "faceLandmarks": {
+        "hairline": 0.3,
+        "eyeLine": 0.57,
+        "eyeSpacing": 0.33,
+        "noseBase": 0.74,
+        "mouthLine": 0.82,
+        "chin": 1
+      },
+      "source": "Measured from front and side turnaround drawings"
+    },
+    "detailInventory": {
+      "targetMinDetails": 19,
+      "details": [
+        {
+          "id": "head-1",
+          "name": "violet almond irises",
+          "description": "violet almond irises",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "head",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "head/head-1"
+          }
+        },
+        {
+          "id": "head-2",
+          "name": "eyeliner and brows",
+          "description": "eyeliner and brows",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "head",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "head/head-2"
+          }
+        },
+        {
+          "id": "head-3",
+          "name": "plum lip contour",
+          "description": "plum lip contour",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "head",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "head/head-3"
+          }
+        },
+        {
+          "id": "neck-1",
+          "name": "velvet choker",
+          "description": "velvet choker",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "neck",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "neck/neck-1"
+          }
+        },
+        {
+          "id": "hair-1",
+          "name": "asymmetric crown part",
+          "description": "asymmetric crown part",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "hair",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "hair/hair-1"
+          }
+        },
+        {
+          "id": "hair-2",
+          "name": "S-waves",
+          "description": "S-waves",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "hair",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "hair/hair-2"
+          }
+        },
+        {
+          "id": "hair-3",
+          "name": "outward curled tips",
+          "description": "outward curled tips",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "hair",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "hair/hair-3"
+          }
+        },
+        {
+          "id": "ears-1",
+          "name": "muted mauve concha",
+          "description": "muted mauve concha",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "ears",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "ears/ears-1"
+          }
+        },
+        {
+          "id": "ears-2",
+          "name": "indigo rim",
+          "description": "indigo rim",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "ears",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "ears/ears-2"
+          }
+        },
+        {
+          "id": "bodice-1",
+          "name": "sweetheart trim",
+          "description": "sweetheart trim",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "bodice",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "bodice/bodice-1"
+          }
+        },
+        {
+          "id": "bodice-2",
+          "name": "silver vine embroidery",
+          "description": "silver vine embroidery",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "bodice",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "bodice/bodice-2"
+          }
+        },
+        {
+          "id": "bodice-3",
+          "name": "violet pendant",
+          "description": "violet pendant",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "bodice",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "bodice/bodice-3"
+          }
+        },
+        {
+          "id": "bodice-4",
+          "name": "center buttons",
+          "description": "center buttons",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "bodice",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "bodice/bodice-4"
+          }
+        },
+        {
+          "id": "corset-1",
+          "name": "double buckles",
+          "description": "double buckles",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "corset",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "corset/corset-1"
+          }
+        },
+        {
+          "id": "corset-2",
+          "name": "vertical boning",
+          "description": "vertical boning",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "corset",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "corset/corset-2"
+          }
+        },
+        {
+          "id": "corset-3",
+          "name": "rear cross lacing",
+          "description": "rear cross lacing",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "corset",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "corset/corset-3"
+          }
+        },
+        {
+          "id": "arms-1",
+          "name": "elbow bands",
+          "description": "elbow bands",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "arms",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "arms/arms-1"
+          }
+        },
+        {
+          "id": "arms-2",
+          "name": "ornate gauntlets",
+          "description": "ornate gauntlets",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "arms",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "arms/arms-2"
+          }
+        },
+        {
+          "id": "arms-3",
+          "name": "wrist frills",
+          "description": "wrist frills",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "arms",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "arms/arms-3"
+          }
+        },
+        {
+          "id": "hands-1",
+          "name": "black nails",
+          "description": "black nails",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "hands",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "hands/hands-1"
+          }
+        },
+        {
+          "id": "skirt-1",
+          "name": "high front opening",
+          "description": "high front opening",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "skirt",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "skirt/skirt-1"
+          }
+        },
+        {
+          "id": "skirt-2",
+          "name": "silver piping",
+          "description": "silver piping",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "skirt",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "skirt/skirt-2"
+          }
+        },
+        {
+          "id": "skirt-3",
+          "name": "scalloped tier edges",
+          "description": "scalloped tier edges",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "skirt",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "skirt/skirt-3"
+          }
+        },
+        {
+          "id": "tights-1",
+          "name": "plum tinted stockings",
+          "description": "plum tinted stockings",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "tights",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "tights/tights-1"
+          }
+        },
+        {
+          "id": "boots-1",
+          "name": "silver side buckles",
+          "description": "silver side buckles",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "boots",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "boots/boots-1"
+          }
+        },
+        {
+          "id": "boots-2",
+          "name": "platform toe",
+          "description": "platform toe",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "boots",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "boots/boots-2"
+          }
+        },
+        {
+          "id": "boots-3",
+          "name": "raised heel",
+          "description": "raised heel",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "boots",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "boots/boots-3"
+          }
+        },
+        {
+          "id": "tail-1",
+          "name": "thick rear root",
+          "description": "thick rear root",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "tail",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "tail/tail-1"
+          }
+        },
+        {
+          "id": "tail-2",
+          "name": "upturned round tip",
+          "description": "upturned round tip",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ],
+          "component": "tail",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tail/tail-2"
+          }
+        }
+      ]
+    },
+    "specDepthDecision": {
+      "chosenTier": "complex",
+      "rationale": "Distinct clothing shells, stable cranial depth, bilateral limbs and patterned albedo require measured cross sections.",
+      "requiredDepth": "complex"
+    }
+  },
+  "qualityContract": {
+    "qualityBar": "Reference-specific real-time character",
+    "definitionOfDone": [
+      "Recognizable face and hairline from front and three-quarter.",
+      "Ear tips, shoulder puffs, tiered skirt, hooked tail and platform boots match the corresponding view silhouettes.",
+      "Ornament remains legible with an embedded atlas and a target of 15000 triangles.",
+      "Static, flat-footed T-pose with distinct legs and fingers for downstream autorigging."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 5,
+      "mesoComponents": 6,
+      "microFeatureGroups": 12,
+      "materialLayers": 3,
+      "repetitionSystems": 3,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "face",
+        "name": "Pale tapered face, violet almond eyes, black upper lashes and plum lips",
+        "required": true,
+        "qualityCriteria": [
+          "Pale tapered face, violet almond eyes, black upper lashes and plum lips"
+        ],
+        "evidenceRefs": [
+          "front",
+          "profile",
+          "back"
+        ],
+        "failureModes": [
+          "Eye/nose/mouth warp or hair across both pupils"
+        ]
+      },
+      {
+        "id": "hair",
+        "name": "Indigo-black parted crown and overlapping S-curled nape-length masses with pink inner ears",
+        "required": true,
+        "qualityCriteria": [
+          "Indigo-black parted crown and overlapping S-curled nape-length masses with pink inner ears"
+        ],
+        "evidenceRefs": [
+          "front",
+          "profile",
+          "back"
+        ],
+        "failureModes": [
+          "Bald crown, blunt mass, inverted ear colors"
+        ]
+      },
+      {
+        "id": "dress",
+        "name": "Silver cuff embroidery, double corset buckles, violet pendant, rear lacing and layered scalloped hems",
+        "required": true,
+        "qualityCriteria": [
+          "Silver cuff embroidery, double corset buckles, violet pendant, rear lacing and layered scalloped hems"
+        ],
+        "evidenceRefs": [
+          "front",
+          "profile",
+          "back"
+        ],
+        "failureModes": [
+          "Cylindrical skirt, lost trims, disjoint shoulders"
+        ]
+      },
+      {
+        "id": "limbs",
+        "name": "Horizontal outstretched arms, visible tights and three leather calf straps",
+        "required": true,
+        "qualityCriteria": [
+          "Horizontal outstretched arms, visible tights and three leather calf straps"
+        ],
+        "evidenceRefs": [
+          "front",
+          "profile",
+          "back"
+        ],
+        "failureModes": [
+          "Hands at wrong angle, boot heels fused, intersecting knees"
+        ]
+      },
+      {
+        "id": "tail",
+        "name": "Rear-rooted depth sweep and sideways hook, visible at shin level in front",
+        "required": true,
+        "qualityCriteria": [
+          "Rear-rooted depth sweep and sideways hook, visible at shin level in front"
+        ],
+        "evidenceRefs": [
+          "front",
+          "profile",
+          "back"
+        ],
+        "failureModes": [
+          "Tail emerging from hip side or collapsing into a straight cone"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Compare front, profile and rear silhouettes at matched orthographic framing.",
+      "Inspect the face, hand joints, skirt underside and tail in orbit views."
+    ],
+    "antiShallowSpecRules": [
+      "Model depth and folds as geometry wherever they change silhouette.",
+      "Keep projected ink and embroidery in albedo."
+    ],
+    "mustNotDo": [
+      "Carry neighboring projected body parts across seams."
+    ]
+  },
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "120 MOBA units (champion_default visual capsule height) at 0.018 m per unit",
+    "exportHeightMeters": 2.16
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.75,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "back",
+      "three-quarter",
+      "opposite-three-quarter"
+    ],
+    "mustMatch": [
+      "face",
+      "hair",
+      "dress",
+      "limbs",
+      "tail"
+    ],
+    "niceToHave": [
+      "rear corset lacing and boot-buckle relief"
+    ],
+    "fpsTarget": 60
+  },
+  "performanceBudget": {
+    "qualityPriority": "reference-fidelity",
+    "targetTriangles": 15000,
+    "maxDrawCalls": 2,
+    "textureSize": 1024,
+    "fpsTarget": 60,
+    "optimizationPolicy": "Shared 1024 square atlas, indexed surfaces, and merged export by material."
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1,
+        "units": "normalized"
+      },
+      "observations": [
+        "Violet eye centers at x1161/1239 and y262; front corset buckles at y643/708."
+      ],
+      "confidence": 0.91
+    },
+    {
+      "id": "profile",
+      "view": "side",
+      "imageRegion": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1,
+        "units": "normalized"
+      },
+      "observations": [
+        "Nose projects to x1077. Tail tip at x1862, y1101. Heel and platform are separated by a recessed arch."
+      ],
+      "confidence": 0.91
+    },
+    {
+      "id": "back",
+      "view": "rear",
+      "imageRegion": {
+        "x": 0,
+        "y": 0,
+        "width": 1,
+        "height": 1,
+        "units": "normalized"
+      },
+      "observations": [
+        "Waist-length waves, cross lacing, uninterrupted top skirt flounce and off-center tail."
+      ],
+      "confidence": 0.91
+    }
+  ],
+  "materials": [
+    {
+      "id": "cloth",
+      "name": "cloth",
+      "type": "standard",
+      "baseColor": "#333139",
+      "roughness": {
+        "base": 0.86
+      },
+      "metalness": {
+        "base": 0
+      },
+      "albedo": {
+        "dominant": "#333139",
+        "samplingNotes": "Region-aware projection using supplied artwork and local diffuse color normalization.",
+        "secondary": [
+          "#595661"
+        ]
+      },
+      "textureResolution": 1024,
+      "localOverrides": [
+        {
+          "id": "cloth-projection",
+          "label": "Skirt piping and bodice embroidery",
+          "source": "registered reference atlas"
+        }
+      ],
+      "doubleSided": true
+    },
+    {
+      "id": "leather",
+      "name": "leather",
+      "type": "standard",
+      "baseColor": "#3b343c",
+      "roughness": {
+        "base": 0.58
+      },
+      "metalness": {
+        "base": 0
+      },
+      "albedo": {
+        "dominant": "#3b343c",
+        "samplingNotes": "Region-aware projection using supplied artwork and local diffuse color normalization.",
+        "secondary": [
+          "#a7a1b2"
+        ]
+      },
+      "textureResolution": 1024,
+      "localOverrides": [
+        {
+          "id": "leather-projection",
+          "label": "Boot buckles and leather seam binding",
+          "source": "registered reference atlas"
+        }
+      ],
+      "doubleSided": true
+    },
+    {
+      "id": "hair",
+      "name": "hair",
+      "type": "standard",
+      "baseColor": "#222332",
+      "roughness": {
+        "base": 0.58
+      },
+      "metalness": {
+        "base": 0
+      },
+      "albedo": {
+        "dominant": "#222332",
+        "samplingNotes": "Region-aware projection using supplied artwork and local diffuse color normalization.",
+        "secondary": [
+          "#43455f"
+        ]
+      },
+      "textureResolution": 1024,
+      "localOverrides": [
+        {
+          "id": "hair-projection",
+          "label": "Indigo wave highlights and muted mauve concha",
+          "source": "registered reference atlas"
+        }
+      ],
+      "doubleSided": true
+    },
+    {
+      "id": "skin",
+      "name": "skin",
+      "type": "standard",
+      "baseColor": "#e1d6e7",
+      "roughness": {
+        "base": 0.86
+      },
+      "metalness": {
+        "base": 0
+      },
+      "albedo": {
+        "dominant": "#e1d6e7",
+        "samplingNotes": "Region-aware projection using supplied artwork and local diffuse color normalization.",
+        "secondary": [
+          "#582746"
+        ]
+      },
+      "textureResolution": 1024,
+      "localOverrides": [
+        {
+          "id": "skin-projection",
+          "label": "Plum lips, violet irises, and dark nails",
+          "source": "registered reference atlas"
+        }
+      ],
+      "doubleSided": true
+    },
+    {
+      "id": "jewel",
+      "name": "jewel",
+      "type": "standard",
+      "baseColor": "#9f32ec",
+      "roughness": {
+        "base": 0.86
+      },
+      "metalness": {
+        "base": 0
+      },
+      "albedo": {
+        "dominant": "#9f32ec",
+        "samplingNotes": "Region-aware projection using supplied artwork and local diffuse color normalization.",
+        "secondary": [
+          "#db81fa"
+        ]
+      },
+      "textureResolution": 1024,
+      "localOverrides": [
+        {
+          "id": "jewel-projection",
+          "label": "Faceted violet pendant center",
+          "source": "registered reference atlas"
+        }
+      ],
+      "doubleSided": true
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "head",
+      "name": "head",
+      "parent": null,
+      "material": "skin",
+      "primitive": "lathe",
+      "description": "Tapered face loft with profile-informed brow, cheeks, nose, lips and chin.",
+      "level": "macro",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Tapered face loft with profile-informed brow, cheeks, nose, lips and chin.",
+      "localFeatures": [
+        {
+          "id": "head-1",
+          "name": "violet almond irises",
+          "description": "violet almond irises",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "head-2",
+          "name": "eyeliner and brows",
+          "description": "eyeliner and brows",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "head-3",
+          "name": "plum lip contour",
+          "description": "plum lip contour",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Face"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.86",
+        "surfaceVariation": "Plum lips, violet irises, and dark nails",
+        "dominantAlbedo": "rgba(225, 214, 231, 1.0)",
+        "secondaryAlbedo": "rgba(88, 39, 70, 1.0)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "neck",
+      "name": "neck",
+      "parent": "head",
+      "material": "skin",
+      "primitive": "lathe",
+      "description": "Tapered neck bridging mandible and collar.",
+      "level": "meso",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Tapered neck bridging mandible and collar.",
+      "localFeatures": [
+        {
+          "id": "neck-1",
+          "name": "velvet choker",
+          "description": "velvet choker",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Neck and choker"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.86",
+        "surfaceVariation": "Plum lips, violet irises, and dark nails",
+        "dominantAlbedo": "rgba(225, 214, 231, 1.0)",
+        "secondaryAlbedo": "rgba(88, 39, 70, 1.0)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "hair",
+      "name": "hair",
+      "parent": null,
+      "material": "hair",
+      "primitive": "curve-sweep",
+      "description": "Scalp crown, curved rear curtain and front tapered curls with swept thickness.",
+      "level": "macro",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Scalp crown, curved rear curtain and front tapered curls with swept thickness.",
+      "localFeatures": [
+        {
+          "id": "hair-1",
+          "name": "asymmetric crown part",
+          "description": "asymmetric crown part",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "hair-2",
+          "name": "S-waves",
+          "description": "S-waves",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "hair-3",
+          "name": "outward curled tips",
+          "description": "outward curled tips",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Hair crown",
+        "Rear waves",
+        "Fringe left",
+        "Swept fringe right",
+        "Face frame left",
+        "Face frame right",
+        "Lower curl left",
+        "Lower curl right"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.58",
+        "surfaceVariation": "Indigo wave highlights and muted mauve concha",
+        "dominantAlbedo": "rgba(34, 35, 50, 1.0)",
+        "secondaryAlbedo": "rgba(67, 69, 95, 1.0)",
+        "materialClass": "unknown",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "ears",
+      "name": "ears",
+      "parent": "hair",
+      "material": "hair",
+      "primitive": "tapered-sweep",
+      "description": "Pair of cupped triangular lofts tapering from wide embedded roots.",
+      "level": "meso",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Pair of cupped triangular lofts tapering from wide embedded roots.",
+      "localFeatures": [
+        {
+          "id": "ears-1",
+          "name": "muted mauve concha",
+          "description": "muted mauve concha",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "ears-2",
+          "name": "indigo rim",
+          "description": "indigo rim",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Cat ear L",
+        "Cat ear R"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.58",
+        "surfaceVariation": "Indigo wave highlights and muted mauve concha",
+        "dominantAlbedo": "rgba(34, 35, 50, 1.0)",
+        "secondaryAlbedo": "rgba(67, 69, 95, 1.0)",
+        "materialClass": "unknown",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "bodice",
+      "name": "bodice",
+      "parent": null,
+      "material": "cloth",
+      "primitive": "lathe",
+      "description": "Continuous tailored torso shaped around collar, bust and waist.",
+      "level": "macro",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Continuous tailored torso shaped around collar, bust and waist.",
+      "localFeatures": [
+        {
+          "id": "bodice-1",
+          "name": "sweetheart trim",
+          "description": "sweetheart trim",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "bodice-2",
+          "name": "silver vine embroidery",
+          "description": "silver vine embroidery",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "bodice-3",
+          "name": "violet pendant",
+          "description": "violet pendant",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "bodice-4",
+          "name": "center buttons",
+          "description": "center buttons",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Bodice and embroidery",
+        "Faceted violet pendant"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.86",
+        "surfaceVariation": "Skirt piping and bodice embroidery",
+        "dominantAlbedo": "rgba(51, 49, 57, 1.0)",
+        "secondaryAlbedo": "rgba(89, 86, 97, 1.0)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "corset",
+      "name": "corset",
+      "parent": "bodice",
+      "material": "leather",
+      "primitive": "lathe",
+      "description": "Cinched lower torso continuing directly into flared waist.",
+      "level": "meso",
+      "confidence": 0.85,
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Cinched lower torso continuing directly into flared waist.",
+      "localFeatures": [
+        {
+          "id": "corset-1",
+          "name": "double buckles",
+          "description": "double buckles",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "corset-2",
+          "name": "vertical boning",
+          "description": "vertical boning",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "corset-3",
+          "name": "rear cross lacing",
+          "description": "rear cross lacing",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Boned corset"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.58",
+        "surfaceVariation": "Boot buckles and leather seam binding",
+        "dominantAlbedo": "rgba(59, 52, 60, 1.0)",
+        "secondaryAlbedo": "rgba(167, 161, 178, 1.0)",
+        "materialClass": "unknown",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "arms",
+      "name": "arms",
+      "parent": "bodice",
+      "material": "cloth",
+      "primitive": "tapered-sweep",
+      "description": "Bilateral sleeve lofts, shoulder puffs and folded forearm fabric extending along X.",
+      "level": "meso",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Bilateral sleeve lofts, shoulder puffs and folded forearm fabric extending along X.",
+      "localFeatures": [
+        {
+          "id": "arms-1",
+          "name": "elbow bands",
+          "description": "elbow bands",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "arms-2",
+          "name": "ornate gauntlets",
+          "description": "ornate gauntlets",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "arms-3",
+          "name": "wrist frills",
+          "description": "wrist frills",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Puff sleeve and bracer L",
+        "Puff sleeve and bracer R"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.86",
+        "surfaceVariation": "Skirt piping and bodice embroidery",
+        "dominantAlbedo": "rgba(51, 49, 57, 1.0)",
+        "secondaryAlbedo": "rgba(89, 86, 97, 1.0)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "hands",
+      "name": "hands",
+      "parent": "arms",
+      "material": "skin",
+      "primitive": "tapered-sweep",
+      "description": "Mirrored palms and individual tapered fingers with thumb at the forward edge.",
+      "level": "meso",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Mirrored palms and individual tapered fingers with thumb at the forward edge.",
+      "localFeatures": [
+        {
+          "id": "hands-1",
+          "name": "black nails",
+          "description": "black nails",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Palm L",
+        "Palm R",
+        "Fingers L",
+        "Fingers R"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.86",
+        "surfaceVariation": "Plum lips, violet irises, and dark nails",
+        "dominantAlbedo": "rgba(225, 214, 231, 1.0)",
+        "secondaryAlbedo": "rgba(88, 39, 70, 1.0)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "skirt",
+      "name": "skirt",
+      "parent": null,
+      "material": "cloth",
+      "primitive": "lathe",
+      "description": "Elliptical bell-shaped underskirt plus layered pleated shell panels.",
+      "level": "macro",
+      "confidence": 0.85,
+      "topologyClass": "open-shell",
+      "topologyRationale": "Elliptical bell-shaped underskirt plus layered pleated shell panels.",
+      "localFeatures": [
+        {
+          "id": "skirt-1",
+          "name": "high front opening",
+          "description": "high front opening",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "skirt-2",
+          "name": "silver piping",
+          "description": "silver piping",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "skirt-3",
+          "name": "scalloped tier edges",
+          "description": "scalloped tier edges",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Underskirt",
+        "Scalloped lower hem",
+        "Split overskirt",
+        "Overskirt ruffle",
+        "Waist frill"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.86",
+        "surfaceVariation": "Skirt piping and bodice embroidery",
+        "dominantAlbedo": "rgba(51, 49, 57, 1.0)",
+        "secondaryAlbedo": "rgba(89, 86, 97, 1.0)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "tights",
+      "name": "tights",
+      "parent": "skirt",
+      "material": "cloth",
+      "primitive": "lathe",
+      "description": "Two narrowing leg lofts with knees below the skirt hem.",
+      "level": "meso",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Two narrowing leg lofts with knees below the skirt hem.",
+      "localFeatures": [
+        {
+          "id": "tights-1",
+          "name": "plum tinted stockings",
+          "description": "plum tinted stockings",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Tights L",
+        "Tights R"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.86",
+        "surfaceVariation": "Skirt piping and bodice embroidery",
+        "dominantAlbedo": "rgba(51, 49, 57, 1.0)",
+        "secondaryAlbedo": "rgba(89, 86, 97, 1.0)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "boots",
+      "name": "boots",
+      "parent": "tights",
+      "material": "leather",
+      "primitive": "lathe",
+      "description": "Separate foot and shin profiles with ribbed strap silhouette and recessed soles.",
+      "level": "meso",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Separate foot and shin profiles with ribbed strap silhouette and recessed soles.",
+      "localFeatures": [
+        {
+          "id": "boots-1",
+          "name": "silver side buckles",
+          "description": "silver side buckles",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "boots-2",
+          "name": "platform toe",
+          "description": "platform toe",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "boots-3",
+          "name": "raised heel",
+          "description": "raised heel",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Platform boot L",
+        "Platform boot R"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.58",
+        "surfaceVariation": "Boot buckles and leather seam binding",
+        "dominantAlbedo": "rgba(59, 52, 60, 1.0)",
+        "secondaryAlbedo": "rgba(167, 161, 178, 1.0)",
+        "materialClass": "unknown",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    },
+    {
+      "id": "tail",
+      "name": "tail",
+      "parent": null,
+      "material": "hair",
+      "primitive": "tapered-sweep",
+      "description": "Spline sweep through measured rear profile and mirrored-back x coordinates.",
+      "level": "macro",
+      "confidence": 0.85,
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Spline sweep through measured rear profile and mirrored-back x coordinates.",
+      "localFeatures": [
+        {
+          "id": "tail-1",
+          "name": "thick rear root",
+          "description": "thick rear root",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        },
+        {
+          "id": "tail-2",
+          "name": "upturned round tip",
+          "description": "upturned round tip",
+          "evidenceRefs": [
+            "front",
+            "profile",
+            "back"
+          ]
+        }
+      ],
+      "geometryDescriptor": {
+        "uvStrategy": "Authored loft or sweep coordinates packed into the shared projection atlas"
+      },
+      "meshNames": [
+        "Hooked cat tail"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ],
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "colorMaterialRecipe": {
+        "finish": "Dielectric roughness 0.58",
+        "surfaceVariation": "Indigo wave highlights and muted mauve concha",
+        "dominantAlbedo": "rgba(34, 35, 50, 1.0)",
+        "secondaryAlbedo": "rgba(67, 69, 95, 1.0)",
+        "materialClass": "unknown",
+        "materialClassConfidence": 0.84
+      },
+      "actionProfile": {
+        "animationRole": "Static surface for external rigging",
+        "pivot": {
+          "mode": "fixed",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 1.0
+        }
+      }
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "skirt-pleats",
+      "component": "skirt",
+      "count": 17,
+      "description": "Increasing fold amplitude toward the scalloped hem."
+    },
+    {
+      "id": "skirt-tiers",
+      "component": "skirt",
+      "count": 3,
+      "description": "Front split overskirt, middle trim and lower ruffle over a bell-shaped lining."
+    },
+    {
+      "id": "boot-straps",
+      "component": "boots",
+      "count": 3,
+      "description": "Taper-straps at calf heights 1378, 1463 and 1548, plus an instep strap."
+    }
+  ],
+  "assumptions": [
+    "The side view represents both boots and the general depth of the head, torso and hair.",
+    "The hidden side of the fingers and the dress underside continue the observed local colors.",
+    "The albedo retains stylized outlines and local matte color; broad light-dark gradients are reduced.",
+    "Tail and skirt are separate surface pieces for downstream cleanup or custom animation."
+  ],
+  "risks": [
+    "Clothing, hair, and tail are static; automated humanoid weighting remains to be verified in the downstream rigging tool."
+  ],
+  "featureReviewTargets": [
+    {
+      "id": "anatomy-proportion",
+      "name": "anatomy-proportion",
+      "tier": "critical",
+      "mustPass": true,
+      "minimumScore": 0.75,
+      "passIds": [
+        "form-refinement",
+        "material-pass",
+        "optimization-pass"
+      ],
+      "componentRefs": [
+        "head",
+        "bodice",
+        "tights"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ]
+    },
+    {
+      "id": "face-landmark-placement",
+      "name": "face-landmark-placement",
+      "tier": "critical",
+      "mustPass": true,
+      "minimumScore": 0.75,
+      "passIds": [
+        "form-refinement",
+        "material-pass",
+        "optimization-pass"
+      ],
+      "componentRefs": [
+        "head",
+        "hair"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ]
+    },
+    {
+      "id": "pose-silhouette",
+      "name": "pose-silhouette",
+      "tier": "critical",
+      "mustPass": true,
+      "minimumScore": 0.75,
+      "passIds": [
+        "form-refinement",
+        "material-pass",
+        "optimization-pass"
+      ],
+      "componentRefs": [
+        "arms",
+        "hands",
+        "tail"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ]
+    },
+    {
+      "id": "outfit-and-palette",
+      "name": "outfit-and-palette",
+      "tier": "critical",
+      "mustPass": true,
+      "minimumScore": 0.75,
+      "passIds": [
+        "form-refinement",
+        "material-pass",
+        "optimization-pass"
+      ],
+      "componentRefs": [
+        "bodice",
+        "corset",
+        "skirt",
+        "boots"
+      ],
+      "evidenceRefs": [
+        "front",
+        "profile",
+        "back"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Fit ear tips, closed stance and wrist span to the orthographic views.",
+      "componentRefs": [
+        "head",
+        "neck",
+        "hair",
+        "ears",
+        "bodice",
+        "corset",
+        "arms",
+        "hands",
+        "skirt",
+        "tights",
+        "boots",
+        "tail"
+      ],
+      "acceptance": [
+        "Fit ear tips, closed stance and wrist span to the orthographic views."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build named silhouette components with swept volume and garment overlap.",
+      "componentRefs": [
+        "head",
+        "neck",
+        "hair",
+        "ears",
+        "bodice",
+        "corset",
+        "arms",
+        "hands",
+        "skirt",
+        "tights",
+        "boots",
+        "tail"
+      ],
+      "acceptance": [
+        "Build named silhouette components with swept volume and garment overlap."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare face profile, layered ruffle silhouette and the spatial tail sweep.",
+      "componentRefs": [
+        "head",
+        "neck",
+        "hair",
+        "ears",
+        "bodice",
+        "corset",
+        "arms",
+        "hands",
+        "skirt",
+        "tights",
+        "boots",
+        "tail"
+      ],
+      "acceptance": [
+        "Compare face profile, layered ruffle silhouette and the spatial tail sweep."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Bake registered artwork and check brows, violet eyes, silver trim and corset buckles.",
+      "componentRefs": [
+        "head",
+        "neck",
+        "hair",
+        "ears",
+        "bodice",
+        "corset",
+        "arms",
+        "hands",
+        "skirt",
+        "tights",
+        "boots",
+        "tail"
+      ],
+      "acceptance": [
+        "Bake registered artwork and check brows, violet eyes, silver trim and corset buckles."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Inspect the atlas under a neutral turntable rig from four cardinal views and three-quarter.",
+      "componentRefs": [
+        "head",
+        "neck",
+        "hair",
+        "ears",
+        "bodice",
+        "corset",
+        "arms",
+        "hands",
+        "skirt",
+        "tights",
+        "boots",
+        "tail"
+      ],
+      "acceptance": [
+        "Inspect the atlas under a neutral turntable rig from four cardinal views and three-quarter."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Export the two-material merged static glTF and reload the actual GLB for inspection.",
+      "componentRefs": [
+        "head",
+        "neck",
+        "hair",
+        "ears",
+        "bodice",
+        "corset",
+        "arms",
+        "hands",
+        "skirt",
+        "tights",
+        "boots",
+        "tail"
+      ],
+      "acceptance": [
+        "Export the two-material merged static glTF and reload the actual GLB for inspection."
+      ]
+    }
+  ],
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "silhouette": {
+    "boundingShape": "T-pose with a narrow cinched waist, a bell skirt, paired platform boots and a hooked cat tail",
+    "aspectRatios": [
+      0.8688327316486161,
+      0.49217809867629364
+    ],
+    "symmetry": "Bilateral arm, leg and ear placement with asymmetric fringe and tail",
+    "dominantCurves": [
+      "Swept fringe and long S-curled hair",
+      "Flared and scalloped skirt tiers",
+      "Rising tail tip"
+    ],
+    "negativeSpaces": [
+      "Gap between legs",
+      "Gap under each sleeve",
+      "Open hook between the tail and skirt"
+    ],
+    "landmarks": [
+      "Eye centers at x1161 and x1239",
+      "Shoulder line y467",
+      "Skirt near y1087",
+      "Floor y1752"
+    ]
+  },
+  "scores": {
+    "object_isolation": 3,
+    "silhouette_readability": 3,
+    "depth_inference": 3,
+    "primitive_decomposition": 3,
+    "material_procedurality": 3,
+    "occlusion_risk": 1,
+    "interaction_fit": 2
+  },
+  "proceduralStrategy": [
+    "Fit cross sections and swept centerlines in a common reference-pixel coordinate system.",
+    "Build the facial relief and hair volumes before fitting layered dress shells.",
+    "Project locally de-lit artwork in UV space with material-region visibility and silhouette guards.",
+    "Extrude silhouette-relevant buckles, pleats, cuff tips and the pendant through the loft geometry.",
+    "Merge indexed export geometry into two material primitives with one embedded sRGB image."
+  ],
+  "lookDevTargets": {
+    "qualityPriority": "real-time-painted-character",
+    "materialPass": {
+      "minimumTextureResolution": 1024,
+      "independentMapChannels": [
+        "albedo"
+      ],
+      "note": "Separate roughness constants for the two glTF materials. Relief comes from geometry."
+    }
+  },
+  "lightingFromPhoto": [
+    "White key from the upper front quarter separates the nose profile and folded sleeves.",
+    "Neutral lavender hemisphere fill at fixed exposure with linear tone response keeps charcoal detail readable.",
+    "Blue rear fill preserves the curves of the mane. Contact shadow is excluded from turntable comparisons to isolate the silhouette."
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "lighting-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "optimization-pass",
+    "completedPasses": [],
+    "lastCompletedPass": "",
+    "blockedReason": "",
+    "nextRequiredEvidence": [
+      "Final reloaded GLB turntable and file inspection"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "lighting-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "actionReadiness": {
+    "defaultRigType": "static-t-pose",
+    "requiredComponentFields": [
+      "id",
+      "meshNames",
+      "transform"
+    ],
+    "transformChannels": [
+      "visibility"
+    ],
+    "authoringRules": [
+      "Keep named surfaces in the procedural source and bake the GLB at the authored T-pose.",
+      "Keep legs clear of each other and preserve the open stance for downstream humanoid rigging."
+    ]
+  },
+  "glbExports": [
+    { "variant": "default", "file": "./kikicha.glb" }
+  ],
+  "generation": {
+    "geometry": "kikicha.geometry.ts",
+    "textureBake": "kikicha.bake.ts",
+    "entryPoint": "./kikicha.ts",
+    "runtime": "Browser ES module with Three.js r169 and a 2D canvas",
+    "output": "./kikicha.glb",
+    "notes": "The factory bakes the three turnaround views at their original 2400 × 1792 resolution and returns a Three.js group to the shared exporter."
+  },
+  "exportReview": {
+    "artifact": "../../../../packages/client/public/models/champions/kikicha.glb",
+    "pose": "Unrigged T-pose, +Y up, +Z forward, feet at Y=0",
+    "glb": {
+      "errors": 0,
+      "warnings": 0,
+      "issues": [],
+      "triangles": 14966,
+      "vertices": 8705,
+      "dimensionsMeters": [
+        1.8770651817321777,
+        2.157400608062744,
+        1.2214238941669464
+      ],
+      "groundY": 0,
+      "meshes": 2,
+      "materials": 2,
+      "textures": 1,
+      "images": 1,
+      "atlasSize": [
+        1024,
+        1024
+      ],
+      "skins": 0,
+      "animations": 0,
+      "fileBytes": 1340640,
+      "sha256": "9c429561dae56767b1cc4297344413a04ea035dcdde2bf7a35565bff974295cf"
+    },
+    "matchedViewComparison": {
+      "front": {
+        "silhouetteIoU": 0.8996,
+        "interiorDifference": 0.0554,
+        "interiorCellsCompared": 9166
+      },
+      "side": {
+        "silhouetteIoU": 0.8941,
+        "interiorDifference": 0.0631,
+        "interiorCellsCompared": 10016
+      },
+      "back": {
+        "silhouetteIoU": 0.9155,
+        "interiorDifference": 0.043,
+        "interiorCellsCompared": 9310
+      }
+    },
+    "reviewedReimport": [
+      "front",
+      "side",
+      "back",
+      "opposite side",
+      "three-quarter",
+      "head close-up"
+    ],
+    "visualCorrections": [
+      "Moved both temple locks back in depth so the side view exposes the nose, lips and chin.",
+      "Recessed ruffle roots and returned the hem inward to soften tips and eliminate visible shell crossings.",
+      "Raised face atlas allocation and added a faceted pendant without a third material.",
+      "Reduced tessellation on the outer skirt and tail while keeping the silhouette-defining folds."
+    ],
+    "remainingApproximation": [
+      "The painted frontal face is the strongest likeness view. Some profile transitions and recessed cloth contours are inferred.",
+      "The dress, hair and tail use overlapping surfaces. Inspect their weights after any downstream humanoid auto-rig."
+    ]
+  }
+}

@@ -1,0 +1,4305 @@
+{
+  "targetName": "Crop Circle Pit Gateway",
+  "targetId": "obj_crop_circle_pit",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./obj_crop_circle_pit.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 0,
+      "pitch": 8,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Crop Circle Pit Gateway",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "metal",
+        "stone",
+        "wood",
+        "unknown"
+      ],
+      "notes": "A broad iron arch of overlapping rusted plowshares and braided green thorns above two slate flank stones. The empty space under the arch stays open."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 5,
+        "microFeatureGroups": 9,
+        "materialLayers": 4,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Keep the wide blunt arched silhouette and broad clear entrance bounded by the two grounded glyph stones.",
+        "Build curved plowshare plates in dark oxide with reinforced bands, then wrap the crown and legs with independent woody vines.",
+        "Use restrained green leaves over warm oxide metal and simple aqua spirals on roughly carved slate."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A broad iron arch of overlapping rusted plowshares and braided green thorns above two slate flank stones. The empty space under the arch stays open."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "iron-web-weighted-vault",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "iron-web-weighted-vault"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Continuous curved iron backing supports the plates without obstructing the opening",
+          "confidence": 0.9
+        },
+        {
+          "id": "plowshare-panels-oxidized-plates",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "plowshare-panels-oxidized-plates"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Concave-looking overlapping curved plowshare plates form the shell",
+          "confidence": 0.9
+        },
+        {
+          "id": "seam-bands-hammered-rivets",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "seam-bands-hammered-rivets"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Diagonal radial iron bands with three bolts tighten each plate seam",
+          "confidence": 0.9
+        },
+        {
+          "id": "footing-stones-foot-rock",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "footing-stones-foot-rock"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Footing rocks and broad back feet secure the arch and two monoliths",
+          "confidence": 0.9
+        },
+        {
+          "id": "standing-stones-chipped-edges",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "standing-stones-chipped-edges"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Two tall chiseled standing stones hold spiral glyphs beside the entrance",
+          "confidence": 0.9
+        },
+        {
+          "id": "glyph-spirals-crop-spirals",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "glyph-spirals-crop-spirals"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Sculpted spiral strokes and small crossed ticks glow pale turquoise",
+          "confidence": 0.9
+        },
+        {
+          "id": "briar-vines-coiled-vines",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "briar-vines-coiled-vines"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Rope-like woody creepers follow the vault, with sinuous peripheral loops",
+          "confidence": 0.9
+        },
+        {
+          "id": "woody-thorns-thorn-ridges",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "woody-thorns-thorn-ridges"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Muted brown pointed thorns break the outside edge of the rope vines",
+          "confidence": 0.9
+        },
+        {
+          "id": "briar-leaves-curl-leaves",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "briar-leaves-curl-leaves"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Scattered waxy foliage forms separate leafy sprays along the arch curve",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./obj_crop_circle_pit.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Keep the wide blunt arched silhouette and broad clear entrance bounded by the two grounded glyph stones.",
+      "Build curved plowshare plates in dark oxide with reinforced bands, then wrap the crown and legs with independent woody vines.",
+      "Use restrained green leaves over warm oxide metal and simple aqua spirals on roughly carved slate."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the wide blunt arched silhouette and broad clear entrance bounded by the two grounded glyph stones."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Build curved plowshare plates in dark oxide with reinforced bands, then wrap the crown and legs with independent woody vines."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Use restrained green leaves over warm oxide metal and simple aqua spirals on roughly carved slate."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Keep the wide blunt arched silhouette and broad clear entrance bounded by the two grounded glyph stones.",
+      "Build curved plowshare plates in dark oxide with reinforced bands, then wrap the crown and legs with independent woody vines.",
+      "Use restrained green leaves over warm oxide metal and simple aqua spirals on roughly carved slate."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "obj_crop_circle_pit-silhouette",
+      "name": "Keep the wide blunt arched silhouette and broad clear entrance bounded by the two grounded glyph stones.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "obj_crop_circle_pit-structure",
+      "name": "Build curved plowshare plates in dark oxide with reinforced bands, then wrap the crown and legs with independent woody vines.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "obj_crop_circle_pit-finish",
+      "name": "Use restrained green leaves over warm oxide metal and simple aqua spirals on roughly carved slate.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The static pale glyph inlay is included on each side. The optional idle glyph pulse was kept static."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [12, 5.5, 4]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A broad iron arch of overlapping rusted plowshares and braided green thorns above two slate flank stones. The empty space under the arch stays open.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "The full traversable central gateway opening and smaller openings between vine coils and the arch."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Keep the wide blunt arched silhouette and broad clear entrance bounded by the two grounded glyph stones.",
+        "Build curved plowshare plates in dark oxide with reinforced bands, then wrap the crown and legs with independent woody vines.",
+        "Use restrained green leaves over warm oxide metal and simple aqua spirals on roughly carved slate."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "iron-web",
+      "name": "Continuous curved iron arch web",
+      "level": "macro",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Continuous curved iron backing supports the plates without obstructing the opening",
+      "geometryDescriptor": {
+        "topologyIntent": "Continuous curved iron backing supports the plates without obstructing the opening",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 10.99,
+        "height": 4.98,
+        "depth": 1.3,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.55,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            10.99,
+            4.98,
+            1.3
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "iron-web",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "iron-web-weighted-vault",
+          "kind": "contour",
+          "description": "Continuous curved iron backing supports the plates without obstructing the opening",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(114,70,49,1)",
+        "secondaryAlbedo": "rgba(145,93,63,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "iron-web"
+      }
+    },
+    {
+      "id": "plowshare-panels",
+      "name": "Curved oxided plowshare plates",
+      "level": "macro",
+      "role": "shell",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Concave-looking overlapping curved plowshare plates form the shell",
+      "geometryDescriptor": {
+        "topologyIntent": "Concave-looking overlapping curved plowshare plates form the shell",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 11.5,
+        "height": 5.1,
+        "depth": 1.87,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.67,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            11.5,
+            5.1,
+            1.87
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "plowshare-panels",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "plowshare-panels-oxidized-plates",
+          "kind": "bevel",
+          "description": "Concave-looking overlapping curved plowshare plates form the shell",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(114,70,49,1)",
+        "secondaryAlbedo": "rgba(145,93,63,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "plowshare-panels"
+      }
+    },
+    {
+      "id": "seam-bands",
+      "name": "Riveted metal bands",
+      "level": "meso",
+      "role": "hardware",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Diagonal radial iron bands with three bolts tighten each plate seam",
+      "geometryDescriptor": {
+        "topologyIntent": "Diagonal radial iron bands with three bolts tighten each plate seam",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 10.96,
+        "height": 3.9,
+        "depth": 2,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.87,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            10.96,
+            3.9,
+            2
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "seam-bands",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "seam-bands-hammered-rivets",
+          "kind": "seam",
+          "description": "Diagonal radial iron bands with three bolts tighten each plate seam",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(114,70,49,1)",
+        "secondaryAlbedo": "rgba(145,93,63,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "seam-bands"
+      }
+    },
+    {
+      "id": "footing-stones",
+      "name": "Ground contact rock clusters",
+      "level": "meso",
+      "role": "foundation",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Footing rocks and broad back feet secure the arch and two monoliths",
+      "geometryDescriptor": {
+        "topologyIntent": "Footing rocks and broad back feet secure the arch and two monoliths",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 12,
+        "height": 0.53,
+        "depth": 4,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.22,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            12,
+            0.53,
+            4
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "footing-stones",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "footing-stones-foot-rock",
+          "kind": "bevel",
+          "description": "Footing rocks and broad back feet secure the arch and two monoliths",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(91,89,89,1)",
+        "secondaryAlbedo": "rgba(122,116,114,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "footing-stones"
+      }
+    },
+    {
+      "id": "standing-stones",
+      "name": "Pair of slate finials",
+      "level": "macro",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two tall chiseled standing stones hold spiral glyphs beside the entrance",
+      "geometryDescriptor": {
+        "topologyIntent": "Two tall chiseled standing stones hold spiral glyphs beside the entrance",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 11.62,
+        "height": 2.58,
+        "depth": 1.44,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.2,
+          1.3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            11.62,
+            2.58,
+            1.44
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "standing-stones",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "standing-stones-chipped-edges",
+          "kind": "bevel",
+          "description": "Two tall chiseled standing stones hold spiral glyphs beside the entrance",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(91,89,89,1)",
+        "secondaryAlbedo": "rgba(122,116,114,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "standing-stones"
+      }
+    },
+    {
+      "id": "glyph-spirals",
+      "name": "Pale illuminated spirals",
+      "level": "meso",
+      "role": "detail",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Sculpted spiral strokes and small crossed ticks glow pale turquoise",
+      "geometryDescriptor": {
+        "topologyIntent": "Sculpted spiral strokes and small crossed ticks glow pale turquoise",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 11.4,
+        "height": 1,
+        "depth": 0.11,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.27,
+          1.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            11.4,
+            1,
+            0.11
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "glyph-spirals",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "rune",
+      "materialLayers": [
+        "rune"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "glyph-spirals-crop-spirals",
+          "kind": "ridge",
+          "description": "Sculpted spiral strokes and small crossed ticks glow pale turquoise",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(97,165,147,1)",
+        "secondaryAlbedo": "rgba(128,201,173,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "glyph-spirals"
+      }
+    },
+    {
+      "id": "briar-vines",
+      "name": "Wrapping creeper strands",
+      "level": "macro",
+      "role": "foliage",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rope-like woody creepers follow the vault, with sinuous peripheral loops",
+      "geometryDescriptor": {
+        "topologyIntent": "Rope-like woody creepers follow the vault, with sinuous peripheral loops",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 11.91,
+        "height": 5.25,
+        "depth": 2.5,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.57,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            11.91,
+            5.25,
+            2.5
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "briar-vines",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "vine",
+      "materialLayers": [
+        "vine"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "briar-vines-coiled-vines",
+          "kind": "contour",
+          "description": "Rope-like woody creepers follow the vault, with sinuous peripheral loops",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(89,92,58,1)",
+        "secondaryAlbedo": "rgba(111,113,65,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "briar-vines"
+      }
+    },
+    {
+      "id": "woody-thorns",
+      "name": "Small briar spurs",
+      "level": "meso",
+      "role": "foliage",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Muted brown pointed thorns break the outside edge of the rope vines",
+      "geometryDescriptor": {
+        "topologyIntent": "Muted brown pointed thorns break the outside edge of the rope vines",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 11.85,
+        "height": 5.3,
+        "depth": 2.7,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.78,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            11.85,
+            5.3,
+            2.7
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "woody-thorns",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "vine",
+      "materialLayers": [
+        "vine"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "woody-thorns-thorn-ridges",
+          "kind": "ridge",
+          "description": "Muted brown pointed thorns break the outside edge of the rope vines",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(89,92,58,1)",
+        "secondaryAlbedo": "rgba(111,113,65,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "woody-thorns"
+      }
+    },
+    {
+      "id": "briar-leaves",
+      "name": "Briar leaf clusters",
+      "level": "meso",
+      "role": "foliage",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Scattered waxy foliage forms separate leafy sprays along the arch curve",
+      "geometryDescriptor": {
+        "topologyIntent": "Scattered waxy foliage forms separate leafy sprays along the arch curve",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 11.82,
+        "height": 5.33,
+        "depth": 2.93,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.76,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            11.82,
+            5.33,
+            2.93
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "briar-leaves",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "vine",
+      "materialLayers": [
+        "vine"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "briar-leaves-curl-leaves",
+          "kind": "contour",
+          "description": "Scattered waxy foliage forms separate leafy sprays along the arch curve",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(89,92,58,1)",
+        "secondaryAlbedo": "rgba(111,113,65,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "briar-leaves"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "iron",
+      "name": "Rusted iron",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#724631",
+      "color": "#724631",
+      "albedo": {
+        "dominant": "#724631",
+        "secondary": [
+          "#915d3f"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#724631",
+          "#915d3f"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "iron-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "stone",
+      "name": "Slate standing stones",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5b5959",
+      "color": "#5b5959",
+      "albedo": {
+        "dominant": "#5b5959",
+        "secondary": [
+          "#7a7472"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5b5959",
+          "#7a7472"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "stone-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "vine",
+      "name": "Dark briar",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#595c3a",
+      "color": "#595c3a",
+      "albedo": {
+        "dominant": "#595c3a",
+        "secondary": [
+          "#6f7141"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#595c3a",
+          "#6f7141"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "vine-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "rune",
+      "name": "Pale turquoise crop rune",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#61a593",
+      "color": "#61a593",
+      "albedo": {
+        "dominant": "#61a593",
+        "secondary": [
+          "#80c9ad"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#61a593",
+          "#80c9ad"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "rune-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "plow-panels",
+      "name": "Eleven paired bent-rust panels",
+      "count": 4,
+      "elementComponentIds": [
+        "plowshare-panels"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "rivets",
+      "name": "Three forged rivets on each seam strap",
+      "count": 4,
+      "elementComponentIds": [
+        "seam-bands"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "leaf-sprays",
+      "name": "Radial small and dense foliage sprays",
+      "count": 4,
+      "elementComponentIds": [
+        "briar-leaves"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "iron-web",
+        "plowshare-panels",
+        "standing-stones",
+        "briar-vines"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-23T23:17:57.521342+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:17:58.201969+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:17:58.889164+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:17:59.589749+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:18:00.289190+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:18:00.989853+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:18:01.707152+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:18:02.437708+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-23T23:17:57.521342+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "action": "continue",
+      "summary": "Full-width playable gap under a bent iron plowshare vault, with recessed facing stones, subtle teal spiral inlay and continuous wrapped vines.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:17:58.201969+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "action": "continue",
+      "summary": "Full-width playable gap under a bent iron plowshare vault, with recessed facing stones, subtle teal spiral inlay and continuous wrapped vines.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:17:58.889164+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "action": "continue",
+      "summary": "Full-width playable gap under a bent iron plowshare vault, with recessed facing stones, subtle teal spiral inlay and continuous wrapped vines.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:17:59.589749+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "action": "continue",
+      "summary": "Full-width playable gap under a bent iron plowshare vault, with recessed facing stones, subtle teal spiral inlay and continuous wrapped vines.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:18:00.289190+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "action": "continue",
+      "summary": "Full-width playable gap under a bent iron plowshare vault, with recessed facing stones, subtle teal spiral inlay and continuous wrapped vines.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:18:00.989853+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "action": "continue",
+      "summary": "Full-width playable gap under a bent iron plowshare vault, with recessed facing stones, subtle teal spiral inlay and continuous wrapped vines.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:18:01.707152+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "action": "continue",
+      "summary": "Full-width playable gap under a bent iron plowshare vault, with recessed facing stones, subtle teal spiral inlay and continuous wrapped vines.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:18:02.437708+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.86,
+        "formDetail": 0.81,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "obj_crop_circle_pit-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The gate occupies a broad arched span with an uninterrupted central opening and the two flanking glyph stones."
+        },
+        {
+          "id": "obj_crop_circle_pit-structure",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Rusted plates, three-rivet seams and wrapped thorn strands show depth through the diagonal and rear views."
+        },
+        {
+          "id": "obj_crop_circle_pit-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "Rust and charcoal dominate the shell, with gray slate and pale circular glyphs. Leaf sprays and relief simplify the initial sketch."
+        }
+      ],
+      "action": "continue",
+      "summary": "Full-width playable gap under a bent iron plowshare vault, with recessed facing stones, subtle teal spiral inlay and continuous wrapped vines.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 11500,
+    "maxDrawCalls": 5,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Crop Circle Pit Gateway curved rusted iron plowshare Roman arch claw spade plates heavy rivets spiral glyph standing slate double vine thorn leaf",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.shader-mapping-extrudegeometry-custom-bladesilhouette-profiles",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[7]",
+        "score": 4.101873035347,
+        "snippets": [
+          "... đẩy vào chiều sâu 3D với cạnh vát. Recognition cues: Blade shape that doesn't match a simple primitive — distinctive curved hook (Karambit), curved clip point (Bowie), or other custom silhouette Dấu hiệu nhận diện: Hình dạng lưỡi dao ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[7]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.description-feldman-method-description-analysis-stages",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.description_conventions[3]",
+        "score": 2.195677573938,
+        "snippets": [
+          "... has leaked into Interpretation/Judgment and should be rejected; Acceptable pointers are strictly visual: straight, curved, large, small, symmetric, textured Dấu hiệu nhận diện: Một mô tả dùng từ như 'đẹp' hay 'tinh tế' đã lấn sang giai ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.description_conventions[3]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "neutral": "Weathered rusty vault with warm slate standing stones and faint aqua engravings"
+  },
+  "proceduralFactory": {
+    "module": "objCropCirclePit.ts",
+    "exportFunction": "createCropPitGatewayModel",
+    "options": {
+      "variant": [
+        "neutral"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Concept reference of one original Harvest Valley fantasy orchard MOBA boss-pit gateway arch prop, fully isolated on perfectly plain pale neutral gray RGB 227 backdrop, entirely visible with broad margin and no terrain plane, no world setting. Orthographic product angle about 14 degrees azimuth and 14 degrees elevation. Strong broader-than-tall silhouette, world dimensions 12.0m wide, 4.0m deep, highest point 5.5m. A wide curved inverted-U agricultural gateway formed by 11 large overlapping curved rusted iron plowshare plates, softly broadened spade-shaped sections with thick beveled edge highlights and dark bolted iron seams, framing a large clear traversable opening about eight meters wide, dark umber brown, charcoal steel and warm rust patina. Its top crest smoothly arches in a round Roman segment with crooked handmade irregularity; several muted olive briar tendrils wind around its sides and outer crown, thick vines with a few real thorn tips and grounded, chunky dark green leaves. On each flanking foot an independent tall roughly hewn standing glyph slate stone about 2.5m high faces forward, engraved with one simple glowing muted aqua crop-circle spiral, with low broken footing stones that lie within the 4m depth footprint. Keep the enormous empty opening under the arch visible, no backdrop inside the opening, no doors or wires. Strong unified readable outlook for an isometric game camera, beautiful stylized painted texture and faceted rough slate, minimal moss. No low wall running across the opening, no props or floor beyond the feet, no humans, no text or icons.",
+    "alignedMaterialReference": "./obj_crop_circle_pit_aligned.jpg",
+    "reviewNotes": "The initial reference remains intact. The calibrated arch is taller across the center and simplified at the roots. The shape-registered generated second reference records the compatible stone and rust finish."
+  },
+  "geometryReview": {
+    "archSweep": {
+      "component": "Continuous under-arch iron web",
+      "measured": {
+        "sampledVertexCount": 49,
+        "planeNormal": [
+          -0.0,
+          0.0,
+          1.0
+        ],
+        "planarity": 1.0,
+        "maxOffPlaneDistance": 0.0,
+        "bendRadius": 4.994223,
+        "radiusSpread": 0.045691,
+        "radiusSpreadOverBendRadius": 0.00915,
+        "angularSpanDeg": 163.29,
+        "centreDistanceOverExtent": 0.35261,
+        "planarExtent": 9.66977,
+        "tubeRadius": {
+          "min": null,
+          "max": null,
+          "mean": null,
+          "bins": []
+        }
+      },
+      "evaluation": {
+        "failures": 0,
+        "checks": [
+          {
+            "check": "planeDetermined",
+            "value": 1.0,
+            "status": "pass",
+            "detail": "the sweep must actually determine a plane; a short sweep of a thick tube is a rod, whose two smaller covariance eigenvalues are both its cross-section, so any plane fitted through it is arbitrary"
+          },
+          {
+            "check": "angularSpan",
+            "value": 163.29,
+            "status": "pass",
+            "detail": "a hook must subtend at least 151 degrees at its fitted centre; a straight cone cannot"
+          },
+          {
+            "check": "centreDistance",
+            "value": 0.35261,
+            "status": "pass",
+            "detail": "the fitted centre must sit near the component, not be pushed far away to make a straight run look like a shallow arc"
+          },
+          {
+            "check": "bendRadius",
+            "value": 4.994223,
+            "status": "pass",
+            "detail": "measured bend radius must be within 0.9 of the reference-derived 4.6"
+          },
+          {
+            "check": "arcResidual",
+            "value": 0.00915,
+            "status": "pass",
+            "detail": "radial spread relative to the bend radius; a sweep that is not close to a circular arc will exceed this"
+          }
+        ]
+      },
+      "exitCode": 0
+    },
+    "traversalOpening": {
+      "samples": 245,
+      "widthMeters": 6.8,
+      "clearanceHeightFromMeters": 0.42,
+      "clearanceHeightToMeters": 2.2,
+      "testedDepthMeters": 5.2
+    }
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0203,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 27.71,
+          "perComponent": [
+            {
+              "componentId": "iron-web",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "plowshare-panels",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "seam-bands",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "footing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "standing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "glyph-spirals",
+              "deltaE": 27.71
+            },
+            {
+              "componentId": "briar-vines",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "woody-thorns",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "briar-leaves",
+              "deltaE": 8.18
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "6efbd05b312eab83",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0203,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 27.71,
+          "perComponent": [
+            {
+              "componentId": "iron-web",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "plowshare-panels",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "seam-bands",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "footing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "standing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "glyph-spirals",
+              "deltaE": 27.71
+            },
+            {
+              "componentId": "briar-vines",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "woody-thorns",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "briar-leaves",
+              "deltaE": 8.18
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "6efbd05b312eab83",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0203,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 27.71,
+          "perComponent": [
+            {
+              "componentId": "iron-web",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "plowshare-panels",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "seam-bands",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "footing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "standing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "glyph-spirals",
+              "deltaE": 27.71
+            },
+            {
+              "componentId": "briar-vines",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "woody-thorns",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "briar-leaves",
+              "deltaE": 8.18
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "6efbd05b312eab83",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\obj_crop_circle_pit\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0203,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.17,
+          "perComponent": [
+            {
+              "componentId": "iron-web",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "plowshare-panels",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "seam-bands",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "footing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "standing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "glyph-spirals",
+              "deltaE": 19.17
+            },
+            {
+              "componentId": "briar-vines",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "woody-thorns",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "briar-leaves",
+              "deltaE": 8.18
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired glyph spirals",
+          "mask": "Pale turquoise pixels in crops of both standing stone faces",
+          "medianRGB": [
+            [
+              123,
+              157,
+              143
+            ],
+            [
+              168,
+              210,
+              196
+            ]
+          ],
+          "sampleCounts": [
+            299,
+            429
+          ],
+          "deltaE": 19.17,
+          "limit": 20,
+          "wholeFrameDeltaE": 27.71
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "6efbd05b312eab83",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0203,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.17,
+          "perComponent": [
+            {
+              "componentId": "iron-web",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "plowshare-panels",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "seam-bands",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "footing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "standing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "glyph-spirals",
+              "deltaE": 19.17
+            },
+            {
+              "componentId": "briar-vines",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "woody-thorns",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "briar-leaves",
+              "deltaE": 8.18
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired glyph spirals",
+          "mask": "Pale turquoise pixels in crops of both standing stone faces",
+          "medianRGB": [
+            [
+              123,
+              157,
+              143
+            ],
+            [
+              168,
+              210,
+              196
+            ]
+          ],
+          "sampleCounts": [
+            299,
+            429
+          ],
+          "deltaE": 19.17,
+          "limit": 20,
+          "wholeFrameDeltaE": 27.71
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "6efbd05b312eab83",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0203,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.17,
+          "perComponent": [
+            {
+              "componentId": "iron-web",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "plowshare-panels",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "seam-bands",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "footing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "standing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "glyph-spirals",
+              "deltaE": 19.17
+            },
+            {
+              "componentId": "briar-vines",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "woody-thorns",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "briar-leaves",
+              "deltaE": 8.18
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired glyph spirals",
+          "mask": "Pale turquoise pixels in crops of both standing stone faces",
+          "medianRGB": [
+            [
+              123,
+              157,
+              143
+            ],
+            [
+              168,
+              210,
+              196
+            ]
+          ],
+          "sampleCounts": [
+            299,
+            429
+          ],
+          "deltaE": 19.17,
+          "limit": 20,
+          "wholeFrameDeltaE": 27.71
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "6efbd05b312eab83",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0203,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.17,
+          "perComponent": [
+            {
+              "componentId": "iron-web",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "plowshare-panels",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "seam-bands",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "footing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "standing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "glyph-spirals",
+              "deltaE": 19.17
+            },
+            {
+              "componentId": "briar-vines",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "woody-thorns",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "briar-leaves",
+              "deltaE": 8.18
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired glyph spirals",
+          "mask": "Pale turquoise pixels in crops of both standing stone faces",
+          "medianRGB": [
+            [
+              123,
+              157,
+              143
+            ],
+            [
+              168,
+              210,
+              196
+            ]
+          ],
+          "sampleCounts": [
+            299,
+            429
+          ],
+          "deltaE": 19.17,
+          "limit": 20,
+          "wholeFrameDeltaE": 27.71
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "6efbd05b312eab83",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.0203,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.17,
+          "perComponent": [
+            {
+              "componentId": "iron-web",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "plowshare-panels",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "seam-bands",
+              "deltaE": 4.64
+            },
+            {
+              "componentId": "footing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "standing-stones",
+              "deltaE": 12.51
+            },
+            {
+              "componentId": "glyph-spirals",
+              "deltaE": 19.17
+            },
+            {
+              "componentId": "briar-vines",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "woody-thorns",
+              "deltaE": 8.18
+            },
+            {
+              "componentId": "briar-leaves",
+              "deltaE": 8.18
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired glyph spirals",
+          "mask": "Pale turquoise pixels in crops of both standing stone faces",
+          "medianRGB": [
+            [
+              123,
+              157,
+              143
+            ],
+            [
+              168,
+              210,
+              196
+            ]
+          ],
+          "sampleCounts": [
+            299,
+            429
+          ],
+          "deltaE": 19.17,
+          "limit": 20,
+          "wholeFrameDeltaE": 27.71
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "6efbd05b312eab83",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "neutral",
+      "file": "../../../../tools/map_generation/harvest_valley/obj_crop_circle_pit.glb",
+      "meshCount": 4,
+      "triangleCount": 10604,
+      "sha256": "c6826e2b41eebf9c40c04349beaa56eee407d5003dcc72823cf045c8f0db0ced"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      12,
+      5.5,
+      4
+    ],
+    "palette": {
+      "silhouetteIoU": 0.9607,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.0203,
+      "colorDelta": {
+        "checked": 9,
+        "maxDeltaE": 19.17,
+        "perComponent": [
+          {
+            "componentId": "iron-web",
+            "deltaE": 4.64
+          },
+          {
+            "componentId": "plowshare-panels",
+            "deltaE": 4.64
+          },
+          {
+            "componentId": "seam-bands",
+            "deltaE": 4.64
+          },
+          {
+            "componentId": "footing-stones",
+            "deltaE": 12.51
+          },
+          {
+            "componentId": "standing-stones",
+            "deltaE": 12.51
+          },
+          {
+            "componentId": "glyph-spirals",
+            "deltaE": 19.17
+          },
+          {
+            "componentId": "briar-vines",
+            "deltaE": 8.18
+          },
+          {
+            "componentId": "woody-thorns",
+            "deltaE": 8.18
+          },
+          {
+            "componentId": "briar-leaves",
+            "deltaE": 8.18
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "component": "paired glyph spirals",
+        "mask": "Pale turquoise pixels in crops of both standing stone faces",
+        "medianRGB": [
+          [
+            123,
+            157,
+            143
+          ],
+          [
+            168,
+            210,
+            196
+          ]
+        ],
+        "sampleCounts": [
+          299,
+          429
+        ],
+        "deltaE": 19.17,
+        "limit": 20,
+        "wholeFrameDeltaE": 27.71
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The static pale glyph inlay is included on each side. The optional idle glyph pulse was kept static."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "targetName": "Lily’s Carrot Shot",
+  "targetId": "projectile_lily_q",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/lily/lily_front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      0.42,
+      0.42,
+      1.72
+    ],
+    "features": [
+      "large warm carrot head",
+      "cedar shaft",
+      "three leaf fletches"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/lily/lily_front.jpg",
+      "notes": "Carrot quiver detail and its leather-and-leaf construction."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "head",
+      "primitive": "lathe",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "A tapered carrot head provides the leading silhouette.",
+      "level": "macro"
+    },
+    {
+      "id": "shaft",
+      "primitive": "cylinder",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A cedar shaft overlaps the carrot head.",
+      "level": "meso"
+    },
+    {
+      "id": "fletching",
+      "primitive": "curve-sweep",
+      "topologyClass": "open-shell",
+      "topologyRationale": "Leaf blades fan out from the rear of the shaft.",
+      "level": "meso",
+      "material": "leaf"
+    }
+  ],
+  "materials": [
+    {
+      "id": "base",
+      "name": "Vegetal and leather finish",
+      "baseColor": "#a7653b",
+      "roughness": 0.82,
+      "metalness": 0
+    },
+    {
+      "id": "leaf",
+      "name": "Carrot greens",
+      "baseColor": "#688635",
+      "roughness": 0.82,
+      "metalness": 0,
+      "doubleSided": true
+    }
+  ],
+  "proceduralStrategy": [
+    "large warm carrot head",
+    "cedar shaft",
+    "three leaf fletches"
+  ],
+  "assumptions": [
+    "+Z points toward the tip. Q keeps one mesh throughout flight, with any distance buildup shown by a trail."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_lily_q.glb"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "targetName": "Lily’s Burrow Trap",
+  "targetId": "gear_lily_burrow_trap",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/lily/lily_front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      0.67,
+      0.32,
+      0.67
+    ],
+    "features": [
+      "three curved green bramble jaws",
+      "inward facing thorns",
+      "soil-level carrot crown"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/lily/lily_front.jpg",
+      "notes": "Lily’s sheet supplies the palette and motifs for this newly designed asset."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "jaws",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Three curved briars surround the center in plan view.",
+      "level": "macro"
+    },
+    {
+      "id": "thorns",
+      "primitive": "cone",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Inward pointing thorns rise from the upper faces of the jaws.",
+      "level": "meso"
+    },
+    {
+      "id": "carrot",
+      "primitive": "lathe",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "A small carrot crown extends above the soil plane.",
+      "level": "meso"
+    }
+  ],
+  "materials": [
+    {
+      "id": "base",
+      "name": "Vegetal and leather finish",
+      "baseColor": "#a7653b",
+      "roughness": 0.82,
+      "metalness": 0
+    }
+  ],
+  "proceduralStrategy": [
+    "three curved green bramble jaws",
+    "inward facing thorns",
+    "soil-level carrot crown"
+  ],
+  "assumptions": [
+    "The pivot is on the soil plane. The reveal state and hitbox are owned by gameplay."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "gear_lily_burrow_trap.glb"
+    }
+  ]
+}

@@ -1,0 +1,724 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Bandit pitchfork",
+  "targetId": "weapon_scarecrow_bandit_pitchfork",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Create a landscape production turnaround sheet for this single original Harvest Valley storybook fantasy-farm MOBA asset. Three equally spaced orthographic views of the identical object: front on the left, exact side in the middle, back on the right. Identical scale and colors across views, generous margins, whole silhouettes visible. Stylized chunky carved 3D game art with broad hand-painted color blocks, soft even studio lighting, solid light warm-gray background. No captions, logos, people, extra items, scenery, separate detail cutouts, or effect trails. A rustic two-prong farm pitchfork with a weathered ash shaft, flared iron ferrule, oxidized blunt tines and faded russet cloth grips. Show a clearly two-tined head including open space in between, with the long shaft held vertical."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Primary grip centered at origin, tines toward +Y.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "Long weathered ash shaft with two russet windings, a flared ferrule and two oxided tines.",
+    "dimensionsMeters": [
+      0.24,
+      1.21,
+      0.1
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Long weathered ash shaft with two russet windings, a flared ferrule and two oxided tines.",
+      "Tapered wooden haft with rounded butt",
+      "Two spaced russet bindings",
+      "Two-rivet flared iron socket",
+      "Two blunt, tapering curved iron tines with a large open U",
+      "Keep all declared attachment anchors as named transform nodes."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "shaft",
+        "name": "Shaft",
+        "required": true,
+        "qualityCriteria": [
+          "Tapered wooden haft with rounded butt"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "grip_wrap",
+        "name": "Grip wrap",
+        "required": true,
+        "qualityCriteria": [
+          "Two spaced russet bindings"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "ferrule",
+        "name": "Ferrule",
+        "required": true,
+        "qualityCriteria": [
+          "Two-rivet flared iron socket"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "pitchfork_head",
+        "name": "Pitchfork head",
+        "required": true,
+        "qualityCriteria": [
+          "Two blunt, tapering curved iron tines with a large open U"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "shaft",
+      "level": "macro",
+      "role": "Tapered wooden haft with rounded butt",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tapered wooden haft with rounded butt.",
+      "localFeatures": [
+        {
+          "id": "shaft_detail_1",
+          "description": "hauling-length straight grain"
+        },
+        {
+          "id": "shaft_detail_2",
+          "description": "rounded ash butt"
+        }
+      ],
+      "material": "weathered_ash",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(140, 105, 69, 1)",
+        "secondaryAlbedo": "rgba(140, 105, 69, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "grip_wrap",
+      "level": "macro",
+      "role": "Two spaced russet bindings",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Two spaced russet bindings.",
+      "localFeatures": [
+        {
+          "id": "grip_wrap_detail_1",
+          "description": "russet crossing bindings"
+        },
+        {
+          "id": "grip_wrap_detail_2",
+          "description": "lower secondary binding"
+        }
+      ],
+      "material": "russet_cloth",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(144, 77, 54, 1)",
+        "secondaryAlbedo": "rgba(144, 77, 54, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "ferrule",
+      "level": "macro",
+      "role": "Two-rivet flared iron socket",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two-rivet flared iron socket.",
+      "localFeatures": [
+        {
+          "id": "ferrule_detail_1",
+          "description": "flare at the fork"
+        },
+        {
+          "id": "ferrule_detail_2",
+          "description": "narrow waist"
+        },
+        {
+          "id": "ferrule_detail_3",
+          "description": "two oxidized studs"
+        }
+      ],
+      "material": "patinated_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(112, 100, 88, 1)",
+        "secondaryAlbedo": "rgba(146, 99, 72, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "pitchfork_head",
+      "level": "macro",
+      "role": "Two blunt, tapering curved iron tines with a large open U",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Two blunt, tapering curved iron tines with a large open U.",
+      "localFeatures": [
+        {
+          "id": "pitchfork_head_detail_1",
+          "description": "two horns"
+        },
+        {
+          "id": "pitchfork_head_detail_2",
+          "description": "clear U-shaped gap"
+        },
+        {
+          "id": "pitchfork_head_detail_3",
+          "description": "forged curving tips"
+        }
+      ],
+      "material": "patinated_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(112, 100, 88, 1)",
+        "secondaryAlbedo": "rgba(112, 100, 88, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability.",
+    "The small bandit uses a shorter haft with the same head design."
+  ],
+  "anchors": [
+    "grip_anchor",
+    "support_grip_anchor"
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "weapon_scarecrow_bandit_pitchfork.glb"
+    },
+    {
+      "variant": "small",
+      "file": "weapon_scarecrow_bandit_pitchfork_small.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "weathered_ash",
+      "name": "Weathered ash",
+      "type": "standard",
+      "baseColor": "#8c6945",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#8c6945",
+          "#904d36",
+          "#706458",
+          "#926348"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "russet_cloth",
+      "name": "Russet cloth",
+      "type": "standard",
+      "baseColor": "#904d36",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "patinated_iron",
+      "name": "Patinated iron",
+      "type": "standard",
+      "baseColor": "#706458",
+      "roughness": {
+        "base": 0.82
+      },
+      "metalness": 0.25
+    },
+    {
+      "id": "iron_oxide",
+      "name": "Iron oxide",
+      "type": "standard",
+      "baseColor": "#926348",
+      "roughness": {
+        "base": 0.63
+      },
+      "metalness": 0.3
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Bandit pitchfork",
+      "formLanguage": [
+        "hard-surface",
+        "carved"
+      ],
+      "structureKind": [
+        "compound object",
+        "articulated assembly"
+      ],
+      "motionPotential": [
+        "whole-object transform",
+        "part transform"
+      ],
+      "materialFamilies": [
+        "wood",
+        "cloth",
+        "metal"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 2
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "microFeatureGroups": 10,
+        "materialLayers": 4
+      },
+      "reasoning": [
+        "Long weathered ash shaft with two russet windings, a flared ferrule and two oxided tines."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "shaft_detail_1",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "shaft_detail_1"
+          }
+        },
+        {
+          "id": "shaft_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "shaft_detail_2"
+          }
+        },
+        {
+          "id": "grip_wrap_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "grip_wrap_detail_1"
+          }
+        },
+        {
+          "id": "grip_wrap_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "grip_wrap_detail_2"
+          }
+        },
+        {
+          "id": "ferrule_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "ferrule_detail_1"
+          }
+        },
+        {
+          "id": "ferrule_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "ferrule_detail_2"
+          }
+        },
+        {
+          "id": "ferrule_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "ferrule_detail_3"
+          }
+        },
+        {
+          "id": "pitchfork_head_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "pitchfork_head_detail_1"
+          }
+        },
+        {
+          "id": "pitchfork_head_detail_2",
+          "kind": "hole",
+          "mapsTo": {
+            "ref": "pitchfork_head_detail_2"
+          }
+        },
+        {
+          "id": "pitchfork_head_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "pitchfork_head_detail_3"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "Long weathered ash shaft with two russet windings, a flared ferrule and two oxided tines.",
+      "Primary grip centered at origin, tines toward +Y."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "shaft",
+      "name": "Tapered wooden haft with rounded butt",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "shaft"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "grip_wrap",
+      "name": "Two spaced russet bindings",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "grip_wrap"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "ferrule",
+      "name": "Two-rivet flared iron socket",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "ferrule"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "pitchfork_head",
+      "name": "Two blunt, tapering curved iron tines with a large open U",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "pitchfork_head"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "pitchfork_head"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "pitchfork_head"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "pitchfork_head"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "pitchfork_head"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "pitchfork_head"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "pitchfork_head"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "pitchfork_head"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "shaft",
+        "grip_wrap",
+        "ferrule",
+        "pitchfork_head"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Editable rigid assembly for character attachment",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "weapon_scarecrow_bandit_pitchfork",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Primary grip centered at origin, tines toward +Y.",
+      "Keep declared anchors as named transforms."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build shaft with lathe geometry and assign separately named surfaces.",
+    "Build grip wrap with curve-sweep geometry and assign separately named surfaces.",
+    "Build ferrule with lathe geometry and assign separately named surfaces.",
+    "Build pitchfork head with tapered-sweep geometry and assign separately named surfaces."
+  ]
+}

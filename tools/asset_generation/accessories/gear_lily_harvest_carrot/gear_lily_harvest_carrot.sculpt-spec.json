@@ -1,0 +1,85 @@
+{
+  "targetName": "Lily’s wild harvest carrot",
+  "targetId": "gear_lily_harvest_carrot",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/lily/lily_front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      0.46,
+      1.12,
+      0.46
+    ],
+    "features": [
+      "tapered orange root",
+      "staggered shallow scars",
+      "upright green crown"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/lily/lily_front.jpg",
+      "notes": "Carrot quiver detail and its leather-and-leaf construction."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "root",
+      "primitive": "lathe",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "The tapered root silhouette comes from the quiver carrots.",
+      "level": "macro"
+    },
+    {
+      "id": "leaflets",
+      "primitive": "curve-sweep",
+      "topologyClass": "open-shell",
+      "topologyRationale": "Thin serrated leaves fan from the crown.",
+      "level": "meso",
+      "material": "leaf"
+    }
+  ],
+  "materials": [
+    {
+      "id": "base",
+      "name": "Vegetal and leather finish",
+      "baseColor": "#a7653b",
+      "roughness": 0.82,
+      "metalness": 0
+    },
+    {
+      "id": "leaf",
+      "name": "Carrot greens",
+      "baseColor": "#688635",
+      "roughness": 0.82,
+      "metalness": 0,
+      "doubleSided": true
+    }
+  ],
+  "proceduralStrategy": [
+    "tapered orange root",
+    "staggered shallow scars",
+    "upright green crown"
+  ],
+  "assumptions": [
+    "The origin is at the center of the carrot root. +Y points toward the leaves."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "gear_lily_harvest_carrot.glb"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "targetName": "Lily’s Global Carrot Barrage",
+  "targetId": "projectile_lily_r",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/lily/lily_front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      0.86,
+      0.86,
+      2.95
+    ],
+    "features": [
+      "oversized tapered amber carrot",
+      "wide green crown",
+      "low emissive orange body"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/lily/lily_front.jpg",
+      "notes": "Carrot quiver detail and its leather-and-leaf construction."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "root",
+      "primitive": "lathe",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "The revolved body widens from the pointed nose to the shoulder.",
+      "level": "macro"
+    },
+    {
+      "id": "crown",
+      "primitive": "curve-sweep",
+      "topologyClass": "open-shell",
+      "topologyRationale": "Six leaflets fan out behind the carrot.",
+      "level": "meso",
+      "material": "leaf"
+    }
+  ],
+  "materials": [
+    {
+      "id": "base",
+      "name": "Vegetal and leather finish",
+      "baseColor": "#a7653b",
+      "roughness": 0.82,
+      "metalness": 0
+    },
+    {
+      "id": "leaf",
+      "name": "Carrot greens",
+      "baseColor": "#688635",
+      "roughness": 0.82,
+      "metalness": 0,
+      "doubleSided": true
+    }
+  ],
+  "proceduralStrategy": [
+    "oversized tapered amber carrot",
+    "wide green crown",
+    "low emissive orange body"
+  ],
+  "assumptions": [
+    "+Z points toward the tip. The asset represents the projectile in flight."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_lily_r.glb"
+    }
+  ]
+}

@@ -1,0 +1,4796 @@
+{
+  "targetName": "Blue Barn with Waterwheel",
+  "targetId": "bg_blue_barn_waterwheel",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./bg_blue_barn_waterwheel.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 27,
+      "pitch": 9,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Blue Barn with Waterwheel",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "stone",
+        "wood",
+        "unknown"
+      ],
+      "notes": "A complete barn with broad cool stone foot, high triangular gables, blue tiled slopes, cyan windows and large side rotating wooden millwheel."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 6,
+        "mesoComponents": 5,
+        "microFeatureGroups": 11,
+        "materialLayers": 5,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Keep the tall blue gable house with a complete roof and an independently mounted 5.5m wooden waterwheel on the side.",
+        "Show spaced spokes and buckets, braced barn doors, window sills, timber uprights and rough masonry.",
+        "Follow the blue-gray shingle and blue plank color contrast with weathered oak and bright cyan window panes."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A complete barn with broad cool stone foot, high triangular gables, blue tiled slopes, cyan windows and large side rotating wooden millwheel."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "mossy-foundation-stone-asters",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "mossy-foundation-stone-asters"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Complete plinth with staggered stonework and narrow moss-toned mortar",
+          "confidence": 0.9
+        },
+        {
+          "id": "painted-barn-siding-painted-boards",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "painted-barn-siding-painted-boards"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Visible blue-slate timber boards surround a closed barn body",
+          "confidence": 0.9
+        },
+        {
+          "id": "gable-infill-triangular-infill",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "gable-infill-triangular-infill"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Front and back gables use sloped blue board infill",
+          "confidence": 0.9
+        },
+        {
+          "id": "exposed-timbers-oak-beams",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "exposed-timbers-oak-beams"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Visible gray-brown framing across corners, diagonal braces and roof trusses",
+          "confidence": 0.9
+        },
+        {
+          "id": "blue-shingle-roof-overlap-shingles",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "blue-shingle-roof-overlap-shingles"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Beveled shingle courses and a single roof ridge maintain the steep silhouette",
+          "confidence": 0.9
+        },
+        {
+          "id": "double-doors-door-crosses",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "double-doors-door-crosses"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Strong diagonal braces cross the blue door faces under the oak tie beam",
+          "confidence": 0.9
+        },
+        {
+          "id": "cyan-windows-four-lights",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "cyan-windows-four-lights"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "A large cyan loft window and several small side panes read from distance",
+          "confidence": 0.9
+        },
+        {
+          "id": "wheel-bearing-frame-fixed-bearing",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "wheel-bearing-frame-fixed-bearing"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "The external axle, fixed masonry piers and jointed wood bearing do not rotate",
+          "confidence": 0.9
+        },
+        {
+          "id": "wheel-rims-rims",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "wheel-rims-rims"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two wide wooden rims form the sides of the deep millwheel",
+          "confidence": 0.9
+        },
+        {
+          "id": "wheel-spokes-drive-spokes",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "wheel-spokes-drive-spokes"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Eight joined spoke timbers and axle hub leave open see-through gaps",
+          "confidence": 0.9
+        },
+        {
+          "id": "mill-paddles-moving-paddles",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "mill-paddles-moving-paddles"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Eighteen solid timber buckets rotate between the two rims",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./bg_blue_barn_waterwheel.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Keep the tall blue gable house with a complete roof and an independently mounted 5.5m wooden waterwheel on the side.",
+      "Show spaced spokes and buckets, braced barn doors, window sills, timber uprights and rough masonry.",
+      "Follow the blue-gray shingle and blue plank color contrast with weathered oak and bright cyan window panes."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the tall blue gable house with a complete roof and an independently mounted 5.5m wooden waterwheel on the side."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Show spaced spokes and buckets, braced barn doors, window sills, timber uprights and rough masonry."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Follow the blue-gray shingle and blue plank color contrast with weathered oak and bright cyan window panes."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Keep the tall blue gable house with a complete roof and an independently mounted 5.5m wooden waterwheel on the side.",
+      "Show spaced spokes and buckets, braced barn doors, window sills, timber uprights and rough masonry.",
+      "Follow the blue-gray shingle and blue plank color contrast with weathered oak and bright cyan window panes."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "bg_blue_barn_waterwheel-silhouette",
+      "name": "Keep the tall blue gable house with a complete roof and an independently mounted 5.5m wooden waterwheel on the side.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "bg_blue_barn_waterwheel-structure",
+      "name": "Show spaced spokes and buckets, braced barn doors, window sills, timber uprights and rough masonry.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "bg_blue_barn_waterwheel-finish",
+      "name": "Follow the blue-gray shingle and blue plank color contrast with weathered oak and bright cyan window panes.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "Idle continuously rotates the wood rim, spokes and paddles around their independent axle. The barn and the outside bearing support stay fixed."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [12, 10.5, 9]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A complete barn with broad cool stone foot, high triangular gables, blue tiled slopes, cyan windows and large side rotating wooden millwheel.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Open gaps between the spokes, and clearance between the rotating wheel and the barn and fixed support."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Keep the tall blue gable house with a complete roof and an independently mounted 5.5m wooden waterwheel on the side.",
+        "Show spaced spokes and buckets, braced barn doors, window sills, timber uprights and rough masonry.",
+        "Follow the blue-gray shingle and blue plank color contrast with weathered oak and bright cyan window panes."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "mossy-foundation",
+      "name": "Mossy stone foundation",
+      "level": "macro",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Complete plinth with staggered stonework and narrow moss-toned mortar",
+      "geometryDescriptor": {
+        "topologyIntent": "Complete plinth with staggered stonework and narrow moss-toned mortar",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 8,
+        "height": 1.05,
+        "depth": 8.52,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.52,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            8,
+            1.05,
+            8.52
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "mossy-foundation",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "mossy-foundation-stone-asters",
+          "kind": "seam",
+          "description": "Complete plinth with staggered stonework and narrow moss-toned mortar",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(83,101,110,1)",
+        "secondaryAlbedo": "rgba(113,127,129,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "mossy-foundation"
+      }
+    },
+    {
+      "id": "painted-barn-siding",
+      "name": "Blue planked main barn",
+      "level": "macro",
+      "role": "body",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Visible blue-slate timber boards surround a closed barn body",
+      "geometryDescriptor": {
+        "topologyIntent": "Visible blue-slate timber boards surround a closed barn body",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 7.92,
+        "height": 3.83,
+        "depth": 8.28,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.84,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            7.92,
+            3.83,
+            8.28
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "painted-barn-siding",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "painted-barn-siding-painted-boards",
+          "kind": "seam",
+          "description": "Visible blue-slate timber boards surround a closed barn body",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(57,77,106,1)",
+        "secondaryAlbedo": "rgba(105,93,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "painted-barn-siding"
+      }
+    },
+    {
+      "id": "gable-infill",
+      "name": "Blue steep triangular gables",
+      "level": "macro",
+      "role": "roof support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Front and back gables use sloped blue board infill",
+      "geometryDescriptor": {
+        "topologyIntent": "Front and back gables use sloped blue board infill",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 8.2,
+        "height": 5.7,
+        "depth": 8.5,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          7.42,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            8.2,
+            5.7,
+            8.5
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "gable-infill",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "gable-infill-triangular-infill",
+          "kind": "contour",
+          "description": "Front and back gables use sloped blue board infill",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(57,77,106,1)",
+        "secondaryAlbedo": "rgba(105,93,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "gable-infill"
+      }
+    },
+    {
+      "id": "exposed-timbers",
+      "name": "Weathered frame rafters",
+      "level": "meso",
+      "role": "frames",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Visible gray-brown framing across corners, diagonal braces and roof trusses",
+      "geometryDescriptor": {
+        "topologyIntent": "Visible gray-brown framing across corners, diagonal braces and roof trusses",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 8.3,
+        "height": 9.14,
+        "depth": 8.7,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          4.71,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            8.3,
+            9.14,
+            8.7
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "exposed-timbers",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "exposed-timbers-oak-beams",
+          "kind": "bevel",
+          "description": "Visible gray-brown framing across corners, diagonal braces and roof trusses",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(57,77,106,1)",
+        "secondaryAlbedo": "rgba(105,93,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "exposed-timbers"
+      }
+    },
+    {
+      "id": "blue-shingle-roof",
+      "name": "Steep indigo shingle roof",
+      "level": "macro",
+      "role": "cover",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Beveled shingle courses and a single roof ridge maintain the steep silhouette",
+      "geometryDescriptor": {
+        "topologyIntent": "Beveled shingle courses and a single roof ridge maintain the steep silhouette",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 8.77,
+        "height": 5.66,
+        "depth": 9,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          7.71,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            8.77,
+            5.66,
+            9
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "blue-shingle-roof",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "roof",
+      "materialLayers": [
+        "roof"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "blue-shingle-roof-overlap-shingles",
+          "kind": "seam",
+          "description": "Beveled shingle courses and a single roof ridge maintain the steep silhouette",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(60,90,123,1)",
+        "secondaryAlbedo": "rgba(78,108,143,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "blue-shingle-roof"
+      }
+    },
+    {
+      "id": "double-doors",
+      "name": "Cross-braced barn doors",
+      "level": "meso",
+      "role": "entrance",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Strong diagonal braces cross the blue door faces under the oak tie beam",
+      "geometryDescriptor": {
+        "topologyIntent": "Strong diagonal braces cross the blue door faces under the oak tie beam",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.5,
+        "height": 3.12,
+        "depth": 0.36,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.65,
+          4.32
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.5,
+            3.12,
+            0.36
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "double-doors",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "double-doors-door-crosses",
+          "kind": "ridge",
+          "description": "Strong diagonal braces cross the blue door faces under the oak tie beam",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(57,77,106,1)",
+        "secondaryAlbedo": "rgba(105,93,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "double-doors"
+      }
+    },
+    {
+      "id": "cyan-windows",
+      "name": "Blue loft glazing and smaller windows",
+      "level": "meso",
+      "role": "lights",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A large cyan loft window and several small side panes read from distance",
+      "geometryDescriptor": {
+        "topologyIntent": "A large cyan loft window and several small side panes read from distance",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 8.37,
+        "height": 6.4,
+        "depth": 8.62,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          4.52,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            8.37,
+            6.4,
+            8.62
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "cyan-windows",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "glass",
+      "materialLayers": [
+        "glass"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "cyan-windows-four-lights",
+          "kind": "bevel",
+          "description": "A large cyan loft window and several small side panes read from distance",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(37,191,216,1)",
+        "secondaryAlbedo": "rgba(92,226,241,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "cyan-windows"
+      }
+    },
+    {
+      "id": "wheel-bearing-frame",
+      "name": "Masonry and fixed axle support",
+      "level": "macro",
+      "role": "mechanic",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The external axle, fixed masonry piers and jointed wood bearing do not rotate",
+      "geometryDescriptor": {
+        "topologyIntent": "The external axle, fixed masonry piers and jointed wood bearing do not rotate",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.84,
+        "height": 3.23,
+        "depth": 1.53,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          5.17,
+          1.53,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.84,
+            3.23,
+            1.53
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "wheel-bearing-frame",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "wheel-bearing-frame-fixed-bearing",
+          "kind": "seam",
+          "description": "The external axle, fixed masonry piers and jointed wood bearing do not rotate",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(57,77,106,1)",
+        "secondaryAlbedo": "rgba(105,93,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "wheel-bearing-frame"
+      }
+    },
+    {
+      "id": "wheel-rims",
+      "name": "Wide circular wheel rims",
+      "level": "macro",
+      "role": "animation",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two wide wooden rims form the sides of the deep millwheel",
+      "geometryDescriptor": {
+        "topologyIntent": "Two wide wooden rims form the sides of the deep millwheel",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.5,
+        "height": 5.5,
+        "depth": 5.5,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          4.42,
+          3.13,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "Rotating wheel rims on independent fixed steel axle",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.5,
+            5.5,
+            5.5
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "wheel-rims",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wheel",
+      "materialLayers": [
+        "wheel"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "wheel-rims-rims",
+          "kind": "contour",
+          "description": "Two wide wooden rims form the sides of the deep millwheel",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,89,72,1)",
+        "secondaryAlbedo": "rgba(139,110,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "wheel-rims"
+      }
+    },
+    {
+      "id": "wheel-spokes",
+      "name": "Broad spokes and concentric hub",
+      "level": "meso",
+      "role": "animation",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Eight joined spoke timbers and axle hub leave open see-through gaps",
+      "geometryDescriptor": {
+        "topologyIntent": "Eight joined spoke timbers and axle hub leave open see-through gaps",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.42,
+        "height": 5.05,
+        "depth": 5.05,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          4.42,
+          3.13,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.42,
+            5.05,
+            5.05
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "wheel-spokes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wheel",
+      "materialLayers": [
+        "wheel"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "wheel-spokes-drive-spokes",
+          "kind": "ridge",
+          "description": "Eight joined spoke timbers and axle hub leave open see-through gaps",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,89,72,1)",
+        "secondaryAlbedo": "rgba(139,110,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "wheel-spokes"
+      }
+    },
+    {
+      "id": "mill-paddles",
+      "name": "Wide squared mill wheel scoops",
+      "level": "meso",
+      "role": "animation",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Eighteen solid timber buckets rotate between the two rims",
+      "geometryDescriptor": {
+        "topologyIntent": "Eighteen solid timber buckets rotate between the two rims",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.16,
+        "height": 5.17,
+        "depth": 5.17,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          4.42,
+          3.13,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.16,
+            5.17,
+            5.17
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "mill-paddles",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wheel",
+      "materialLayers": [
+        "wheel"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "mill-paddles-moving-paddles",
+          "kind": "ridge",
+          "description": "Eighteen solid timber buckets rotate between the two rims",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,89,72,1)",
+        "secondaryAlbedo": "rgba(139,110,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "mill-paddles"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "stone",
+      "name": "Cool foundation ashlar",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#53656e",
+      "color": "#53656e",
+      "albedo": {
+        "dominant": "#53656e",
+        "secondary": [
+          "#717f81"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#53656e",
+          "#717f81"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "stone-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "wood",
+      "name": "Moonlit blue siding and wood",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#394d6a",
+      "color": "#394d6a",
+      "albedo": {
+        "dominant": "#394d6a",
+        "secondary": [
+          "#695d52"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#394d6a",
+          "#695d52"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "roof",
+      "name": "Indigo roof shingles",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#3c5a7b",
+      "color": "#3c5a7b",
+      "albedo": {
+        "dominant": "#3c5a7b",
+        "secondary": [
+          "#4e6c8f"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#3c5a7b",
+          "#4e6c8f"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "roof-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "glass",
+      "name": "Blue-cyan glazing",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#25bfd8",
+      "color": "#25bfd8",
+      "albedo": {
+        "dominant": "#25bfd8",
+        "secondary": [
+          "#5ce2f1"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#25bfd8",
+          "#5ce2f1"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "glass-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "wheel",
+      "name": "Brown-gray millwheel timbers",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#675948",
+      "color": "#675948",
+      "albedo": {
+        "dominant": "#675948",
+        "secondary": [
+          "#8b6e52"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#675948",
+          "#8b6e52"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wheel-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "gable-boards",
+      "name": "Broad blue side and tapered gable slats",
+      "count": 4,
+      "elementComponentIds": [
+        "painted-barn-siding"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "roof-courses",
+      "name": "Seven overlapping navy shingle courses per slope",
+      "count": 4,
+      "elementComponentIds": [
+        "blue-shingle-roof"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "wheel-buckets",
+      "name": "Eighteen identical broad paddles at regular intervals",
+      "count": 4,
+      "elementComponentIds": [
+        "mill-paddles"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "mossy-foundation",
+        "painted-barn-siding",
+        "gable-infill",
+        "blue-shingle-roof",
+        "wheel-bearing-frame",
+        "wheel-rims"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-23T23:38:49.326117+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:38:50.004465+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:38:50.687695+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:38:51.371978+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:38:52.075831+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:38:52.770747+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:38:53.480684+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T23:38:54.182233+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-23T23:38:49.326117+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "action": "continue",
+      "summary": "Closed blue-gray timber barn with roof laps and an independently rotating side wheel of fixed diameter.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:38:50.004465+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "action": "continue",
+      "summary": "Closed blue-gray timber barn with roof laps and an independently rotating side wheel of fixed diameter.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:38:50.687695+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "action": "continue",
+      "summary": "Closed blue-gray timber barn with roof laps and an independently rotating side wheel of fixed diameter.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:38:51.371978+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "action": "continue",
+      "summary": "Closed blue-gray timber barn with roof laps and an independently rotating side wheel of fixed diameter.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:38:52.075831+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "action": "continue",
+      "summary": "Closed blue-gray timber barn with roof laps and an independently rotating side wheel of fixed diameter.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:38:52.770747+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "action": "continue",
+      "summary": "Closed blue-gray timber barn with roof laps and an independently rotating side wheel of fixed diameter.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:38:53.480684+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "action": "continue",
+      "summary": "Closed blue-gray timber barn with roof laps and an independently rotating side wheel of fixed diameter.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T23:38:54.182233+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.88,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "bg_blue_barn_waterwheel-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The roof retains twin steep gables and the big open millwheel projects independently of the barn wall."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "The four-light window, crossed doors, planked side walls and wheel paddles remain readable from open angles."
+        },
+        {
+          "id": "bg_blue_barn_waterwheel-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The moonlit blue roof and siding are darker than the cyan lighting and warm timber trim. The roofing chips and fascia are simplified."
+        }
+      ],
+      "action": "continue",
+      "summary": "Closed blue-gray timber barn with roof laps and an independently rotating side wheel of fixed diameter.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 11500,
+    "maxDrawCalls": 5,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Blue Barn with Waterwheel moonlit timber frame blue slate gable roof mossy gray stone base cyan windows barn doors rotating wooden waterwheel side axle eight spokes",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-metalness",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[0]",
+        "score": 7.761797852348,
+        "snippets": [
+          "... dẫn điện (1.0); giá trị trung gian là pha trộn tuyến tính. Recognition cues: Metallic surfaces tint their reflections with the base color at grazing angles instead of showing white specular highlights; CS2 specifically uses a strict ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[0]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-clearcoat",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[4]",
+        "score": 4.121101481727,
+        "snippets": [
+          "Secondary reflective coating layer on top of the base material, simulating varnish, lacquer, or automotive paint. Lớp phủ phản xạ thứ cấp nằm trên vật liệu nền, mô phỏng vecni, sơn mài hoặc sơn xe hơi. Recognition cues: A distinct, sharp ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[4]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-boxgeometry-slides-receivers-grips",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[5]",
+        "score": 3.982060806801,
+        "snippets": [
+          "... các cụm lắp ráp hình chữ nhật/khối. Recognition cues: Flat-faced, roughly rectangular volume (pistol slide, receiver/frame, grip, panel) Dấu hiệu nhận diện: Khối gần chữ nhật với các mặt phẳng (khóa nòng súng lục, thân/khung súng, tay ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[5]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "blue": "Moonlit blue farmstead with cyan windows and a continuously turning side waterwheel"
+  },
+  "proceduralFactory": {
+    "module": "bgBlueBarnWaterwheel.ts",
+    "exportFunction": "createBlueBarnWaterwheelModel",
+    "options": {
+      "variant": [
+        "blue"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169",
+    "animationClips": [
+      {
+        "name": "idle",
+        "durationSeconds": 12,
+        "binding": "BarnWaterwheel",
+        "tracks": [
+          "quaternion"
+        ]
+      }
+    ]
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "One original Harvest Valley blue faction moonlit farm barn with a rotating waterwheel game asset, object isolated against a uniform pale neutral gray RGB 227 backdrop with margins and no ground shadows or other scenery. Orthographic front three-quarter view at about 22 degrees azimuth and 16 degrees elevation. Whole world footprint including wheel is 12.0 meters wide, 9.0m deep and 10.5m tall at the gable. Broad compact barn main rectangular mass, low 1m bluish-gray stone plinth with cool moss, rustic indigo gray plank siding and dark gray-brown heavy timber braces, distinctive high steep blue gray shingled gable roof, front and back gable slopes across the width, no tower or chimney. Large front symmetrical barn double doors inset beneath cross bracing, bold square bright cyan loft window in the gable and two small cyan side windows. To the viewer’s right, a solid side attachment holds a single huge wooden waterwheel, exactly 5.5m in diameter, centered at 3.05m height and facing toward the camera on a visible central shaft. Wheel recognizable from a distance with wide aged wooden circumference, eight thick spokes, dark iron bolts, thick evenly spaced spill paddles and clear see-through gaps. The waterwheel stands free of the wall and must look able to rotate independently. No water plane, channel, signs, figures, background buildings, or text. Coherent visibly solid 3D barn structure, weathered stylized hand-painted slate-blue tiles and warm grain timber, cool environment art with restrained turquoise light. Preserve a big simple silhouette for a background landmark. All forms fully visible with clean backdrop."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8567,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1763,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 23.77,
+          "perComponent": [
+            {
+              "componentId": "mossy-foundation",
+              "deltaE": 10.86
+            },
+            {
+              "componentId": "painted-barn-siding",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "gable-infill",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "exposed-timbers",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "blue-shingle-roof",
+              "deltaE": 5.33
+            },
+            {
+              "componentId": "double-doors",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "cyan-windows",
+              "deltaE": 23.77
+            },
+            {
+              "componentId": "wheel-bearing-frame",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "wheel-rims",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "wheel-spokes",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "mill-paddles",
+              "deltaE": 9.09
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "f43497d632c28adf",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8567,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1763,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 23.77,
+          "perComponent": [
+            {
+              "componentId": "mossy-foundation",
+              "deltaE": 10.86
+            },
+            {
+              "componentId": "painted-barn-siding",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "gable-infill",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "exposed-timbers",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "blue-shingle-roof",
+              "deltaE": 5.33
+            },
+            {
+              "componentId": "double-doors",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "cyan-windows",
+              "deltaE": 23.77
+            },
+            {
+              "componentId": "wheel-bearing-frame",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "wheel-rims",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "wheel-spokes",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "mill-paddles",
+              "deltaE": 9.09
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "f43497d632c28adf",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8567,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1763,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 23.77,
+          "perComponent": [
+            {
+              "componentId": "mossy-foundation",
+              "deltaE": 10.86
+            },
+            {
+              "componentId": "painted-barn-siding",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "gable-infill",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "exposed-timbers",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "blue-shingle-roof",
+              "deltaE": 5.33
+            },
+            {
+              "componentId": "double-doors",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "cyan-windows",
+              "deltaE": 23.77
+            },
+            {
+              "componentId": "wheel-bearing-frame",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "wheel-rims",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "wheel-spokes",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "mill-paddles",
+              "deltaE": 9.09
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "f43497d632c28adf",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bg_blue_barn_waterwheel\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8567,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1763,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.79,
+          "perComponent": [
+            {
+              "componentId": "mossy-foundation",
+              "deltaE": 10.86
+            },
+            {
+              "componentId": "painted-barn-siding",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "gable-infill",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "exposed-timbers",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "blue-shingle-roof",
+              "deltaE": 5.33
+            },
+            {
+              "componentId": "double-doors",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "cyan-windows",
+              "deltaE": 18.79
+            },
+            {
+              "componentId": "wheel-bearing-frame",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "wheel-rims",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "wheel-spokes",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "mill-paddles",
+              "deltaE": 9.09
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "cyan glazing",
+          "mask": "Bright cyan panes in the barn facade, excluding the blue slates",
+          "medianRGB": [
+            [
+              96,
+              251,
+              253
+            ],
+            [
+              145,
+              222,
+              226
+            ]
+          ],
+          "sampleCounts": [
+            4271,
+            5813
+          ],
+          "deltaE": 18.79,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.77
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "f43497d632c28adf",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8567,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1763,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.79,
+          "perComponent": [
+            {
+              "componentId": "mossy-foundation",
+              "deltaE": 10.86
+            },
+            {
+              "componentId": "painted-barn-siding",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "gable-infill",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "exposed-timbers",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "blue-shingle-roof",
+              "deltaE": 5.33
+            },
+            {
+              "componentId": "double-doors",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "cyan-windows",
+              "deltaE": 18.79
+            },
+            {
+              "componentId": "wheel-bearing-frame",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "wheel-rims",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "wheel-spokes",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "mill-paddles",
+              "deltaE": 9.09
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "cyan glazing",
+          "mask": "Bright cyan panes in the barn facade, excluding the blue slates",
+          "medianRGB": [
+            [
+              96,
+              251,
+              253
+            ],
+            [
+              145,
+              222,
+              226
+            ]
+          ],
+          "sampleCounts": [
+            4271,
+            5813
+          ],
+          "deltaE": 18.79,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.77
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "f43497d632c28adf",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8567,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1763,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.79,
+          "perComponent": [
+            {
+              "componentId": "mossy-foundation",
+              "deltaE": 10.86
+            },
+            {
+              "componentId": "painted-barn-siding",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "gable-infill",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "exposed-timbers",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "blue-shingle-roof",
+              "deltaE": 5.33
+            },
+            {
+              "componentId": "double-doors",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "cyan-windows",
+              "deltaE": 18.79
+            },
+            {
+              "componentId": "wheel-bearing-frame",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "wheel-rims",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "wheel-spokes",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "mill-paddles",
+              "deltaE": 9.09
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "cyan glazing",
+          "mask": "Bright cyan panes in the barn facade, excluding the blue slates",
+          "medianRGB": [
+            [
+              96,
+              251,
+              253
+            ],
+            [
+              145,
+              222,
+              226
+            ]
+          ],
+          "sampleCounts": [
+            4271,
+            5813
+          ],
+          "deltaE": 18.79,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.77
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "f43497d632c28adf",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8567,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1763,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.79,
+          "perComponent": [
+            {
+              "componentId": "mossy-foundation",
+              "deltaE": 10.86
+            },
+            {
+              "componentId": "painted-barn-siding",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "gable-infill",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "exposed-timbers",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "blue-shingle-roof",
+              "deltaE": 5.33
+            },
+            {
+              "componentId": "double-doors",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "cyan-windows",
+              "deltaE": 18.79
+            },
+            {
+              "componentId": "wheel-bearing-frame",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "wheel-rims",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "wheel-spokes",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "mill-paddles",
+              "deltaE": 9.09
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "cyan glazing",
+          "mask": "Bright cyan panes in the barn facade, excluding the blue slates",
+          "medianRGB": [
+            [
+              96,
+              251,
+              253
+            ],
+            [
+              145,
+              222,
+              226
+            ]
+          ],
+          "sampleCounts": [
+            4271,
+            5813
+          ],
+          "deltaE": 18.79,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.77
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "f43497d632c28adf",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8567,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1763,
+        "colorDelta": {
+          "checked": 11,
+          "maxDeltaE": 18.79,
+          "perComponent": [
+            {
+              "componentId": "mossy-foundation",
+              "deltaE": 10.86
+            },
+            {
+              "componentId": "painted-barn-siding",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "gable-infill",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "exposed-timbers",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "blue-shingle-roof",
+              "deltaE": 5.33
+            },
+            {
+              "componentId": "double-doors",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "cyan-windows",
+              "deltaE": 18.79
+            },
+            {
+              "componentId": "wheel-bearing-frame",
+              "deltaE": 6.95
+            },
+            {
+              "componentId": "wheel-rims",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "wheel-spokes",
+              "deltaE": 9.09
+            },
+            {
+              "componentId": "mill-paddles",
+              "deltaE": 9.09
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "cyan glazing",
+          "mask": "Bright cyan panes in the barn facade, excluding the blue slates",
+          "medianRGB": [
+            [
+              96,
+              251,
+              253
+            ],
+            [
+              145,
+              222,
+              226
+            ]
+          ],
+          "sampleCounts": [
+            4271,
+            5813
+          ],
+          "deltaE": 18.79,
+          "limit": 20,
+          "wholeFrameDeltaE": 23.77
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "f43497d632c28adf",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "blue",
+      "file": "../../../../tools/map_generation/harvest_valley/bg_blue_barn_waterwheel.glb",
+      "meshCount": 5,
+      "triangleCount": 10368,
+      "sha256": "c7eb4ad0fe072595552deb76bbffe12371be4e21ad576e8a60fbfa13a50a533c"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      12,
+      10.5,
+      9
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8567,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.1763,
+      "colorDelta": {
+        "checked": 11,
+        "maxDeltaE": 18.79,
+        "perComponent": [
+          {
+            "componentId": "mossy-foundation",
+            "deltaE": 10.86
+          },
+          {
+            "componentId": "painted-barn-siding",
+            "deltaE": 6.95
+          },
+          {
+            "componentId": "gable-infill",
+            "deltaE": 6.95
+          },
+          {
+            "componentId": "exposed-timbers",
+            "deltaE": 6.95
+          },
+          {
+            "componentId": "blue-shingle-roof",
+            "deltaE": 5.33
+          },
+          {
+            "componentId": "double-doors",
+            "deltaE": 6.95
+          },
+          {
+            "componentId": "cyan-windows",
+            "deltaE": 18.79
+          },
+          {
+            "componentId": "wheel-bearing-frame",
+            "deltaE": 6.95
+          },
+          {
+            "componentId": "wheel-rims",
+            "deltaE": 9.09
+          },
+          {
+            "componentId": "wheel-spokes",
+            "deltaE": 9.09
+          },
+          {
+            "componentId": "mill-paddles",
+            "deltaE": 9.09
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "component": "cyan glazing",
+        "mask": "Bright cyan panes in the barn facade, excluding the blue slates",
+        "medianRGB": [
+          [
+            96,
+            251,
+            253
+          ],
+          [
+            145,
+            222,
+            226
+          ]
+        ],
+        "sampleCounts": [
+          4271,
+          5813
+        ],
+        "deltaE": 18.79,
+        "limit": 20,
+        "wholeFrameDeltaE": 23.77
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "Idle continuously rotates the wood rim, spokes and paddles around their independent axle. The barn and the outside bearing support stay fixed.",
+    "animationSamples": {
+      "bg_blue_barn_waterwheel.glb": [
+        {
+          "clip": "idle",
+          "wheelDiameter": 5.5,
+          "turn": 0.7653668581808317,
+          "drift": 0,
+          "poseReturn": 1.2246468525851679e-16,
+          "clearance": 0.36200952529907227
+        }
+      ]
+    }
+  }
+}

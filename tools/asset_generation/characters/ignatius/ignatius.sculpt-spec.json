@@ -1,0 +1,1227 @@
+{
+  "targetName": "Ignatius",
+  "targetId": "ignatius",
+  "schemaVersion": "2.1",
+  "sourceImage": "./front.jpg",
+  "suitability": "conditional",
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "ignatius.glb"
+    },
+    {
+      "variant": "mixamo",
+      "file": "ignatius_mixamo.glb"
+    },
+    {
+      "variant": "wearables",
+      "file": "ignatius_wearables.glb"
+    }
+  ],
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "proportionGuide": {
+    "drawingWidth": 850,
+    "frontCenter": 425,
+    "ground": 620,
+    "crown": 22,
+    "standingHeight": 2.55
+  },
+  "referenceCamera": {
+    "projection": "orthographic",
+    "views": {
+      "front": {
+        "file": "./front.jpg",
+        "eye": [
+          0,
+          0,
+          1
+        ]
+      },
+      "side": {
+        "file": "./side.jpg",
+        "eye": [
+          -1,
+          0,
+          0
+        ]
+      },
+      "back": {
+        "file": "./back.jpg",
+        "eye": [
+          0,
+          0,
+          -1
+        ]
+      }
+    }
+  },
+  "silhouette": {
+    "boundingShape": "Heavy humanoid with a wide, sloping T-pose, open face inside a fur hood, cowl ridge, thick boots and clawed gauntlets.",
+    "dimensionsMeters": [
+      3.35,
+      2.55,
+      1.12
+    ],
+    "negativeSpaces": [
+      "Under both arms",
+      "Between the boots",
+      "Inside the hood opening"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./front.jpg"
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./side.jpg"
+    },
+    {
+      "id": "back",
+      "view": "back",
+      "file": "./back.jpg"
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Preserve the coarse fur mantle and open face from front, side, and back.",
+      "Retain asymmetrical chest iron, the right and left claw bracers, tattered ash-dark layers, and plate boots.",
+      "Export a humanoid body-only upload with the same ground plane as the dressed draft."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "mesoComponents": 8,
+      "microFeatureGroups": 21,
+      "materialLayers": 6,
+      "repetitionSystems": 3,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "anatomy-proportion",
+        "name": "Heavy humanoid proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Heavy humanoid proportions"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "back"
+        ]
+      },
+      {
+        "id": "face-landmark-placement",
+        "name": "Human face inside the animal pelt hood",
+        "required": true,
+        "qualityCriteria": [
+          "Human face inside the animal pelt hood"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "back"
+        ]
+      },
+      {
+        "id": "pose-silhouette",
+        "name": "Wide T-pose with readable hands and feet",
+        "required": true,
+        "qualityCriteria": [
+          "Wide T-pose with readable hands and feet"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "back"
+        ]
+      },
+      {
+        "id": "outfit-and-palette",
+        "name": "Layered fur, charred tabard and asymmetrical iron",
+        "required": true,
+        "qualityCriteria": [
+          "Layered fur, charred tabard and asymmetrical iron"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "back"
+        ]
+      }
+    ]
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Stocky stylized humanoid in animal-pelt hood, leather and blackened iron",
+      "primaryDomain": "character",
+      "formLanguage": [
+        "Heavy organic torso",
+        "Deep fur mass",
+        "Rigid layered armor"
+      ],
+      "structureKind": [
+        "Humanoid base",
+        "Separate pelt and armor groups",
+        "Asymmetric harness"
+      ],
+      "motionPotential": [
+        "Basic humanoid locomotion",
+        "Left claw reach",
+        "Right-hand fire gun"
+      ],
+      "materialFamilies": [
+        "Skin",
+        "Fur",
+        "Linen",
+        "Leather",
+        "Oxidized iron"
+      ]
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 3,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 3,
+        "materialLayerCount": 3,
+        "localDetailDensity": 3,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 2
+      },
+      "estimatedCounts": {
+        "macroComponents": 3,
+        "mesoComponents": 8,
+        "microFeatureGroups": 33,
+        "materialLayers": 6,
+        "repetitionSystems": 4
+      }
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsRepetitionSystems": true,
+      "needsActionReadyHierarchy": true
+    },
+    "detailInventory": {
+      "targetMinDetails": 21,
+      "details": [
+        {
+          "id": "head-1",
+          "name": "Brow and cheek planes",
+          "kind": "contour",
+          "evidenceRefs": [
+            "front",
+            "side"
+          ],
+          "mapsTo": {
+            "ref": "head/Brow and cheek planes"
+          }
+        },
+        {
+          "id": "head-2",
+          "name": "Dark beard edge",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side"
+          ],
+          "mapsTo": {
+            "ref": "head/Dark beard edge"
+          }
+        },
+        {
+          "id": "head-3",
+          "name": "Human eye line and soft smile",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side"
+          ],
+          "mapsTo": {
+            "ref": "head/Human eye line and soft smile"
+          }
+        },
+        {
+          "id": "core-1",
+          "name": "Pectoral rise and sternum valley",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "core/Pectoral rise and sternum valley"
+          }
+        },
+        {
+          "id": "core-2",
+          "name": "Oblique transition",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "core/Oblique transition"
+          }
+        },
+        {
+          "id": "core-3",
+          "name": "Bare lower back",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "core/Bare lower back"
+          }
+        },
+        {
+          "id": "stout_legs-1",
+          "name": "Split below the tabard",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "stout_legs/Split below the tabard"
+          }
+        },
+        {
+          "id": "stout_legs-2",
+          "name": "Scorched folds",
+          "kind": "ridge",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "stout_legs/Scorched folds"
+          }
+        },
+        {
+          "id": "stout_legs-3",
+          "name": "Rolled heel and sole",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "stout_legs/Rolled heel and sole"
+          }
+        },
+        {
+          "id": "left_arm-1",
+          "name": "Biceps and triceps overlap",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "left_arm/Biceps and triceps overlap"
+          }
+        },
+        {
+          "id": "left_arm-2",
+          "name": "Defined left wrist",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "left_arm/Defined left wrist"
+          }
+        },
+        {
+          "id": "left_arm-3",
+          "name": "Finger separation",
+          "kind": "contour",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "left_arm/Finger separation"
+          }
+        },
+        {
+          "id": "right_arm-1",
+          "name": "Triceps",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "right_arm/Triceps"
+          }
+        },
+        {
+          "id": "right_arm-2",
+          "name": "Thumb webbing",
+          "kind": "contour",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "right_arm/Thumb webbing"
+          }
+        },
+        {
+          "id": "pelt_hood-1",
+          "name": "Warm forehead mask",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "pelt_hood/Warm forehead mask"
+          }
+        },
+        {
+          "id": "pelt_hood-2",
+          "name": "Dark eye patches",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "pelt_hood/Dark eye patches"
+          }
+        },
+        {
+          "id": "pelt_hood-3",
+          "name": "Animal nose",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "pelt_hood/Animal nose"
+          }
+        },
+        {
+          "id": "pelt_hood-4",
+          "name": "Asymmetric crown locks",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "pelt_hood/Asymmetric crown locks"
+          }
+        },
+        {
+          "id": "pelt_mantle-1",
+          "name": "Back taper",
+          "kind": "contour",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "pelt_mantle/Back taper"
+          }
+        },
+        {
+          "id": "pelt_mantle-2",
+          "name": "Upper mantle scallop",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "pelt_mantle/Upper mantle scallop"
+          }
+        },
+        {
+          "id": "pelt_mantle-3",
+          "name": "Interleaved fur locks",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "pelt_mantle/Interleaved fur locks"
+          }
+        },
+        {
+          "id": "chest_armor-1",
+          "name": "Offset iron plates",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "chest_armor/Offset iron plates"
+          }
+        },
+        {
+          "id": "chest_armor-2",
+          "name": "Bronze rivets",
+          "kind": "fastener",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "chest_armor/Bronze rivets"
+          }
+        },
+        {
+          "id": "chest_armor-3",
+          "name": "Leather cross-straps",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "chest_armor/Leather cross-straps"
+          }
+        },
+        {
+          "id": "forearm_armor-1",
+          "name": "Two-tone cuff bands",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "forearm_armor/Two-tone cuff bands"
+          }
+        },
+        {
+          "id": "forearm_armor-2",
+          "name": "Riveted forearm panel",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "forearm_armor/Riveted forearm panel"
+          }
+        },
+        {
+          "id": "forearm_armor-3",
+          "name": "Curved claw plates",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "forearm_armor/Curved claw plates"
+          }
+        },
+        {
+          "id": "tabard-1",
+          "name": "Charcoal jagged hem",
+          "kind": "contour",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "tabard/Charcoal jagged hem"
+          }
+        },
+        {
+          "id": "tabard-2",
+          "name": "Green overlay",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "tabard/Green overlay"
+          }
+        },
+        {
+          "id": "tabard-3",
+          "name": "Triangular front flap",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "tabard/Triangular front flap"
+          }
+        },
+        {
+          "id": "boot_armor-1",
+          "name": "Greave rivets",
+          "kind": "fastener",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "boot_armor/Greave rivets"
+          }
+        },
+        {
+          "id": "boot_armor-2",
+          "name": "Toe cap",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "boot_armor/Toe cap"
+          }
+        },
+        {
+          "id": "boot_armor-3",
+          "name": "Layered instep strap",
+          "kind": "linework",
+          "evidenceRefs": [
+            "front",
+            "side",
+            "back"
+          ],
+          "mapsTo": {
+            "ref": "boot_armor/Layered instep strap"
+          }
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 6.4,
+      "proportions": {
+        "headUnit": 0.156,
+        "torso": 3.4,
+        "legs": 3,
+        "shoulderWidth": 3.3,
+        "hipWidth": 2.2
+      },
+      "pose": {
+        "type": "Neutral lowered T-pose",
+        "evidenceRefs": [
+          "front",
+          "side",
+          "back"
+        ]
+      },
+      "faceLandmarks": {
+        "hairline": 0.2,
+        "eyeLine": 0.44,
+        "eyeSpacing": 0.31,
+        "noseBase": 0.58,
+        "mouthLine": 0.72
+      },
+      "confidence": 0.84
+    }
+  },
+  "qualityTargets": {
+    "mustMatch": [
+      "Animal mask over open human face",
+      "Heavy shoulder mantle",
+      "Exposed muscular torso",
+      "Clawed iron gauntlets",
+      "Layered cropped trousers and boots"
+    ],
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "back",
+      "three-quarter",
+      "match"
+    ]
+  },
+  "materials": [
+    {
+      "id": "skin",
+      "baseColor": "#ad7b5d",
+      "roughness": 0.79,
+      "metalness": 0,
+      "textureResolution": 1024,
+      "albedo": {
+        "source": "./ignatius_face_albedo.png",
+        "secondary": [
+          "#af8067",
+          "#563e35"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "face",
+          "region": "Open human face"
+        },
+        {
+          "id": "projected_body",
+          "region": "Exposed torso and upper arms",
+          "source": "./ignatius_skin_source.png",
+          "method": "Masked de-lit front and back artwork with blended edges baked into skin UV charts"
+        }
+      ]
+    },
+    {
+      "id": "pelt",
+      "baseColor": "#594936",
+      "roughness": 0.94,
+      "metalness": 0,
+      "doubleSided": true
+    },
+    {
+      "id": "iron",
+      "baseColor": "#626460",
+      "roughness": 0.61,
+      "metalness": 0.35
+    },
+    {
+      "id": "straps",
+      "baseColor": "#4c3624",
+      "roughness": 0.91,
+      "metalness": 0
+    },
+    {
+      "id": "cloth",
+      "baseColor": "#545242",
+      "roughness": 0.93,
+      "metalness": 0,
+      "doubleSided": true
+    },
+    {
+      "id": "trousers",
+      "baseColor": "#38362c",
+      "roughness": 0.91,
+      "metalness": 0
+    }
+  ],
+  "proceduralStrategy": [
+    "Loft an anatomical body from measured cross-sections and bake the face art into angular UVs.",
+    "Build tapered broad fur masses with separately colored overlapping locks.",
+    "Model beveled plates, rivets, straps, split fabric, and boots as readable volumes.",
+    "Publish an entirely unrigged body-only export and a separate register-aligned wearables export."
+  ],
+  "componentTree": [
+    {
+      "id": "head",
+      "level": "macro",
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Warm skin and short beard",
+      "material": "skin",
+      "localFeatures": [
+        "Brow and cheek planes",
+        "Dark beard edge",
+        "Human eye line and soft smile"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side"
+      ],
+      "colorMaterialRecipe": {
+        "materialClass": "skin",
+        "dominantAlbedo": "rgba(179, 131, 102, 1)",
+        "secondaryAlbedo": "rgba(85, 65, 54, 1)",
+        "materialClassConfidence": 0.83
+      }
+    },
+    {
+      "id": "core",
+      "level": "macro",
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Heavy bare chest, sternum, and abdominal planes",
+      "material": "skin",
+      "localFeatures": [
+        "Pectoral rise and sternum valley",
+        "Oblique transition",
+        "Bare lower back"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "colorMaterialRecipe": {
+        "materialClass": "skin",
+        "dominantAlbedo": "rgba(172, 122, 96, 1)",
+        "secondaryAlbedo": "rgba(133, 87, 64, 1)",
+        "materialClassConfidence": 0.83
+      }
+    },
+    {
+      "id": "stout_legs",
+      "level": "macro",
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Deep scorched trousers and weight-bearing stance",
+      "material": "trousers",
+      "localFeatures": [
+        "Split below the tabard",
+        "Scorched folds",
+        "Rolled heel and sole"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(55, 53, 45, 1)",
+        "secondaryAlbedo": "rgba(167, 86, 39, 1)",
+        "materialClassConfidence": 0.83
+      }
+    },
+    {
+      "id": "left_arm",
+      "attachment": {"parentSocket":"left_shoulder","localStart":[0.44,1.94,0.01],"localEnd":[1.33,1.66,0.01],"contactType":"overlap","overlap":0.08,"gapTolerance":0.004},
+      "level": "meso",
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Skinned upper arm, wrist and split fingers",
+      "material": "skin",
+      "localFeatures": [
+        "Biceps and triceps overlap",
+        "Defined left wrist",
+        "Finger separation"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "parent": "core",
+      "colorMaterialRecipe": {
+        "materialClass": "skin",
+        "dominantAlbedo": "rgba(173, 123, 93, 1)",
+        "secondaryAlbedo": "rgba(137, 90, 67, 1)",
+        "materialClassConfidence": 0.83
+      }
+    },
+    {
+      "id": "right_arm",
+      "attachment": {"parentSocket":"right_shoulder","localStart":[-0.44,1.94,0.01],"localEnd":[-1.33,1.66,0.01],"contactType":"overlap","overlap":0.08,"gapTolerance":0.004},
+      "level": "meso",
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Mirror of left natural arm through the shoulder",
+      "material": "skin",
+      "localFeatures": [
+        "Triceps",
+        "Thumb webbing"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "parent": "core",
+      "colorMaterialRecipe": {
+        "materialClass": "skin",
+        "dominantAlbedo": "rgba(173, 123, 93, 1)",
+        "secondaryAlbedo": "rgba(137, 90, 67, 1)",
+        "materialClassConfidence": 0.83
+      }
+    },
+    {
+      "id": "pelt_hood",
+      "level": "meso",
+      "primitive": "tapered-sweep",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Ragged pelt hood around open human face",
+      "material": "pelt",
+      "localFeatures": [
+        "Warm forehead mask",
+        "Dark eye patches",
+        "Animal nose",
+        "Asymmetric crown locks"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "parent": "head",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(89, 73, 54, 1)",
+        "secondaryAlbedo": "rgba(166, 151, 112, 1)",
+        "materialClassConfidence": 0.54
+      }
+    },
+    {
+      "id": "pelt_mantle",
+      "level": "meso",
+      "primitive": "tapered-sweep",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Layered mantle wraps both shoulders and tapers down the back",
+      "material": "pelt",
+      "localFeatures": [
+        "Back taper",
+        "Upper mantle scallop",
+        "Interleaved fur locks"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "parent": "core",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(74, 57, 42, 1)",
+        "secondaryAlbedo": "rgba(120, 100, 76, 1)",
+        "materialClassConfidence": 0.54
+      }
+    },
+    {
+      "id": "chest_armor",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Asymmetric iron and strap harness",
+      "material": "iron",
+      "localFeatures": [
+        "Offset iron plates",
+        "Bronze rivets",
+        "Leather cross-straps"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "parent": "core",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(85, 86, 81, 1)",
+        "secondaryAlbedo": "rgba(128, 74, 50, 1)",
+        "materialClassConfidence": 0.83
+      }
+    },
+    {
+      "id": "forearm_armor",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Bracers over green segmented wraps",
+      "material": "iron",
+      "localFeatures": [
+        "Two-tone cuff bands",
+        "Riveted forearm panel",
+        "Curved claw plates"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "parent": "core",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(84, 90, 83, 1)",
+        "secondaryAlbedo": "rgba(143, 78, 47, 1)",
+        "materialClassConfidence": 0.83
+      }
+    },
+    {
+      "id": "tabard",
+      "level": "meso",
+      "primitive": "lathe",
+      "topologyClass": "open-shell",
+      "topologyRationale": "Uneven torn tabard surrounds waist and splits between legs",
+      "material": "cloth",
+      "localFeatures": [
+        "Charcoal jagged hem",
+        "Green overlay",
+        "Triangular front flap"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "parent": "stout_legs",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(85, 83, 69, 1)",
+        "secondaryAlbedo": "rgba(159, 79, 41, 1)",
+        "materialClassConfidence": 0.83
+      }
+    },
+    {
+      "id": "boot_armor",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rigid greave, knee and toe plating",
+      "material": "iron",
+      "localFeatures": [
+        "Greave rivets",
+        "Toe cap",
+        "Layered instep strap"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ],
+      "parent": "stout_legs",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(93, 95, 87, 1)",
+        "secondaryAlbedo": "rgba(154, 87, 55, 1)",
+        "materialClassConfidence": 0.83
+      }
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "mantle-locks",
+      "buildsGeometry": true
+    },
+    {
+      "id": "iron-rivets",
+      "buildsGeometry": true
+    },
+    {
+      "id": "cuff-bands",
+      "buildsGeometry": true
+    },
+    {
+      "id": "plate-edges",
+      "buildsGeometry": true
+    }
+  ],
+  "actionReadiness": {
+    "contract": "Body-only Mixamo variant and bind-aligned wearables",
+    "defaultRigType": "humanoid",
+    "rootMotionNode": "Hips",
+    "authoringRules": [
+      "Keep the pelt and heavy plates as independent named groups."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "anatomy-proportion",
+      "name": "Heavy humanoid proportions",
+      "tier": "critical",
+      "passIds": [
+        "blockout",
+        "proportion-lock"
+      ],
+      "componentRefs": [
+        "head",
+        "core",
+        "stout_legs"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ]
+    },
+    {
+      "id": "face-landmark-placement",
+      "name": "Human face inside the animal pelt hood",
+      "tier": "critical",
+      "passIds": [
+        "feature-placement",
+        "material-pass"
+      ],
+      "componentRefs": [
+        "head",
+        "pelt_hood"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ]
+    },
+    {
+      "id": "pose-silhouette",
+      "name": "Wide T-pose with readable hands and feet",
+      "tier": "critical",
+      "passIds": [
+        "blockout",
+        "structural-pass"
+      ],
+      "componentRefs": [
+        "left_arm",
+        "right_arm",
+        "stout_legs",
+        "pelt_mantle"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ]
+    },
+    {
+      "id": "outfit-and-palette",
+      "name": "Layered fur, charred tabard and asymmetrical iron",
+      "tier": "critical",
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "componentRefs": [
+        "pelt_mantle",
+        "chest_armor",
+        "forearm_armor",
+        "tabard",
+        "boot_armor"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "back"
+      ]
+    }
+  ],
+  "lookDevTargets": {
+    "materialPass": {
+      "notes": "Check iron highlights, smoke-dark rough fabric and local pelt texture."
+    }
+  },
+  "lightingFromPhoto": [
+    {
+      "role": "key",
+      "description": "Broad warm key, controlled exposure and AgX tone mapping."
+    },
+    {
+      "role": "fill",
+      "description": "Cool camera-side fill to soften contact shadows."
+    },
+    {
+      "role": "rim",
+      "description": "Soft neutral rim for pelt depth."
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Set the stance, bulk, proportions and silhouette."
+    },
+    {
+      "id": "proportion-lock",
+      "goal": "Match shoulders, elbows, knees and the central face."
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Separate iron plates and pelt from the humanoid rigging variant."
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine the bare anatomy and the cape’s sharp stepped outline."
+    },
+    {
+      "id": "feature-placement",
+      "goal": "Place the facial crop, sloth mask and gauntlet claws."
+    },
+    {
+      "id": "material-pass",
+      "goal": "Separate scorched cloth, warm skin, mottled fur and oxidized iron."
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the draft in neutral three-point light."
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Keep attachments addressable for the Mixamo round trip."
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Batch related meshes by material and preserve named wearables."
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "proportion-lock",
+      "structural-pass",
+      "form-refinement",
+      "feature-placement",
+      "material-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "performanceBudget": {
+    "targetTriangles": 85000,
+    "maxTextureResolution": 1024
+  },
+  "assumptions": [
+    "The turnaround shows no fire gun. The separately authored fire gun uses the same iron, leather and burnt copper as the pictured armor.",
+    "The claw is a wearable and a separate brief spell effect. The right hand carries the fire gun.",
+    "The client model is a stylized T-pose. Mixamo receives the lighter body with recognizable humanoid fingers and without the pelt or rigid plates."
+  ]
+}

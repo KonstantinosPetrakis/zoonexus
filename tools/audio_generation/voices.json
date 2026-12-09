@@ -1,0 +1,45 @@
+{
+  "_comment": "Pin each speaker's ElevenLabs voice_id here (via --design-voices + --select-voice, or paste an existing Voice Library voice_id). eleven_v3 stability accepts discrete values: 0.0 (Creative), 0.5 (Natural), 1.0 (Robust).",
+  "speakers": {
+    "announcer": {
+      "voice_name": "Zoonexus - The Valley Chronicler",
+      "voice_id": "5y328xhXYZFCmsZZlJE8",
+      "model_id": "eleven_v3",
+      "voice_settings": {
+        "stability": 0.5
+      },
+      "design_description": "A warm, charismatic, commanding dark-fantasy storyteller announcer with crisp British-inflected theatrical articulation, subtle playful wit, and rich chest resonance built to cut clearly through intense MOBA battles.",
+      "design_sample_text": "Welcome to Harvest Valley! Thirty seconds until minions march! The Harvest Wells have unlocked, and Bramblehorn has awakened. First Blood! Victory!"
+    },
+    "kikicha": {
+      "voice_name": "Zoonexus - Kikicha",
+      "voice_id": "N8GYrTHuEOmw0Nse4gky",
+      "model_id": "eleven_v3",
+      "voice_settings": {
+        "stability": 0.5
+      },
+      "design_description": "A smooth, sultry young female alto with an effortless deadpan goth tone. Slightly sleepy, perpetually unimpressed, playfully dangerous, and unhurried with lingering purring consonants.",
+      "design_sample_text": "Nine lives, zero patience. Let's get this over with. No, I will not chase the laser pointer. Okay, maybe once, if nobody's watching."
+    },
+    "lily": {
+      "voice_name": "Zoonexus - Lily",
+      "voice_id": "8emegJHFn8sKTiclazTU",
+      "model_id": "eleven_v3",
+      "voice_settings": {
+        "stability": 0.5
+      },
+      "design_description": "A cheerful 22-year-old American woman with a clear, perky medium-high voice and a light trace of warm Southern charm. Upbeat, friendly, and playfully teasing like a lively video game archer voiced by a young adult actress.",
+      "design_sample_text": "Eat your veggies, or else! Don't let the fluffy tail fool you. My aim is pure twenty-four-carrot gold. What's the matter? Can't keep up with a farm girl?"
+    },
+    "ignatius": {
+      "voice_name": "Zoonexus - Ignatius",
+      "voice_id": "PpjeZyKbkaS5l7ANK6F9",
+      "model_id": "eleven_v3",
+      "voice_settings": {
+        "stability": 0.5
+      },
+      "design_description": "A deep, gravelly, warm grandfatherly baritone voice of a gentle giant veteran guard. Slow, deliberate, unhurried, and completely unbothered with a reassuring low chest rumble.",
+      "design_sample_text": "I'll get there when I get there. Just try to survive until I do. My old boss told me I moved too slow for security. You don't need to run when you're the wall."
+    }
+  }
+}

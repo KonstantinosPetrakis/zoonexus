@@ -1,0 +1,7 @@
+{
+  "glbExports": [
+    { "variant": "neutral", "file": "wall_tree_roots.glb" },
+    { "variant": "blue", "file": "wall_tree_roots_blue.glb" },
+    { "variant": "red", "file": "wall_tree_roots_red.glb" }
+  ]
+}

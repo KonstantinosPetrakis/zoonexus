@@ -1,0 +1,4598 @@
+{
+  "targetName": "Farm Harvest Wagon",
+  "targetId": "prop_harvest_wagon",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./prop_harvest_wagon.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 24,
+      "pitch": 17,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Farm Harvest Wagon",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "wood",
+        "metal",
+        "unknown"
+      ],
+      "notes": "Four thick spoked iron-shod wheels under a rectangular, open slatted walnut wagon. It carries either two bound bales and one braced crate, or a higher stack of framed wooden crates."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "mesoComponents": 5,
+        "microFeatureGroups": 10,
+        "materialLayers": 5,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Keep four complete radial wheel silhouettes and two straight full-width axles under the same timber frame in each variant.",
+        "Space the three-course timber slats and stubby hitch to keep the wagon readable from the gameplay camera.",
+        "Use existing hay and rope surface treatment in one shared atlas; consolidate the ship deck, wheel structure and cargo in static material batches."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Four thick spoked iron-shod wheels under a rectangular, open slatted walnut wagon. It carries either two bound bales and one braced crate, or a higher stack of framed wooden crates."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "four-iron-shod-wheel-rims-separate-rim-facets",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "four-iron-shod-wheel-rims-separate-rim-facets"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Four continuous forged rings around exposed radial wheel assemblies.",
+          "confidence": 0.9
+        },
+        {
+          "id": "four-wooden-spoked-wheels-radially-spaced-spokes",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "four-wooden-spoked-wheels-radially-spaced-spokes"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Eight strong timber spokes attach each dark hub to its wheel.",
+          "confidence": 0.9
+        },
+        {
+          "id": "axles-wheel-fasteners-axle-and-rivet-hardware",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "axles-wheel-fasteners-axle-and-rivet-hardware"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Two iron-pinned axles and hammered wheel-rim pins support the body.",
+          "confidence": 0.9
+        },
+        {
+          "id": "timber-bed-frame-lower-frame-and-crossbars",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "timber-bed-frame-lower-frame-and-crossbars"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Main longitudinal frame beams run above two full axle cross braces.",
+          "confidence": 0.9
+        },
+        {
+          "id": "wagon-plank-deck-deck-floor-planks",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "wagon-plank-deck-deck-floor-planks"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Broad horizontal decking supports either cargo stack.",
+          "confidence": 0.9
+        },
+        {
+          "id": "three-course-side-slats-long-wall-slats",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "three-course-side-slats-long-wall-slats"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Horizontal plank courses leave visible gaps between them.",
+          "confidence": 0.9
+        },
+        {
+          "id": "short-end-board-courses-short-end-slats",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "short-end-board-courses-short-end-slats"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "End walls close the slatted tray around the cargo.",
+          "confidence": 0.9
+        },
+        {
+          "id": "upright-posts-and-brackets-stake-brackets",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "upright-posts-and-brackets-stake-brackets"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Eight stout upright posts have dark structural metal brackets.",
+          "confidence": 0.9
+        },
+        {
+          "id": "front-tow-chassis-toolbar-and-iron-tongue",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "front-tow-chassis-toolbar-and-iron-tongue"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "A short chamfered drawbar articulates the front of the wagon.",
+          "confidence": 0.9
+        },
+        {
+          "id": "variant-cargo-bales-and-crates-harvest-bales-and-crates",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "variant-cargo-bales-and-crates-harvest-bales-and-crates"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two hay bundles and one framed crate in the main load, multiple framed crates in the other.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./prop_harvest_wagon.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Keep four complete radial wheel silhouettes and two straight full-width axles under the same timber frame in each variant.",
+      "Space the three-course timber slats and stubby hitch to keep the wagon readable from the gameplay camera.",
+      "Use existing hay and rope surface treatment in one shared atlas; consolidate the ship deck, wheel structure and cargo in static material batches."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Keep four complete radial wheel silhouettes and two straight full-width axles under the same timber frame in each variant."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Space the three-course timber slats and stubby hitch to keep the wagon readable from the gameplay camera."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Use existing hay and rope surface treatment in one shared atlas; consolidate the ship deck, wheel structure and cargo in static material batches."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Keep four complete radial wheel silhouettes and two straight full-width axles under the same timber frame in each variant.",
+      "Space the three-course timber slats and stubby hitch to keep the wagon readable from the gameplay camera.",
+      "Use existing hay and rope surface treatment in one shared atlas; consolidate the ship deck, wheel structure and cargo in static material batches."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "prop_harvest_wagon-silhouette",
+      "name": "Keep four complete radial wheel silhouettes and two straight full-width axles under the same timber frame in each variant.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_harvest_wagon-structure",
+      "name": "Space the three-course timber slats and stubby hitch to keep the wagon readable from the gameplay camera.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_harvest_wagon-finish",
+      "name": "Use existing hay and rope surface treatment in one shared atlas; consolidate the ship deck, wheel structure and cargo in static material batches.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The cargo variants share one static wagon chassis. Neither wheel assembly is animated."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [4.4, 2.4, 2.6]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Four thick spoked iron-shod wheels under a rectangular, open slatted walnut wagon. It carries either two bound bales and one braced crate, or a higher stack of framed wooden crates.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Eight openings through each wheel, narrow gaps between slats, the open air around each axle, and space under the tow tongue."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Keep four complete radial wheel silhouettes and two straight full-width axles under the same timber frame in each variant.",
+        "Space the three-course timber slats and stubby hitch to keep the wagon readable from the gameplay camera.",
+        "Use existing hay and rope surface treatment in one shared atlas; consolidate the ship deck, wheel structure and cargo in static material batches."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "four-iron-shod-wheel-rims",
+      "name": "Four iron-shod wheel rims",
+      "level": "macro",
+      "role": "wheel rings",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four continuous forged rings around exposed radial wheel assemblies.",
+      "geometryDescriptor": {
+        "topologyIntent": "Four continuous forged rings around exposed radial wheel assemblies.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.74,
+        "height": 1.112,
+        "depth": 2.58,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.556,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.74,
+            1.112,
+            2.58
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "four-iron-shod-wheel-rims",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "four-iron-shod-wheel-rims-separate-rim-facets",
+          "kind": "contour",
+          "description": "Four continuous forged rings around exposed radial wheel assemblies.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(70,65,63,1)",
+        "secondaryAlbedo": "rgba(95,89,87,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "four-iron-shod-wheel-rims"
+      }
+    },
+    {
+      "id": "four-wooden-spoked-wheels",
+      "name": "Wooden spokes and central hubs",
+      "level": "macro",
+      "role": "wheel spoke system",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Eight strong timber spokes attach each dark hub to its wheel.",
+      "geometryDescriptor": {
+        "topologyIntent": "Eight strong timber spokes attach each dark hub to its wheel.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.6,
+        "height": 1.05,
+        "depth": 2.56,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.556,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.6,
+            1.05,
+            2.56
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "four-wooden-spoked-wheels",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "four-wooden-spoked-wheels-radially-spaced-spokes",
+          "kind": "contour",
+          "description": "Eight strong timber spokes attach each dark hub to its wheel.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(108,72,43,1)",
+        "secondaryAlbedo": "rgba(139,90,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "four-wooden-spoked-wheels"
+      }
+    },
+    {
+      "id": "axles-wheel-fasteners",
+      "name": "Two parallel axles and wheel rivets",
+      "level": "meso",
+      "role": "wheel hardware",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two iron-pinned axles and hammered wheel-rim pins support the body.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two iron-pinned axles and hammered wheel-rim pins support the body.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.65,
+        "height": 1.09,
+        "depth": 2.6,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.558,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.65,
+            1.09,
+            2.6
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "axles-wheel-fasteners",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "axles-wheel-fasteners-axle-and-rivet-hardware",
+          "kind": "bevel",
+          "description": "Two iron-pinned axles and hammered wheel-rim pins support the body.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(70,65,63,1)",
+        "secondaryAlbedo": "rgba(95,89,87,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "axles-wheel-fasteners"
+      }
+    },
+    {
+      "id": "timber-bed-frame",
+      "name": "Wide beam bed frame and braces",
+      "level": "macro",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Main longitudinal frame beams run above two full axle cross braces.",
+      "geometryDescriptor": {
+        "topologyIntent": "Main longitudinal frame beams run above two full axle cross braces.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.55,
+        "height": 0.38,
+        "depth": 2.16,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.9,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.55,
+            0.38,
+            2.16
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "timber-bed-frame",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "timber-bed-frame-lower-frame-and-crossbars",
+          "kind": "bevel",
+          "description": "Main longitudinal frame beams run above two full axle cross braces.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(108,72,43,1)",
+        "secondaryAlbedo": "rgba(139,90,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "timber-bed-frame"
+      }
+    },
+    {
+      "id": "wagon-plank-deck",
+      "name": "Open topped wooden plank deck",
+      "level": "meso",
+      "role": "cargo floor",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Broad horizontal decking supports either cargo stack.",
+      "geometryDescriptor": {
+        "topologyIntent": "Broad horizontal decking supports either cargo stack.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.53,
+        "height": 0.14,
+        "depth": 2.08,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.08,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.53,
+            0.14,
+            2.08
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "wagon-plank-deck",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "wagon-plank-deck-deck-floor-planks",
+          "kind": "bevel",
+          "description": "Broad horizontal decking supports either cargo stack.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(108,72,43,1)",
+        "secondaryAlbedo": "rgba(139,90,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "wagon-plank-deck"
+      }
+    },
+    {
+      "id": "three-course-side-slats",
+      "name": "Three wood courses along each long side",
+      "level": "macro",
+      "role": "wall",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Horizontal plank courses leave visible gaps between them.",
+      "geometryDescriptor": {
+        "topologyIntent": "Horizontal plank courses leave visible gaps between them.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.53,
+        "height": 0.7,
+        "depth": 2.15,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.41,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.53,
+            0.7,
+            2.15
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "three-course-side-slats",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "three-course-side-slats-long-wall-slats",
+          "kind": "bevel",
+          "description": "Horizontal plank courses leave visible gaps between them.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(108,72,43,1)",
+        "secondaryAlbedo": "rgba(139,90,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "three-course-side-slats"
+      }
+    },
+    {
+      "id": "short-end-board-courses",
+      "name": "Three short courses at both ends",
+      "level": "meso",
+      "role": "end rails",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "End walls close the slatted tray around the cargo.",
+      "geometryDescriptor": {
+        "topologyIntent": "End walls close the slatted tray around the cargo.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.55,
+        "height": 0.7,
+        "depth": 2.16,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.41,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.55,
+            0.7,
+            2.16
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "short-end-board-courses",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "short-end-board-courses-short-end-slats",
+          "kind": "bevel",
+          "description": "End walls close the slatted tray around the cargo.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(108,72,43,1)",
+        "secondaryAlbedo": "rgba(139,90,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "short-end-board-courses"
+      }
+    },
+    {
+      "id": "upright-posts-and-brackets",
+      "name": "Heavy corner and wall posts",
+      "level": "meso",
+      "role": "stakes",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Eight stout upright posts have dark structural metal brackets.",
+      "geometryDescriptor": {
+        "topologyIntent": "Eight stout upright posts have dark structural metal brackets.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.56,
+        "height": 0.91,
+        "depth": 2.18,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.35,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.56,
+            0.91,
+            2.18
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "upright-posts-and-brackets",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "upright-posts-and-brackets-stake-brackets",
+          "kind": "ridge",
+          "description": "Eight stout upright posts have dark structural metal brackets.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(108,72,43,1)",
+        "secondaryAlbedo": "rgba(139,90,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "upright-posts-and-brackets"
+      }
+    },
+    {
+      "id": "front-tow-chassis",
+      "name": "Short timber towing tongue and pin",
+      "level": "meso",
+      "role": "hitch",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A short chamfered drawbar articulates the front of the wagon.",
+      "geometryDescriptor": {
+        "topologyIntent": "A short chamfered drawbar articulates the front of the wagon.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.9,
+        "height": 0.23,
+        "depth": 0.28,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          1.96,
+          0.84,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.9,
+            0.23,
+            0.28
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "front-tow-chassis",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "front-tow-chassis-toolbar-and-iron-tongue",
+          "kind": "bevel",
+          "description": "A short chamfered drawbar articulates the front of the wagon.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(108,72,43,1)",
+        "secondaryAlbedo": "rgba(139,90,53,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "front-tow-chassis"
+      }
+    },
+    {
+      "id": "variant-cargo-bales-and-crates",
+      "name": "Upper harvest cargo",
+      "level": "macro",
+      "role": "cargo",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two hay bundles and one framed crate in the main load, multiple framed crates in the other.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two hay bundles and one framed crate in the main load, multiple framed crates in the other.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 3.32,
+        "height": 1.32,
+        "depth": 1.98,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.73,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            3.32,
+            1.32,
+            1.98
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "variant-cargo-bales-and-crates",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "hay",
+      "materialLayers": [
+        "hay"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "variant-cargo-bales-and-crates-harvest-bales-and-crates",
+          "kind": "contour",
+          "description": "Two hay bundles and one framed crate in the main load, multiple framed crates in the other.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(201,135,40,1)",
+        "secondaryAlbedo": "rgba(234,174,60,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "variant-cargo-bales-and-crates"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "oak",
+      "name": "Rich brown walnut wagon planks",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#6c482b",
+      "color": "#6c482b",
+      "albedo": {
+        "dominant": "#6c482b",
+        "secondary": [
+          "#8b5a35"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#6c482b",
+          "#8b5a35"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "oak-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "iron",
+      "name": "Weathered gray wagon iron",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#46413f",
+      "color": "#46413f",
+      "albedo": {
+        "dominant": "#46413f",
+        "secondary": [
+          "#5f5957"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#46413f",
+          "#5f5957"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "iron-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "hay",
+      "name": "Dried golden straw bale",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#c98728",
+      "color": "#c98728",
+      "albedo": {
+        "dominant": "#c98728",
+        "secondary": [
+          "#eaae3c"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#c98728",
+          "#eaae3c"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "hay-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "rope",
+      "name": "Thick brown twine",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#855e34",
+      "color": "#855e34",
+      "albedo": {
+        "dominant": "#855e34",
+        "secondary": [
+          "#9e7348"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#855e34",
+          "#9e7348"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "rope-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "crate",
+      "name": "Dry oak cargo boxes",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#72472a",
+      "color": "#72472a",
+      "albedo": {
+        "dominant": "#72472a",
+        "secondary": [
+          "#97623a"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#72472a",
+          "#97623a"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "crate-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "four-identical-wheelassemblies",
+      "name": "Four repeated wheel rim and spoke assemblies",
+      "count": 4,
+      "elementComponentIds": [
+        "four-wooden-spoked-wheels"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "long-slats",
+      "name": "Three long courses on each side",
+      "count": 4,
+      "elementComponentIds": [
+        "three-course-side-slats"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "staked-posts",
+      "name": "Four repeated posts along each long side",
+      "count": 4,
+      "elementComponentIds": [
+        "upright-posts-and-brackets"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "four-iron-shod-wheel-rims",
+        "four-wooden-spoked-wheels",
+        "timber-bed-frame",
+        "three-course-side-slats",
+        "variant-cargo-bales-and-crates"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T16:45:28.307754+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T16:45:29.035356+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T16:45:29.802450+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T16:45:30.578664+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T16:45:31.309715+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T16:45:32.029240+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T16:45:32.750097+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T16:45:33.489791+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T16:45:28.307754+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "Four-wheel walnut harvest wagon with raised slats and separate hay-load and crate-load GLBs.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T16:45:29.035356+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "Four-wheel walnut harvest wagon with raised slats and separate hay-load and crate-load GLBs.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T16:45:29.802450+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "Four-wheel walnut harvest wagon with raised slats and separate hay-load and crate-load GLBs.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T16:45:30.578664+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "Four-wheel walnut harvest wagon with raised slats and separate hay-load and crate-load GLBs.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T16:45:31.309715+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "Four-wheel walnut harvest wagon with raised slats and separate hay-load and crate-load GLBs.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T16:45:32.029240+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "Four-wheel walnut harvest wagon with raised slats and separate hay-load and crate-load GLBs.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T16:45:32.750097+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "Four-wheel walnut harvest wagon with raised slats and separate hay-load and crate-load GLBs.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T16:45:33.489791+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.86,
+      "aiVisionScore": 0.86,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.9,
+        "formDetail": 0.87,
+        "materialSurface": 0.83,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_harvest_wagon-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The four staggered iron-bound wagon wheels and short towing timber read from the gameplay view."
+        },
+        {
+          "id": "prop_harvest_wagon-structure",
+          "score": 0.9,
+          "visible": true,
+          "notes": "Two fixed axles, eight separate radial spokes per wheel and the open slatted box are visibly distinct."
+        },
+        {
+          "id": "prop_harvest_wagon-finish",
+          "score": 0.83,
+          "visible": true,
+          "notes": "The hay-bale atlas and crate frames preserve the shape and surface treatment of the original cargo illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "Four-wheel walnut harvest wagon with raised slats and separate hay-load and crate-load GLBs.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Farm Harvest Wagon four wheel agricultural cart, two axles eight wooden spokes, stacked hay bales and crate above slatted rails",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.description-feldman-method-description-analysis-stages",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.description_conventions[3]",
+        "score": 4.303020925235,
+        "snippets": [
+          "Structured visual-analysis discipline enforcing Description → Analysis → Interpretation → Judgment; only the first two stages matter for reconstruction, and value-laden adjectives are banned in favor of neutral visual pointers. Kỷ luật phân tích ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.description_conventions[3]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-metalness",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[0]",
+        "score": 4.109683847571,
+        "snippets": [
+          "... scalar property defining whether a surface is dielectric (0.0) or conductive metal (1.0); intermediate values blend the two. Thuộc tính nhị phân hoặc vô hướng xác định bề mặt là điện môi (0.0) hay kim loại dẫn điện (1.0); giá trị trung gian ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[0]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-orm-channel-packing",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[10]",
+        "score": 2.426644354105,
+        "snippets": [
+          "Convention of packing AO, Roughness, and Metalness grayscale maps into the R, G, B channels of a single texture to cut texture-fetch and VRAM cost. Quy ước đóng gói ba bản đồ grayscale AO, Roughness, Metalness vào các kênh R, G, B của một ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[10]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "hay_load": "Slatted harvest wagon with two tied hay bales and one crate",
+    "crate_load": "The same wagon carrying three framed crates plus one smaller stacked box"
+  },
+  "proceduralFactory": {
+    "module": "propHarvestWagon.ts",
+    "exportFunction": "createFarmHarvestWagonModel",
+    "options": {
+      "variant": [
+        "hay_load",
+        "crate_load"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Single four-wheeled low-poly Harvest Valley wagon full of two nap-piled golden haybales and a slatted timber crate. Short forward drawbar, three spaced boards along curved wooden sides, and broad eight-spoke wheel rims. Isolated soft gray studio, slightly elevated and looking at the right short end."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8577,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1838,
+        "colorDelta": {
+          "checked": 10,
+          "maxDeltaE": 15.12,
+          "perComponent": [
+            {
+              "componentId": "four-iron-shod-wheel-rims",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "four-wooden-spoked-wheels",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "axles-wheel-fasteners",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "timber-bed-frame",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "wagon-plank-deck",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "three-course-side-slats",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "short-end-board-courses",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "upright-posts-and-brackets",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "front-tow-chassis",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "variant-cargo-bales-and-crates",
+              "deltaE": 15.12
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12766]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12617]"
+      ],
+      "renderHash": "4ea3c9915727b735",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8577,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1838,
+        "colorDelta": {
+          "checked": 10,
+          "maxDeltaE": 15.12,
+          "perComponent": [
+            {
+              "componentId": "four-iron-shod-wheel-rims",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "four-wooden-spoked-wheels",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "axles-wheel-fasteners",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "timber-bed-frame",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "wagon-plank-deck",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "three-course-side-slats",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "short-end-board-courses",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "upright-posts-and-brackets",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "front-tow-chassis",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "variant-cargo-bales-and-crates",
+              "deltaE": 15.12
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12766]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12617]"
+      ],
+      "renderHash": "4ea3c9915727b735",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8577,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1838,
+        "colorDelta": {
+          "checked": 10,
+          "maxDeltaE": 15.12,
+          "perComponent": [
+            {
+              "componentId": "four-iron-shod-wheel-rims",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "four-wooden-spoked-wheels",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "axles-wheel-fasteners",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "timber-bed-frame",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "wagon-plank-deck",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "three-course-side-slats",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "short-end-board-courses",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "upright-posts-and-brackets",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "front-tow-chassis",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "variant-cargo-bales-and-crates",
+              "deltaE": 15.12
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12766]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12617]"
+      ],
+      "renderHash": "4ea3c9915727b735",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_harvest_wagon\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8577,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1838,
+        "colorDelta": {
+          "checked": 10,
+          "maxDeltaE": 15.12,
+          "perComponent": [
+            {
+              "componentId": "four-iron-shod-wheel-rims",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "four-wooden-spoked-wheels",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "axles-wheel-fasteners",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "timber-bed-frame",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "wagon-plank-deck",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "three-course-side-slats",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "short-end-board-courses",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "upright-posts-and-brackets",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "front-tow-chassis",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "variant-cargo-bales-and-crates",
+              "deltaE": 15.12
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12766]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12617]"
+      ],
+      "renderHash": "4ea3c9915727b735",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8577,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1838,
+        "colorDelta": {
+          "checked": 10,
+          "maxDeltaE": 15.12,
+          "perComponent": [
+            {
+              "componentId": "four-iron-shod-wheel-rims",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "four-wooden-spoked-wheels",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "axles-wheel-fasteners",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "timber-bed-frame",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "wagon-plank-deck",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "three-course-side-slats",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "short-end-board-courses",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "upright-posts-and-brackets",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "front-tow-chassis",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "variant-cargo-bales-and-crates",
+              "deltaE": 15.12
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12766]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12617]"
+      ],
+      "renderHash": "4ea3c9915727b735",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8577,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1838,
+        "colorDelta": {
+          "checked": 10,
+          "maxDeltaE": 15.12,
+          "perComponent": [
+            {
+              "componentId": "four-iron-shod-wheel-rims",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "four-wooden-spoked-wheels",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "axles-wheel-fasteners",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "timber-bed-frame",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "wagon-plank-deck",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "three-course-side-slats",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "short-end-board-courses",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "upright-posts-and-brackets",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "front-tow-chassis",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "variant-cargo-bales-and-crates",
+              "deltaE": 15.12
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12766]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12617]"
+      ],
+      "renderHash": "4ea3c9915727b735",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8577,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1838,
+        "colorDelta": {
+          "checked": 10,
+          "maxDeltaE": 15.12,
+          "perComponent": [
+            {
+              "componentId": "four-iron-shod-wheel-rims",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "four-wooden-spoked-wheels",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "axles-wheel-fasteners",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "timber-bed-frame",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "wagon-plank-deck",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "three-course-side-slats",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "short-end-board-courses",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "upright-posts-and-brackets",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "front-tow-chassis",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "variant-cargo-bales-and-crates",
+              "deltaE": 15.12
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12766]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12617]"
+      ],
+      "renderHash": "4ea3c9915727b735",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8577,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1838,
+        "colorDelta": {
+          "checked": 10,
+          "maxDeltaE": 15.12,
+          "perComponent": [
+            {
+              "componentId": "four-iron-shod-wheel-rims",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "four-wooden-spoked-wheels",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "axles-wheel-fasteners",
+              "deltaE": 8.83
+            },
+            {
+              "componentId": "timber-bed-frame",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "wagon-plank-deck",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "three-course-side-slats",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "short-end-board-courses",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "upright-posts-and-brackets",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "front-tow-chassis",
+              "deltaE": 5.29
+            },
+            {
+              "componentId": "variant-cargo-bales-and-crates",
+              "deltaE": 15.12
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12766]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [12617]"
+      ],
+      "renderHash": "4ea3c9915727b735",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "hay_load",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_harvest_wagon.glb",
+      "meshCount": 2,
+      "triangleCount": 5884,
+      "sha256": "18c06bf6cf3996f74077e4f45dd18390854d2739fd0610d18327e826262b298e"
+    },
+    {
+      "variant": "crate_load",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_harvest_wagon_crate_load.glb",
+      "meshCount": 1,
+      "triangleCount": 5924,
+      "sha256": "0835a743118fa9b3efc7f7fbb15aec1841e67ad8b811a1b290c12241db936619"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      4.4,
+      2.4,
+      2.6
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8577,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.1838,
+      "colorDelta": {
+        "checked": 10,
+        "maxDeltaE": 15.12,
+        "perComponent": [
+          {
+            "componentId": "four-iron-shod-wheel-rims",
+            "deltaE": 8.83
+          },
+          {
+            "componentId": "four-wooden-spoked-wheels",
+            "deltaE": 5.29
+          },
+          {
+            "componentId": "axles-wheel-fasteners",
+            "deltaE": 8.83
+          },
+          {
+            "componentId": "timber-bed-frame",
+            "deltaE": 5.29
+          },
+          {
+            "componentId": "wagon-plank-deck",
+            "deltaE": 5.29
+          },
+          {
+            "componentId": "three-course-side-slats",
+            "deltaE": 5.29
+          },
+          {
+            "componentId": "short-end-board-courses",
+            "deltaE": 5.29
+          },
+          {
+            "componentId": "upright-posts-and-brackets",
+            "deltaE": 5.29
+          },
+          {
+            "componentId": "front-tow-chassis",
+            "deltaE": 5.29
+          },
+          {
+            "componentId": "variant-cargo-bales-and-crates",
+            "deltaE": 15.12
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The cargo variants share one static wagon chassis. Neither wheel assembly is animated.",
+    "sharedChassisAndWheelContacts": {
+      "sharedStaticVertexCount": 11340,
+      "sharedGeometryMaximumDrift": 0.0,
+      "wheelSpokeSeparation": [
+        {
+          "spokes": 8,
+          "angularGapBoundsDegrees": [
+            44.76,
+            45.24
+          ]
+        },
+        {
+          "spokes": 8,
+          "angularGapBoundsDegrees": [
+            44.76,
+            45.24
+          ]
+        },
+        {
+          "spokes": 8,
+          "angularGapBoundsDegrees": [
+            44.76,
+            45.24
+          ]
+        },
+        {
+          "spokes": 8,
+          "angularGapBoundsDegrees": [
+            44.76,
+            45.24
+          ]
+        }
+      ],
+      "wheelContactHeights": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "closedRimsHayAndRope": [
+      {
+        "part": "Continuous iron-shod wagon wheel rim",
+        "vertices": 112,
+        "edges": 336,
+        "triangles": 224,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Continuous iron-shod wagon wheel rim",
+        "vertices": 112,
+        "edges": 336,
+        "triangles": 224,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Continuous iron-shod wagon wheel rim",
+        "vertices": 112,
+        "edges": 336,
+        "triangles": 224,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Continuous iron-shod wagon wheel rim",
+        "vertices": 112,
+        "edges": 336,
+        "triangles": 224,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Tied hemp wrap on bale 1",
+        "vertices": 120,
+        "edges": 360,
+        "triangles": 240,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Tied hemp wrap on bale 1",
+        "vertices": 120,
+        "edges": 360,
+        "triangles": 240,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Tied hemp wrap on bale 2",
+        "vertices": 120,
+        "edges": 360,
+        "triangles": 240,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Tied hemp wrap on bale 2",
+        "vertices": 120,
+        "edges": 360,
+        "triangles": 240,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Closed hay bale cargo 1",
+        "vertices": 130,
+        "edges": 384,
+        "triangles": 256,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Closed hay bale cargo 2",
+        "vertices": 130,
+        "edges": 384,
+        "triangles": 256,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      }
+    ]
+  }
+}

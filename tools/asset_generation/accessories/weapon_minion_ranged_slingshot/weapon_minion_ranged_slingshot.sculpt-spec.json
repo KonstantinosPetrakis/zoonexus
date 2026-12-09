@@ -1,0 +1,851 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Squirrel slingshot",
+  "targetId": "weapon_minion_ranged_slingshot",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Create a landscape production turnaround sheet for this single original Harvest Valley storybook fantasy-farm MOBA asset. Three equally spaced orthographic views of the identical object: front on the left, exact side in the middle, back on the right. Identical scale and colors across views, generous margins, whole silhouettes visible. Stylized chunky carved 3D game art with broad hand-painted color blocks, soft even studio lighting, solid light warm-gray background. No captions, logos, people, extra items, scenery, separate detail cutouts, or effect trails. Chunky forked orchard-wood slingshot sized for a squirrel paw. Short indigo-wrapped grip, one small cyan rune, dark elastic band shown at rest from each fork end to a visibly separate empty brown leather pouch."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Grip centered at origin and shot forward along +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "A broad Y-shaped orchard-wood fork over a short indigo grip, with paired descending bands ending at a leather pouch.",
+    "dimensionsMeters": [
+      0.205,
+      0.315,
+      0.16
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "A broad Y-shaped orchard-wood fork over a short indigo grip, with paired descending bands ending at a leather pouch.",
+      "Beveled Y-shaped hardwood with open throat and dark wraps near each tip",
+      "Indigo spiral grip and raised cyan rune above the binding",
+      "Independent band under the left fork tip",
+      "Independent band under the right fork tip",
+      "Cupped leather holder with stitches and a draw anchor",
+      "Keep all declared attachment anchors as named transform nodes."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 5,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "fork",
+        "name": "Fork",
+        "required": true,
+        "qualityCriteria": [
+          "Beveled Y-shaped hardwood with open throat and dark wraps near each tip"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "grip_wrap",
+        "name": "Grip wrap",
+        "required": true,
+        "qualityCriteria": [
+          "Indigo spiral grip and raised cyan rune above the binding"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "elastic_left",
+        "name": "Elastic left",
+        "required": true,
+        "qualityCriteria": [
+          "Independent band under the left fork tip"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "elastic_right",
+        "name": "Elastic right",
+        "required": true,
+        "qualityCriteria": [
+          "Independent band under the right fork tip"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "pouch",
+        "name": "Pouch",
+        "required": true,
+        "qualityCriteria": [
+          "Cupped leather holder with stitches and a draw anchor"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "fork",
+      "level": "macro",
+      "role": "Beveled Y-shaped hardwood with open throat and dark wraps near each tip",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Beveled Y-shaped hardwood with open throat and dark wraps near each tip.",
+      "localFeatures": [
+        {
+          "id": "fork_detail_1",
+          "description": "continuous beveled fork"
+        },
+        {
+          "id": "fork_detail_2",
+          "description": "two exposed end-grain caps"
+        },
+        {
+          "id": "fork_detail_3",
+          "description": "open fork throat"
+        }
+      ],
+      "material": "orchard_wood",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(175, 114, 53, 1)",
+        "secondaryAlbedo": "rgba(204, 146, 77, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "grip_wrap",
+      "level": "macro",
+      "role": "Indigo spiral grip and raised cyan rune above the binding",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Indigo spiral grip and raised cyan rune above the binding.",
+      "localFeatures": [
+        {
+          "id": "grip_wrap_detail_1",
+          "description": "crosswind spiral"
+        },
+        {
+          "id": "grip_wrap_detail_2",
+          "description": "cyan spiral rune"
+        }
+      ],
+      "material": "team_trim",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(66, 56, 98, 1)",
+        "secondaryAlbedo": "rgba(102, 196, 208, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "elastic_left",
+      "level": "macro",
+      "role": "Independent band under the left fork tip",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "cylinder",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Independent band under the left fork tip.",
+      "localFeatures": [
+        {
+          "id": "elastic_left_detail_1",
+          "description": "left tip binding"
+        },
+        {
+          "id": "elastic_left_detail_2",
+          "description": "left moving band"
+        }
+      ],
+      "material": "dark_elastic",
+      "colorMaterialRecipe": {
+        "materialClass": "rubber",
+        "dominantAlbedo": "rgba(64, 54, 68, 1)",
+        "secondaryAlbedo": "rgba(64, 54, 68, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "elastic_right",
+      "level": "macro",
+      "role": "Independent band under the right fork tip",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "cylinder",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Independent band under the right fork tip.",
+      "localFeatures": [
+        {
+          "id": "elastic_right_detail_1",
+          "description": "right tip binding"
+        },
+        {
+          "id": "elastic_right_detail_2",
+          "description": "right moving band"
+        }
+      ],
+      "material": "dark_elastic",
+      "colorMaterialRecipe": {
+        "materialClass": "rubber",
+        "dominantAlbedo": "rgba(64, 54, 68, 1)",
+        "secondaryAlbedo": "rgba(64, 54, 68, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "pouch",
+      "level": "macro",
+      "role": "Cupped leather holder with stitches and a draw anchor",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Cupped leather holder with stitches and a draw anchor.",
+      "localFeatures": [
+        {
+          "id": "pouch_detail_1",
+          "description": "open leather cup"
+        },
+        {
+          "id": "pouch_detail_2",
+          "description": "light stitches"
+        },
+        {
+          "id": "pouch_detail_3",
+          "description": "center draw marker"
+        }
+      ],
+      "material": "pouch_leather",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(127, 75, 54, 1)",
+        "secondaryAlbedo": "rgba(197, 142, 91, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability.",
+    "The shot can be aligned to the named release point after the body rig is fitted. The draft draw cycle demonstrates the deformation."
+  ],
+  "anchors": [
+    "grip_anchor",
+    "release_anchor",
+    "band_tip_left",
+    "band_tip_right",
+    "pouch_draw_anchor"
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "weapon_minion_ranged_slingshot.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "team_trim",
+      "name": "Team trim",
+      "type": "standard",
+      "baseColor": "#423862",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#423862",
+          "#af7235",
+          "#66c4d0",
+          "#cc924d",
+          "#403644",
+          "#7f4b36",
+          "#c58e5b"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "orchard_wood",
+      "name": "Orchard wood",
+      "type": "standard",
+      "baseColor": "#af7235",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "team_accent",
+      "name": "Team accent",
+      "type": "standard",
+      "baseColor": "#66c4d0",
+      "roughness": {
+        "base": 0.63
+      },
+      "metalness": 0,
+      "notes": "Separate visible emissive surface in the model."
+    },
+    {
+      "id": "wood_endgrain",
+      "name": "Wood endgrain",
+      "type": "standard",
+      "baseColor": "#cc924d",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "dark_elastic",
+      "name": "Dark elastic",
+      "type": "standard",
+      "baseColor": "#403644",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "pouch_leather",
+      "name": "Pouch leather",
+      "type": "standard",
+      "baseColor": "#7f4b36",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "pouch_thread",
+      "name": "Pouch thread",
+      "type": "standard",
+      "baseColor": "#c58e5b",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Squirrel slingshot",
+      "formLanguage": [
+        "hard-surface",
+        "carved"
+      ],
+      "structureKind": [
+        "compound object",
+        "articulated assembly"
+      ],
+      "motionPotential": [
+        "whole-object transform",
+        "part transform"
+      ],
+      "materialFamilies": [
+        "cloth",
+        "wood",
+        "botanical",
+        "rubber",
+        "leather"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 2
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "microFeatureGroups": 12,
+        "materialLayers": 7
+      },
+      "reasoning": [
+        "A broad Y-shaped orchard-wood fork over a short indigo grip, with paired descending bands ending at a leather pouch."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "fork_detail_1",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "fork_detail_1"
+          }
+        },
+        {
+          "id": "fork_detail_2",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "fork_detail_2"
+          }
+        },
+        {
+          "id": "fork_detail_3",
+          "kind": "hole",
+          "mapsTo": {
+            "ref": "fork_detail_3"
+          }
+        },
+        {
+          "id": "grip_wrap_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "grip_wrap_detail_1"
+          }
+        },
+        {
+          "id": "grip_wrap_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "grip_wrap_detail_2"
+          }
+        },
+        {
+          "id": "elastic_left_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "elastic_left_detail_1"
+          }
+        },
+        {
+          "id": "elastic_left_detail_2",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "elastic_left_detail_2"
+          }
+        },
+        {
+          "id": "elastic_right_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "elastic_right_detail_1"
+          }
+        },
+        {
+          "id": "elastic_right_detail_2",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "elastic_right_detail_2"
+          }
+        },
+        {
+          "id": "pouch_detail_1",
+          "kind": "hole",
+          "mapsTo": {
+            "ref": "pouch_detail_1"
+          }
+        },
+        {
+          "id": "pouch_detail_2",
+          "kind": "emissive",
+          "mapsTo": {
+            "ref": "pouch_detail_2"
+          }
+        },
+        {
+          "id": "pouch_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "pouch_detail_3"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "A broad Y-shaped orchard-wood fork over a short indigo grip, with paired descending bands ending at a leather pouch.",
+      "Grip centered at origin and shot forward along +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "fork",
+      "name": "Beveled Y-shaped hardwood with open throat and dark wraps near each tip",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "fork"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "grip_wrap",
+      "name": "Indigo spiral grip and raised cyan rune above the binding",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "grip_wrap"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "elastic_left",
+      "name": "Independent band under the left fork tip",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "elastic_left"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "elastic_right",
+      "name": "Independent band under the right fork tip",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "elastic_right"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "pouch",
+      "name": "Cupped leather holder with stitches and a draw anchor",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "pouch"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "fork",
+        "grip_wrap",
+        "elastic_left",
+        "elastic_right",
+        "pouch"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "fork",
+        "grip_wrap",
+        "elastic_left",
+        "elastic_right",
+        "pouch"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "fork",
+        "grip_wrap",
+        "elastic_left",
+        "elastic_right",
+        "pouch"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "fork",
+        "grip_wrap",
+        "elastic_left",
+        "elastic_right",
+        "pouch"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "fork",
+        "grip_wrap",
+        "elastic_left",
+        "elastic_right",
+        "pouch"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "fork",
+        "grip_wrap",
+        "elastic_left",
+        "elastic_right",
+        "pouch"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "fork",
+        "grip_wrap",
+        "elastic_left",
+        "elastic_right",
+        "pouch"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "fork",
+        "grip_wrap",
+        "elastic_left",
+        "elastic_right",
+        "pouch"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Editable rigid assembly for character attachment",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "weapon_minion_ranged_slingshot",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Grip centered at origin and shot forward along +Z.",
+      "Keep declared anchors as named transforms."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build fork with extrude geometry and assign separately named surfaces.",
+    "Build grip wrap with curve-sweep geometry and assign separately named surfaces.",
+    "Build elastic left with cylinder geometry and assign separately named surfaces.",
+    "Build elastic right with cylinder geometry and assign separately named surfaces.",
+    "Build pouch with lathe geometry and assign separately named surfaces."
+  ],
+  "draftAnimations": [
+    "slingshot_draw_release"
+  ]
+}

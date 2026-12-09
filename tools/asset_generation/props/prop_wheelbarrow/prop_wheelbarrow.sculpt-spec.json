@@ -1,0 +1,4251 @@
+{
+  "targetName": "Harvest Wheelbarrow",
+  "targetId": "prop_wheelbarrow",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./prop_wheelbarrow.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": -31,
+      "pitch": 17,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Harvest Wheelbarrow",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "wood",
+        "metal",
+        "unknown"
+      ],
+      "notes": "A rustic tapered wooden wheelbarrow with a single large iron-banded front wheel, two separate raised rear handles, two support legs and a low open timber tray. The loaded variant carries two orange pumpkins and a green cabbage."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 6,
+        "mesoComponents": 3,
+        "microFeatureGroups": 9,
+        "materialLayers": 4,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Use a physically open tapered wooden tray supported by two chassis rails, an axle, and two legs.",
+        "Build a continuous chunky iron-bound wheel with eight broad open spokes and a hub.",
+        "Keep the same wheelbarrow footprint and geometry in the empty and loaded GLBs, using the same procedural factory."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A rustic tapered wooden wheelbarrow with a single large iron-banded front wheel, two separate raised rear handles, two support legs and a low open timber tray. The loaded variant carries two orange pumpkins and a green cabbage."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "single-iron-wheel-rim-open-iron-tire",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "single-iron-wheel-rim-open-iron-tire"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Closed irregular ring keeps the eight spoke openings clear.",
+          "confidence": 0.9
+        },
+        {
+          "id": "broad-wood-wheel-spokes-wooden-wheel-spokes",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "broad-wood-wheel-spokes-wooden-wheel-spokes"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Eight straight wooden spokes meet in a bevel-cut hub.",
+          "confidence": 0.9
+        },
+        {
+          "id": "axle-and-pin-fasteners-hammered-wagon-hardware",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "axle-and-pin-fasteners-hammered-wagon-hardware"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Axle passes through the one wheel. Hand-set nails catch edge highlights.",
+          "confidence": 0.9
+        },
+        {
+          "id": "lengthwise-wooden-rails-wooden-chassis-rails",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "lengthwise-wooden-rails-wooden-chassis-rails"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Stout rails follow the axle up to the rear of the tray.",
+          "confidence": 0.9
+        },
+        {
+          "id": "two-supporting-legs-rear-supports",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "two-supporting-legs-rear-supports"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "The two heelward legs provide ground contact with the wheel.",
+          "confidence": 0.9
+        },
+        {
+          "id": "weathered-tray-bottom-slatted-open-bed",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "weathered-tray-bottom-slatted-open-bed"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "A thick slatted deck is visible inside the empty tray.",
+          "confidence": 0.9
+        },
+        {
+          "id": "splayed-tray-walls-beveled-basket-boards",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "splayed-tray-walls-beveled-basket-boards"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Four low flared sides form an actual open basket with exposed wood grain.",
+          "confidence": 0.9
+        },
+        {
+          "id": "two-carved-rear-grips-carved-grip-ends",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "two-carved-rear-grips-carved-grip-ends"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Two hewn rails diverge and terminate in simple raised beveled grips.",
+          "confidence": 0.9
+        },
+        {
+          "id": "filled-harvest-produce-loaded-produce",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "filled-harvest-produce-loaded-produce"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "The loaded form carries two distinct ribbed orange squash and a smaller veined cabbage.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./prop_wheelbarrow.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Use a physically open tapered wooden tray supported by two chassis rails, an axle, and two legs.",
+      "Build a continuous chunky iron-bound wheel with eight broad open spokes and a hub.",
+      "Keep the same wheelbarrow footprint and geometry in the empty and loaded GLBs, using the same procedural factory."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Use a physically open tapered wooden tray supported by two chassis rails, an axle, and two legs."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Build a continuous chunky iron-bound wheel with eight broad open spokes and a hub."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the same wheelbarrow footprint and geometry in the empty and loaded GLBs, using the same procedural factory."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Use a physically open tapered wooden tray supported by two chassis rails, an axle, and two legs.",
+      "Build a continuous chunky iron-bound wheel with eight broad open spokes and a hub.",
+      "Keep the same wheelbarrow footprint and geometry in the empty and loaded GLBs, using the same procedural factory."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "prop_wheelbarrow-silhouette",
+      "name": "Use a physically open tapered wooden tray supported by two chassis rails, an axle, and two legs.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_wheelbarrow-structure",
+      "name": "Build a continuous chunky iron-bound wheel with eight broad open spokes and a hub.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "prop_wheelbarrow-finish",
+      "name": "Keep the same wheelbarrow footprint and geometry in the empty and loaded GLBs, using the same procedural factory.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The loaded and empty versions share the identical body and wheel geometry. Both are static."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [2.2, 1.1, 1.2]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A rustic tapered wooden wheelbarrow with a single large iron-banded front wheel, two separate raised rear handles, two support legs and a low open timber tray. The loaded variant carries two orange pumpkins and a green cabbage.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Genuine gaps between the wheel spokes, under the tray between the support legs, between the grip handles, and around the empty tray."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Use a physically open tapered wooden tray supported by two chassis rails, an axle, and two legs.",
+        "Build a continuous chunky iron-bound wheel with eight broad open spokes and a hub.",
+        "Keep the same wheelbarrow footprint and geometry in the empty and loaded GLBs, using the same procedural factory."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "single-iron-wheel-rim",
+      "name": "Single iron-bound spoked wheel rim",
+      "level": "macro",
+      "role": "wheel",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Closed irregular ring keeps the eight spoke openings clear.",
+      "geometryDescriptor": {
+        "topologyIntent": "Closed irregular ring keeps the eight spoke openings clear.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.64,
+        "height": 0.64,
+        "depth": 0.15,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.792,
+          0.32,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.64,
+            0.64,
+            0.15
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "single-iron-wheel-rim",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "single-iron-wheel-rim-open-iron-tire",
+          "kind": "contour",
+          "description": "Closed irregular ring keeps the eight spoke openings clear.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(69,62,61,1)",
+        "secondaryAlbedo": "rgba(91,85,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "single-iron-wheel-rim"
+      }
+    },
+    {
+      "id": "broad-wood-wheel-spokes",
+      "name": "Broad wooden spokes and hub",
+      "level": "macro",
+      "role": "wheel center",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Eight straight wooden spokes meet in a bevel-cut hub.",
+      "geometryDescriptor": {
+        "topologyIntent": "Eight straight wooden spokes meet in a bevel-cut hub.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.58,
+        "height": 0.58,
+        "depth": 0.15,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.792,
+          0.32,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.58,
+            0.58,
+            0.15
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "broad-wood-wheel-spokes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "broad-wood-wheel-spokes-wooden-wheel-spokes",
+          "kind": "contour",
+          "description": "Eight straight wooden spokes meet in a bevel-cut hub.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,66,43,1)",
+        "secondaryAlbedo": "rgba(139,89,52,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "broad-wood-wheel-spokes"
+      }
+    },
+    {
+      "id": "axle-and-pin-fasteners",
+      "name": "Wheel axle and visible nail heads",
+      "level": "meso",
+      "role": "fasteners",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Axle passes through the one wheel. Hand-set nails catch edge highlights.",
+      "geometryDescriptor": {
+        "topologyIntent": "Axle passes through the one wheel. Hand-set nails catch edge highlights.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.37,
+        "height": 0.62,
+        "depth": 0.98,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.38,
+          0.47,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.37,
+            0.62,
+            0.98
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "axle-and-pin-fasteners",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "iron",
+      "materialLayers": [
+        "iron"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "axle-and-pin-fasteners-hammered-wagon-hardware",
+          "kind": "bevel",
+          "description": "Axle passes through the one wheel. Hand-set nails catch edge highlights.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(69,62,61,1)",
+        "secondaryAlbedo": "rgba(91,85,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "axle-and-pin-fasteners"
+      }
+    },
+    {
+      "id": "lengthwise-wooden-rails",
+      "name": "Pair of chassis rails",
+      "level": "macro",
+      "role": "frame",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Stout rails follow the axle up to the rear of the tray.",
+      "geometryDescriptor": {
+        "topologyIntent": "Stout rails follow the axle up to the rear of the tray.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.3,
+        "height": 0.15,
+        "depth": 0.78,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.25,
+          0.365,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.3,
+            0.15,
+            0.78
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "lengthwise-wooden-rails",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "lengthwise-wooden-rails-wooden-chassis-rails",
+          "kind": "contour",
+          "description": "Stout rails follow the axle up to the rear of the tray.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,66,43,1)",
+        "secondaryAlbedo": "rgba(139,89,52,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "lengthwise-wooden-rails"
+      }
+    },
+    {
+      "id": "two-supporting-legs",
+      "name": "Pair of stout support legs",
+      "level": "meso",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The two heelward legs provide ground contact with the wheel.",
+      "geometryDescriptor": {
+        "topologyIntent": "The two heelward legs provide ground contact with the wheel.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.15,
+        "height": 0.39,
+        "depth": 0.83,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.367,
+          0.19,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.15,
+            0.39,
+            0.83
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "two-supporting-legs",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "two-supporting-legs-rear-supports",
+          "kind": "bevel",
+          "description": "The two heelward legs provide ground contact with the wheel.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,66,43,1)",
+        "secondaryAlbedo": "rgba(139,89,52,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "two-supporting-legs"
+      }
+    },
+    {
+      "id": "weathered-tray-bottom",
+      "name": "Closed slatted tray bed",
+      "level": "meso",
+      "role": "base of tray",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A thick slatted deck is visible inside the empty tray.",
+      "geometryDescriptor": {
+        "topologyIntent": "A thick slatted deck is visible inside the empty tray.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.13,
+        "height": 0.07,
+        "depth": 0.89,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.044,
+          0.4,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.13,
+            0.07,
+            0.89
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "weathered-tray-bottom",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "weathered-tray-bottom-slatted-open-bed",
+          "kind": "bevel",
+          "description": "A thick slatted deck is visible inside the empty tray.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,66,43,1)",
+        "secondaryAlbedo": "rgba(139,89,52,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "weathered-tray-bottom"
+      }
+    },
+    {
+      "id": "splayed-tray-walls",
+      "name": "Flared plank tray walls",
+      "level": "macro",
+      "role": "tray",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four low flared sides form an actual open basket with exposed wood grain.",
+      "geometryDescriptor": {
+        "topologyIntent": "Four low flared sides form an actual open basket with exposed wood grain.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.33,
+        "height": 0.34,
+        "depth": 1.2,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.036,
+          0.57,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.33,
+            0.34,
+            1.2
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "splayed-tray-walls",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "splayed-tray-walls-beveled-basket-boards",
+          "kind": "contour",
+          "description": "Four low flared sides form an actual open basket with exposed wood grain.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,66,43,1)",
+        "secondaryAlbedo": "rgba(139,89,52,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "splayed-tray-walls"
+      }
+    },
+    {
+      "id": "two-carved-rear-grips",
+      "name": "Separate raised rear handles",
+      "level": "macro",
+      "role": "grips",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two hewn rails diverge and terminate in simple raised beveled grips.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two hewn rails diverge and terminate in simple raised beveled grips.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.58,
+        "height": 0.44,
+        "depth": 1,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.84,
+          0.88,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.58,
+            0.44,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "two-carved-rear-grips",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "two-carved-rear-grips-carved-grip-ends",
+          "kind": "bevel",
+          "description": "Two hewn rails diverge and terminate in simple raised beveled grips.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103,66,43,1)",
+        "secondaryAlbedo": "rgba(139,89,52,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "two-carved-rear-grips"
+      }
+    },
+    {
+      "id": "filled-harvest-produce",
+      "name": "Two pumpkins and a green cabbage",
+      "level": "macro",
+      "role": "cargo",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The loaded form carries two distinct ribbed orange squash and a smaller veined cabbage.",
+      "geometryDescriptor": {
+        "topologyIntent": "The loaded form carries two distinct ribbed orange squash and a smaller veined cabbage.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.91,
+        "height": 0.68,
+        "depth": 0.83,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.08,
+          0.74,
+          0.04
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.91,
+            0.68,
+            0.83
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "filled-harvest-produce",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "pumpkin",
+      "materialLayers": [
+        "pumpkin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "filled-harvest-produce-loaded-produce",
+          "kind": "contour",
+          "description": "The loaded form carries two distinct ribbed orange squash and a smaller veined cabbage.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(218,107,14,1)",
+        "secondaryAlbedo": "rgba(237,135,29,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "filled-harvest-produce"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "wood",
+      "name": "Hand-hewn walnut planks",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#67422b",
+      "color": "#67422b",
+      "albedo": {
+        "dominant": "#67422b",
+        "secondary": [
+          "#8b5934"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#67422b",
+          "#8b5934"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "iron",
+      "name": "Aged iron fittings",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#453e3d",
+      "color": "#453e3d",
+      "albedo": {
+        "dominant": "#453e3d",
+        "secondary": [
+          "#5b5552"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#453e3d",
+          "#5b5552"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "iron-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "pumpkin",
+      "name": "Plain harvest orange rind",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#da6b0e",
+      "color": "#da6b0e",
+      "albedo": {
+        "dominant": "#da6b0e",
+        "secondary": [
+          "#ed871d"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#da6b0e",
+          "#ed871d"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "pumpkin-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "cabbage",
+      "name": "Midgreen cabbage leaf",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5e7d36",
+      "color": "#5e7d36",
+      "albedo": {
+        "dominant": "#5e7d36",
+        "secondary": [
+          "#8ba147"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5e7d36",
+          "#8ba147"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "cabbage-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "open-spoke-wheel",
+      "name": "Eight repeated broad wheel spokes",
+      "count": 4,
+      "elementComponentIds": [
+        "broad-wood-wheel-spokes"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "raised-rear-grips",
+      "name": "Two separate raised handle beams",
+      "count": 4,
+      "elementComponentIds": [
+        "two-carved-rear-grips"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "splayed-tray-boards",
+      "name": "Two plank courses on each side",
+      "count": 4,
+      "elementComponentIds": [
+        "splayed-tray-walls"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "single-iron-wheel-rim",
+        "broad-wood-wheel-spokes",
+        "lengthwise-wooden-rails",
+        "splayed-tray-walls",
+        "two-carved-rear-grips",
+        "filled-harvest-produce"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T15:47:48.574252+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T15:47:49.231219+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T15:47:49.945423+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T15:47:50.643342+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T15:47:51.320392+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T15:47:51.999608+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T15:47:52.679446+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T15:47:53.395587+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T15:47:48.574252+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two variants of the same single-wheel oak barrow, with an open plank tray and optional harvest produce.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T15:47:49.231219+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two variants of the same single-wheel oak barrow, with an open plank tray and optional harvest produce.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T15:47:49.945423+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two variants of the same single-wheel oak barrow, with an open plank tray and optional harvest produce.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T15:47:50.643342+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two variants of the same single-wheel oak barrow, with an open plank tray and optional harvest produce.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T15:47:51.320392+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two variants of the same single-wheel oak barrow, with an open plank tray and optional harvest produce.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T15:47:51.999608+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two variants of the same single-wheel oak barrow, with an open plank tray and optional harvest produce.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T15:47:52.679446+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two variants of the same single-wheel oak barrow, with an open plank tray and optional harvest produce.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T15:47:53.395587+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.88,
+        "componentStructure": 0.89,
+        "formDetail": 0.85,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "prop_wheelbarrow-silhouette",
+          "score": 0.9,
+          "visible": true,
+          "notes": "The single wheel and two raised handle rails remain distinct at the gameplay view."
+        },
+        {
+          "id": "prop_wheelbarrow-structure",
+          "score": 0.88,
+          "visible": true,
+          "notes": "Both supports and the open soil-free tray are independently assembled with plank and iron details."
+        },
+        {
+          "id": "prop_wheelbarrow-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The loaded form adds two orange pumpkins and green cabbage without moving the chassis."
+        }
+      ],
+      "action": "continue",
+      "summary": "Two variants of the same single-wheel oak barrow, with an open plank tray and optional harvest produce.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 1200,
+    "maxDrawCalls": 2,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Harvest Wheelbarrow weathered wooden wheelbarrow with front iron-bound spoked wheel and two pumpkins and cabbage in sloped plank tray",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-wearness-alpha-mask",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[9]",
+        "score": 5.838666951491,
+        "snippets": [
+          "CS2-specific per-pixel durability control embedded in the alpha channel of the Base Color texture, independent of visible transparency. Cơ chế điều khiển độ bền theo từng pixel đặc thù của CS2, nhúng trong kênh alpha của texture Base Color, độc ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[9]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-tsl-node-functions-for-weathering",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[2]",
+        "score": 5.475514515246,
+        "snippets": [
+          "... Language (WebGPU) node-graph functions used to build procedural PBR materials, especially for blending pristine vs. weathered states. Các hàm đồ thị nút của Three.js Shading Language (WebGPU) dùng để xây dựng vật liệu PBR thủ tục, đặc ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[2]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-ambient-occlusion-ao",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[3]",
+        "score": 3.914198265122,
+        "snippets": [
+          "Baked grayscale map darkening indirect light in crevices, seams, and recesses. Bản đồ grayscale được nướng sẵn làm tối ánh sáng gián tiếp tại các khe, rãnh và chỗ lõm. Recognition cues: Soft, contact-shadow-like darkening in grooves, screw ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[3]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "pumpkin_load": "Wheelbarrow with two pumpkins and one cabbage",
+    "empty": "Same timber wheelbarrow with the open tray empty"
+  },
+  "proceduralFactory": {
+    "module": "propWheelbarrow.ts",
+    "exportFunction": "createHarvestWheelbarrowModel",
+    "options": {
+      "variant": [
+        "pumpkin_load",
+        "empty"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Original Harvest Valley wooden wheelbarrow at a three-quarter near-frontal view. Single left spoked iron-bound wheel, side planks with dark wood grain, two supporting back legs and two right handles. The load consists of two uncarved orange pumpkins and a small green cabbage."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.984,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1217,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.62,
+          "perComponent": [
+            {
+              "componentId": "single-iron-wheel-rim",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "broad-wood-wheel-spokes",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "axle-and-pin-fasteners",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "lengthwise-wooden-rails",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-supporting-legs",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "weathered-tray-bottom",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "splayed-tray-walls",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-carved-rear-grips",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "filled-harvest-produce",
+              "deltaE": 14.17
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9690]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9783]"
+      ],
+      "renderHash": "57c6d8162e5dfd55",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.984,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1217,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.62,
+          "perComponent": [
+            {
+              "componentId": "single-iron-wheel-rim",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "broad-wood-wheel-spokes",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "axle-and-pin-fasteners",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "lengthwise-wooden-rails",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-supporting-legs",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "weathered-tray-bottom",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "splayed-tray-walls",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-carved-rear-grips",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "filled-harvest-produce",
+              "deltaE": 14.17
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9690]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9783]"
+      ],
+      "renderHash": "57c6d8162e5dfd55",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.984,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1217,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.62,
+          "perComponent": [
+            {
+              "componentId": "single-iron-wheel-rim",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "broad-wood-wheel-spokes",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "axle-and-pin-fasteners",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "lengthwise-wooden-rails",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-supporting-legs",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "weathered-tray-bottom",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "splayed-tray-walls",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-carved-rear-grips",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "filled-harvest-produce",
+              "deltaE": 14.17
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9690]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9783]"
+      ],
+      "renderHash": "57c6d8162e5dfd55",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\prop_wheelbarrow\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.984,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1217,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.62,
+          "perComponent": [
+            {
+              "componentId": "single-iron-wheel-rim",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "broad-wood-wheel-spokes",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "axle-and-pin-fasteners",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "lengthwise-wooden-rails",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-supporting-legs",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "weathered-tray-bottom",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "splayed-tray-walls",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-carved-rear-grips",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "filled-harvest-produce",
+              "deltaE": 14.17
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9690]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9783]"
+      ],
+      "renderHash": "57c6d8162e5dfd55",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.984,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1217,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.62,
+          "perComponent": [
+            {
+              "componentId": "single-iron-wheel-rim",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "broad-wood-wheel-spokes",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "axle-and-pin-fasteners",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "lengthwise-wooden-rails",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-supporting-legs",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "weathered-tray-bottom",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "splayed-tray-walls",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-carved-rear-grips",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "filled-harvest-produce",
+              "deltaE": 14.17
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9690]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9783]"
+      ],
+      "renderHash": "57c6d8162e5dfd55",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.984,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1217,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.62,
+          "perComponent": [
+            {
+              "componentId": "single-iron-wheel-rim",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "broad-wood-wheel-spokes",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "axle-and-pin-fasteners",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "lengthwise-wooden-rails",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-supporting-legs",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "weathered-tray-bottom",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "splayed-tray-walls",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-carved-rear-grips",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "filled-harvest-produce",
+              "deltaE": 14.17
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9690]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9783]"
+      ],
+      "renderHash": "57c6d8162e5dfd55",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.984,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1217,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.62,
+          "perComponent": [
+            {
+              "componentId": "single-iron-wheel-rim",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "broad-wood-wheel-spokes",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "axle-and-pin-fasteners",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "lengthwise-wooden-rails",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-supporting-legs",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "weathered-tray-bottom",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "splayed-tray-walls",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-carved-rear-grips",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "filled-harvest-produce",
+              "deltaE": 14.17
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9690]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9783]"
+      ],
+      "renderHash": "57c6d8162e5dfd55",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.984,
+        "aspectRatioDelta": 0.0,
+        "scaleDelta": 0.0,
+        "bilateralSymmetryError": 0.1217,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 14.62,
+          "perComponent": [
+            {
+              "componentId": "single-iron-wheel-rim",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "broad-wood-wheel-spokes",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "axle-and-pin-fasteners",
+              "deltaE": 14.62
+            },
+            {
+              "componentId": "lengthwise-wooden-rails",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-supporting-legs",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "weathered-tray-bottom",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "splayed-tray-walls",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "two-carved-rear-grips",
+              "deltaE": 4.72
+            },
+            {
+              "componentId": "filled-harvest-produce",
+              "deltaE": 14.17
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9690]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [9783]"
+      ],
+      "renderHash": "57c6d8162e5dfd55",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "pumpkin_load",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_wheelbarrow.glb",
+      "meshCount": 2,
+      "triangleCount": 1188,
+      "sha256": "95e4d732b7a39ec2afc07ca3c24938cd48c6562f4da72acfa515386991c349de"
+    },
+    {
+      "variant": "empty",
+      "file": "../../../../tools/map_generation/harvest_valley/prop_wheelbarrow_empty.glb",
+      "meshCount": 1,
+      "triangleCount": 868,
+      "sha256": "fadfa260ae630b37ed45aba62cfb12dc20846f1ecb25c3f758cb36820fbc1570"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      2.2,
+      1.1,
+      1.2
+    ],
+    "palette": {
+      "silhouetteIoU": 0.984,
+      "aspectRatioDelta": 0.0,
+      "scaleDelta": 0.0,
+      "bilateralSymmetryError": 0.1217,
+      "colorDelta": {
+        "checked": 9,
+        "maxDeltaE": 14.62,
+        "perComponent": [
+          {
+            "componentId": "single-iron-wheel-rim",
+            "deltaE": 14.62
+          },
+          {
+            "componentId": "broad-wood-wheel-spokes",
+            "deltaE": 4.72
+          },
+          {
+            "componentId": "axle-and-pin-fasteners",
+            "deltaE": 14.62
+          },
+          {
+            "componentId": "lengthwise-wooden-rails",
+            "deltaE": 4.72
+          },
+          {
+            "componentId": "two-supporting-legs",
+            "deltaE": 4.72
+          },
+          {
+            "componentId": "weathered-tray-bottom",
+            "deltaE": 4.72
+          },
+          {
+            "componentId": "splayed-tray-walls",
+            "deltaE": 4.72
+          },
+          {
+            "componentId": "two-carved-rear-grips",
+            "deltaE": 4.72
+          },
+          {
+            "componentId": "filled-harvest-produce",
+            "deltaE": 14.17
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The loaded and empty versions share the identical body and wheel geometry. Both are static.",
+    "closedWheelRimAndCargo": [
+      {
+        "part": "Continuous beveled iron-shod wheel rim",
+        "vertices": 60,
+        "edges": 180,
+        "triangles": 120,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Large uncarved pumpkin cargo",
+        "vertices": 62,
+        "edges": 180,
+        "triangles": 120,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      },
+      {
+        "part": "Smaller uncarved pumpkin cargo",
+        "vertices": 42,
+        "edges": 120,
+        "triangles": 80,
+        "openOrReversedEdges": 0,
+        "degenerateFaces": 0,
+        "contactCount": 0
+      }
+    ],
+    "cabbageLeafSurfaceChecks": [
+      {
+        "component": "Open cupped cargo cabbage leaf",
+        "triangles": 12,
+        "openEdges": 10,
+        "triangleIntersections": 0
+      },
+      {
+        "component": "Open cupped cargo cabbage leaf",
+        "triangles": 12,
+        "openEdges": 10,
+        "triangleIntersections": 0
+      },
+      {
+        "component": "Open cupped cargo cabbage leaf",
+        "triangles": 12,
+        "openEdges": 10,
+        "triangleIntersections": 0
+      },
+      {
+        "component": "Open cupped cargo cabbage leaf",
+        "triangles": 12,
+        "openEdges": 10,
+        "triangleIntersections": 0
+      },
+      {
+        "component": "Open cupped cargo cabbage leaf",
+        "triangles": 12,
+        "openEdges": 10,
+        "triangleIntersections": 0
+      }
+    ],
+    "sharedChassisAndTrayDepth": {
+      "commonStaticVertices": 2604,
+      "maximumPositionDelta": 0.0,
+      "emptyTrayDeckSampleHeights": [
+        0.437182,
+        0.437182,
+        0.437182,
+        0.437182,
+        0.437182,
+        0.437182,
+        0.437182,
+        0.437182,
+        0.437182
+      ]
+    },
+    "reviewReference": "./prop_wheelbarrow_aligned.jpg",
+    "referenceNotes": "A shape-registered material study records the camera and loaded position of the dimensional model. The original farm-wheelbarrow illustration is retained."
+  }
+}

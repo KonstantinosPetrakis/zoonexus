@@ -1,0 +1,703 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Acorn projectile",
+  "targetId": "projectile_minion_ranged_acorn",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Landscape orthographic production sheet for one isolated storybook fantasy-farm MOBA projectile. Show three evenly spaced, equally scaled full views of the SAME object: looking directly at the tip, exact side with tip facing right, and directly at the rear. Stylized chunky hand-painted 3D game model aesthetic, bold readable forms, soft even studio lighting, solid light warm gray backdrop. Wide margins, no captions, trails, people or scenery. One warm brown oak acorn with a chunky ridged dark cap at the rear, smooth tapered chestnut nut with a blunt pointed nose, and a broad neutral ivory stylized rune band below the cap. Keep the band readable at miniature scale."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Centered around origin, with the pointed nut facing +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "A tapered chestnut nut with a dark cuticle cap aft and an ivory rune band.",
+    "dimensionsMeters": [
+      0.21,
+      0.21,
+      0.33
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "simple",
+    "definitionOfDone": [
+      "A tapered chestnut nut with a dark cuticle cap aft and an ivory rune band.",
+      "Broad shoulder tapers to a blunt forward point",
+      "Scale plates over a short dark cup and rear stem",
+      "Wide neutral cylindrical band on the cap seam",
+      "Repeating dark diamonds that keep the pale band legible",
+      "Centered visual bounds and a clear +Z travel orientation."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "nut",
+        "name": "Nut",
+        "required": true,
+        "qualityCriteria": [
+          "Broad shoulder tapers to a blunt forward point"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "cap",
+        "name": "Cap",
+        "required": true,
+        "qualityCriteria": [
+          "Scale plates over a short dark cup and rear stem"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "rune_band",
+        "name": "Rune band",
+        "required": true,
+        "qualityCriteria": [
+          "Wide neutral cylindrical band on the cap seam"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "rune_relief",
+        "name": "Rune relief",
+        "required": true,
+        "qualityCriteria": [
+          "Repeating dark diamonds that keep the pale band legible"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "nut",
+      "level": "macro",
+      "role": "Broad shoulder tapers to a blunt forward point",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Broad shoulder tapers to a blunt forward point.",
+      "localFeatures": [
+        {
+          "id": "nut_detail_1",
+          "description": "longitudinal nut taper"
+        },
+        {
+          "id": "nut_detail_2",
+          "description": "wide shoulder"
+        },
+        {
+          "id": "nut_detail_3",
+          "description": "blunt nose"
+        }
+      ],
+      "material": "chestnut_shell",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(172, 98, 42, 1)",
+        "secondaryAlbedo": "rgba(172, 98, 42, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "cap",
+      "level": "macro",
+      "role": "Scale plates over a short dark cup and rear stem",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Scale plates over a short dark cup and rear stem.",
+      "localFeatures": [
+        {
+          "id": "cap_detail_1",
+          "description": "dark cup"
+        },
+        {
+          "id": "cap_detail_2",
+          "description": "layered rhombus scale plates"
+        },
+        {
+          "id": "cap_detail_3",
+          "description": "rear twig"
+        }
+      ],
+      "material": "brown_acorn_cap",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(103, 64, 42, 1)",
+        "secondaryAlbedo": "rgba(147, 91, 49, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "rune_band",
+      "level": "macro",
+      "role": "Wide neutral cylindrical band on the cap seam",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Wide neutral cylindrical band on the cap seam.",
+      "localFeatures": [
+        {
+          "id": "rune_band_detail_1",
+          "description": "ivory band"
+        },
+        {
+          "id": "rune_band_detail_2",
+          "description": "thin lip"
+        }
+      ],
+      "material": "team_tint",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(241, 223, 174, 1)",
+        "secondaryAlbedo": "rgba(241, 223, 174, 1)",
+        "materialClassConfidence": 0.3
+      }
+    },
+    {
+      "id": "rune_relief",
+      "level": "macro",
+      "role": "Repeating dark diamonds that keep the pale band legible",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Repeating dark diamonds that keep the pale band legible.",
+      "localFeatures": [
+        {
+          "id": "rune_relief_detail_1",
+          "description": "repeat of five small rhombus marks"
+        }
+      ],
+      "material": "acorn_dark_relief",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(147, 91, 49, 1)",
+        "secondaryAlbedo": "rgba(147, 91, 49, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability."
+  ],
+  "anchors": [],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_minion_ranged_acorn.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "chestnut_shell",
+      "name": "Chestnut shell",
+      "type": "standard",
+      "baseColor": "#ac622a",
+      "roughness": {
+        "base": 0.56
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#ac622a",
+          "#67402a",
+          "#935b31",
+          "#f1dfae"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "brown_acorn_cap",
+      "name": "Brown acorn cap",
+      "type": "standard",
+      "baseColor": "#67402a",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "acorn_dark_relief",
+      "name": "Acorn dark relief",
+      "type": "standard",
+      "baseColor": "#935b31",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "team_tint",
+      "name": "Team tint",
+      "type": "standard",
+      "baseColor": "#f1dfae",
+      "roughness": {
+        "base": 0.62
+      },
+      "metalness": 0,
+      "notes": "Separate visible emissive surface in the model."
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Acorn projectile",
+      "formLanguage": [
+        "organic",
+        "faceted"
+      ],
+      "structureKind": [
+        "compound object",
+        "layered shell"
+      ],
+      "motionPotential": [
+        "whole-object transform"
+      ],
+      "materialFamilies": [
+        "botanical"
+      ]
+    },
+    "complexity": {
+      "tier": "simple",
+      "scores": {
+        "silhouetteComplexity": 1,
+        "componentCount": 1,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 1,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 0
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "microFeatureGroups": 9,
+        "materialLayers": 4
+      },
+      "reasoning": [
+        "A tapered chestnut nut with a dark cuticle cap aft and an ivory rune band."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "simple",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": false,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "nut_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "nut_detail_1"
+          }
+        },
+        {
+          "id": "nut_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "nut_detail_2"
+          }
+        },
+        {
+          "id": "nut_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "nut_detail_3"
+          }
+        },
+        {
+          "id": "cap_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cap_detail_1"
+          }
+        },
+        {
+          "id": "cap_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cap_detail_2"
+          }
+        },
+        {
+          "id": "cap_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cap_detail_3"
+          }
+        },
+        {
+          "id": "rune_band_detail_1",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "rune_band_detail_1"
+          }
+        },
+        {
+          "id": "rune_band_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rune_band_detail_2"
+          }
+        },
+        {
+          "id": "rune_relief_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rune_relief_detail_1"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "A tapered chestnut nut with a dark cuticle cap aft and an ivory rune band.",
+      "Centered around origin, with the pointed nut facing +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "nut",
+      "name": "Broad shoulder tapers to a blunt forward point",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "nut"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "cap",
+      "name": "Scale plates over a short dark cup and rear stem",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "cap"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "rune_band",
+      "name": "Wide neutral cylindrical band on the cap seam",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "rune_band"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "rune_relief",
+      "name": "Repeating dark diamonds that keep the pale band legible",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "rune_relief"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "nut",
+        "cap",
+        "rune_band",
+        "rune_relief"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "nut",
+        "cap",
+        "rune_band",
+        "rune_relief"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "nut",
+        "cap",
+        "rune_band",
+        "rune_relief"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "nut",
+        "cap",
+        "rune_band",
+        "rune_relief"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "nut",
+        "cap",
+        "rune_band",
+        "rune_relief"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "nut",
+        "cap",
+        "rune_band",
+        "rune_relief"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "nut",
+        "cap",
+        "rune_band",
+        "rune_relief"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "nut",
+        "cap",
+        "rune_band",
+        "rune_relief"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Standalone flight visual",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "projectile_minion_ranged_acorn",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Centered around origin, with the pointed nut facing +Z."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build nut with lathe geometry and assign separately named surfaces.",
+    "Build cap with lathe geometry and assign separately named surfaces.",
+    "Build rune band with lathe geometry and assign separately named surfaces.",
+    "Build rune relief with curve-sweep geometry and assign separately named surfaces.",
+    "Normalize the bounds about the flight origin and combine static mesh primitives by material on export."
+  ]
+}

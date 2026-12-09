@@ -1,0 +1,775 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Barrel lid shield",
+  "targetId": "gear_minion_melee_barrel_lid_shield",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Create a landscape production turnaround sheet for this single original Harvest Valley storybook fantasy-farm MOBA asset. Three equally spaced orthographic views of the identical object: front on the left, exact side in the middle, back on the right. Identical scale and colors across views, generous margins, whole silhouettes visible. Stylized chunky carved 3D game art with broad hand-painted color blocks, soft even studio lighting, solid light warm-gray background. No captions, logos, people, extra items, scenery, separate detail cutouts, or effect trails. Squat circular oak barrel-lid shield, broad oak staves and one hammered iron rim, small cyan bindings, wooden rear grip and dark forearm strap. All views show same thickness. Back view shows clear grip and strap attachments."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Shield face toward +Z; rear hardware toward -Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "A circular oak lid with broad vertical staves, a strapped iron rim and open rear handholds.",
+    "dimensionsMeters": [
+      0.46,
+      0.46,
+      0.095
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "A circular oak lid with broad vertical staves, a strapped iron rim and open rear handholds.",
+      "Five distinct staves cut against a circular boundary",
+      "Single forged ring with four rivets and four cyan lashings",
+      "Arched wood grip attached by two plates",
+      "A curved leather strap with two iron mounts",
+      "Keep all declared attachment anchors as named transform nodes."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "oak_staves",
+        "name": "Oak staves",
+        "required": true,
+        "qualityCriteria": [
+          "Five distinct staves cut against a circular boundary"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "iron_rim",
+        "name": "Iron rim",
+        "required": true,
+        "qualityCriteria": [
+          "Single forged ring with four rivets and four cyan lashings"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "rear_grip",
+        "name": "Rear grip",
+        "required": true,
+        "qualityCriteria": [
+          "Arched wood grip attached by two plates"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "forearm_strap",
+        "name": "Forearm strap",
+        "required": true,
+        "qualityCriteria": [
+          "A curved leather strap with two iron mounts"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "oak_staves",
+      "level": "macro",
+      "role": "Five distinct staves cut against a circular boundary",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Five distinct staves cut against a circular boundary.",
+      "localFeatures": [
+        {
+          "id": "oak_staves_detail_1",
+          "description": "five clipped oak staves"
+        },
+        {
+          "id": "oak_staves_detail_2",
+          "description": "four separating grooves"
+        },
+        {
+          "id": "oak_staves_detail_3",
+          "description": "raised grain lines"
+        }
+      ],
+      "material": "oak_stave_2",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(196, 138, 71, 1)",
+        "secondaryAlbedo": "rgba(164, 106, 53, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "iron_rim",
+      "level": "macro",
+      "role": "Single forged ring with four rivets and four cyan lashings",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Single forged ring with four rivets and four cyan lashings.",
+      "localFeatures": [
+        {
+          "id": "iron_rim_detail_1",
+          "description": "forged rim bevel"
+        },
+        {
+          "id": "iron_rim_detail_2",
+          "description": "four compass-point rivets"
+        },
+        {
+          "id": "iron_rim_detail_3",
+          "description": "four diagonal cyan ties"
+        }
+      ],
+      "material": "hammered_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(108, 101, 98, 1)",
+        "secondaryAlbedo": "rgba(58, 163, 181, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "rear_grip",
+      "level": "macro",
+      "role": "Arched wood grip attached by two plates",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Arched wood grip attached by two plates.",
+      "localFeatures": [
+        {
+          "id": "rear_grip_detail_1",
+          "description": "arched wooden grip"
+        },
+        {
+          "id": "rear_grip_detail_2",
+          "description": "two backing plates"
+        }
+      ],
+      "material": "oak_stave_3",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(179, 116, 54, 1)",
+        "secondaryAlbedo": "rgba(108, 101, 98, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "forearm_strap",
+      "level": "macro",
+      "role": "A curved leather strap with two iron mounts",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "A curved leather strap with two iron mounts.",
+      "localFeatures": [
+        {
+          "id": "forearm_strap_detail_1",
+          "description": "bowed dark leather strap"
+        },
+        {
+          "id": "forearm_strap_detail_2",
+          "description": "clear forearm gap"
+        }
+      ],
+      "material": "strap_leather",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(84, 54, 40, 1)",
+        "secondaryAlbedo": "rgba(139, 121, 112, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability."
+  ],
+  "anchors": [
+    "grip_anchor",
+    "forearm_anchor"
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "gear_minion_melee_barrel_lid_shield.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "oak_stave_0",
+      "name": "Oak stave 0",
+      "type": "standard",
+      "baseColor": "#a46a35",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#a46a35",
+          "#b7773b",
+          "#b37436",
+          "#c48a47",
+          "#a16b3a",
+          "#6c6562",
+          "#8b7970",
+          "#3aa3b5",
+          "#543628"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "oak_stave_1",
+      "name": "Oak stave 1",
+      "type": "standard",
+      "baseColor": "#b7773b",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "oak_stave_3",
+      "name": "Oak stave 3",
+      "type": "standard",
+      "baseColor": "#b37436",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "oak_stave_2",
+      "name": "Oak stave 2",
+      "type": "standard",
+      "baseColor": "#c48a47",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "oak_stave_4",
+      "name": "Oak stave 4",
+      "type": "standard",
+      "baseColor": "#a16b3a",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "hammered_iron",
+      "name": "Hammered iron",
+      "type": "standard",
+      "baseColor": "#6c6562",
+      "roughness": {
+        "base": 0.64
+      },
+      "metalness": 0.5
+    },
+    {
+      "id": "iron_rivets",
+      "name": "Iron rivets",
+      "type": "standard",
+      "baseColor": "#8b7970",
+      "roughness": {
+        "base": 0.58
+      },
+      "metalness": 0.55
+    },
+    {
+      "id": "team_accent",
+      "name": "Team accent",
+      "type": "standard",
+      "baseColor": "#3aa3b5",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "strap_leather",
+      "name": "Strap leather",
+      "type": "standard",
+      "baseColor": "#543628",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Barrel lid shield",
+      "formLanguage": [
+        "hard-surface",
+        "carved"
+      ],
+      "structureKind": [
+        "compound object",
+        "articulated assembly"
+      ],
+      "motionPotential": [
+        "whole-object transform",
+        "part transform"
+      ],
+      "materialFamilies": [
+        "wood",
+        "metal",
+        "botanical",
+        "leather"
+      ]
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 1,
+        "materialLayerCount": 3,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 2
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "microFeatureGroups": 10,
+        "materialLayers": 9
+      },
+      "reasoning": [
+        "A circular oak lid with broad vertical staves, a strapped iron rim and open rear handholds."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "oak_staves_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "oak_staves_detail_1"
+          }
+        },
+        {
+          "id": "oak_staves_detail_2",
+          "kind": "groove",
+          "mapsTo": {
+            "ref": "oak_staves_detail_2"
+          }
+        },
+        {
+          "id": "oak_staves_detail_3",
+          "kind": "linework",
+          "mapsTo": {
+            "ref": "oak_staves_detail_3"
+          }
+        },
+        {
+          "id": "iron_rim_detail_1",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "iron_rim_detail_1"
+          }
+        },
+        {
+          "id": "iron_rim_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "iron_rim_detail_2"
+          }
+        },
+        {
+          "id": "iron_rim_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "iron_rim_detail_3"
+          }
+        },
+        {
+          "id": "rear_grip_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rear_grip_detail_1"
+          }
+        },
+        {
+          "id": "rear_grip_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rear_grip_detail_2"
+          }
+        },
+        {
+          "id": "forearm_strap_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "forearm_strap_detail_1"
+          }
+        },
+        {
+          "id": "forearm_strap_detail_2",
+          "kind": "hole",
+          "mapsTo": {
+            "ref": "forearm_strap_detail_2"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "A circular oak lid with broad vertical staves, a strapped iron rim and open rear handholds.",
+      "Shield face toward +Z; rear hardware toward -Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "oak_staves",
+      "name": "Five distinct staves cut against a circular boundary",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "oak_staves"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "iron_rim",
+      "name": "Single forged ring with four rivets and four cyan lashings",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "iron_rim"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "rear_grip",
+      "name": "Arched wood grip attached by two plates",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "rear_grip"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "forearm_strap",
+      "name": "A curved leather strap with two iron mounts",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "forearm_strap"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "oak_staves",
+        "iron_rim",
+        "rear_grip",
+        "forearm_strap"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "oak_staves",
+        "iron_rim",
+        "rear_grip",
+        "forearm_strap"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "oak_staves",
+        "iron_rim",
+        "rear_grip",
+        "forearm_strap"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "oak_staves",
+        "iron_rim",
+        "rear_grip",
+        "forearm_strap"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "oak_staves",
+        "iron_rim",
+        "rear_grip",
+        "forearm_strap"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "oak_staves",
+        "iron_rim",
+        "rear_grip",
+        "forearm_strap"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "oak_staves",
+        "iron_rim",
+        "rear_grip",
+        "forearm_strap"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "oak_staves",
+        "iron_rim",
+        "rear_grip",
+        "forearm_strap"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Editable rigid assembly for character attachment",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "gear_minion_melee_barrel_lid_shield",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Shield face toward +Z; rear hardware toward -Z.",
+      "Keep declared anchors as named transforms."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build oak staves with extrude geometry and assign separately named surfaces.",
+    "Build iron rim with lathe geometry and assign separately named surfaces.",
+    "Build rear grip with curve-sweep geometry and assign separately named surfaces.",
+    "Build forearm strap with curve-sweep geometry and assign separately named surfaces."
+  ]
+}

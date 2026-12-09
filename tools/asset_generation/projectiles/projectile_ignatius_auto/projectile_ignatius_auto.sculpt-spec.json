@@ -1,0 +1,79 @@
+{
+  "targetName": "Ignatius forge cinder",
+  "targetId": "projectile_ignatius_auto",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/ignatius/front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      0.24,
+      0.24,
+      0.43
+    ],
+    "features": [
+      "Softly faceted coal shell with a warm exposed nose.",
+      "Four gently swept heat tails behind the exposed core."
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/ignatius/front.jpg",
+      "notes": "Costume palette and original character silhouette."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "cinder_core",
+      "primitive": "ellipsoid",
+      "level": "macro",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Softly faceted coal shell with a warm exposed nose."
+    },
+    {
+      "id": "ember_lobes",
+      "primitive": "curve-sweep",
+      "level": "meso",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Four gently swept heat tails behind the exposed core."
+    }
+  ],
+  "materials": [
+    {
+      "id": "iron",
+      "baseColor": "#55544b",
+      "roughness": 0.63,
+      "metalness": 0.38
+    },
+    {
+      "id": "ember",
+      "baseColor": "#ff7130",
+      "roughness": 0.72,
+      "metalness": 0
+    }
+  ],
+  "proceduralStrategy": [
+    "Softly faceted coal shell with a warm exposed nose.",
+    "Four gently swept heat tails behind the exposed core."
+  ],
+  "assumptions": [
+    "Optional basic-attack visual if the gameplay pass uses a ranged shot. +Z points forward."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_ignatius_auto.glb"
+    }
+  ]
+}

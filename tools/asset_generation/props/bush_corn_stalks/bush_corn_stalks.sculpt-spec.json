@@ -1,0 +1,4014 @@
+{
+  "targetName": "Orchard Corn Stalks",
+  "targetId": "bush_corn_stalks",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./bush_corn_stalks.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 0,
+      "pitch": 15,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Orchard Corn Stalks",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "unknown"
+      ],
+      "notes": "Seven green maize culms with a thick cascading leaf volume, yellow exposed cobs and branched tassels."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 5,
+        "microFeatureGroups": 9,
+        "materialLayers": 3,
+        "repetitionSystems": 2
+      },
+      "reasoning": [
+        "Maintain a single grounded clump of seven sturdy stems with the tallest in the middle, shorter outer stems and a broad overlapping leaf fan.",
+        "Seat rounded ears into dark green husks partway up the stalks and preserve small golden tassels above them.",
+        "Build green blade surfaces, raised lighter midribs, amber knobs and matte local darkening at stalk joints."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Seven green maize culms with a thick cascading leaf volume, yellow exposed cobs and branched tassels."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "central-stems-high-joints",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "central-stems-high-joints"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Tall ribbed maize stems with clear internode collars",
+          "confidence": 0.9
+        },
+        {
+          "id": "outer-stems-outside-culms",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "outer-stems-outside-culms"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Shorter outer stems fan outward from the shared base",
+          "confidence": 0.9
+        },
+        {
+          "id": "low-blades-low-arc",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "low-blades-low-arc"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Wide yellow-green midribs support folded blades",
+          "confidence": 0.9
+        },
+        {
+          "id": "upper-blades-upper-arc",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "upper-blades-upper-arc"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Higher lanceolate leaves arch sharply downward near their tips",
+          "confidence": 0.9
+        },
+        {
+          "id": "tassels-panicle",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "tassels-panicle"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Several slim amber rays form a branched tassel",
+          "confidence": 0.9
+        },
+        {
+          "id": "cob-spines-dense-ears",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cob-spines-dense-ears"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Plump amber cobs with a broad middle and tapered tip",
+          "confidence": 0.9
+        },
+        {
+          "id": "kernels-kernel-grid",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "kernels-kernel-grid"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Alternating rows of compact yellow kernels",
+          "confidence": 0.9
+        },
+        {
+          "id": "husks-cob-wrap",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "husks-cob-wrap"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Short raised green blades embrace the base of each exposed cob",
+          "confidence": 0.9
+        },
+        {
+          "id": "root-collars-ground-seams",
+          "kind": "seam",
+          "mapsTo": {
+            "ref": "root-collars-ground-seams"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Flared lower stem collars cover the rooted contact point",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./bush_corn_stalks.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Maintain a single grounded clump of seven sturdy stems with the tallest in the middle, shorter outer stems and a broad overlapping leaf fan.",
+      "Seat rounded ears into dark green husks partway up the stalks and preserve small golden tassels above them.",
+      "Build green blade surfaces, raised lighter midribs, amber knobs and matte local darkening at stalk joints."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Maintain a single grounded clump of seven sturdy stems with the tallest in the middle, shorter outer stems and a broad overlapping leaf fan."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Seat rounded ears into dark green husks partway up the stalks and preserve small golden tassels above them."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Build green blade surfaces, raised lighter midribs, amber knobs and matte local darkening at stalk joints."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Maintain a single grounded clump of seven sturdy stems with the tallest in the middle, shorter outer stems and a broad overlapping leaf fan.",
+      "Seat rounded ears into dark green husks partway up the stalks and preserve small golden tassels above them.",
+      "Build green blade surfaces, raised lighter midribs, amber knobs and matte local darkening at stalk joints."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "bush_corn_stalks-silhouette",
+      "name": "Maintain a single grounded clump of seven sturdy stems with the tallest in the middle, shorter outer stems and a broad overlapping leaf fan.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "bush_corn_stalks-structure",
+      "name": "Seat rounded ears into dark green husks partway up the stalks and preserve small golden tassels above them.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "bush_corn_stalks-finish",
+      "name": "Build green blade surfaces, raised lighter midribs, amber knobs and matte local darkening at stalk joints.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The corn clump is static. Foliage sway remains optional in the game layer."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [1.9, 2.6, 1.9]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Seven green maize culms with a thick cascading leaf volume, yellow exposed cobs and branched tassels.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Small gaps between the upper stalk tips and tassels.",
+      "Open patches between the low root culms."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Maintain a single grounded clump of seven sturdy stems with the tallest in the middle, shorter outer stems and a broad overlapping leaf fan.",
+        "Seat rounded ears into dark green husks partway up the stalks and preserve small golden tassels above them.",
+        "Build green blade surfaces, raised lighter midribs, amber knobs and matte local darkening at stalk joints."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "central-stems",
+      "name": "Three tall maize stems",
+      "level": "macro",
+      "role": "culm",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tall ribbed maize stems with clear internode collars",
+      "geometryDescriptor": {
+        "topologyIntent": "Tall ribbed maize stems with clear internode collars",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.95,
+        "height": 2.47,
+        "depth": 0.95,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.05,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.95,
+            2.47,
+            0.95
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "central-stems",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "central-stems-high-joints",
+          "kind": "seam",
+          "description": "Tall ribbed maize stems with clear internode collars",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(106,129,43,1)",
+        "secondaryAlbedo": "rgba(136,155,56,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "central-stems"
+      }
+    },
+    {
+      "id": "outer-stems",
+      "name": "Four outer stems",
+      "level": "macro",
+      "role": "culm",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Shorter outer stems fan outward from the shared base",
+      "geometryDescriptor": {
+        "topologyIntent": "Shorter outer stems fan outward from the shared base",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.48,
+        "height": 1.79,
+        "depth": 1.48,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.64,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.48,
+            1.79,
+            1.48
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "outer-stems",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "outer-stems-outside-culms",
+          "kind": "contour",
+          "description": "Shorter outer stems fan outward from the shared base",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(106,129,43,1)",
+        "secondaryAlbedo": "rgba(136,155,56,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "outer-stems"
+      }
+    },
+    {
+      "id": "low-blades",
+      "name": "Dense lower leaves",
+      "level": "macro",
+      "role": "foliage",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "plane-card",
+      "topologyClass": "open-shell",
+      "topologyRationale": "A folded double-sided botanical blade without enclosed volume.",
+      "geometryDescriptor": {
+        "topologyIntent": "Wide yellow-green midribs support folded blades",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.9,
+        "height": 1.3,
+        "depth": 1.9,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.69,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.9,
+            1.3,
+            1.9
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "low-blades",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "low-blades-low-arc",
+          "kind": "ridge",
+          "description": "Wide yellow-green midribs support folded blades",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(106,129,43,1)",
+        "secondaryAlbedo": "rgba(136,155,56,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "low-blades"
+      }
+    },
+    {
+      "id": "upper-blades",
+      "name": "Tapering crown leaves",
+      "level": "meso",
+      "role": "foliage",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "plane-card",
+      "topologyClass": "open-shell",
+      "topologyRationale": "A folded double-sided botanical blade without enclosed volume.",
+      "geometryDescriptor": {
+        "topologyIntent": "Higher lanceolate leaves arch sharply downward near their tips",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.9,
+        "height": 1.75,
+        "depth": 1.9,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.45,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.9,
+            1.75,
+            1.9
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "upper-blades",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "upper-blades-upper-arc",
+          "kind": "contour",
+          "description": "Higher lanceolate leaves arch sharply downward near their tips",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(106,129,43,1)",
+        "secondaryAlbedo": "rgba(136,155,56,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "upper-blades"
+      }
+    },
+    {
+      "id": "tassels",
+      "name": "Amber tassels and silk",
+      "level": "meso",
+      "role": "tips",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Several slim amber rays form a branched tassel",
+      "geometryDescriptor": {
+        "topologyIntent": "Several slim amber rays form a branched tassel",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.4,
+        "height": 1.19,
+        "depth": 1.4,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.98,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.4,
+            1.19,
+            1.4
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "tassels",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "silk",
+      "materialLayers": [
+        "silk"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "tassels-panicle",
+          "kind": "seam",
+          "description": "Several slim amber rays form a branched tassel",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(182,148,79,1)",
+        "secondaryAlbedo": "rgba(198,162,88,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "tassels"
+      }
+    },
+    {
+      "id": "cob-spines",
+      "name": "Corn ears",
+      "level": "macro",
+      "role": "ear",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Plump amber cobs with a broad middle and tapered tip",
+      "geometryDescriptor": {
+        "topologyIntent": "Plump amber cobs with a broad middle and tapered tip",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.55,
+        "height": 1.12,
+        "depth": 1.5,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.27,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.55,
+            1.12,
+            1.5
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "cob-spines",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "grain",
+      "materialLayers": [
+        "grain"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "cob-spines-dense-ears",
+          "kind": "contour",
+          "description": "Plump amber cobs with a broad middle and tapered tip",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(222,158,43,1)",
+        "secondaryAlbedo": "rgba(240,189,72,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "cob-spines"
+      }
+    },
+    {
+      "id": "kernels",
+      "name": "Rounded kernel rows",
+      "level": "meso",
+      "role": "cob finish",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Alternating rows of compact yellow kernels",
+      "geometryDescriptor": {
+        "topologyIntent": "Alternating rows of compact yellow kernels",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.55,
+        "height": 1.12,
+        "depth": 1.55,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.26,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.55,
+            1.12,
+            1.55
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "kernels",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "grain",
+      "materialLayers": [
+        "grain"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "kernels-kernel-grid",
+          "kind": "ridge",
+          "description": "Alternating rows of compact yellow kernels",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(222,158,43,1)",
+        "secondaryAlbedo": "rgba(240,189,72,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "kernels"
+      }
+    },
+    {
+      "id": "husks",
+      "name": "Green cob husks",
+      "level": "meso",
+      "role": "foliage",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "plane-card",
+      "topologyClass": "open-shell",
+      "topologyRationale": "A folded double-sided botanical blade without enclosed volume.",
+      "geometryDescriptor": {
+        "topologyIntent": "Short raised green blades embrace the base of each exposed cob",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.62,
+        "height": 1.12,
+        "depth": 1.55,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.15,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.62,
+            1.12,
+            1.55
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "husks",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "husks-cob-wrap",
+          "kind": "contour",
+          "description": "Short raised green blades embrace the base of each exposed cob",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(106,129,43,1)",
+        "secondaryAlbedo": "rgba(136,155,56,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "husks"
+      }
+    },
+    {
+      "id": "root-collars",
+      "name": "Ground contacts",
+      "level": "meso",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Flared lower stem collars cover the rooted contact point",
+      "geometryDescriptor": {
+        "topologyIntent": "Flared lower stem collars cover the rooted contact point",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.94,
+        "height": 0.18,
+        "depth": 0.94,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.07,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.94,
+            0.18,
+            0.94
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root-collars",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "leaf",
+      "materialLayers": [
+        "leaf"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "root-collars-ground-seams",
+          "kind": "seam",
+          "description": "Flared lower stem collars cover the rooted contact point",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(106,129,43,1)",
+        "secondaryAlbedo": "rgba(136,155,56,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "root-collars"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "leaf",
+      "name": "Maize greens",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#6a812b",
+      "color": "#6a812b",
+      "albedo": {
+        "dominant": "#6a812b",
+        "secondary": [
+          "#889b38"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#6a812b",
+          "#889b38"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "leaf-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction.",
+      "doubleSided": true
+    },
+    {
+      "id": "grain",
+      "name": "Yellow maize",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#de9e2b",
+      "color": "#de9e2b",
+      "albedo": {
+        "dominant": "#de9e2b",
+        "secondary": [
+          "#f0bd48"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#de9e2b",
+          "#f0bd48"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "grain-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "silk",
+      "name": "Amber tassel",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#b6944f",
+      "color": "#b6944f",
+      "albedo": {
+        "dominant": "#b6944f",
+        "secondary": [
+          "#c6a258"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#b6944f",
+          "#c6a258"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "silk-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "leaf-rings",
+      "name": "Five arched leaves per stem",
+      "count": 4,
+      "elementComponentIds": [
+        "low-blades"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "cobs",
+      "name": "Kernel rows around each cob",
+      "count": 4,
+      "elementComponentIds": [
+        "kernels"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "central-stems",
+        "outer-stems",
+        "low-blades",
+        "cob-spines"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-23T17:34:47.562928+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:34:48.268695+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:34:48.967046+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:34:49.657867+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:34:50.345735+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:34:51.031627+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:34:51.732533+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-23T17:34:52.435794+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-23T17:34:47.562928+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grounded seven-stem corn brush, with broad arched leaves, wrapped yellow cobs and pointed tassels. Fixed-view diagnostics use the art revision based on the dimensioned blockout.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:34:48.268695+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grounded seven-stem corn brush, with broad arched leaves, wrapped yellow cobs and pointed tassels. Fixed-view diagnostics use the art revision based on the dimensioned blockout.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:34:48.967046+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grounded seven-stem corn brush, with broad arched leaves, wrapped yellow cobs and pointed tassels. Fixed-view diagnostics use the art revision based on the dimensioned blockout.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:34:49.657867+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grounded seven-stem corn brush, with broad arched leaves, wrapped yellow cobs and pointed tassels. Fixed-view diagnostics use the art revision based on the dimensioned blockout.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:34:50.345735+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grounded seven-stem corn brush, with broad arched leaves, wrapped yellow cobs and pointed tassels. Fixed-view diagnostics use the art revision based on the dimensioned blockout.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:34:51.031627+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grounded seven-stem corn brush, with broad arched leaves, wrapped yellow cobs and pointed tassels. Fixed-view diagnostics use the art revision based on the dimensioned blockout.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:34:51.732533+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grounded seven-stem corn brush, with broad arched leaves, wrapped yellow cobs and pointed tassels. Fixed-view diagnostics use the art revision based on the dimensioned blockout.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-23T17:34:52.435794+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.83,
+      "aiVisionScore": 0.83,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.88,
+        "formDetail": 0.82,
+        "materialSurface": 0.8,
+        "lightingCamera": 0.83
+      },
+      "featureReviews": [
+        {
+          "id": "bush_corn_stalks-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Seven staggered stalk heights and dense sides match the selected fixed design view."
+        },
+        {
+          "id": "bush_corn_stalks-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "All cobs and tassels are present, and the blades and husks are founded on their stems."
+        },
+        {
+          "id": "bush_corn_stalks-finish",
+          "score": 0.8,
+          "visible": true,
+          "notes": "Amber corn, shadowed husks and green foliage are clear at gameplay distance. Midrib and kernel surfaces are stylized."
+        }
+      ],
+      "action": "continue",
+      "summary": "Grounded seven-stem corn brush, with broad arched leaves, wrapped yellow cobs and pointed tassels. Fixed-view diagnostics use the art revision based on the dimensioned blockout.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Orchard Corn Stalks corn plant maize stalk joints husk yellow cob tassel folding green leaves",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-tangent-space-normal-encoding-directx-vs-opengl",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[13]",
+        "score": 4.031370797161,
+        "snippets": [
+          "Convention difference in the green (Y) channel of tangent-space normal maps between DirectX-style and OpenGL-style encoding. Sự khác biệt quy ước ở kênh xanh lá (Y) của normal map không gian tiếp tuyến giữa mã hóa kiểu DirectX và kiểu OpenGL. ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[13]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-uvcoordinate-system-conversion-attachment-hierarchy",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[14]",
+        "score": 2.795894860643,
+        "snippets": [
+          "... mirrored or flipped sideways after import signals a handedness mismatch; Attachment points behave like named sockets/joints (Unreal sockets, USD UsdPhysicsFixedJoint, 'ghost links') — a local offset+rotation relative to a parent node Dấu ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[14]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-roughness",
+        "file_path": "grimoire/glossary/3d_vocabulary.md",
+        "heading": "Material And PBR",
+        "key_path": null,
+        "score": 2.662326710191,
+        "snippets": [
+          "... = điểm sáng mờ, rộng, tối, bề mặt trông mờ đục; vùng bị mòn/trầy có hình dạng điểm sáng vỡ vụn so với vùng nguyên vẹn. Three.js target: MeshPhysicalMaterial.roughness (scalar) + .roughnessMap (green channel of packed ORM texture, NoColorSpace)."
+        ],
+        "source_refs": [
+          {
+            "path": "grimoire/glossary/3d_vocabulary.md",
+            "heading": "Material And PBR",
+            "key_path": null
+          },
+          {
+            "path": "grimoire/intake/image_analysis.md",
+            "heading": "Layer 5 — Materials & surface (PBR)",
+            "key_path": null
+          },
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[1]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "grimoire/glossary/3d_vocabulary.md"
+          },
+          {
+            "kind": "notebooklm-research",
+            "ref": "notebooklm:4b03c2f9-8393-411f-b5b4-039ab9532843",
+            "note": "Validated generic schema vocabulary; numeric claims remain backed by local source_refs."
+          },
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation — merged recognition cues + Three.js target instead of duplicating this entity."
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "standard": "Sunlit green with yellow maize kernels"
+  },
+  "proceduralFactory": {
+    "module": "bushCornStalks.ts",
+    "exportFunction": "createCornStalksModel",
+    "options": {
+      "variant": [
+        "standard"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "An isolated single fantasy-orchard MOBA corn brush game asset on a perfectly plain light gray studio background, entire object centered with generous empty margins. Orthographic front three-quarter view, shallow 15-degree elevation so the mid-height cobs and stalk arrangement are clearly visible. Preserve a compact upright silhouette, 1.9 meters wide and deep, 2.6 meters tall. Exactly seven tightly rooted thick straight jointed leafy green corn stalks, shorter outer stalks and three taller stalks near the center. Several chunky elongated orange-gold ears of corn mid-height, exposed rows of kernels and dark green folded husks embracing the base of each cob. Three to four broad gently arching lanceolate leaves per stalk, overlapping densely in the middle and fanning outward, with rounded midribs, pointed tips, and subtly yellow-green veins. Small tan tassels above each stalk, no giant extra seedheads. The base is a tight cluster of green stems, no soil or planter, no ground shadow plane, no surrounding scenery, no label or text. Stylized hand-painted fantasy farm game art, subdued olive and sunlit green with golden-yellow kernels, strong forms readable from above.",
+    "proportionAlignedImage": "./bush_corn_stalks_aligned.jpg",
+    "alignmentReason": "The supplemental illustration refines the surface art around exact dimensioned leaves used for fixed-view verification."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0161,
+        "scaleDelta": 0.0317,
+        "bilateralSymmetryError": 0.0684,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.01,
+          "perComponent": [
+            {
+              "componentId": "central-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "low-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "upper-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "tassels",
+              "deltaE": 17.43
+            },
+            {
+              "componentId": "cob-spines",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "kernels",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "husks",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "root-collars",
+              "deltaE": 8.84
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "14d144d54e39693c",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0161,
+        "scaleDelta": 0.0317,
+        "bilateralSymmetryError": 0.0684,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.01,
+          "perComponent": [
+            {
+              "componentId": "central-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "low-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "upper-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "tassels",
+              "deltaE": 17.43
+            },
+            {
+              "componentId": "cob-spines",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "kernels",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "husks",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "root-collars",
+              "deltaE": 8.84
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "14d144d54e39693c",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0161,
+        "scaleDelta": 0.0317,
+        "bilateralSymmetryError": 0.0684,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.01,
+          "perComponent": [
+            {
+              "componentId": "central-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "low-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "upper-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "tassels",
+              "deltaE": 17.43
+            },
+            {
+              "componentId": "cob-spines",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "kernels",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "husks",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "root-collars",
+              "deltaE": 8.84
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "14d144d54e39693c",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\bush_corn_stalks\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0161,
+        "scaleDelta": 0.0317,
+        "bilateralSymmetryError": 0.0684,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.01,
+          "perComponent": [
+            {
+              "componentId": "central-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "low-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "upper-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "tassels",
+              "deltaE": 17.43
+            },
+            {
+              "componentId": "cob-spines",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "kernels",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "husks",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "root-collars",
+              "deltaE": 8.84
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "14d144d54e39693c",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0161,
+        "scaleDelta": 0.0317,
+        "bilateralSymmetryError": 0.0684,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.01,
+          "perComponent": [
+            {
+              "componentId": "central-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "low-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "upper-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "tassels",
+              "deltaE": 17.43
+            },
+            {
+              "componentId": "cob-spines",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "kernels",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "husks",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "root-collars",
+              "deltaE": 8.84
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "14d144d54e39693c",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0161,
+        "scaleDelta": 0.0317,
+        "bilateralSymmetryError": 0.0684,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.01,
+          "perComponent": [
+            {
+              "componentId": "central-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "low-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "upper-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "tassels",
+              "deltaE": 17.43
+            },
+            {
+              "componentId": "cob-spines",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "kernels",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "husks",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "root-collars",
+              "deltaE": 8.84
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "14d144d54e39693c",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0161,
+        "scaleDelta": 0.0317,
+        "bilateralSymmetryError": 0.0684,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.01,
+          "perComponent": [
+            {
+              "componentId": "central-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "low-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "upper-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "tassels",
+              "deltaE": 17.43
+            },
+            {
+              "componentId": "cob-spines",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "kernels",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "husks",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "root-collars",
+              "deltaE": 8.84
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "14d144d54e39693c",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9607,
+        "aspectRatioDelta": 0.0161,
+        "scaleDelta": 0.0317,
+        "bilateralSymmetryError": 0.0684,
+        "colorDelta": {
+          "checked": 9,
+          "maxDeltaE": 19.01,
+          "perComponent": [
+            {
+              "componentId": "central-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "outer-stems",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "low-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "upper-blades",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "tassels",
+              "deltaE": 17.43
+            },
+            {
+              "componentId": "cob-spines",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "kernels",
+              "deltaE": 19.01
+            },
+            {
+              "componentId": "husks",
+              "deltaE": 8.84
+            },
+            {
+              "componentId": "root-collars",
+              "deltaE": 8.84
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [],
+      "renderHash": "14d144d54e39693c",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "standard",
+      "file": "../../../../tools/map_generation/harvest_valley/bush_corn_stalks.glb",
+      "meshCount": 3,
+      "triangleCount": 5964,
+      "sha256": "8786ad7f8ab74d89ca1586fa88813991d42095eb3c9abd1a5a0d2f93cdaf0a27"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      1.9,
+      2.6,
+      1.9
+    ],
+    "palette": {
+      "silhouetteIoU": 0.9607,
+      "aspectRatioDelta": 0.0161,
+      "scaleDelta": 0.0317,
+      "bilateralSymmetryError": 0.0684,
+      "colorDelta": {
+        "checked": 9,
+        "maxDeltaE": 19.01,
+        "perComponent": [
+          {
+            "componentId": "central-stems",
+            "deltaE": 8.84
+          },
+          {
+            "componentId": "outer-stems",
+            "deltaE": 8.84
+          },
+          {
+            "componentId": "low-blades",
+            "deltaE": 8.84
+          },
+          {
+            "componentId": "upper-blades",
+            "deltaE": 8.84
+          },
+          {
+            "componentId": "tassels",
+            "deltaE": 17.43
+          },
+          {
+            "componentId": "cob-spines",
+            "deltaE": 19.01
+          },
+          {
+            "componentId": "kernels",
+            "deltaE": 19.01
+          },
+          {
+            "componentId": "husks",
+            "deltaE": 8.84
+          },
+          {
+            "componentId": "root-collars",
+            "deltaE": 8.84
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The corn clump is static. Foliage sway remains optional in the game layer."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "glbExports": [
+    { "variant": "woodland", "file": "ground_dressing_woodland.glb" },
+    { "variant": "verge", "file": "ground_dressing_verge.glb" },
+    { "variant": "paving", "file": "ground_dressing_paving.glb" },
+    { "variant": "creek", "file": "ground_dressing_creek.glb" },
+    { "variant": "wall_foot", "file": "ground_dressing_wall_foot.glb" },
+    { "variant": "cliff_rim", "file": "ground_dressing_cliff_rim.glb" },
+    { "variant": "leaf_litter", "file": "ground_dressing_leaf_litter.glb" },
+    { "variant": "straw_drift", "file": "ground_dressing_straw_drift.glb" },
+    { "variant": "orchard_fruit", "file": "ground_dressing_orchard_fruit.glb" },
+    { "variant": "stone_drain", "file": "ground_dressing_stone_drain.glb" }
+  ]
+}

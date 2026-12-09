@@ -1,0 +1,1293 @@
+{
+  "schemaVersion": "2.1",
+  "targetName": "Seedcart wheelbarrow",
+  "targetId": "vehicle_minion_siege_wheelbarrow",
+  "sourceImage": "./reference.jpg",
+  "referenceGeneration": {
+    "method": "Built-in ImageGen",
+    "prompt": "Create a landscape production turnaround sheet for this single original Harvest Valley storybook fantasy-farm MOBA asset. Three equally spaced orthographic views of the identical object: front on the left, exact side in the middle, back on the right. Identical scale and colors across views, generous margins, whole silhouettes visible. Stylized chunky carved 3D game art with broad hand-painted color blocks, soft even studio lighting, solid light warm-gray background. No captions, logos, people, extra items, scenery, separate detail cutouts, or effect trails. An empty miniature three-wheeled motorized farm wheelbarrow facing toward one heavy central front wheel, two smaller rear wheels. A curved slatted oak tub with iron straps and broad indigo rim with cyan binding just below the top edge. A low exposed engine with blunt brass fittings. Open saddle seat, two steering handles and two footrests. Clearly expose all wheel hubs, the seat and the empty front cannon bracket. No cannon and no rider."
+  },
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ],
+    "notes": "Ground pivot, front wheel and cannon toward +Z.",
+    "handedness": "right"
+  },
+  "silhouette": {
+    "boundingShape": "Open elliptical oak tub behind a low seated driving position, with one large front and two small rear wheels.",
+    "dimensionsMeters": [
+      0.82,
+      0.78,
+      1.39
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "side",
+      "view": "side",
+      "file": "./reference.jpg",
+      "notes": "Center concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right concept panel. Compare silhouette and major parts. Camera and occluded surfaces are approximate."
+    }
+  ],
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Open elliptical oak tub behind a low seated driving position, with one large front and two small rear wheels.",
+      "Low structural frame with a front fork and rear axle",
+      "Flared open oak staves, iron hoops, indigo rim and cyan lashings",
+      "Low dark motor with dull brass plumbing",
+      "Leather saddle seat with a short back",
+      "Large treaded central wheel with a brass hub",
+      "Smaller treaded wheel on the left end of the rear axle",
+      "Mirrored right wheel",
+      "Two bent steering handles with wrapped grips and two treaded footrests",
+      "Empty mounting shoe over the front fork",
+      "Keep all declared attachment anchors as named transform nodes."
+    ],
+    "reviewViews": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 9,
+      "microFeatureGroups": 9,
+      "materialLayers": 4,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "chassis",
+        "name": "Chassis",
+        "required": true,
+        "qualityCriteria": [
+          "Low structural frame with a front fork and rear axle"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "tub",
+        "name": "Tub",
+        "required": true,
+        "qualityCriteria": [
+          "Flared open oak staves, iron hoops, indigo rim and cyan lashings"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "engine",
+        "name": "Engine",
+        "required": true,
+        "qualityCriteria": [
+          "Low dark motor with dull brass plumbing"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "seat",
+        "name": "Seat",
+        "required": true,
+        "qualityCriteria": [
+          "Leather saddle seat with a short back"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "front_wheel",
+        "name": "Front wheel",
+        "required": true,
+        "qualityCriteria": [
+          "Large treaded central wheel with a brass hub"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "rear_wheel_left",
+        "name": "Rear wheel left",
+        "required": true,
+        "qualityCriteria": [
+          "Smaller treaded wheel on the left end of the rear axle"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "rear_wheel_right",
+        "name": "Rear wheel right",
+        "required": true,
+        "qualityCriteria": [
+          "Mirrored right wheel"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "controls",
+        "name": "Controls",
+        "required": true,
+        "qualityCriteria": [
+          "Two bent steering handles with wrapped grips and two treaded footrests"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      },
+      {
+        "id": "cannon_bracket",
+        "name": "Cannon bracket",
+        "required": true,
+        "qualityCriteria": [
+          "Empty mounting shoe over the front fork"
+        ],
+        "evidenceRefs": [
+          "front",
+          "side",
+          "rear"
+        ],
+        "failureModes": [
+          "Missing part or inconsistent contact with the neighboring part."
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Primary silhouette and negative spaces.",
+      "Boundaries of contrasting material regions.",
+      "Visible attachments in the rear and side views."
+    ]
+  },
+  "componentTree": [
+    {
+      "id": "chassis",
+      "level": "macro",
+      "role": "Low structural frame with a front fork and rear axle",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Low structural frame with a front fork and rear axle.",
+      "localFeatures": [
+        {
+          "id": "chassis_detail_1",
+          "description": "beam shoulders"
+        },
+        {
+          "id": "chassis_detail_2",
+          "description": "axle spacing"
+        },
+        {
+          "id": "chassis_detail_3",
+          "description": "fork overlap"
+        }
+      ],
+      "material": "red_oak_frame",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(135, 70, 49, 1)",
+        "secondaryAlbedo": "rgba(79, 72, 73, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "tub",
+      "level": "macro",
+      "role": "Flared open oak staves, iron hoops, indigo rim and cyan lashings",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Flared open oak staves, iron hoops, indigo rim and cyan lashings.",
+      "localFeatures": [
+        {
+          "id": "tub_detail_1",
+          "description": "open rim"
+        },
+        {
+          "id": "tub_detail_2",
+          "description": "eighteen visible staves"
+        },
+        {
+          "id": "tub_detail_3",
+          "description": "cyan upper lashings"
+        },
+        {
+          "id": "tub_detail_4",
+          "description": "lower iron hoops"
+        }
+      ],
+      "material": "tub_oak_0",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(167, 93, 48, 1)",
+        "secondaryAlbedo": "rgba(82, 71, 125, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "engine",
+      "level": "macro",
+      "role": "Low dark motor with dull brass plumbing",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Low dark motor with dull brass plumbing.",
+      "localFeatures": [
+        {
+          "id": "engine_detail_1",
+          "description": "cooling fins"
+        },
+        {
+          "id": "engine_detail_2",
+          "description": "brass reservoir"
+        },
+        {
+          "id": "engine_detail_3",
+          "description": "curved return pipes"
+        }
+      ],
+      "material": "hammered_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(79, 72, 73, 1)",
+        "secondaryAlbedo": "rgba(185, 134, 60, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "seat",
+      "level": "macro",
+      "role": "Leather saddle seat with a short back",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Leather saddle seat with a short back.",
+      "localFeatures": [
+        {
+          "id": "seat_detail_1",
+          "description": "cushion sweep"
+        },
+        {
+          "id": "seat_detail_2",
+          "description": "short padded back"
+        }
+      ],
+      "material": "saddle_leather",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(143, 74, 52, 1)",
+        "secondaryAlbedo": "rgba(79, 72, 73, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "front_wheel",
+      "level": "macro",
+      "role": "Large treaded central wheel with a brass hub",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Large treaded central wheel with a brass hub.",
+      "localFeatures": [
+        {
+          "id": "front_wheel_detail_1",
+          "description": "deep tread"
+        },
+        {
+          "id": "front_wheel_detail_2",
+          "description": "large metal hub"
+        }
+      ],
+      "material": "rubber",
+      "colorMaterialRecipe": {
+        "materialClass": "rubber",
+        "dominantAlbedo": "rgba(65, 54, 55, 1)",
+        "secondaryAlbedo": "rgba(185, 134, 60, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "rear_wheel_left",
+      "level": "macro",
+      "role": "Smaller treaded wheel on the left end of the rear axle",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Smaller treaded wheel on the left end of the rear axle.",
+      "localFeatures": [
+        {
+          "id": "rear_wheel_left_detail_1",
+          "description": "small outer hub"
+        },
+        {
+          "id": "rear_wheel_left_detail_2",
+          "description": "sloped tread"
+        }
+      ],
+      "material": "rubber",
+      "colorMaterialRecipe": {
+        "materialClass": "rubber",
+        "dominantAlbedo": "rgba(65, 54, 55, 1)",
+        "secondaryAlbedo": "rgba(185, 134, 60, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "rear_wheel_right",
+      "level": "macro",
+      "role": "Mirrored right wheel",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "lathe",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Mirrored right wheel.",
+      "localFeatures": [
+        {
+          "id": "rear_wheel_right_detail_1",
+          "description": "small outer hub"
+        },
+        {
+          "id": "rear_wheel_right_detail_2",
+          "description": "sloped tread"
+        }
+      ],
+      "material": "rubber",
+      "colorMaterialRecipe": {
+        "materialClass": "rubber",
+        "dominantAlbedo": "rgba(65, 54, 55, 1)",
+        "secondaryAlbedo": "rgba(185, 134, 60, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "controls",
+      "level": "macro",
+      "role": "Two bent steering handles with wrapped grips and two treaded footrests",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Two bent steering handles with wrapped grips and two treaded footrests.",
+      "localFeatures": [
+        {
+          "id": "controls_detail_1",
+          "description": "outboard grip pair"
+        },
+        {
+          "id": "controls_detail_2",
+          "description": "cross-ribbed footrests"
+        }
+      ],
+      "material": "hammered_iron",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(79, 72, 73, 1)",
+        "secondaryAlbedo": "rgba(143, 74, 52, 1)",
+        "materialClassConfidence": 0.8
+      }
+    },
+    {
+      "id": "cannon_bracket",
+      "level": "macro",
+      "role": "Empty mounting shoe over the front fork",
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ],
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Empty mounting shoe over the front fork.",
+      "localFeatures": [
+        {
+          "id": "cannon_bracket_detail_1",
+          "description": "two mounting rails"
+        },
+        {
+          "id": "cannon_bracket_detail_2",
+          "description": "open mounting shoe"
+        }
+      ],
+      "material": "iron_edges",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(119, 112, 108, 1)",
+        "secondaryAlbedo": "rgba(79, 72, 73, 1)",
+        "materialClassConfidence": 0.8
+      }
+    }
+  ],
+  "assumptions": [
+    "Scale is an authoring target estimated from the unit drafts or approximate onscreen readability.",
+    "Final rider reach and seated hip placement depend on the rig. Wheel rotation will use distance traveled."
+  ],
+  "anchors": [
+    "seat_anchor",
+    "grip_left",
+    "grip_right",
+    "footrest_left",
+    "footrest_right",
+    "cannon_mount"
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "vehicle_minion_siege_wheelbarrow.glb"
+    }
+  ],
+  "suitability": "conditional",
+  "risks": [
+    "Concept panels are generated views. Exact hidden surfaces and rig clearances are inferred."
+  ],
+  "materials": [
+    {
+      "id": "red_oak_frame",
+      "name": "Red oak frame",
+      "type": "standard",
+      "baseColor": "#874631",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0,
+      "colorVariation": {
+        "palette": [
+          "#874631",
+          "#4f4849",
+          "#a75d30",
+          "#bb713a",
+          "#94512c",
+          "#c6793e",
+          "#b9863c",
+          "#52477d",
+          "#559ead",
+          "#77706c",
+          "#8f4a34",
+          "#413637",
+          "#574545"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "part_material_edges",
+          "region": "Boundaries between named material surfaces",
+          "notes": "The visible material division is modeled as part geometry or face assignments."
+        }
+      ]
+    },
+    {
+      "id": "hammered_iron",
+      "name": "Hammered iron",
+      "type": "standard",
+      "baseColor": "#4f4849",
+      "roughness": {
+        "base": 0.64
+      },
+      "metalness": 0.53
+    },
+    {
+      "id": "tub_oak_0",
+      "name": "Tub oak 0",
+      "type": "standard",
+      "baseColor": "#a75d30",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "tub_oak_1",
+      "name": "Tub oak 1",
+      "type": "standard",
+      "baseColor": "#bb713a",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "tub_oak_2",
+      "name": "Tub oak 2",
+      "type": "standard",
+      "baseColor": "#94512c",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "tub_oak_3",
+      "name": "Tub oak 3",
+      "type": "standard",
+      "baseColor": "#c6793e",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "dull_brass",
+      "name": "Dull brass",
+      "type": "standard",
+      "baseColor": "#b9863c",
+      "roughness": {
+        "base": 0.5
+      },
+      "metalness": 0.48
+    },
+    {
+      "id": "team_trim",
+      "name": "Team trim",
+      "type": "standard",
+      "baseColor": "#52477d",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "team_accent",
+      "name": "Team accent",
+      "type": "standard",
+      "baseColor": "#559ead",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "iron_edges",
+      "name": "Iron edges",
+      "type": "standard",
+      "baseColor": "#77706c",
+      "roughness": {
+        "base": 0.57
+      },
+      "metalness": 0.48
+    },
+    {
+      "id": "saddle_leather",
+      "name": "Saddle leather",
+      "type": "standard",
+      "baseColor": "#8f4a34",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "rubber",
+      "name": "Rubber",
+      "type": "standard",
+      "baseColor": "#413637",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    },
+    {
+      "id": "rubber_tread",
+      "name": "Rubber tread",
+      "type": "standard",
+      "baseColor": "#574545",
+      "roughness": {
+        "base": 0.78
+      },
+      "metalness": 0
+    }
+  ],
+  "preSpecAssessment": {
+    "sourceImage": "./reference.jpg",
+    "objectClass": {
+      "primaryDomain": "object",
+      "primaryType": "Seedcart wheelbarrow",
+      "formLanguage": [
+        "hard-surface",
+        "carved"
+      ],
+      "structureKind": [
+        "compound object",
+        "articulated assembly"
+      ],
+      "motionPotential": [
+        "whole-object transform",
+        "part transform"
+      ],
+      "materialFamilies": [
+        "wood",
+        "metal",
+        "cloth",
+        "botanical",
+        "leather",
+        "rubber"
+      ]
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 3,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 3,
+        "materialLayerCount": 3,
+        "localDetailDensity": 3,
+        "occlusionRisk": 2,
+        "actionReadinessNeed": 2
+      },
+      "estimatedCounts": {
+        "macroComponents": 9,
+        "microFeatureGroups": 22,
+        "materialLayers": 13
+      },
+      "reasoning": [
+        "Open elliptical oak tub behind a low seated driving position, with one large front and two small rear wheels."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "The turnaround supports the primary volumes, the distinct surfaces, and the visible part connections."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "targetMinDetails": 9,
+      "scanMethod": "component-zones",
+      "details": [
+        {
+          "id": "chassis_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "chassis_detail_1"
+          }
+        },
+        {
+          "id": "chassis_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "chassis_detail_2"
+          }
+        },
+        {
+          "id": "chassis_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "chassis_detail_3"
+          }
+        },
+        {
+          "id": "tub_detail_1",
+          "kind": "hole",
+          "mapsTo": {
+            "ref": "tub_detail_1"
+          }
+        },
+        {
+          "id": "tub_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tub_detail_2"
+          }
+        },
+        {
+          "id": "tub_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tub_detail_3"
+          }
+        },
+        {
+          "id": "tub_detail_4",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tub_detail_4"
+          }
+        },
+        {
+          "id": "engine_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "engine_detail_1"
+          }
+        },
+        {
+          "id": "engine_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "engine_detail_2"
+          }
+        },
+        {
+          "id": "engine_detail_3",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "engine_detail_3"
+          }
+        },
+        {
+          "id": "seat_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "seat_detail_1"
+          }
+        },
+        {
+          "id": "seat_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "seat_detail_2"
+          }
+        },
+        {
+          "id": "front_wheel_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "front_wheel_detail_1"
+          }
+        },
+        {
+          "id": "front_wheel_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "front_wheel_detail_2"
+          }
+        },
+        {
+          "id": "rear_wheel_left_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rear_wheel_left_detail_1"
+          }
+        },
+        {
+          "id": "rear_wheel_left_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rear_wheel_left_detail_2"
+          }
+        },
+        {
+          "id": "rear_wheel_right_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rear_wheel_right_detail_1"
+          }
+        },
+        {
+          "id": "rear_wheel_right_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rear_wheel_right_detail_2"
+          }
+        },
+        {
+          "id": "controls_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "controls_detail_1"
+          }
+        },
+        {
+          "id": "controls_detail_2",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "controls_detail_2"
+          }
+        },
+        {
+          "id": "cannon_bracket_detail_1",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "cannon_bracket_detail_1"
+          }
+        },
+        {
+          "id": "cannon_bracket_detail_2",
+          "kind": "hole",
+          "mapsTo": {
+            "ref": "cannon_bracket_detail_2"
+          }
+        }
+      ]
+    }
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.72,
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ],
+    "mustMatch": [
+      "Open elliptical oak tub behind a low seated driving position, with one large front and two small rear wheels.",
+      "Ground pivot, front wheel and cannon toward +Z."
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "chassis",
+      "name": "Low structural frame with a front fork and rear axle",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "chassis"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "tub",
+      "name": "Flared open oak staves, iron hoops, indigo rim and cyan lashings",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "tub"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Low dark motor with dull brass plumbing",
+      "tier": "critical",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": true,
+      "componentRefs": [
+        "engine"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "seat",
+      "name": "Leather saddle seat with a short back",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "seat"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "front_wheel",
+      "name": "Large treaded central wheel with a brass hub",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "front_wheel"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "rear_wheel_left",
+      "name": "Smaller treaded wheel on the left end of the rear axle",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "form-refinement",
+        "material-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "rear_wheel_left"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "rear_wheel_right",
+      "name": "Mirrored right wheel",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "structural-pass",
+        "interaction-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "rear_wheel_right"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "controls",
+      "name": "Two bent steering handles with wrapped grips and two treaded footrests",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "structural-pass",
+        "interaction-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "controls"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    },
+    {
+      "id": "cannon_bracket",
+      "name": "Empty mounting shoe over the front fork",
+      "tier": "important",
+      "minimumScore": 0.7,
+      "passIds": [
+        "structural-pass",
+        "interaction-pass"
+      ],
+      "mustPass": false,
+      "componentRefs": [
+        "cannon_bracket"
+      ],
+      "evidenceRefs": [
+        "front",
+        "side",
+        "rear"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Compare the primary bounding forms and the visible silhouette.",
+      "componentRefs": [
+        "chassis",
+        "tub",
+        "engine",
+        "seat",
+        "front_wheel",
+        "rear_wheel_left",
+        "rear_wheel_right",
+        "controls",
+        "cannon_bracket"
+      ],
+      "acceptance": [
+        "Compare the primary bounding forms and the visible silhouette."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Check that distinct parts and anchor nodes are kept in the correct local hierarchies.",
+      "componentRefs": [
+        "chassis",
+        "tub",
+        "engine",
+        "seat",
+        "front_wheel",
+        "rear_wheel_left",
+        "rear_wheel_right",
+        "controls",
+        "cannon_bracket"
+      ],
+      "acceptance": [
+        "Check that distinct parts and anchor nodes are kept in the correct local hierarchies."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Compare inner openings, curves, tapers and chamfers from two or more views.",
+      "componentRefs": [
+        "chassis",
+        "tub",
+        "engine",
+        "seat",
+        "front_wheel",
+        "rear_wheel_left",
+        "rear_wheel_right",
+        "controls",
+        "cannon_bracket"
+      ],
+      "acceptance": [
+        "Compare inner openings, curves, tapers and chamfers from two or more views."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Verify the palette and named material regions against the reference sheet.",
+      "componentRefs": [
+        "chassis",
+        "tub",
+        "engine",
+        "seat",
+        "front_wheel",
+        "rear_wheel_left",
+        "rear_wheel_right",
+        "controls",
+        "cannon_bracket"
+      ],
+      "acceptance": [
+        "Verify the palette and named material regions against the reference sheet."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Check that the modeled relief features remain legible at a reasonable preview scale.",
+      "componentRefs": [
+        "chassis",
+        "tub",
+        "engine",
+        "seat",
+        "front_wheel",
+        "rear_wheel_left",
+        "rear_wheel_right",
+        "controls",
+        "cannon_bracket"
+      ],
+      "acceptance": [
+        "Check that the modeled relief features remain legible at a reasonable preview scale."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Review the forms under neutral studio light with a soft fill.",
+      "componentRefs": [
+        "chassis",
+        "tub",
+        "engine",
+        "seat",
+        "front_wheel",
+        "rear_wheel_left",
+        "rear_wheel_right",
+        "controls",
+        "cannon_bracket"
+      ],
+      "acceptance": [
+        "Review the forms under neutral studio light with a soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Check the exported pivot and each declared attachment or clip when present.",
+      "componentRefs": [
+        "chassis",
+        "tub",
+        "engine",
+        "seat",
+        "front_wheel",
+        "rear_wheel_left",
+        "rear_wheel_right",
+        "controls",
+        "cannon_bracket"
+      ],
+      "acceptance": [
+        "Check the exported pivot and each declared attachment or clip when present."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Validate the GLB and inspect the exported mesh primitives and materials.",
+      "componentRefs": [
+        "chassis",
+        "tub",
+        "engine",
+        "seat",
+        "front_wheel",
+        "rear_wheel_left",
+        "rear_wheel_right",
+        "controls",
+        "cannon_bracket"
+      ],
+      "acceptance": [
+        "Validate the GLB and inspect the exported mesh primitives and materials."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay"
+  },
+  "lightingFromPhoto": [
+    "Wide neutral studio key and low-contrast rim keep the outline clear.",
+    "A warm-gray backdrop and soft fill keep sides legible under standard exposure.",
+    "The isolated object uses no baked ground shadow."
+  ],
+  "actionReadiness": {
+    "contract": "Editable rigid assembly for character attachment",
+    "defaultRigType": "rigid",
+    "rootMotionNode": "vehicle_minion_siege_wheelbarrow",
+    "transformChannels": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "authoringRules": [
+      "Ground pivot, front wheel and cannon toward +Z.",
+      "Keep declared anchors as named transforms."
+    ]
+  },
+  "proceduralStrategy": [
+    "Build chassis with extrude geometry and assign separately named surfaces.",
+    "Build tub with lathe geometry and assign separately named surfaces.",
+    "Build engine with box geometry and assign separately named surfaces.",
+    "Build seat with extrude geometry and assign separately named surfaces.",
+    "Build front wheel with lathe geometry and assign separately named surfaces.",
+    "Build rear wheel left with lathe geometry and assign separately named surfaces.",
+    "Build rear wheel right with lathe geometry and assign separately named surfaces.",
+    "Build controls with curve-sweep geometry and assign separately named surfaces.",
+    "Build cannon bracket with extrude geometry and assign separately named surfaces."
+  ]
+}

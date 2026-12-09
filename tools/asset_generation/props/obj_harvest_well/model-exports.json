@@ -1,0 +1,6 @@
+{
+  "glbExports": [
+    { "variant": "blue", "file": "obj_harvest_well_blue.glb" },
+    { "variant": "red", "file": "obj_harvest_well_red.glb" }
+  ]
+}

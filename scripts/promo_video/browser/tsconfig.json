@@ -1,0 +1,22 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": "../../..",
+    "paths": {
+      "@client/*": ["packages/client/src/*"],
+      "@babylonjs/core": ["packages/client/node_modules/@babylonjs/core/index.d.ts"],
+      "@babylonjs/core/*": ["packages/client/node_modules/@babylonjs/core/*"],
+      "@babylonjs/loaders/*": ["packages/client/node_modules/@babylonjs/loaders/*"],
+      "react": ["packages/client/node_modules/@types/react/index.d.ts"],
+      "react-dom": ["packages/client/node_modules/@types/react-dom/index.d.ts"],
+      "react-dom/client": ["packages/client/node_modules/@types/react-dom/client.d.ts"],
+      "react/jsx-runtime": ["packages/client/node_modules/@types/react/jsx-runtime.d.ts"],
+      "@zoonexus/shared": ["packages/shared/dist/index.d.ts"],
+      "@zoonexus/content": ["packages/content/dist/src/index.d.ts"],
+      "miniplex": ["packages/shared/node_modules/miniplex/dist/miniplex.cjs.d.ts"]
+    }
+  },
+  "include": ["./**/*", "../promo_types.ts", "../../../packages/client/src/vite-env.d.ts"]
+}

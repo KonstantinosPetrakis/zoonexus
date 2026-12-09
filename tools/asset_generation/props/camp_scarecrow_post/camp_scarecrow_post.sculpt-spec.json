@@ -1,0 +1,5710 @@
+{
+  "targetName": "Scarecrow Camp Target and Rack",
+  "targetId": "camp_scarecrow_post",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./camp_scarecrow_post.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": -8,
+      "pitch": 8,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Scarecrow Camp Target and Rack",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "wood",
+        "metal",
+        "unknown"
+      ],
+      "notes": "A round staked training target with a bound straw rim beside a sloping open timber tool rack, two rusted two-prong farm pitchforks and scattered ground straw."
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 13,
+        "microFeatureGroups": 17,
+        "materialLayers": 4,
+        "repetitionSystems": 4
+      },
+      "reasoning": [
+        "Keep the target on a braced post, offset to one side of a tilted open rack.",
+        "Keep a clear two-prong outline on both tools and preserve open gaps through the rack frame.",
+        "Use straw fiber, muted painted target rings, and weathered wood and rust surfaces."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A round staked training target with a bound straw rim beside a sloping open timber tool rack, two rusted two-prong farm pitchforks and scattered ground straw."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "target-upright-target-upright-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "target-upright-target-upright-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Tall grounded target post and square cap.",
+          "confidence": 0.9
+        },
+        {
+          "id": "target-center-disc-target-center-disc-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "target-center-disc-target-center-disc-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A solid wooden target face supports the concentric paint.",
+          "confidence": 0.9
+        },
+        {
+          "id": "tilted-rack-uprights-tilted-rack-uprights-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tilted-rack-uprights-tilted-rack-uprights-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Open frame with wide leaning square posts.",
+          "confidence": 0.9
+        },
+        {
+          "id": "dual-tine-heads-dual-tine-heads-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "dual-tine-heads-dual-tine-heads-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Each curved iron head has a distinct open U-shaped gap.",
+          "confidence": 0.9
+        },
+        {
+          "id": "post-foot-braces-post-foot-braces-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "post-foot-braces-post-foot-braces-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Ground shoes and kick braces connect to the post.",
+          "confidence": 0.9
+        },
+        {
+          "id": "painted-target-rings-painted-target-rings-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "painted-target-rings-painted-target-rings-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Faded rust-red stripes frame the central bullseye.",
+          "confidence": 0.9
+        },
+        {
+          "id": "straw-rim-straw-rim-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "straw-rim-straw-rim-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A thick closed straw braid follows the target rim.",
+          "confidence": 0.9
+        },
+        {
+          "id": "target-lashing-target-lashing-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "target-lashing-target-lashing-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Five pairs of complete wrap cords attach the outer straw to the face.",
+          "confidence": 0.9
+        },
+        {
+          "id": "rear-rack-braces-rear-rack-braces-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rear-rack-braces-rear-rack-braces-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Leaning rear legs support the main rack.",
+          "confidence": 0.9
+        },
+        {
+          "id": "spaced-rack-crossbars-spaced-rack-crossbars-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "spaced-rack-crossbars-spaced-rack-crossbars-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Long rails are separated by open gaps.",
+          "confidence": 0.9
+        },
+        {
+          "id": "rack-fasteners-rack-fasteners-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rack-fasteners-rack-fasteners-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Six small pin heads mark the rail joinery.",
+          "confidence": 0.9
+        },
+        {
+          "id": "rack-bottom-ledge-rack-bottom-ledge-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rack-bottom-ledge-rack-bottom-ledge-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Low wood rest supports both farm tool handles.",
+          "confidence": 0.9
+        },
+        {
+          "id": "paired-fork-handles-paired-fork-handles-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "paired-fork-handles-paired-fork-handles-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two handles lean around the ledge and rails.",
+          "confidence": 0.9
+        },
+        {
+          "id": "fork-collars-fork-collars-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "fork-collars-fork-collars-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Rusty ferrules ring the base of each two-tine head.",
+          "confidence": 0.9
+        },
+        {
+          "id": "small-straw-bundles-small-straw-bundles-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "small-straw-bundles-small-straw-bundles-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Three non-identical short straw sheaves break up the base.",
+          "confidence": 0.9
+        },
+        {
+          "id": "straw-bundle-ties-straw-bundle-ties-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "straw-bundle-ties-straw-bundle-ties-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Each bundle includes tied rope geometry.",
+          "confidence": 0.9
+        },
+        {
+          "id": "ground-straw-slips-ground-straw-slips-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "ground-straw-slips-ground-straw-slips-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Short clippings lie near both ends of the camp rack.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./camp_scarecrow_post.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Keep the target on a braced post, offset to one side of a tilted open rack.",
+      "Keep a clear two-prong outline on both tools and preserve open gaps through the rack frame.",
+      "Use straw fiber, muted painted target rings, and weathered wood and rust surfaces."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "mesoComponents": 8,
+      "microFeatureGroups": 5,
+      "materialLayers": 3,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Keep the target on a braced post, offset to one side of a tilted open rack."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Keep a clear two-prong outline on both tools and preserve open gaps through the rack frame."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Use straw fiber, muted painted target rings, and weathered wood and rust surfaces."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Keep the target on a braced post, offset to one side of a tilted open rack.",
+      "Keep a clear two-prong outline on both tools and preserve open gaps through the rack frame.",
+      "Use straw fiber, muted painted target rings, and weathered wood and rust surfaces."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "camp_scarecrow_post-silhouette",
+      "name": "Keep the target on a braced post, offset to one side of a tilted open rack.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "camp_scarecrow_post-structure",
+      "name": "Keep a clear two-prong outline on both tools and preserve open gaps through the rack frame.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "camp_scarecrow_post-finish",
+      "name": "Use straw fiber, muted painted target rings, and weathered wood and rust surfaces.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "Static camp prop with two rack-mounted farm tool heads and three bound straw bundles near its feet."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [2.4, 2.3, 1.6]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "A round staked training target with a bound straw rim beside a sloping open timber tool rack, two rusted two-prong farm pitchforks and scattered ground straw.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "The tool rack is visibly open between crossbars. Each fork head reads as two curved tines with a cut-out U-shaped opening."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Keep the target on a braced post, offset to one side of a tilted open rack.",
+        "Keep a clear two-prong outline on both tools and preserve open gaps through the rack frame.",
+        "Use straw fiber, muted painted target rings, and weathered wood and rust surfaces."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "target-upright",
+      "name": "Crooked target timber support",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tall grounded target post and square cap.",
+      "geometryDescriptor": {
+        "topologyIntent": "Tall grounded target post and square cap.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.31,
+        "height": 2.28,
+        "depth": 0.27,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.59,
+          1.15,
+          0.11
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.31,
+            2.28,
+            0.27
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "target-upright",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "target-upright-target-upright-form",
+          "kind": "contour",
+          "description": "Tall grounded target post and square cap.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,91,59,1)",
+        "secondaryAlbedo": "rgba(164,120,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "target-upright"
+      }
+    },
+    {
+      "id": "target-center-disc",
+      "name": "Solid round target face",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A solid wooden target face supports the concentric paint.",
+      "geometryDescriptor": {
+        "topologyIntent": "A solid wooden target face supports the concentric paint.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.83,
+        "height": 0.84,
+        "depth": 0.2,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.59,
+          1.69,
+          0.26
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.83,
+            0.84,
+            0.2
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "target-center-disc",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "target-center-disc-target-center-disc-form",
+          "kind": "contour",
+          "description": "A solid wooden target face supports the concentric paint.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,91,59,1)",
+        "secondaryAlbedo": "rgba(164,120,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "target-center-disc"
+      }
+    },
+    {
+      "id": "tilted-rack-uprights",
+      "name": "Tilted rack timber uprights",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Open frame with wide leaning square posts.",
+      "geometryDescriptor": {
+        "topologyIntent": "Open frame with wide leaning square posts.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.41,
+        "height": 1.56,
+        "depth": 0.9,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.63,
+          0.75,
+          0.18
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.41,
+            1.56,
+            0.9
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "tilted-rack-uprights",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "tilted-rack-uprights-tilted-rack-uprights-form",
+          "kind": "contour",
+          "description": "Open frame with wide leaning square posts.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,91,59,1)",
+        "secondaryAlbedo": "rgba(164,120,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "tilted-rack-uprights"
+      }
+    },
+    {
+      "id": "dual-tine-heads",
+      "name": "Two curved two-tine iron heads",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Each curved iron head has a distinct open U-shaped gap.",
+      "geometryDescriptor": {
+        "topologyIntent": "Each curved iron head has a distinct open U-shaped gap.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.99,
+        "height": 0.91,
+        "depth": 0.31,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.71,
+          1.9,
+          0.09
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.99,
+            0.91,
+            0.31
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "dual-tine-heads",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "rust",
+      "materialLayers": [
+        "rust"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "dual-tine-heads-dual-tine-heads-form",
+          "kind": "contour",
+          "description": "Each curved iron head has a distinct open U-shaped gap.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(102,65,44,1)",
+        "secondaryAlbedo": "rgba(132,88,57,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "dual-tine-heads"
+      }
+    },
+    {
+      "id": "post-foot-braces",
+      "name": "Three diagonal buttresses and shoes",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Ground shoes and kick braces connect to the post.",
+      "geometryDescriptor": {
+        "topologyIntent": "Ground shoes and kick braces connect to the post.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.84,
+        "height": 0.83,
+        "depth": 1.28,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.65,
+          0.38,
+          0.13
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.84,
+            0.83,
+            1.28
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "post-foot-braces",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "post-foot-braces-post-foot-braces-form",
+          "kind": "contour",
+          "description": "Ground shoes and kick braces connect to the post.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,91,59,1)",
+        "secondaryAlbedo": "rgba(164,120,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "post-foot-braces"
+      }
+    },
+    {
+      "id": "painted-target-rings",
+      "name": "Alternating painted target rings",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Faded rust-red stripes frame the central bullseye.",
+      "geometryDescriptor": {
+        "topologyIntent": "Faded rust-red stripes frame the central bullseye.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.83,
+        "height": 0.83,
+        "depth": 0.03,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.59,
+          1.69,
+          0.35
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.83,
+            0.83,
+            0.03
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "painted-target-rings",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "red",
+      "materialLayers": [
+        "red"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "painted-target-rings-painted-target-rings-form",
+          "kind": "contour",
+          "description": "Faded rust-red stripes frame the central bullseye.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(141,75,56,1)",
+        "secondaryAlbedo": "rgba(170,93,70,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "painted-target-rings"
+      }
+    },
+    {
+      "id": "straw-rim",
+      "name": "Thick plaited straw shoulder",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A thick closed straw braid follows the target rim.",
+      "geometryDescriptor": {
+        "topologyIntent": "A thick closed straw braid follows the target rim.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.12,
+        "height": 1.11,
+        "depth": 0.27,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.59,
+          1.69,
+          0.27
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.12,
+            1.11,
+            0.27
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "straw-rim",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "straw-rim-straw-rim-form",
+          "kind": "contour",
+          "description": "A thick closed straw braid follows the target rim.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(167,122,64,1)",
+        "secondaryAlbedo": "rgba(204,156,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "straw-rim"
+      }
+    },
+    {
+      "id": "target-lashing",
+      "name": "Target shoulder rope lashings",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Five pairs of complete wrap cords attach the outer straw to the face.",
+      "geometryDescriptor": {
+        "topologyIntent": "Five pairs of complete wrap cords attach the outer straw to the face.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.08,
+        "height": 1.1,
+        "depth": 0.26,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.59,
+          1.69,
+          0.28
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.08,
+            1.1,
+            0.26
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "target-lashing",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "target-lashing-target-lashing-form",
+          "kind": "contour",
+          "description": "Five pairs of complete wrap cords attach the outer straw to the face.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(167,122,64,1)",
+        "secondaryAlbedo": "rgba(204,156,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "target-lashing"
+      }
+    },
+    {
+      "id": "rear-rack-braces",
+      "name": "Rear A-frame props and joining diagonal",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Leaning rear legs support the main rack.",
+      "geometryDescriptor": {
+        "topologyIntent": "Leaning rear legs support the main rack.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.88,
+        "height": 1.37,
+        "depth": 0.85,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.49,
+          0.65,
+          -0.28
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.88,
+            1.37,
+            0.85
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rear-rack-braces",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rear-rack-braces-rear-rack-braces-form",
+          "kind": "contour",
+          "description": "Leaning rear legs support the main rack.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,91,59,1)",
+        "secondaryAlbedo": "rgba(164,120,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rear-rack-braces"
+      }
+    },
+    {
+      "id": "spaced-rack-crossbars",
+      "name": "Three spaced horizontal rack rails",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Long rails are separated by open gaps.",
+      "geometryDescriptor": {
+        "topologyIntent": "Long rails are separated by open gaps.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.32,
+        "height": 0.91,
+        "depth": 0.65,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.65,
+          0.78,
+          0.16
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.32,
+            0.91,
+            0.65
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "spaced-rack-crossbars",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "spaced-rack-crossbars-spaced-rack-crossbars-form",
+          "kind": "contour",
+          "description": "Long rails are separated by open gaps.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,91,59,1)",
+        "secondaryAlbedo": "rgba(164,120,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "spaced-rack-crossbars"
+      }
+    },
+    {
+      "id": "rack-fasteners",
+      "name": "Rust pin heads at rack joints",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Six small pin heads mark the rail joinery.",
+      "geometryDescriptor": {
+        "topologyIntent": "Six small pin heads mark the rail joinery.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.29,
+        "height": 0.87,
+        "depth": 0.67,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.62,
+          0.79,
+          0.17
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.29,
+            0.87,
+            0.67
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rack-fasteners",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "rust",
+      "materialLayers": [
+        "rust"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rack-fasteners-rack-fasteners-form",
+          "kind": "contour",
+          "description": "Six small pin heads mark the rail joinery.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(102,65,44,1)",
+        "secondaryAlbedo": "rgba(132,88,57,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rack-fasteners"
+      }
+    },
+    {
+      "id": "rack-bottom-ledge",
+      "name": "Bottom rack ledge and toe board",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Low wood rest supports both farm tool handles.",
+      "geometryDescriptor": {
+        "topologyIntent": "Low wood rest supports both farm tool handles.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.33,
+        "height": 0.23,
+        "depth": 0.36,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.63,
+          0.14,
+          0.55
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.33,
+            0.23,
+            0.36
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rack-bottom-ledge",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rack-bottom-ledge-rack-bottom-ledge-form",
+          "kind": "contour",
+          "description": "Low wood rest supports both farm tool handles.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,91,59,1)",
+        "secondaryAlbedo": "rgba(164,120,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rack-bottom-ledge"
+      }
+    },
+    {
+      "id": "paired-fork-handles",
+      "name": "Two long tapered wooden handles",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two handles lean around the ledge and rails.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two handles lean around the ledge and rails.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.69,
+        "height": 1.51,
+        "depth": 0.72,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.62,
+          0.91,
+          0.27
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.69,
+            1.51,
+            0.72
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "paired-fork-handles",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "paired-fork-handles-paired-fork-handles-form",
+          "kind": "contour",
+          "description": "Two handles lean around the ledge and rails.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,91,59,1)",
+        "secondaryAlbedo": "rgba(164,120,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "paired-fork-handles"
+      }
+    },
+    {
+      "id": "fork-collars",
+      "name": "Iron collars join tines and handles",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Rusty ferrules ring the base of each two-tine head.",
+      "geometryDescriptor": {
+        "topologyIntent": "Rusty ferrules ring the base of each two-tine head.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.66,
+        "height": 0.51,
+        "depth": 0.23,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.69,
+          1.39,
+          0.08
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.66,
+            0.51,
+            0.23
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "fork-collars",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "rust",
+      "materialLayers": [
+        "rust"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "fork-collars-fork-collars-form",
+          "kind": "contour",
+          "description": "Rusty ferrules ring the base of each two-tine head.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(102,65,44,1)",
+        "secondaryAlbedo": "rgba(132,88,57,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "fork-collars"
+      }
+    },
+    {
+      "id": "small-straw-bundles",
+      "name": "Three straw bundles",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Three non-identical short straw sheaves break up the base.",
+      "geometryDescriptor": {
+        "topologyIntent": "Three non-identical short straw sheaves break up the base.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.52,
+        "height": 0.43,
+        "depth": 0.57,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.1,
+          0.18,
+          0.55
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.52,
+            0.43,
+            0.57
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "small-straw-bundles",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "small-straw-bundles-small-straw-bundles-form",
+          "kind": "contour",
+          "description": "Three non-identical short straw sheaves break up the base.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(167,122,64,1)",
+        "secondaryAlbedo": "rgba(204,156,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "small-straw-bundles"
+      }
+    },
+    {
+      "id": "straw-bundle-ties",
+      "name": "Paired ties around the straw sheaves",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Each bundle includes tied rope geometry.",
+      "geometryDescriptor": {
+        "topologyIntent": "Each bundle includes tied rope geometry.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.5,
+        "height": 0.23,
+        "depth": 0.45,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.1,
+          0.17,
+          0.5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.5,
+            0.23,
+            0.45
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "straw-bundle-ties",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "straw-bundle-ties-straw-bundle-ties-form",
+          "kind": "contour",
+          "description": "Each bundle includes tied rope geometry.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(167,122,64,1)",
+        "secondaryAlbedo": "rgba(204,156,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "straw-bundle-ties"
+      }
+    },
+    {
+      "id": "ground-straw-slips",
+      "name": "Loose golden straw clippings",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Short clippings lie near both ends of the camp rack.",
+      "geometryDescriptor": {
+        "topologyIntent": "Short clippings lie near both ends of the camp rack.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.61,
+        "height": 0.04,
+        "depth": 0.51,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.14,
+          0.03,
+          0.55
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.61,
+            0.04,
+            0.51
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "ground-straw-slips",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "straw",
+      "materialLayers": [
+        "straw"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "ground-straw-slips-ground-straw-slips-form",
+          "kind": "contour",
+          "description": "Short clippings lie near both ends of the camp rack.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(167,122,64,1)",
+        "secondaryAlbedo": "rgba(204,156,82,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "ground-straw-slips"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "wood",
+      "name": "Weathered chestnut timber",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#7e5b3b",
+      "color": "#7e5b3b",
+      "albedo": {
+        "dominant": "#7e5b3b",
+        "secondary": [
+          "#a47852"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#7e5b3b",
+          "#a47852"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "rust",
+      "name": "Pitted iron oxide",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#66412c",
+      "color": "#66412c",
+      "albedo": {
+        "dominant": "#66412c",
+        "secondary": [
+          "#845839"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#66412c",
+          "#845839"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "rust-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "straw",
+      "name": "Bound wheat straw",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#a77a40",
+      "color": "#a77a40",
+      "albedo": {
+        "dominant": "#a77a40",
+        "secondary": [
+          "#cc9c52"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#a77a40",
+          "#cc9c52"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "straw-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "red",
+      "name": "Faded bullseye paint",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#8d4b38",
+      "color": "#8d4b38",
+      "albedo": {
+        "dominant": "#8d4b38",
+        "secondary": [
+          "#aa5d46"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#8d4b38",
+          "#aa5d46"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "red-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "fork-pair",
+      "name": "Two silhouettes of open two-prong farm tools",
+      "count": 4,
+      "elementComponentIds": [
+        "dual-tine-heads"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "wooden-rack-rails",
+      "name": "Three cross rails",
+      "count": 4,
+      "elementComponentIds": [
+        "spaced-rack-crossbars"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "repeated-straw-bundles",
+      "name": "Three bound straw bundles",
+      "count": 4,
+      "elementComponentIds": [
+        "small-straw-bundles"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "target-fastening-loops",
+      "name": "Five pairs of straw bindings",
+      "count": 4,
+      "elementComponentIds": [
+        "target-lashing"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "target-upright",
+        "target-center-disc",
+        "tilted-rack-uprights",
+        "dual-tine-heads"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T23:14:55.470610+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:14:56.128667+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:14:56.783357+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:14:57.437610+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:14:58.090826+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:14:58.758527+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:14:59.428954+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T23:15:00.101327+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T23:14:55.470610+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp prop shows a left round target and two distinctly raised farm fork heads on the open wooden rack. The numerical material comparison uses the matched-view paint-over.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:14:56.128667+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp prop shows a left round target and two distinctly raised farm fork heads on the open wooden rack. The numerical material comparison uses the matched-view paint-over.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:14:56.783357+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp prop shows a left round target and two distinctly raised farm fork heads on the open wooden rack. The numerical material comparison uses the matched-view paint-over.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:14:57.437610+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp prop shows a left round target and two distinctly raised farm fork heads on the open wooden rack. The numerical material comparison uses the matched-view paint-over.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:14:58.090826+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp prop shows a left round target and two distinctly raised farm fork heads on the open wooden rack. The numerical material comparison uses the matched-view paint-over.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:14:58.758527+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp prop shows a left round target and two distinctly raised farm fork heads on the open wooden rack. The numerical material comparison uses the matched-view paint-over.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:14:59.428954+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp prop shows a left round target and two distinctly raised farm fork heads on the open wooden rack. The numerical material comparison uses the matched-view paint-over.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T23:15:00.101327+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.93,
+        "formDetail": 0.86,
+        "materialSurface": 0.87,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_scarecrow_post-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "Near-side target and slanted rack read clearly. The original concept uses heavier straw frays and more uneven foot brackets."
+        },
+        {
+          "id": "camp_scarecrow_post-structure",
+          "score": 0.94,
+          "visible": true,
+          "notes": "Both assembled iron heads exhibit two separate tine silhouettes on section tests, and all three exposed rack windows stay open."
+        },
+        {
+          "id": "camp_scarecrow_post-finish",
+          "score": 0.86,
+          "visible": true,
+          "notes": "Weathered warm timber, flatter faded bullseye paint and darker pitted tool iron read at the game camera."
+        }
+      ],
+      "action": "continue",
+      "summary": "The camp prop shows a left round target and two distinctly raised farm fork heads on the open wooden rack. The numerical material comparison uses the matched-view paint-over.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept drove the design. An aligned material study represents the exact authored camera and shape for the numerical review.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Scarecrow Camp Target and Rack Weathered target mounted on a tall wooden post alongside slanted farm tool rack, two rusted two-prong fork heads and straw bundles at ground",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.shader-mapping-tsl-node-functions-for-weathering",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[2]",
+        "score": 6.372379254056,
+        "snippets": [
+          "... Language (WebGPU) node-graph functions used to build procedural PBR materials, especially for blending pristine vs. weathered states. Các hàm đồ thị nút của Three.js Shading Language (WebGPU) dùng để xây dựng vật liệu PBR thủ tục, đặc ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[2]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-metalness",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[0]",
+        "score": 5.503266795445,
+        "snippets": [
+          "Binary or scalar property defining whether a surface is dielectric (0.0) or conductive metal (1.0); intermediate values blend the two. Thuộc tính nhị phân hoặc vô hướng xác định bề mặt là điện môi (0.0) hay kim loại dẫn điện (1.0); giá trị trung ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[0]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-clearcoat",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[4]",
+        "score": 4.111704295345,
+        "snippets": [
+          "Secondary reflective coating layer on top of the base material, simulating varnish, lacquer, or automotive paint. Lớp phủ phản xạ thứ cấp nằm trên vật liệu nền, mô phỏng vecni, sơn mài hoặc sơn xe hơi. Recognition cues: A distinct, sharp ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[4]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "neutral": "Natural weathered wood, rusted iron and bound straw"
+  },
+  "proceduralFactory": {
+    "module": "campScarecrowPost.ts",
+    "exportFunction": "createScarecrowCampModel",
+    "options": {
+      "variant": [
+        "neutral"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Original stylized fantasy farming game camp prop, 2.4m wide, 1.6m deep, 2.3m tall. A weathered upright wooden training target and slanted wooden tool rack placed closely together as one asset. LEFT: a tall chunky rustic post supporting a round straw archery practice target with concentric dark russet and muted crimson painted rings, surrounded by tightly bound lumpy straw, target head at approximately 2m height, crooked crossbraces and tiny foot blocks. RIGHT: a small rough slanted oak rack of two leaning vertical posts and three horizontal plank rails, holding two oversized rusty farm pitchforks with broad visible U-shaped two-prong heads and long sturdy wooden handles, one higher, both visibly leaning and seated on a small low wooden ledge. The two fork heads are spaced apart, curved rusted tines visibly pointing up, real gaps between tines. Scatter three small bound straw bundles at the left and right bases, tiny narrow hay slips around each. Very readable original 3D game geometry and silhouettes, rough matte faded warm wood and dark warm brown rustic farm iron, clean composition with black gaps between rack beams. Front oblique scene at yaw -12 degrees, pitch 10 degrees to see footings, orthographic palette art. Completely uniform light gray #e3e3e3 studio background, no ground plane, no environmental props, no people, no text, no cast shadow outside silhouettes. All pieces fit comfortably in the frame, with air around the asset."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9732,
+        "aspectRatioDelta": 0.0057,
+        "scaleDelta": 0.0057,
+        "bilateralSymmetryError": 0.2884,
+        "colorDelta": {
+          "checked": 17,
+          "maxDeltaE": 13.28,
+          "perComponent": [
+            {
+              "componentId": "target-upright",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "target-center-disc",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "tilted-rack-uprights",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "dual-tine-heads",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "post-foot-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "painted-target-rings",
+              "deltaE": 13.28
+            },
+            {
+              "componentId": "straw-rim",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "target-lashing",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "rear-rack-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "spaced-rack-crossbars",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "rack-fasteners",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "rack-bottom-ledge",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "paired-fork-handles",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "fork-collars",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "small-straw-bundles",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "straw-bundle-ties",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "ground-straw-slips",
+              "deltaE": 9.47
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15513]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15207]"
+      ],
+      "renderHash": "8e1a9721232ebcf2",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9732,
+        "aspectRatioDelta": 0.0057,
+        "scaleDelta": 0.0057,
+        "bilateralSymmetryError": 0.2884,
+        "colorDelta": {
+          "checked": 17,
+          "maxDeltaE": 13.28,
+          "perComponent": [
+            {
+              "componentId": "target-upright",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "target-center-disc",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "tilted-rack-uprights",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "dual-tine-heads",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "post-foot-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "painted-target-rings",
+              "deltaE": 13.28
+            },
+            {
+              "componentId": "straw-rim",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "target-lashing",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "rear-rack-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "spaced-rack-crossbars",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "rack-fasteners",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "rack-bottom-ledge",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "paired-fork-handles",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "fork-collars",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "small-straw-bundles",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "straw-bundle-ties",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "ground-straw-slips",
+              "deltaE": 9.47
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15513]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15207]"
+      ],
+      "renderHash": "8e1a9721232ebcf2",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9732,
+        "aspectRatioDelta": 0.0057,
+        "scaleDelta": 0.0057,
+        "bilateralSymmetryError": 0.2884,
+        "colorDelta": {
+          "checked": 17,
+          "maxDeltaE": 13.28,
+          "perComponent": [
+            {
+              "componentId": "target-upright",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "target-center-disc",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "tilted-rack-uprights",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "dual-tine-heads",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "post-foot-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "painted-target-rings",
+              "deltaE": 13.28
+            },
+            {
+              "componentId": "straw-rim",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "target-lashing",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "rear-rack-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "spaced-rack-crossbars",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "rack-fasteners",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "rack-bottom-ledge",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "paired-fork-handles",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "fork-collars",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "small-straw-bundles",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "straw-bundle-ties",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "ground-straw-slips",
+              "deltaE": 9.47
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15513]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15207]"
+      ],
+      "renderHash": "8e1a9721232ebcf2",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_scarecrow_post\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9732,
+        "aspectRatioDelta": 0.0057,
+        "scaleDelta": 0.0057,
+        "bilateralSymmetryError": 0.2884,
+        "colorDelta": {
+          "checked": 17,
+          "maxDeltaE": 13.28,
+          "perComponent": [
+            {
+              "componentId": "target-upright",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "target-center-disc",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "tilted-rack-uprights",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "dual-tine-heads",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "post-foot-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "painted-target-rings",
+              "deltaE": 13.28
+            },
+            {
+              "componentId": "straw-rim",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "target-lashing",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "rear-rack-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "spaced-rack-crossbars",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "rack-fasteners",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "rack-bottom-ledge",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "paired-fork-handles",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "fork-collars",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "small-straw-bundles",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "straw-bundle-ties",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "ground-straw-slips",
+              "deltaE": 9.47
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15513]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15207]"
+      ],
+      "renderHash": "8e1a9721232ebcf2",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9732,
+        "aspectRatioDelta": 0.0057,
+        "scaleDelta": 0.0057,
+        "bilateralSymmetryError": 0.2884,
+        "colorDelta": {
+          "checked": 17,
+          "maxDeltaE": 13.28,
+          "perComponent": [
+            {
+              "componentId": "target-upright",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "target-center-disc",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "tilted-rack-uprights",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "dual-tine-heads",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "post-foot-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "painted-target-rings",
+              "deltaE": 13.28
+            },
+            {
+              "componentId": "straw-rim",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "target-lashing",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "rear-rack-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "spaced-rack-crossbars",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "rack-fasteners",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "rack-bottom-ledge",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "paired-fork-handles",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "fork-collars",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "small-straw-bundles",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "straw-bundle-ties",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "ground-straw-slips",
+              "deltaE": 9.47
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15513]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15207]"
+      ],
+      "renderHash": "8e1a9721232ebcf2",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9732,
+        "aspectRatioDelta": 0.0057,
+        "scaleDelta": 0.0057,
+        "bilateralSymmetryError": 0.2884,
+        "colorDelta": {
+          "checked": 17,
+          "maxDeltaE": 13.28,
+          "perComponent": [
+            {
+              "componentId": "target-upright",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "target-center-disc",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "tilted-rack-uprights",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "dual-tine-heads",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "post-foot-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "painted-target-rings",
+              "deltaE": 13.28
+            },
+            {
+              "componentId": "straw-rim",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "target-lashing",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "rear-rack-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "spaced-rack-crossbars",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "rack-fasteners",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "rack-bottom-ledge",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "paired-fork-handles",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "fork-collars",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "small-straw-bundles",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "straw-bundle-ties",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "ground-straw-slips",
+              "deltaE": 9.47
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15513]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15207]"
+      ],
+      "renderHash": "8e1a9721232ebcf2",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9732,
+        "aspectRatioDelta": 0.0057,
+        "scaleDelta": 0.0057,
+        "bilateralSymmetryError": 0.2884,
+        "colorDelta": {
+          "checked": 17,
+          "maxDeltaE": 13.28,
+          "perComponent": [
+            {
+              "componentId": "target-upright",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "target-center-disc",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "tilted-rack-uprights",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "dual-tine-heads",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "post-foot-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "painted-target-rings",
+              "deltaE": 13.28
+            },
+            {
+              "componentId": "straw-rim",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "target-lashing",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "rear-rack-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "spaced-rack-crossbars",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "rack-fasteners",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "rack-bottom-ledge",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "paired-fork-handles",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "fork-collars",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "small-straw-bundles",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "straw-bundle-ties",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "ground-straw-slips",
+              "deltaE": 9.47
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15513]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15207]"
+      ],
+      "renderHash": "8e1a9721232ebcf2",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9732,
+        "aspectRatioDelta": 0.0057,
+        "scaleDelta": 0.0057,
+        "bilateralSymmetryError": 0.2884,
+        "colorDelta": {
+          "checked": 17,
+          "maxDeltaE": 13.28,
+          "perComponent": [
+            {
+              "componentId": "target-upright",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "target-center-disc",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "tilted-rack-uprights",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "dual-tine-heads",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "post-foot-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "painted-target-rings",
+              "deltaE": 13.28
+            },
+            {
+              "componentId": "straw-rim",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "target-lashing",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "rear-rack-braces",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "spaced-rack-crossbars",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "rack-fasteners",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "rack-bottom-ledge",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "paired-fork-handles",
+              "deltaE": 7.87
+            },
+            {
+              "componentId": "fork-collars",
+              "deltaE": 4.29
+            },
+            {
+              "componentId": "small-straw-bundles",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "straw-bundle-ties",
+              "deltaE": 9.47
+            },
+            {
+              "componentId": "ground-straw-slips",
+              "deltaE": 9.47
+            }
+          ],
+          "gated": true
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15513]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [15207]"
+      ],
+      "renderHash": "8e1a9721232ebcf2",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "neutral",
+      "file": "../../../../tools/map_generation/harvest_valley/camp_scarecrow_post.glb",
+      "meshCount": 3,
+      "triangleCount": 5896,
+      "sha256": "6f88d94a50d813306ced98e344a265194489b9cbf9eb31882de5d1751f808318"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      2.4,
+      2.3,
+      1.6
+    ],
+    "palette": {
+      "silhouetteIoU": 0.9732,
+      "aspectRatioDelta": 0.0057,
+      "scaleDelta": 0.0057,
+      "bilateralSymmetryError": 0.2884,
+      "colorDelta": {
+        "checked": 17,
+        "maxDeltaE": 13.28,
+        "perComponent": [
+          {
+            "componentId": "target-upright",
+            "deltaE": 7.87
+          },
+          {
+            "componentId": "target-center-disc",
+            "deltaE": 7.87
+          },
+          {
+            "componentId": "tilted-rack-uprights",
+            "deltaE": 7.87
+          },
+          {
+            "componentId": "dual-tine-heads",
+            "deltaE": 4.29
+          },
+          {
+            "componentId": "post-foot-braces",
+            "deltaE": 7.87
+          },
+          {
+            "componentId": "painted-target-rings",
+            "deltaE": 13.28
+          },
+          {
+            "componentId": "straw-rim",
+            "deltaE": 9.47
+          },
+          {
+            "componentId": "target-lashing",
+            "deltaE": 9.47
+          },
+          {
+            "componentId": "rear-rack-braces",
+            "deltaE": 7.87
+          },
+          {
+            "componentId": "spaced-rack-crossbars",
+            "deltaE": 7.87
+          },
+          {
+            "componentId": "rack-fasteners",
+            "deltaE": 4.29
+          },
+          {
+            "componentId": "rack-bottom-ledge",
+            "deltaE": 7.87
+          },
+          {
+            "componentId": "paired-fork-handles",
+            "deltaE": 7.87
+          },
+          {
+            "componentId": "fork-collars",
+            "deltaE": 4.29
+          },
+          {
+            "componentId": "small-straw-bundles",
+            "deltaE": 9.47
+          },
+          {
+            "componentId": "straw-bundle-ties",
+            "deltaE": 9.47
+          },
+          {
+            "componentId": "ground-straw-slips",
+            "deltaE": 9.47
+          }
+        ],
+        "gated": true
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "Static camp prop with two rack-mounted farm tool heads and three bound straw bundles near its feet.",
+    "twoTineOpenSections": {
+      "Matched pair of separated rusted tines 1": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "Matched pair of separated rusted tines 2": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "reviewReference": "./camp_scarecrow_post_aligned.jpg",
+    "reviewReferenceNote": "The original guided the design and the aligned paint-over informed measured material and silhouette review."
+  }
+}

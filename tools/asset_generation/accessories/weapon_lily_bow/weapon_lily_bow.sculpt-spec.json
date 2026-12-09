@@ -1,0 +1,87 @@
+{
+  "targetName": "Lily’s recurve bow",
+  "targetId": "weapon_lily_bow",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/lily/lily_front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      0.18,
+      1.44,
+      0.2
+    ],
+    "features": [
+      "honeywood recurve limbs",
+      "dark back laminates",
+      "olive grip wrap",
+      "taut string",
+      "leaf inlays"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/lily/lily_front.jpg",
+      "notes": "Lily’s sheet supplies the palette and motifs for this newly designed asset."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "limbs",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Tapered upper and lower recurve limbs.",
+      "level": "macro"
+    },
+    {
+      "id": "grip",
+      "primitive": "cylinder",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The grip surrounds the waist of the limbs.",
+      "level": "meso"
+    },
+    {
+      "id": "bowstring",
+      "primitive": "cylinder",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The string spans the two tip bindings.",
+      "level": "meso"
+    }
+  ],
+  "materials": [
+    {
+      "id": "base",
+      "name": "Vegetal and leather finish",
+      "baseColor": "#a7653b",
+      "roughness": 0.82,
+      "metalness": 0
+    }
+  ],
+  "proceduralStrategy": [
+    "honeywood recurve limbs",
+    "dark back laminates",
+    "olive grip wrap",
+    "taut string",
+    "leaf inlays"
+  ],
+  "assumptions": [
+    "The pivot is the center of the grip. Bowstring faces -Z and the firing axis is +Z."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "weapon_lily_bow.glb"
+    }
+  ]
+}

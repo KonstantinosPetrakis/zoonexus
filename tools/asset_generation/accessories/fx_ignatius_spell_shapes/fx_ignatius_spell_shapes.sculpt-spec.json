@@ -1,0 +1,100 @@
+{
+  "targetName": "Ignatius spell effect meshes",
+  "targetId": "fx_ignatius_spell_shapes",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/ignatius/front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      2,
+      0.58,
+      2
+    ],
+    "features": [
+      "Fan of layered flame lobes rooted on the firing axis.",
+      "Open molten rim with translucent upper segments around a circle.",
+      "Five broad fault arcs converge toward the center of the ground effect."
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/ignatius/front.jpg",
+      "notes": "Costume palette and original character silhouette."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "muzzle_cone",
+      "primitive": "tapered-sweep",
+      "level": "macro",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Fan of layered flame lobes rooted on the firing axis."
+    },
+    {
+      "id": "shield_rim",
+      "primitive": "curve-sweep",
+      "level": "meso",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Open molten rim with translucent upper segments around a circle."
+    },
+    {
+      "id": "volcanic_whirlpool",
+      "primitive": "curve-sweep",
+      "level": "meso",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Five broad fault arcs converge toward the center of the ground effect."
+    }
+  ],
+  "materials": [
+    {
+      "id": "iron",
+      "baseColor": "#55544b",
+      "roughness": 0.63,
+      "metalness": 0.38
+    },
+    {
+      "id": "ember",
+      "baseColor": "#ff7130",
+      "roughness": 0.72,
+      "metalness": 0
+    }
+  ],
+  "proceduralStrategy": [
+    "Fan of layered flame lobes rooted on the firing axis.",
+    "Open molten rim with translucent upper segments around a circle.",
+    "Five broad fault arcs converge toward the center of the ground effect."
+  ],
+  "assumptions": [
+    "Original spell shapes from the kit. W and R have nominal radius 1 visual units, while Q begins at the muzzle and points +Z. The meshes carry no combat ranges or targeting rules."
+  ],
+  "glbExports": [
+    {
+      "variant": "p",
+      "file": "fx_ignatius_smothering_ash.glb"
+    },
+    {
+      "variant": "q",
+      "file": "fx_ignatius_flame_spout.glb"
+    },
+    {
+      "variant": "w",
+      "file": "fx_ignatius_lava_veil.glb"
+    },
+    {
+      "variant": "r",
+      "file": "fx_ignatius_infernal_quagmire.glb"
+    }
+  ]
+}

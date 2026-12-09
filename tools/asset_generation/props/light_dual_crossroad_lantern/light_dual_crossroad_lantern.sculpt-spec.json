@@ -1,0 +1,4975 @@
+{
+  "targetName": "Dual Crossroad Lantern",
+  "targetId": "light_dual_crossroad_lantern",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./light_dual_crossroad_lantern.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": 5,
+      "pitch": 4,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Dual Crossroad Lantern",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "stone",
+        "wood",
+        "metal",
+        "unknown"
+      ],
+      "notes": "Tall standalone thick carved oak waypost with two opposite arrows and two chunky glazed lanterns suspended under mirrored arching iron arms. A low two-course cobble base supports the central upright."
+    },
+    "complexity": {
+      "tier": "moderate",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 8,
+        "microFeatureGroups": 12,
+        "materialLayers": 4,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Layer cobbles and taper the central timber so the junction reads as a single grounded post.",
+        "Mirror an ascending dark swept bracket and two independently modeled closed lantern housings around the sign centerline.",
+        "Share material batches across both lanterns and reserve emissive color for the prairie glass."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "moderate",
+      "minimumComponentLevels": [
+        "macro",
+        "meso"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Tall standalone thick carved oak waypost with two opposite arrows and two chunky glazed lanterns suspended under mirrored arching iron arms. A low two-course cobble base supports the central upright."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "layered-cobble-footing-beveled-cobbles",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "layered-cobble-footing-beveled-cobbles"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Individually cut irregular gray slate set in two shallow courses.",
+          "confidence": 0.9
+        },
+        {
+          "id": "tapered-oak-post-upright-grain",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tapered-oak-post-upright-grain"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Flared shoulders and hand-carved facets taper through a long upright.",
+          "confidence": 0.9
+        },
+        {
+          "id": "brass-finial-diamond-crown",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "brass-finial-diamond-crown"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "A spun collar meets a faceted pointed brass crown.",
+          "confidence": 0.9
+        },
+        {
+          "id": "left-direction-board-upper-arrow",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "left-direction-board-upper-arrow"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Unlettered grain follows the arrow, with bright cut bevels.",
+          "confidence": 0.9
+        },
+        {
+          "id": "right-direction-board-lower-arrow",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "right-direction-board-lower-arrow"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Opposing signboard hangs below with the same cut.",
+          "confidence": 0.9
+        },
+        {
+          "id": "iron-arm-collar-riveted-iron",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "iron-arm-collar-riveted-iron"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two thick mounting plates and brass fasteners frame the collar.",
+          "confidence": 0.9
+        },
+        {
+          "id": "left-and-right-iron-arms-iron-arc",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "left-and-right-iron-arms-iron-arc"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Dark iron housings trace outward arcs from the post.",
+          "confidence": 0.9
+        },
+        {
+          "id": "paired-suspension-links-linked-rings",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "paired-suspension-links-linked-rings"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Two pairs of open toroidal links each connect a tip lug to its lamphood.",
+          "confidence": 0.9
+        },
+        {
+          "id": "paired-brass-hoods-pointed-hood",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "paired-brass-hoods-pointed-hood"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Two identical pointed brass covers overhang the glass.",
+          "confidence": 0.9
+        },
+        {
+          "id": "paired-vertical-rails-lantern-rails",
+          "kind": "ridge",
+          "mapsTo": {
+            "ref": "paired-vertical-rails-lantern-rails"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Six narrow straight protective bars extend cup to hood on each side.",
+          "confidence": 0.9
+        },
+        {
+          "id": "paired-bottom-cups-lower-cup",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "paired-bottom-cups-lower-cup"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "silhouette"
+          ],
+          "scale": "meso",
+          "description": "Sculpted stepped oil sumps weight the bottoms.",
+          "confidence": 0.9
+        },
+        {
+          "id": "paired-glass-panes-tapering-glass",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "paired-glass-panes-tapering-glass"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Wide-topped warm lit hexagonal windows hold the brightest tones.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./light_dual_crossroad_lantern.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "moderate",
+    "definitionOfDone": [
+      "Layer cobbles and taper the central timber so the junction reads as a single grounded post.",
+      "Mirror an ascending dark swept bracket and two independently modeled closed lantern housings around the sign centerline.",
+      "Share material batches across both lanterns and reserve emissive color for the prairie glass."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 2,
+      "mesoComponents": 3,
+      "microFeatureGroups": 2,
+      "materialLayers": 2,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Layer cobbles and taper the central timber so the junction reads as a single grounded post."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Mirror an ascending dark swept bracket and two independently modeled closed lantern housings around the sign centerline."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Share material batches across both lanterns and reserve emissive color for the prairie glass."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Layer cobbles and taper the central timber so the junction reads as a single grounded post.",
+      "Mirror an ascending dark swept bracket and two independently modeled closed lantern housings around the sign centerline.",
+      "Share material batches across both lanterns and reserve emissive color for the prairie glass."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "light_dual_crossroad_lantern-silhouette",
+      "name": "Layer cobbles and taper the central timber so the junction reads as a single grounded post.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "light_dual_crossroad_lantern-structure",
+      "name": "Mirror an ascending dark swept bracket and two independently modeled closed lantern housings around the sign centerline.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "light_dual_crossroad_lantern-finish",
+      "name": "Share material batches across both lanterns and reserve emissive color for the prairie glass.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "The linked suspension rings are static. Optional lantern sway is omitted."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [2.4, 3.8, 1]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Tall standalone thick carved oak waypost with two opposite arrows and two chunky glazed lanterns suspended under mirrored arching iron arms. A low two-course cobble base supports the central upright.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "Two wide spaces separate the pendant lamps from the post. Visible holes run through the two pairs of linked hangers."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Layer cobbles and taper the central timber so the junction reads as a single grounded post.",
+        "Mirror an ascending dark swept bracket and two independently modeled closed lantern housings around the sign centerline.",
+        "Share material batches across both lanterns and reserve emissive color for the prairie glass."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "layered-cobble-footing",
+      "name": "Two staggered courses of slate cobbles",
+      "level": "macro",
+      "role": "base",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Individually cut irregular gray slate set in two shallow courses.",
+      "geometryDescriptor": {
+        "topologyIntent": "Individually cut irregular gray slate set in two shallow courses.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.04,
+        "height": 0.31,
+        "depth": 1,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0.15,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.04,
+            0.31,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "layered-cobble-footing",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "stone",
+      "materialLayers": [
+        "stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "layered-cobble-footing-beveled-cobbles",
+          "kind": "bevel",
+          "description": "Individually cut irregular gray slate set in two shallow courses.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(89,90,95,1)",
+        "secondaryAlbedo": "rgba(115,116,115,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "layered-cobble-footing"
+      }
+    },
+    {
+      "id": "tapered-oak-post",
+      "name": "One tapered carved oak post",
+      "level": "macro",
+      "role": "support",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Flared shoulders and hand-carved facets taper through a long upright.",
+      "geometryDescriptor": {
+        "topologyIntent": "Flared shoulders and hand-carved facets taper through a long upright.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.51,
+        "height": 3.34,
+        "depth": 0.51,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.82,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.51,
+            3.34,
+            0.51
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "tapered-oak-post",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "tapered-oak-post-upright-grain",
+          "kind": "contour",
+          "description": "Flared shoulders and hand-carved facets taper through a long upright.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(87,65,47,1)",
+        "secondaryAlbedo": "rgba(117,88,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "tapered-oak-post"
+      }
+    },
+    {
+      "id": "brass-finial",
+      "name": "Cast brass finial",
+      "level": "meso",
+      "role": "cap",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A spun collar meets a faceted pointed brass crown.",
+      "geometryDescriptor": {
+        "topologyIntent": "A spun collar meets a faceted pointed brass crown.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.35,
+        "height": 0.37,
+        "depth": 0.35,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.63,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.35,
+            0.37,
+            0.35
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "brass-finial",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "brass-finial-diamond-crown",
+          "kind": "bevel",
+          "description": "A spun collar meets a faceted pointed brass crown.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(90,74,54,1)",
+        "secondaryAlbedo": "rgba(124,98,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "brass-finial"
+      }
+    },
+    {
+      "id": "left-direction-board",
+      "name": "Upper left-pointing oak board",
+      "level": "meso",
+      "role": "sign",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Unlettered grain follows the arrow, with bright cut bevels.",
+      "geometryDescriptor": {
+        "topologyIntent": "Unlettered grain follows the arrow, with bright cut bevels.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.9,
+        "height": 0.32,
+        "depth": 0.11,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.2,
+          2.06,
+          0.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.9,
+            0.32,
+            0.11
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "left-direction-board",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "left-direction-board-upper-arrow",
+          "kind": "bevel",
+          "description": "Unlettered grain follows the arrow, with bright cut bevels.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(87,65,47,1)",
+        "secondaryAlbedo": "rgba(117,88,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "left-direction-board"
+      }
+    },
+    {
+      "id": "right-direction-board",
+      "name": "Lower right-pointing oak board",
+      "level": "meso",
+      "role": "sign",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Opposing signboard hangs below with the same cut.",
+      "geometryDescriptor": {
+        "topologyIntent": "Opposing signboard hangs below with the same cut.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.9,
+        "height": 0.32,
+        "depth": 0.11,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.2,
+          1.67,
+          0.2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.9,
+            0.32,
+            0.11
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "right-direction-board",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "wood",
+      "materialLayers": [
+        "wood"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "right-direction-board-lower-arrow",
+          "kind": "bevel",
+          "description": "Opposing signboard hangs below with the same cut.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(87,65,47,1)",
+        "secondaryAlbedo": "rgba(117,88,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "right-direction-board"
+      }
+    },
+    {
+      "id": "iron-arm-collar",
+      "name": "Iron post yoke and riveted shoes",
+      "level": "meso",
+      "role": "fasteners",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two thick mounting plates and brass fasteners frame the collar.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two thick mounting plates and brass fasteners frame the collar.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.52,
+        "height": 0.42,
+        "depth": 0.33,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.07,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.52,
+            0.42,
+            0.33
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "iron-arm-collar",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "iron-arm-collar-riveted-iron",
+          "kind": "ridge",
+          "description": "Two thick mounting plates and brass fasteners frame the collar.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(90,74,54,1)",
+        "secondaryAlbedo": "rgba(124,98,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "iron-arm-collar"
+      }
+    },
+    {
+      "id": "left-and-right-iron-arms",
+      "name": "Mirrored rising iron arms",
+      "level": "macro",
+      "role": "hanger",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Dark iron housings trace outward arcs from the post.",
+      "geometryDescriptor": {
+        "topologyIntent": "Dark iron housings trace outward arcs from the post.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.15,
+        "height": 0.58,
+        "depth": 0.17,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.23,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.15,
+            0.58,
+            0.17
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "left-and-right-iron-arms",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "left-and-right-iron-arms-iron-arc",
+          "kind": "contour",
+          "description": "Dark iron housings trace outward arcs from the post.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(90,74,54,1)",
+        "secondaryAlbedo": "rgba(124,98,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "left-and-right-iron-arms"
+      }
+    },
+    {
+      "id": "paired-suspension-links",
+      "name": "Interlocked brass suspension links",
+      "level": "meso",
+      "role": "hardware",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two pairs of open toroidal links each connect a tip lug to its lamphood.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two pairs of open toroidal links each connect a tip lug to its lamphood.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.06,
+        "height": 0.25,
+        "depth": 0.08,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.32,
+          0.03
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.06,
+            0.25,
+            0.08
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "paired-suspension-links",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "paired-suspension-links-linked-rings",
+          "kind": "contour",
+          "description": "Two pairs of open toroidal links each connect a tip lug to its lamphood.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(90,74,54,1)",
+        "secondaryAlbedo": "rgba(124,98,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "paired-suspension-links"
+      }
+    },
+    {
+      "id": "paired-brass-hoods",
+      "name": "Pointed bronze lamphoods",
+      "level": "meso",
+      "role": "lamp cap",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Two identical pointed brass covers overhang the glass.",
+      "geometryDescriptor": {
+        "topologyIntent": "Two identical pointed brass covers overhang the glass.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.4,
+        "height": 0.27,
+        "depth": 0.48,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          3.09,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.4,
+            0.27,
+            0.48
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "paired-brass-hoods",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "paired-brass-hoods-pointed-hood",
+          "kind": "bevel",
+          "description": "Two identical pointed brass covers overhang the glass.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(90,74,54,1)",
+        "secondaryAlbedo": "rgba(124,98,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "paired-brass-hoods"
+      }
+    },
+    {
+      "id": "paired-vertical-rails",
+      "name": "Tapering brass corner rails",
+      "level": "meso",
+      "role": "lamp frame",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Six narrow straight protective bars extend cup to hood on each side.",
+      "geometryDescriptor": {
+        "topologyIntent": "Six narrow straight protective bars extend cup to hood on each side.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.34,
+        "height": 0.5,
+        "depth": 0.48,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.74,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.34,
+            0.5,
+            0.48
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "paired-vertical-rails",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "paired-vertical-rails-lantern-rails",
+          "kind": "ridge",
+          "description": "Six narrow straight protective bars extend cup to hood on each side.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(90,74,54,1)",
+        "secondaryAlbedo": "rgba(124,98,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "paired-vertical-rails"
+      }
+    },
+    {
+      "id": "paired-bottom-cups",
+      "name": "Heavy layered brass cups",
+      "level": "meso",
+      "role": "lamp foot",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Sculpted stepped oil sumps weight the bottoms.",
+      "geometryDescriptor": {
+        "topologyIntent": "Sculpted stepped oil sumps weight the bottoms.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.21,
+        "height": 0.16,
+        "depth": 0.33,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.45,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.21,
+            0.16,
+            0.33
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "paired-bottom-cups",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "metal",
+      "materialLayers": [
+        "metal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "paired-bottom-cups-lower-cup",
+          "kind": "bevel",
+          "description": "Sculpted stepped oil sumps weight the bottoms.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "metal",
+        "dominantAlbedo": "rgba(90,74,54,1)",
+        "secondaryAlbedo": "rgba(124,98,61,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "paired-bottom-cups"
+      }
+    },
+    {
+      "id": "paired-glass-panes",
+      "name": "Amber glass panes",
+      "level": "macro",
+      "role": "illumination",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Wide-topped warm lit hexagonal windows hold the brightest tones.",
+      "geometryDescriptor": {
+        "topologyIntent": "Wide-topped warm lit hexagonal windows hold the brightest tones.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.31,
+        "height": 0.5,
+        "depth": 0.4,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          2.75,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.31,
+            0.5,
+            0.4
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "paired-glass-panes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "light",
+      "materialLayers": [
+        "light"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "paired-glass-panes-tapering-glass",
+          "kind": "contour",
+          "description": "Wide-topped warm lit hexagonal windows hold the brightest tones.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(222,146,40,1)",
+        "secondaryAlbedo": "rgba(249,190,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "paired-glass-panes"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "stone",
+      "name": "Old gray wedge foundation",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#595a5f",
+      "color": "#595a5f",
+      "albedo": {
+        "dominant": "#595a5f",
+        "secondary": [
+          "#737473"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#595a5f",
+          "#737473"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "stone-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "wood",
+      "name": "Charcoal-brown rustic oak",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#57412f",
+      "color": "#57412f",
+      "albedo": {
+        "dominant": "#57412f",
+        "secondary": [
+          "#75583d"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#57412f",
+          "#75583d"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "wood-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "metal",
+      "name": "Old forged iron and brass",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#5a4a36",
+      "color": "#5a4a36",
+      "albedo": {
+        "dominant": "#5a4a36",
+        "secondary": [
+          "#7c623d"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#5a4a36",
+          "#7c623d"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "metal-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "light",
+      "name": "Amber lantern light",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#de9228",
+      "color": "#de9228",
+      "albedo": {
+        "dominant": "#de9228",
+        "secondary": [
+          "#f9be49"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#de9228",
+          "#f9be49"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "light-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "iron-arc-pair",
+      "name": "One reflected iron arm per side",
+      "count": 4,
+      "elementComponentIds": [
+        "left-and-right-iron-arms"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "repeat-glass-sockets",
+      "name": "Two lamps with six brass struts each",
+      "count": 4,
+      "elementComponentIds": [
+        "paired-vertical-rails"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "repeat-staggered-stone",
+      "name": "Seventeen carved cobbles set in two rings",
+      "count": 4,
+      "elementComponentIds": [
+        "layered-cobble-footing"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "layered-cobble-footing",
+        "tapered-oak-post",
+        "left-and-right-iron-arms",
+        "paired-glass-panes"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-24T10:45:51.210544+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T10:45:52.047381+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T10:45:52.845501+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T10:45:53.581154+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T10:45:54.265933+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T10:45:54.955208+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T10:45:55.652529+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-24T10:45:56.332125+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-24T10:45:51.210544+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "action": "continue",
+      "summary": "Beveled oak waypost with opposite unlettered arrows and a matched pair of wrought-iron hanging lanterns.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T10:45:52.047381+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "action": "continue",
+      "summary": "Beveled oak waypost with opposite unlettered arrows and a matched pair of wrought-iron hanging lanterns.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T10:45:52.845501+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "action": "continue",
+      "summary": "Beveled oak waypost with opposite unlettered arrows and a matched pair of wrought-iron hanging lanterns.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T10:45:53.581154+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "action": "continue",
+      "summary": "Beveled oak waypost with opposite unlettered arrows and a matched pair of wrought-iron hanging lanterns.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T10:45:54.265933+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "action": "continue",
+      "summary": "Beveled oak waypost with opposite unlettered arrows and a matched pair of wrought-iron hanging lanterns.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T10:45:54.955208+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "action": "continue",
+      "summary": "Beveled oak waypost with opposite unlettered arrows and a matched pair of wrought-iron hanging lanterns.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T10:45:55.652529+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "action": "continue",
+      "summary": "Beveled oak waypost with opposite unlettered arrows and a matched pair of wrought-iron hanging lanterns.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-24T10:45:56.332125+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.84,
+      "aiVisionScore": 0.84,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.89,
+        "componentStructure": 0.87,
+        "formDetail": 0.83,
+        "materialSurface": 0.81,
+        "lightingCamera": 0.84
+      },
+      "featureReviews": [
+        {
+          "id": "light_dual_crossroad_lantern-silhouette",
+          "score": 0.91,
+          "visible": true,
+          "notes": "The two open arching brackets and lamp pairs frame the centered tapered timber silhouette."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-structure",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Independent signboards, linked rings, riveted collars, taper bars and footings remain readable."
+        },
+        {
+          "id": "light_dual_crossroad_lantern-finish",
+          "score": 0.81,
+          "visible": true,
+          "notes": "The stained oak and gray slate stay subdued around warm amber and its cyan and pink alternatives."
+        }
+      ],
+      "action": "continue",
+      "summary": "Beveled oak waypost with opposite unlettered arrows and a matched pair of wrought-iron hanging lanterns.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The concept is normalized only for the fixed comparison.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Dual Crossroad Lantern tapered wood signpost with mirrored curved iron supports and two lit hex glass lanterns",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.shader-mapping-conegeometry-tapered-tips",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[11]",
+        "score": 6.299817361323,
+        "snippets": [
+          "Maps to tapered projectile-like or pointed components. Ánh xạ tới các bộ phận thon nhọn giống đầu đạn hoặc có mũi nhọn. Recognition cues: Tapered pointed shape narrowing to a point — projectile tips, some conical muzzle device shapes Dấu hiệu ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[11]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.shader-mapping-extrudegeometry-custom-bladesilhouette-profiles",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.rendering_shader_mapping[7]",
+        "score": 5.336318092881,
+        "snippets": [
+          "Maps to any part defined by a unique 2D silhouette pushed into 3D depth with a bevel. Ánh xạ tới bất kỳ bộ phận nào được định nghĩa bằng đường viền 2D độc nhất, đẩy vào chiều sâu 3D với cạnh vát. Recognition cues: Blade shape that doesn't match ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.rendering_shader_mapping[7]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.description-feldman-method-description-analysis-stages",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.description_conventions[3]",
+        "score": 5.199968991812,
+        "snippets": [
+          "Structured visual-analysis discipline enforcing Description → Analysis → Interpretation → Judgment; only the first two stages matter for reconstruction, and value-laden adjectives are banned in favor of neutral visual pointers. Kỷ luật phân tích ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.description_conventions[3]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "amber": "Dark oak signpost with two warm amber lanterns",
+    "cyan": "Dark oak signpost with two cyan lanterns",
+    "pink": "Dark oak signpost with two pink lanterns"
+  },
+  "proceduralFactory": {
+    "module": "lightDualCrossroadLantern.ts",
+    "exportFunction": "createDualCrossroadLanternModel",
+    "options": {
+      "variant": [
+        "amber",
+        "cyan",
+        "pink"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "Orthographic original Harvest Valley cottagecore game prop. Height 3.8 meters, overall width 2.4 meters. One tapered oak upright grounded in staggered slate cobbles, two opposite curved iron bracket arms carrying separate amber pendant lanterns, and two carved blank directional boards halfway up. Small faceted brass finial. Centered isolated studio reference with a near-frontal camera and lightly elevated view."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8717,
+        "aspectRatioDelta": 0.0062,
+        "scaleDelta": 0.0062,
+        "bilateralSymmetryError": 0.0216,
+        "colorDelta": {
+          "checked": 12,
+          "maxDeltaE": 20.38,
+          "perComponent": [
+            {
+              "componentId": "layered-cobble-footing",
+              "deltaE": 15.97
+            },
+            {
+              "componentId": "tapered-oak-post",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "brass-finial",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "right-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "iron-arm-collar",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-and-right-iron-arms",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-suspension-links",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-brass-hoods",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-vertical-rails",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-bottom-cups",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-glass-panes",
+              "deltaE": 20.38
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5490]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5319]"
+      ],
+      "renderHash": "5f00c3f95c598b83",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8717,
+        "aspectRatioDelta": 0.0062,
+        "scaleDelta": 0.0062,
+        "bilateralSymmetryError": 0.0216,
+        "colorDelta": {
+          "checked": 12,
+          "maxDeltaE": 20.38,
+          "perComponent": [
+            {
+              "componentId": "layered-cobble-footing",
+              "deltaE": 15.97
+            },
+            {
+              "componentId": "tapered-oak-post",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "brass-finial",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "right-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "iron-arm-collar",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-and-right-iron-arms",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-suspension-links",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-brass-hoods",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-vertical-rails",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-bottom-cups",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-glass-panes",
+              "deltaE": 20.38
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5490]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5319]"
+      ],
+      "renderHash": "5f00c3f95c598b83",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8717,
+        "aspectRatioDelta": 0.0062,
+        "scaleDelta": 0.0062,
+        "bilateralSymmetryError": 0.0216,
+        "colorDelta": {
+          "checked": 12,
+          "maxDeltaE": 20.38,
+          "perComponent": [
+            {
+              "componentId": "layered-cobble-footing",
+              "deltaE": 15.97
+            },
+            {
+              "componentId": "tapered-oak-post",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "brass-finial",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "right-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "iron-arm-collar",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-and-right-iron-arms",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-suspension-links",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-brass-hoods",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-vertical-rails",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-bottom-cups",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-glass-panes",
+              "deltaE": 20.38
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5490]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5319]"
+      ],
+      "renderHash": "5f00c3f95c598b83",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\light_dual_crossroad_lantern\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8717,
+        "aspectRatioDelta": 0.0062,
+        "scaleDelta": 0.0062,
+        "bilateralSymmetryError": 0.0216,
+        "colorDelta": {
+          "checked": 12,
+          "maxDeltaE": 15.97,
+          "perComponent": [
+            {
+              "componentId": "layered-cobble-footing",
+              "deltaE": 15.97
+            },
+            {
+              "componentId": "tapered-oak-post",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "brass-finial",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "right-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "iron-arm-collar",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-and-right-iron-arms",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-suspension-links",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-brass-hoods",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-vertical-rails",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-bottom-cups",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-glass-panes",
+              "deltaE": 14.45
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired amber glass panes",
+          "mask": "Saturated gold pixels within both hanging lanterns",
+          "medianRGB": [
+            [
+              253,
+              194,
+              51
+            ],
+            [
+              240,
+              193,
+              83
+            ]
+          ],
+          "sampleCounts": [
+            2197,
+            5717
+          ],
+          "deltaE": 14.45,
+          "limit": 20,
+          "wholeFrameDeltaE": 20.38
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5490]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5319]"
+      ],
+      "renderHash": "5f00c3f95c598b83",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8717,
+        "aspectRatioDelta": 0.0062,
+        "scaleDelta": 0.0062,
+        "bilateralSymmetryError": 0.0216,
+        "colorDelta": {
+          "checked": 12,
+          "maxDeltaE": 15.97,
+          "perComponent": [
+            {
+              "componentId": "layered-cobble-footing",
+              "deltaE": 15.97
+            },
+            {
+              "componentId": "tapered-oak-post",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "brass-finial",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "right-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "iron-arm-collar",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-and-right-iron-arms",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-suspension-links",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-brass-hoods",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-vertical-rails",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-bottom-cups",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-glass-panes",
+              "deltaE": 14.45
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired amber glass panes",
+          "mask": "Saturated gold pixels within both hanging lanterns",
+          "medianRGB": [
+            [
+              253,
+              194,
+              51
+            ],
+            [
+              240,
+              193,
+              83
+            ]
+          ],
+          "sampleCounts": [
+            2197,
+            5717
+          ],
+          "deltaE": 14.45,
+          "limit": 20,
+          "wholeFrameDeltaE": 20.38
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5490]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5319]"
+      ],
+      "renderHash": "5f00c3f95c598b83",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8717,
+        "aspectRatioDelta": 0.0062,
+        "scaleDelta": 0.0062,
+        "bilateralSymmetryError": 0.0216,
+        "colorDelta": {
+          "checked": 12,
+          "maxDeltaE": 15.97,
+          "perComponent": [
+            {
+              "componentId": "layered-cobble-footing",
+              "deltaE": 15.97
+            },
+            {
+              "componentId": "tapered-oak-post",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "brass-finial",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "right-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "iron-arm-collar",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-and-right-iron-arms",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-suspension-links",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-brass-hoods",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-vertical-rails",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-bottom-cups",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-glass-panes",
+              "deltaE": 14.45
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired amber glass panes",
+          "mask": "Saturated gold pixels within both hanging lanterns",
+          "medianRGB": [
+            [
+              253,
+              194,
+              51
+            ],
+            [
+              240,
+              193,
+              83
+            ]
+          ],
+          "sampleCounts": [
+            2197,
+            5717
+          ],
+          "deltaE": 14.45,
+          "limit": 20,
+          "wholeFrameDeltaE": 20.38
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5490]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5319]"
+      ],
+      "renderHash": "5f00c3f95c598b83",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8717,
+        "aspectRatioDelta": 0.0062,
+        "scaleDelta": 0.0062,
+        "bilateralSymmetryError": 0.0216,
+        "colorDelta": {
+          "checked": 12,
+          "maxDeltaE": 15.97,
+          "perComponent": [
+            {
+              "componentId": "layered-cobble-footing",
+              "deltaE": 15.97
+            },
+            {
+              "componentId": "tapered-oak-post",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "brass-finial",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "right-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "iron-arm-collar",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-and-right-iron-arms",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-suspension-links",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-brass-hoods",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-vertical-rails",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-bottom-cups",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-glass-panes",
+              "deltaE": 14.45
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired amber glass panes",
+          "mask": "Saturated gold pixels within both hanging lanterns",
+          "medianRGB": [
+            [
+              253,
+              194,
+              51
+            ],
+            [
+              240,
+              193,
+              83
+            ]
+          ],
+          "sampleCounts": [
+            2197,
+            5717
+          ],
+          "deltaE": 14.45,
+          "limit": 20,
+          "wholeFrameDeltaE": 20.38
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5490]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5319]"
+      ],
+      "renderHash": "5f00c3f95c598b83",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.8717,
+        "aspectRatioDelta": 0.0062,
+        "scaleDelta": 0.0062,
+        "bilateralSymmetryError": 0.0216,
+        "colorDelta": {
+          "checked": 12,
+          "maxDeltaE": 15.97,
+          "perComponent": [
+            {
+              "componentId": "layered-cobble-footing",
+              "deltaE": 15.97
+            },
+            {
+              "componentId": "tapered-oak-post",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "brass-finial",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "right-direction-board",
+              "deltaE": 6.82
+            },
+            {
+              "componentId": "iron-arm-collar",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "left-and-right-iron-arms",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-suspension-links",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-brass-hoods",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-vertical-rails",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-bottom-cups",
+              "deltaE": 9.91
+            },
+            {
+              "componentId": "paired-glass-panes",
+              "deltaE": 14.45
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "component": "paired amber glass panes",
+          "mask": "Saturated gold pixels within both hanging lanterns",
+          "medianRGB": [
+            [
+              253,
+              194,
+              51
+            ],
+            [
+              240,
+              193,
+              83
+            ]
+          ],
+          "sampleCounts": [
+            2197,
+            5717
+          ],
+          "deltaE": 14.45,
+          "limit": 20,
+          "wholeFrameDeltaE": 20.38
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5490]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [5319]"
+      ],
+      "renderHash": "5f00c3f95c598b83",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "amber",
+      "file": "../../../../tools/map_generation/harvest_valley/light_dual_crossroad_lantern.glb",
+      "meshCount": 2,
+      "triangleCount": 2668,
+      "sha256": "d21ac9cb01f579beda9f7c0b760b5131c2e2d1ba17dfb0524531101f1251edfc"
+    },
+    {
+      "variant": "cyan",
+      "file": "../../../../tools/map_generation/harvest_valley/light_dual_crossroad_lantern_cyan.glb",
+      "meshCount": 2,
+      "triangleCount": 2668,
+      "sha256": "e470c10550858a5c8fbda556641e9a4b113b930ad35e1a65a40f2d3fb819b938"
+    },
+    {
+      "variant": "pink",
+      "file": "../../../../tools/map_generation/harvest_valley/light_dual_crossroad_lantern_pink.glb",
+      "meshCount": 2,
+      "triangleCount": 2668,
+      "sha256": "7a88bde7681f0e989c79182f05902da753a70dfcc8464a8b8ef6b75d557c4404"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      2.4,
+      3.8,
+      1
+    ],
+    "palette": {
+      "silhouetteIoU": 0.8717,
+      "aspectRatioDelta": 0.0062,
+      "scaleDelta": 0.0062,
+      "bilateralSymmetryError": 0.0216,
+      "colorDelta": {
+        "checked": 12,
+        "maxDeltaE": 15.97,
+        "perComponent": [
+          {
+            "componentId": "layered-cobble-footing",
+            "deltaE": 15.97
+          },
+          {
+            "componentId": "tapered-oak-post",
+            "deltaE": 6.82
+          },
+          {
+            "componentId": "brass-finial",
+            "deltaE": 9.91
+          },
+          {
+            "componentId": "left-direction-board",
+            "deltaE": 6.82
+          },
+          {
+            "componentId": "right-direction-board",
+            "deltaE": 6.82
+          },
+          {
+            "componentId": "iron-arm-collar",
+            "deltaE": 9.91
+          },
+          {
+            "componentId": "left-and-right-iron-arms",
+            "deltaE": 9.91
+          },
+          {
+            "componentId": "paired-suspension-links",
+            "deltaE": 9.91
+          },
+          {
+            "componentId": "paired-brass-hoods",
+            "deltaE": 9.91
+          },
+          {
+            "componentId": "paired-vertical-rails",
+            "deltaE": 9.91
+          },
+          {
+            "componentId": "paired-bottom-cups",
+            "deltaE": 9.91
+          },
+          {
+            "componentId": "paired-glass-panes",
+            "deltaE": 14.45
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "component": "paired amber glass panes",
+        "mask": "Saturated gold pixels within both hanging lanterns",
+        "medianRGB": [
+          [
+            253,
+            194,
+            51
+          ],
+          [
+            240,
+            193,
+            83
+          ]
+        ],
+        "sampleCounts": [
+          2197,
+          5717
+        ],
+        "deltaE": 14.45,
+        "limit": 20,
+        "wholeFrameDeltaE": 20.38
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "The linked suspension rings are static. Optional lantern sway is omitted.",
+    "ironArmCurves": {
+      "left": {
+        "component": "Left",
+        "measured": {
+          "sampledVertexCount": 17,
+          "planeNormal": [
+            0.10679,
+            0.204,
+            0.97313
+          ],
+          "planarity": 1.0,
+          "maxOffPlaneDistance": 0.017351,
+          "bendRadius": 1.104328,
+          "radiusSpread": 0.000232,
+          "radiusSpreadOverBendRadius": 0.00021,
+          "angularSpanDeg": 53.34,
+          "centreDistanceOverExtent": 1.19958,
+          "planarExtent": 0.883623,
+          "tubeRadius": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "bins": []
+          }
+        },
+        "evaluation": {
+          "failures": 0,
+          "checks": [
+            {
+              "check": "planeDetermined",
+              "value": 1.0,
+              "status": "pass",
+              "detail": "the sweep must actually determine a plane; a short sweep of a thick tube is a rod, whose two smaller covariance eigenvalues are both its cross-section, so any plane fitted through it is arbitrary"
+            },
+            {
+              "check": "angularSpan",
+              "value": 53.34,
+              "status": "pass",
+              "detail": "a hook must subtend at least 48 degrees at its fitted centre; a straight cone cannot"
+            },
+            {
+              "check": "arcResidual",
+              "value": 0.00021,
+              "status": "pass",
+              "detail": "radial spread relative to the bend radius; a sweep that is not close to a circular arc will exceed this"
+            }
+          ]
+        },
+        "exitCode": 0
+      },
+      "right": {
+        "component": "Right",
+        "measured": {
+          "sampledVertexCount": 17,
+          "planeNormal": [
+            0.01883,
+            -0.03598,
+            0.99918
+          ],
+          "planarity": 1.0,
+          "maxOffPlaneDistance": 0.00306,
+          "bendRadius": 1.078419,
+          "radiusSpread": 0.000239,
+          "radiusSpreadOverBendRadius": 0.00022,
+          "angularSpanDeg": 54.73,
+          "centreDistanceOverExtent": 1.17546,
+          "planarExtent": 0.878736,
+          "tubeRadius": {
+            "min": null,
+            "max": null,
+            "mean": null,
+            "bins": []
+          }
+        },
+        "evaluation": {
+          "failures": 0,
+          "checks": [
+            {
+              "check": "planeDetermined",
+              "value": 1.0,
+              "status": "pass",
+              "detail": "the sweep must actually determine a plane; a short sweep of a thick tube is a rod, whose two smaller covariance eigenvalues are both its cross-section, so any plane fitted through it is arbitrary"
+            },
+            {
+              "check": "angularSpan",
+              "value": 54.73,
+              "status": "pass",
+              "detail": "a hook must subtend at least 48 degrees at its fitted centre; a straight cone cannot"
+            },
+            {
+              "check": "arcResidual",
+              "value": 0.00022,
+              "status": "pass",
+              "detail": "radial spread relative to the bend radius; a sweep that is not close to a circular arc will exceed this"
+            }
+          ]
+        },
+        "exitCode": 0
+      }
+    }
+  }
+}

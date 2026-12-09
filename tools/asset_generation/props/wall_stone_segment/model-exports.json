@@ -1,0 +1,7 @@
+{
+  "glbExports": [
+    { "variant": "neutral", "file": "wall_stone_segment.glb" },
+    { "variant": "blue", "file": "wall_stone_segment_blue.glb" },
+    { "variant": "red", "file": "wall_stone_segment_red.glb" }
+  ]
+}

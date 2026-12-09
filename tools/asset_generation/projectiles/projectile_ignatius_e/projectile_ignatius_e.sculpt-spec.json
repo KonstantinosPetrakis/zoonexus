@@ -1,0 +1,79 @@
+{
+  "targetName": "Ignatius molten grasp",
+  "targetId": "projectile_ignatius_e",
+  "schemaVersion": "2.1",
+  "sourceImage": "../../characters/ignatius/front.jpg",
+  "suitability": "conditional",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "dimensionsMeters": [
+      2.16,
+      0.34,
+      1.48
+    ],
+    "features": [
+      "Dark faceted palm shape with a rear tether anchor.",
+      "Curved molten fingers fan out from the palm with hot inner seams."
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "file": "../../characters/ignatius/front.jpg",
+      "notes": "Costume palette and original character silhouette."
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "palmar_crust",
+      "primitive": "ellipsoid",
+      "level": "macro",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Dark faceted palm shape with a rear tether anchor."
+    },
+    {
+      "id": "three_talons",
+      "primitive": "curve-sweep",
+      "level": "meso",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Curved molten fingers fan out from the palm with hot inner seams."
+    }
+  ],
+  "materials": [
+    {
+      "id": "iron",
+      "baseColor": "#55544b",
+      "roughness": 0.63,
+      "metalness": 0.38
+    },
+    {
+      "id": "ember",
+      "baseColor": "#ff7130",
+      "roughness": 0.72,
+      "metalness": 0
+    }
+  ],
+  "proceduralStrategy": [
+    "Dark faceted palm shape with a rear tether anchor.",
+    "Curved molten fingers fan out from the palm with hot inner seams."
+  ],
+  "assumptions": [
+    "Art for the extended left claw. +Z points toward the target and tether_origin sits behind the palm. The game rules decide the grab and pull."
+  ],
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_ignatius_e.glb"
+    }
+  ]
+}

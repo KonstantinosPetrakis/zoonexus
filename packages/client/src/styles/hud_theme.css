@@ -1,0 +1,84 @@
+/* ==================== HARVEST VALLEY THEME TOKENS ==================== */
+:root {
+  --hv-wood-tile: url('/hud/wood_panel_tile.png');
+  --hv-parchment-tile: url('/hud/parchment_tile.png');
+
+  --hv-wood-deep: #130d09;
+  --hv-wood-bg: #1f1610;
+  --hv-wood-mid: #322217;
+  --hv-wood-ridge: #523925;
+  --hv-wood-border: #725134;
+
+  --hv-parchment-bg: #241b13;
+  --hv-parchment-border: #8b683b;
+
+  --hv-iron-dark: #1f2328;
+  --hv-iron-mid: #3c424a;
+  --hv-iron-light: #7c8591;
+
+  --hv-gold: #eab308;
+  --hv-gold-bright: #fef08a;
+  --hv-gold-warm: #d97706;
+  --hv-gold-dim: #926018;
+
+  --hv-moss: #4d7c0f;
+  --hv-vine: #22c55e;
+  --hv-vine-bright: #86efac;
+
+  --hv-ink-cream: #f7eedb;
+  --hv-ink-warm: #e6d6b8;
+  --hv-ink-muted: #b9a483;
+  --hv-ink-subtle: #8c785c;
+
+  --hv-font-display: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --hv-font-ui: 'Trebuchet MS', 'Segoe UI', Roboto, sans-serif;
+  --hv-font-num: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Default faction tokens (Blue: Moonlit Farmstead) */
+  --hv-team-accent: #38bdf8;
+  --hv-team-accent-soft: #bae6fd;
+  --hv-team-glow: rgba(56, 189, 248, 0.45);
+  --hv-team-tint: rgba(14, 116, 144, 0.28);
+  --hv-team-border: rgba(56, 189, 248, 0.62);
+  --hv-team-crest-bg: linear-gradient(180deg, rgba(16, 42, 61, 0.94), rgba(10, 26, 40, 0.96));
+
+  /* Custom cursors */
+  --hv-cursor-default: url('/hud/cursor_default.png') 4 4, auto;
+  --hv-cursor-attack: url('/hud/cursor_attack.png') 4 4, crosshair;
+}
+
+.team-blue {
+  --hv-team-accent: #38bdf8;
+  --hv-team-accent-soft: #bae6fd;
+  --hv-team-glow: rgba(56, 189, 248, 0.45);
+  --hv-team-tint: rgba(14, 116, 144, 0.28);
+  --hv-team-border: rgba(56, 189, 248, 0.62);
+  --hv-team-crest-bg: linear-gradient(180deg, rgba(16, 42, 61, 0.94), rgba(10, 26, 40, 0.96));
+}
+
+.team-red {
+  --hv-team-accent: #f472b6;
+  --hv-team-accent-soft: #fbcfe8;
+  --hv-team-glow: rgba(244, 114, 182, 0.48);
+  --hv-team-tint: rgba(131, 24, 67, 0.34);
+  --hv-team-border: rgba(244, 114, 182, 0.64);
+  --hv-team-crest-bg: linear-gradient(180deg, rgba(58, 22, 46, 0.94), rgba(34, 12, 27, 0.96));
+}
+
+@keyframes hvSproutFloat {
+  0%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-4px);
+  }
+}
+
+@keyframes hvRunePulse {
+  0%, 100% {
+    opacity: 0.88;
+  }
+  50% {
+    opacity: 1;
+  }
+}

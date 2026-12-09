@@ -1,0 +1,5658 @@
+{
+  "targetName": "Harvest Well Medallion",
+  "targetId": "harvest-well-medallion",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "emissive"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Measurable 3D graphics terms tied to Zoonexus MOBA scale (6.2m x 6.2m x 0.28m)."
+  },
+  "sourceImage": "./obj_harvest_well.jpg",
+  "referenceCamera": {
+    "solved": true,
+    "fovDegrees": 36.0,
+    "aspect": 1.7917,
+    "orientation": {
+      "yaw": 0.0,
+      "pitch": -38.0,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      5.2,
+      6.6
+    ],
+    "note": "Three-quarter elevated oblique framing matching obj_harvest_well.jpg."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 3,
+    "silhouette_readability": 3,
+    "depth_inference": 3,
+    "primitive_decomposition": 3,
+    "material_procedurality": 3,
+    "occlusion_risk": 3,
+    "interaction_fit": 3
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "circular carved stone spring medallion pad",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "sculptural",
+        "botanical-like"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated modules"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "stone",
+        "liquid-like",
+        "leaf"
+      ],
+      "notes": "Flush walkable circular stone medallion pad (6.2m diameter x 0.28m height) with 4-way radial symmetry."
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 3,
+        "materialLayerCount": 3,
+        "localDetailDensity": 3,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 5,
+        "mesoComponents": 8,
+        "microFeatureGroups": 5,
+        "materialLayers": 4,
+        "repetitionSystems": 5
+      },
+      "reasoning": [
+        "4-way radial masonry with 24 outer coping stones, 4 cardinal palmette lunettes, 4 diagonal rune channels, concentric cobblestone quadrants, center spiral rosette, and perimeter moss/fern tufts."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Multi-ring carved masonry, luminous water/runes, and botanical perimeter clusters."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "grid-3x3",
+      "targetMinDetails": 10,
+      "note": "All 9 grid zones + rune system mapped to real component.localFeatures and material.localOverrides.",
+      "details": [
+        {
+          "id": "zone-r0c0",
+          "kind": "bevel",
+          "description": "Northwest outer coping ring wedge stones with soft chamfered top rims and moss patches in radial mortar seams",
+          "region": {
+            "x": 0.0,
+            "y": 0.0,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "medium",
+          "affects": "geometry+material",
+          "mapsTo": {
+            "type": "localFeature",
+            "ref": "outer_coping_ring/coping_top_chamfer"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r0c0.png",
+          "confidence": 0.9,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r0c1",
+          "kind": "ridge",
+          "description": "North cardinal semicircular palmette relief lunette and small fern tuft protruding past outer stone rim",
+          "region": {
+            "x": 0.3333,
+            "y": 0.0,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "medium",
+          "affects": "geometry",
+          "mapsTo": {
+            "type": "localFeature",
+            "ref": "cardinal_palmette_medallions/palmette_fan_carving"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r0c1.png",
+          "confidence": 0.92,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r0c2",
+          "kind": "stain",
+          "description": "Northeast outer coping bevels with moss-filled stone joints and broad-leaf sprout cluster along outer rim",
+          "region": {
+            "x": 0.6667,
+            "y": 0.0,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "medium",
+          "affects": "material",
+          "mapsTo": {
+            "type": "localOverride",
+            "ref": "carved_stone/moss_joint_stain"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r0c2.png",
+          "confidence": 0.88,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r1c0",
+          "kind": "emissive",
+          "description": "West diagonal water channel with beveled stone side curbs, glowing cyan rune glyphs, and outer broadleaf & fern clusters",
+          "region": {
+            "x": 0.0,
+            "y": 0.3333,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "medium",
+          "affects": "geometry+material",
+          "mapsTo": {
+            "type": "localFeature",
+            "ref": "radial_rune_curbs/channel_curb_chamfer"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r1c0.png",
+          "confidence": 0.95,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r1c1",
+          "kind": "groove",
+          "description": "Central carved spiral rosette medallion surrounded by inner glowing water ring, concentric cobblestone courses, and etched glowing cyan rune blocks",
+          "region": {
+            "x": 0.3333,
+            "y": 0.3333,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "fine",
+          "affects": "geometry+material",
+          "mapsTo": {
+            "type": "localFeature",
+            "ref": "central_rosette_disc/spiral_rosette_relief"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r1c1.png",
+          "confidence": 0.97,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r1c2",
+          "kind": "gloss",
+          "description": "East diagonal glowing water channel and caustic shimmer over submerged dark slate bed with flanking rune stones",
+          "region": {
+            "x": 0.6667,
+            "y": 0.3333,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "medium",
+          "affects": "material",
+          "mapsTo": {
+            "type": "localOverride",
+            "ref": "enchanted_water/water_caustic_gloss"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r1c2.png",
+          "confidence": 0.93,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r2c0",
+          "kind": "bevel",
+          "description": "Southwest outer coping stone blocks with vertical joint shadow grooves, pale edge highlights, and protruding fern fronds",
+          "region": {
+            "x": 0.0,
+            "y": 0.6667,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "medium",
+          "affects": "geometry",
+          "mapsTo": {
+            "type": "localFeature",
+            "ref": "outer_coping_ring/coping_vertical_joints"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r2c0.png",
+          "confidence": 0.91,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r2c1",
+          "kind": "chip",
+          "description": "Front-facing outer coping blocks showing weathered stone pitting, chamfered rim edge chips, mossy seam crevices, and corner sprout/fern clusters",
+          "region": {
+            "x": 0.3333,
+            "y": 0.6667,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "fine",
+          "affects": "geometry+material",
+          "mapsTo": {
+            "type": "localOverride",
+            "ref": "carved_stone/stone_edge_chip_wear"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r2c1.png",
+          "confidence": 0.95,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r2c2",
+          "kind": "seam",
+          "description": "Southeast outer coping stone joints with heavy olive moss transition and detailed pinnate fern fronds",
+          "region": {
+            "x": 0.6667,
+            "y": 0.6667,
+            "width": 0.3333,
+            "height": 0.3333,
+            "units": "normalized"
+          },
+          "scale": "fine",
+          "affects": "geometry+material",
+          "mapsTo": {
+            "type": "localFeature",
+            "ref": "fern_and_moss_clusters/pinnate_fern_fronds"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r2c2.png",
+          "confidence": 0.92,
+          "realization": "modeled"
+        },
+        {
+          "id": "zone-r1c1-runes",
+          "kind": "emissive",
+          "description": "Glowing carved cyan arcane runes recessed into the inner masonry arc stones and floating along the 4 diagonal water channels",
+          "region": {
+            "x": 0.25,
+            "y": 0.33,
+            "width": 0.5,
+            "height": 0.35,
+            "units": "normalized"
+          },
+          "scale": "fine",
+          "affects": "material",
+          "mapsTo": {
+            "type": "localOverride",
+            "ref": "glowing_runes/rune_emissive_core"
+          },
+          "evidenceRef": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r1c1.png",
+          "confidence": 0.96,
+          "realization": "modeled"
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "none",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Architectural terrain pad."
+    },
+    "sourceImage": "./obj_harvest_well.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Circular 6.2m x 6.2m x 0.28m flush walkable stone medallion matching obj_harvest_well.jpg with neutral/blue and red team variants."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "mesoComponents": 8,
+      "microFeatureGroups": 5,
+      "materialLayers": 4,
+      "repetitionSystems": 3,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Flush circular 6.2m x 0.28m medallion silhouette",
+        "required": true,
+        "qualityCriteria": [
+          "Low beveled circular disc R=3.1m, H=0.28m flush at y=0 with subtle outer fern tufts."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "tall pit rim clipping AltarRenderer ground ring"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "4-way radial stone & water architecture",
+        "required": true,
+        "qualityCriteria": [
+          "Outer coping ring, 4 palmette lunettes, 4 diagonal curbed water channels, cobblestone quadrants, inner ring, center rosette."
+        ],
+        "evidenceRefs": [
+          "zone-r1c1",
+          "zone-r2c1",
+          "zone-r1c0"
+        ],
+        "failureModes": [
+          "flat cylinder without separated channels or masonry"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Flush masonry & botanical anchoring",
+        "required": true,
+        "qualityCriteria": [
+          "Every block, lunette, curb, and fern embeds >= 0.02m into base slab."
+        ],
+        "evidenceRefs": [
+          "zone-r2c1",
+          "zone-r2c2"
+        ],
+        "failureModes": [
+          "floating blocks or detached fern fronds"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Weathered mossy stone vs luminous water PBR contrast",
+        "required": true,
+        "qualityCriteria": [
+          "Matte-satin mossy stone vs luminous caustic water and emissive runes."
+        ],
+        "evidenceRefs": [
+          "zone-r2c1",
+          "zone-r1c1"
+        ],
+        "failureModes": [
+          "flat grey plastic look"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, relief & lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Relief carvings and water glow read crisply at 3/4 and MOBA overhead views."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "relief lost under overhead light"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "4-way radial alignment of channels, palmettes, and rosette",
+      "flush height <= 0.28m",
+      "stone-water contrast",
+      "moss/fern rim distribution"
+    ],
+    "antiShallowSpecRules": [
+      "Do not merge outer coping, masonry quadrants, water network, and center rosette into a single primitive.",
+      "Adjacent components must overlap >= 0.02m at shared seams."
+    ],
+    "mustNotDo": [
+      "Do not raise rim > 0.28m.",
+      "Do not reuse albedo as roughness/normal."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.78,
+    "mustMatch": [
+      "circular 6.2m x 0.28m flush medallion silhouette",
+      "4 diagonal rune water channels + 4 cardinal palmette medallions + center rosette",
+      "mossy carved stone vs luminous caustic water PBR contrast",
+      "perimeter moss and fern clusters"
+    ],
+    "niceToHave": [
+      "chipped stone edge bevels and fine mortar moss variation"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "three-quarter",
+      "front",
+      "right",
+      "rear",
+      "left"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision inspects side-by-side comparison sheet.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Review semantic subsystems."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong proportions"
+    ],
+    "codeRefineTriggers": [
+      "render diverges from reference"
+    ],
+    "stopCriteria": [
+      "target fidelity reached"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Comparison sheet + AI vision review.",
+      "reviewPairRule": "Use three-quarter capture for primary comparison.",
+      "acceptanceAuthority": "AI vision review."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "overall-silhouette",
+      "name": "Flush circular 6.2m x 0.28m medallion silhouette",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "root",
+        "submerged_base_slab",
+        "outer_coping_ring"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "radial-water-and-coping",
+      "name": "Segmented outer coping, cobblestone quadrants, and 4 diagonal rune channels",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "outer_coping_ring",
+        "middle_masonry_quadrants",
+        "radial_rune_curbs",
+        "water_surface_network"
+      ],
+      "evidenceRefs": [
+        "zone-r1c1",
+        "zone-r1c0",
+        "zone-r2c1"
+      ]
+    },
+    {
+      "id": "carved-medallion-relief",
+      "name": "Central spiral rosette disc and 4 cardinal palmette relief lunettes",
+      "tier": "critical",
+      "passIds": [
+        "form-refinement",
+        "surface-pass"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "central_rosette_disc",
+        "cardinal_palmette_medallions"
+      ],
+      "evidenceRefs": [
+        "zone-r1c1",
+        "zone-r0c1"
+      ]
+    },
+    {
+      "id": "stone-water-pbr-contrast",
+      "name": "Mossy weathered stone vs luminous caustic water & glowing runes",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass",
+        "lighting-pass"
+      ],
+      "minimumScore": 0.78,
+      "mustPass": true,
+      "componentRefs": [
+        "outer_coping_ring",
+        "water_surface_network",
+        "channel_rune_glyphs"
+      ],
+      "evidenceRefs": [
+        "zone-r2c1",
+        "zone-r1c1",
+        "zone-r1c2"
+      ]
+    },
+    {
+      "id": "botanical-fern-clusters",
+      "name": "Perimeter moss cushions, broadleaf sprouts, and pinnate fern clusters",
+      "tier": "important",
+      "passIds": [
+        "form-refinement",
+        "surface-pass"
+      ],
+      "minimumScore": 0.7,
+      "mustPass": false,
+      "componentRefs": [
+        "fern_and_moss_clusters",
+        "mortar_moss_tufts"
+      ],
+      "evidenceRefs": [
+        "zone-r2c1",
+        "zone-r2c2",
+        "zone-r1c0"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "blockout",
+    "completedPasses": [],
+    "lastCompletedPass": "",
+    "blockedReason": "",
+    "nextRequiredEvidence": [
+      "blockout browser render screenshot",
+      "side-by-side comparison sheet",
+      "reviewHistory entry for blockout with action=continue"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "reference-fidelity",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 1024,
+      "preferredTextureResolution": 1024,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": true,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "single-image extraction is reference-derived inference"
+      },
+      "mustAvoid": [
+        "single flat albedo",
+        "uniform roughness",
+        "albedo reused as roughness/normal"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting"
+      ]
+    },
+    "screenshotReview": [
+      "Verify 4-way symmetry, flush 0.28m height, and luminous water/rune contrast."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Root group with named macro/meso sub-groups, bottom-center origin (0,0,0), clean disposal.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment",
+      "actionProfile"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Every child embeds >= 0.02m into parent slab."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "medallion-ring",
+      "debrisStrategy": "static-objective-pad"
+    }
+  },
+  "assumptions": [
+    "Bottom surface sits flat at y=0.0m; maximum top stone height is y=0.28m so champions walk smoothly across it and AltarRenderer capture ring at y=0.42m clears cleanly."
+  ],
+  "coordinateFrame": {
+    "front": "+Z (one cardinal palmette medallion facing +Z)",
+    "up": "+Y (bottom flush at y=0.0m, top at y=0.28m)",
+    "scaleReference": "Exact Zoonexus world meters: 6.20m diameter x 0.28m height"
+  },
+  "silhouette": {
+    "boundingShape": "low circular disc with slight botanical fern protrusions",
+    "aspectRatios": [
+      "6.20 : 6.20 : 0.28 (W:D:H meters)"
+    ],
+    "symmetry": "4-way radial symmetry (90 degree sectors)",
+    "dominantCurves": [
+      "3.10m outer beveled coping circle",
+      "2.68m outer moat rim",
+      "1.40m inner moat rim",
+      "0.88m central rosette circle"
+    ],
+    "negativeSpaces": [
+      "4 diagonal recessed water channels",
+      "4 outer annular moat arcs",
+      "inner water ring"
+    ],
+    "landmarks": [
+      "central spiral rosette",
+      "4 cardinal semicircular palmette medallions",
+      "4 diagonal rune channels",
+      "24 segmented outer coping blocks"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Low circular stone medallion pad with 4-way radial glowing cyan water channels and moss/fern rim."
+      ],
+      "confidence": 0.96
+    },
+    {
+      "id": "zone-r1c1",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.3333,
+        "y": 0.3333,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "Central spiral rosette, inner glowing moat, 3 glowing rune stones per quadrant, and staggered cobblestone rows."
+      ],
+      "confidence": 0.97
+    },
+    {
+      "id": "zone-r2c1",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.3333,
+        "y": 0.6667,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "Chunky chamfered outer coping blocks with olive moss seams and fern/broadleaf clusters."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "zone-r1c0",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.3333,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "Diagonal curbed water channel with caustic ripples and glowing rune glyphs."
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "zone-r0c1",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.3333,
+        "y": 0.0,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "Cardinal semicircular palmette medallion tucked inside outer stone rim."
+      ],
+      "confidence": 0.92
+    },
+    {
+      "id": "zone-r2c2",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.6667,
+        "y": 0.6667,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "Detailed pinnate fern fronds and olive moss hugging outer stone bevels."
+      ],
+      "confidence": 0.92
+    },
+    {
+      "id": "zone-r1c2",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.6667,
+        "y": 0.3333,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "Luminous water channel caustics and glowing rune reflections."
+      ],
+      "confidence": 0.93
+    },
+    {
+      "id": "zone-r0c0",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "NW beveled coping blocks with moss seams."
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "zone-r0c2",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.6667,
+        "y": 0.0,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "NE coping bevels with moss & sprout leaves."
+      ],
+      "confidence": 0.88
+    },
+    {
+      "id": "zone-r2c0",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.6667,
+        "width": 0.3333,
+        "height": 0.3333,
+        "units": "normalized"
+      },
+      "observations": [
+        "SW outer coping blocks and fern fronds."
+      ],
+      "confidence": 0.91
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "root",
+      "name": "Harvest Well Medallion",
+      "level": "macro",
+      "role": "container",
+      "importance": 1.0,
+      "confidence": 0.96,
+      "primitive": "cylinder",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Root pivot container at bottom-center (0,0,0) grouping all medallion layers.",
+      "geometryDescriptor": {
+        "topologyIntent": "container pivot node",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "vertex-normals"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 6.2,
+        "height": 0.28,
+        "depth": 6.2,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.98
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [
+          {
+            "id": "center_top",
+            "position": [
+              0,
+              0.28,
+              0
+            ],
+            "normal": [
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "collider": {
+          "type": "cylinder",
+          "offset": [
+            0,
+            0.14,
+            0
+          ],
+          "scale": [
+            6.2,
+            0.28,
+            6.2
+          ],
+          "isTrigger": true,
+          "notes": "Non-blocking walkable capture pad."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.8,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.02,
+        "normalPattern": "stone-grain",
+        "displacementPattern": "none",
+        "occlusionPattern": "crevice",
+        "edgeWearPattern": "chamfer-highlight",
+        "notes": "Container root."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "submerged_base_slab",
+      "name": "Submerged Dark Slate Base Slab",
+      "level": "macro",
+      "role": "foundation",
+      "importance": 0.9,
+      "confidence": 0.95,
+      "primitive": "cylinder",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Solid circular stone bed (R=2.98m, H=0.15m) underlying all channels and masonry so zero gaps leak.",
+      "geometryDescriptor": {
+        "topologyIntent": "beveled base cylinder",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.02,
+          "segments": 2
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "vertex-normals"
+      },
+      "parent": "root",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.0,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.15,
+          0
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.05,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 5.96,
+        "height": 0.15,
+        "depth": 5.96,
+        "units": "meters",
+        "confidence": 0.95
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.95
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "cylinder",
+          "offset": [
+            0,
+            0.075,
+            0
+          ],
+          "scale": [
+            5.96,
+            0.15,
+            5.96
+          ],
+          "isTrigger": false,
+          "notes": "Foundation."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "foundation",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "submerged_channel_bed",
+          "kind": "groove",
+          "placement": "top face under water moats",
+          "size": "0.15m depth",
+          "orientation": "up",
+          "materialEffect": "wet darkened slate",
+          "geometryEffect": "recessed trough floor",
+          "confidence": 0.92
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.72,
+        "microRoughness": 0.78,
+        "bumpAmplitude": 0.015,
+        "normalPattern": "wet-slate",
+        "displacementPattern": "none",
+        "occlusionPattern": "submerged",
+        "edgeWearPattern": "none",
+        "notes": "Darkened beneath glowing water."
+      },
+      "evidenceRefs": [
+        "zone-r1c2"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "outer_coping_ring",
+      "name": "Segmented Outer Coping Stone Ring",
+      "level": "macro",
+      "role": "perimeter-curb",
+      "importance": 0.98,
+      "confidence": 0.96,
+      "primitive": "extrude",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "24 beveled wedge coping blocks forming R=2.66m..3.10m perimeter rim at H=0.28m.",
+      "geometryDescriptor": {
+        "topologyIntent": "24 radial beveled wedge stones with irregular stone height & seam gaps",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.04,
+          "segments": 3
+        },
+        "deformationStack": [
+          {
+            "type": "noise-jitter",
+            "amplitude": 0.012
+          }
+        ],
+        "uvStrategy": "box-triplanar",
+        "normalStrategy": "smooth-bevel"
+      },
+      "parent": "root",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.0,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.28,
+          0
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.04,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 6.2,
+        "height": 0.28,
+        "depth": 6.2,
+        "units": "meters",
+        "confidence": 0.96
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.95
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": true,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "cylinder",
+          "offset": [
+            0,
+            0.14,
+            0
+          ],
+          "scale": [
+            6.2,
+            0.28,
+            6.2
+          ],
+          "isTrigger": true,
+          "notes": "Outer bevel rim."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "coping-ring",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone",
+        "moss_foliage"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [
+        {
+          "id": "coping_radial_seams",
+          "description": "24 deep mortar grooves between coping wedges"
+        }
+      ],
+      "localFeatures": [
+        {
+          "id": "coping_top_chamfer",
+          "kind": "bevel",
+          "placement": "outer and inner upper stone rims",
+          "size": "0.04m chamfer",
+          "orientation": "radial",
+          "materialEffect": "pale highlight edge wear",
+          "geometryEffect": "chamfered stone profile",
+          "confidence": 0.94
+        },
+        {
+          "id": "coping_vertical_joints",
+          "kind": "seam",
+          "placement": "every 15 degrees around circumference",
+          "size": "0.03m gap",
+          "orientation": "radial",
+          "materialEffect": "dark crevice AO + moss",
+          "geometryEffect": "segmented block spacing",
+          "confidence": 0.93
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.82,
+        "microRoughness": 0.88,
+        "bumpAmplitude": 0.025,
+        "normalPattern": "weathered-granite",
+        "displacementPattern": "chipped-stone",
+        "occlusionPattern": "radial-mortar",
+        "edgeWearPattern": "pale-bevel-wear",
+        "notes": "Chunky sculpted fieldstones."
+      },
+      "evidenceRefs": [
+        "zone-r0c0",
+        "zone-r2c0",
+        "zone-r2c1"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "water_surface_network",
+      "name": "Glowing Enchanted Water Network",
+      "level": "macro",
+      "role": "water-inlay",
+      "importance": 0.97,
+      "confidence": 0.96,
+      "primitive": "cylinder",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Luminous flat water sheet at y=0.19m filling inner moat, 4 diagonal channels, and outer arc moats.",
+      "geometryDescriptor": {
+        "topologyIntent": "planar water disc with radial caustic texture",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "flat-up"
+      },
+      "parent": "root",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.18,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.2,
+          0
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.02,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 5.45,
+        "height": 0.03,
+        "depth": 5.45,
+        "units": "meters",
+        "confidence": 0.95
+      },
+      "transform": {
+        "position": [
+          0,
+          0.19,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.95
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "cylinder",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            5.45,
+            0.03,
+            5.45
+          ],
+          "isTrigger": true,
+          "notes": "Water surface."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "water",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "enchanted_water"
+        }
+      },
+      "material": "enchanted_water",
+      "materialLayers": [
+        "enchanted_water"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "caustic_ripple_surface",
+          "kind": "gloss",
+          "placement": "exposed moat arcs & channels",
+          "size": "full moat",
+          "orientation": "up",
+          "materialEffect": "bright caustic web & specular sheen",
+          "geometryEffect": "planar meniscus",
+          "confidence": 0.95
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.14,
+        "microRoughness": 0.22,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "water-ripples",
+        "displacementPattern": "none",
+        "occlusionPattern": "edge-glow",
+        "edgeWearPattern": "shore-foam",
+        "notes": "Team-tinted luminous spring water."
+      },
+      "evidenceRefs": [
+        "zone-r1c2",
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(122, 178, 200, 1.0)",
+        "secondaryAlbedo": "rgba(154, 225, 244, 1.0)",
+        "materialClass": "glass",
+        "materialClassConfidence": 0.9,
+        "colorGradient": {
+          "type": "radial",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(154, 225, 244, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(113, 140, 138, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "middle_masonry_quadrants",
+      "name": "Concentric Cobblestone Quadrants",
+      "level": "macro",
+      "role": "paved-deck",
+      "importance": 0.94,
+      "confidence": 0.95,
+      "primitive": "extrude",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "4 quadrant masonry arcs (R=1.36m..2.36m, H=0.25m) separated by the 4 diagonal channels.",
+      "geometryDescriptor": {
+        "topologyIntent": "4 staggered concentric cobblestone arc courses with beveled joints",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.025,
+          "segments": 2
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "smooth-bevel"
+      },
+      "parent": "root",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.1,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.25,
+          0
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.05,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 4.72,
+        "height": 0.16,
+        "depth": 4.72,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.95
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "cylinder",
+          "offset": [
+            0,
+            0.125,
+            0
+          ],
+          "scale": [
+            4.72,
+            0.25,
+            4.72
+          ],
+          "isTrigger": true,
+          "notes": "Masonry ring."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "masonry",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [
+        {
+          "id": "cobble_arc_grout",
+          "description": "Staggered concentric stone courses"
+        }
+      ],
+      "localFeatures": [
+        {
+          "id": "staggered_cobble_bevels",
+          "kind": "bevel",
+          "placement": "4 masonry quadrants",
+          "size": "0.025m chamfer",
+          "orientation": "concentric",
+          "materialEffect": "mortar crevice AO",
+          "geometryEffect": "distinct beveled cobblestone slabs",
+          "confidence": 0.93
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.8,
+        "microRoughness": 0.86,
+        "bumpAmplitude": 0.02,
+        "normalPattern": "carved-flagstone",
+        "displacementPattern": "none",
+        "occlusionPattern": "grout-seams",
+        "edgeWearPattern": "walked-polish",
+        "notes": "Walkable mid-ring masonry."
+      },
+      "evidenceRefs": [
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "central_rosette_disc",
+      "name": "Central Spiral Rosette Medallion",
+      "level": "macro",
+      "role": "centerpiece",
+      "importance": 0.98,
+      "confidence": 0.97,
+      "primitive": "lathe",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Circular center island (R=0.88m, H=0.27m) with carved scroll rosette grooves and segmented rim collar.",
+      "geometryDescriptor": {
+        "topologyIntent": "chamfered center plinth with raised spiral volute relief and central boss",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.03,
+          "segments": 3
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "smooth-bevel"
+      },
+      "parent": "root",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.0,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.27,
+          0
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.08,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 1.76,
+        "height": 0.27,
+        "depth": 1.76,
+        "units": "meters",
+        "confidence": 0.97
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.96
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": true,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "cylinder",
+          "offset": [
+            0,
+            0.135,
+            0
+          ],
+          "scale": [
+            1.76,
+            0.27,
+            1.76
+          ],
+          "isTrigger": true,
+          "notes": "Center medallion."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "center-rosette",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "spiral_rosette_relief",
+          "kind": "groove",
+          "placement": "top surface of center disc",
+          "size": "1.3m diameter",
+          "orientation": "radial-scroll",
+          "materialEffect": "deep crevice AO + pale ridge wear",
+          "geometryEffect": "carved concentric ring and 6-pair spiral volutes",
+          "confidence": 0.97
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.78,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.02,
+        "normalPattern": "carved-scroll",
+        "displacementPattern": "rosette-relief",
+        "occlusionPattern": "deep-carving",
+        "edgeWearPattern": "scroll-crest",
+        "notes": "Identity focal carving."
+      },
+      "evidenceRefs": [
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "cardinal_palmette_medallions",
+      "name": "Cardinal Semicircular Palmette Lunettes",
+      "level": "meso",
+      "role": "ornament",
+      "importance": 0.92,
+      "confidence": 0.93,
+      "primitive": "extrude",
+      "topologyClass": "surface-relief",
+      "topologyRationale": "4 semicircular carved lunettes nestled into inner rim of outer_coping_ring at N/E/S/W.",
+      "geometryDescriptor": {
+        "topologyIntent": "semicircular double-rimmed stone slab with raised fan petals & volutes",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.02,
+          "segments": 2
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "smooth-bevel"
+      },
+      "parent": "root",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.14,
+          2.38
+        ],
+        "localEnd": [
+          0,
+          0.26,
+          2.74
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.04,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 1.45,
+        "height": 0.12,
+        "depth": 0.85,
+        "units": "meters",
+        "confidence": 0.92
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0.14,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.92
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": [
+            1.45,
+            0.12,
+            0.85
+          ],
+          "isTrigger": true,
+          "notes": "Lunette relief."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "palmettes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "palmette_fan_carving",
+          "kind": "ridge",
+          "placement": "4 cardinal inner-rim lunettes",
+          "size": "1.35m arc",
+          "orientation": "inward-radial",
+          "materialEffect": "moss in inner collar + highlight crests",
+          "geometryEffect": "raised teardrop fan ribs and lower curls",
+          "confidence": 0.92
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.8,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.018,
+        "normalPattern": "relief-stone",
+        "displacementPattern": "none",
+        "occlusionPattern": "palmette-grooves",
+        "edgeWearPattern": "rim-highlight",
+        "notes": "4 cardinal lunettes."
+      },
+      "evidenceRefs": [
+        "zone-r0c1",
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "structural-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "radial_rune_curbs",
+      "name": "Diagonal Water Channel Stone Curbs",
+      "level": "meso",
+      "role": "channel-curb",
+      "importance": 0.92,
+      "confidence": 0.95,
+      "primitive": "extrude",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "8 parallel beveled stone curb rails flanking the 4 diagonal water channels (NE/NW/SE/SW).",
+      "geometryDescriptor": {
+        "topologyIntent": "segmented beveled stone rails from r=1.22m to r=2.76m",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.02,
+          "segments": 2
+        },
+        "deformationStack": [],
+        "uvStrategy": "box-triplanar",
+        "normalStrategy": "smooth-bevel"
+      },
+      "parent": "root",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0.9,
+          0.14,
+          0.9
+        ],
+        "localEnd": [
+          1.95,
+          0.26,
+          1.95
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.04,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.16,
+        "height": 0.12,
+        "depth": 1.56,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0.14,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.94
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": [
+            0.16,
+            0.12,
+            1.56
+          ],
+          "isTrigger": true,
+          "notes": "Channel curb."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "channel-curbs",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "channel_curb_chamfer",
+          "kind": "emissive",
+          "placement": "flanking 4 diagonal water troughs",
+          "size": "0.16m wide x 1.56m long",
+          "orientation": "45-deg-diagonal",
+          "materialEffect": "cyan water glow bounce along inner faces",
+          "geometryEffect": "beveled curb edges & mortar breaks",
+          "confidence": 0.95
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.78,
+        "microRoughness": 0.82,
+        "bumpAmplitude": 0.015,
+        "normalPattern": "stone-curb",
+        "displacementPattern": "none",
+        "occlusionPattern": "seam-grooves",
+        "edgeWearPattern": "inner-edge-wear",
+        "notes": "Frames the 4 glowing conduits."
+      },
+      "evidenceRefs": [
+        "zone-r1c0",
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "structural-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "inner_rune_stones",
+      "name": "Inner Arc Glowing Rune Blocks",
+      "level": "meso",
+      "role": "rune-masonry",
+      "importance": 0.9,
+      "confidence": 0.95,
+      "primitive": "extrude",
+      "topologyClass": "surface-relief",
+      "topologyRationale": "12 curved trapezoidal inner-ring stone slabs (3 per quadrant) bearing etched glowing arcane runes.",
+      "geometryDescriptor": {
+        "topologyIntent": "curved wedge pavers at r=1.35m..1.68m",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.02,
+          "segments": 2
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "smooth-bevel"
+      },
+      "parent": "middle_masonry_quadrants",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.14,
+          1.35
+        ],
+        "localEnd": [
+          0,
+          0.255,
+          1.68
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.52,
+        "height": 0.115,
+        "depth": 0.34,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0.14,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.94
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0.2,
+            0
+          ],
+          "scale": [
+            0.52,
+            0.115,
+            0.34
+          ],
+          "isTrigger": true,
+          "notes": "Rune paver."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rune-pavers",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone",
+        "glowing_runes"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "etched_stone_runes",
+          "kind": "emissive",
+          "placement": "top surface of 12 inner arc blocks",
+          "size": "0.18m glyph height",
+          "orientation": "radial",
+          "materialEffect": "emissive cyan/pink glow inside carved glyph",
+          "geometryEffect": "smooth paver top",
+          "confidence": 0.95
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.78,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.015,
+        "normalPattern": "etched-stone",
+        "displacementPattern": "none",
+        "occlusionPattern": "mortar-rim",
+        "edgeWearPattern": "edge-highlight",
+        "notes": "3 rune stones per quadrant."
+      },
+      "evidenceRefs": [
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "structural-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "channel_rune_glyphs",
+      "name": "Luminous Channel Rune Glyphs",
+      "level": "meso",
+      "role": "emissive-glyphs",
+      "importance": 0.88,
+      "confidence": 0.94,
+      "primitive": "extrude",
+      "topologyClass": "material-only",
+      "topologyRationale": "Raised/flush luminous arcane glyphs spaced along the 4 diagonal water conduits and inner ring stones.",
+      "geometryDescriptor": {
+        "topologyIntent": "thin extruded stroke glyphs",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "flat-up"
+      },
+      "parent": "water_surface_network",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.2,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.26,
+          0
+        ],
+        "contactType": "overlap",
+        "embedDepth": 0.02,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.22,
+        "height": 0.02,
+        "depth": 0.22,
+        "units": "meters",
+        "confidence": 0.92
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.92
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.22,
+            0.02,
+            0.22
+          ],
+          "isTrigger": true,
+          "notes": "Emissive rune."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "runes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "glowing_runes"
+        }
+      },
+      "material": "glowing_runes",
+      "materialLayers": [
+        "glowing_runes"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.15,
+        "microRoughness": 0.2,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "none",
+        "displacementPattern": "none",
+        "occlusionPattern": "none",
+        "edgeWearPattern": "none",
+        "notes": "Self-lit runes."
+      },
+      "evidenceRefs": [
+        "zone-r1c1",
+        "zone-r1c0"
+      ],
+      "details": [],
+      "fidelityTier": "structural-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(154, 225, 244, 1.0)",
+        "secondaryAlbedo": "rgba(56, 189, 248, 1.0)",
+        "materialClass": "glass",
+        "materialClassConfidence": 0.88,
+        "colorGradient": {
+          "type": "radial",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(224, 247, 255, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(56, 189, 248, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fern_and_moss_clusters",
+      "name": "Perimeter Fern Frond & Broadleaf Clusters",
+      "level": "meso",
+      "role": "botanical-accent",
+      "importance": 0.85,
+      "confidence": 0.92,
+      "primitive": "extrude",
+      "topologyClass": "fiber-strand",
+      "topologyRationale": "Clustered arched pinnate fern fronds and broadleaf sprouts growing out of outer coping stone seams.",
+      "geometryDescriptor": {
+        "topologyIntent": "curved tapered pinnate fern blades and spade leaves",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [
+          {
+            "type": "arc-bend",
+            "angle": 25
+          }
+        ],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "two-sided"
+      },
+      "parent": "outer_coping_ring",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.06,
+          2.95
+        ],
+        "localEnd": [
+          0,
+          0.26,
+          3.22
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.05,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.45,
+        "height": 0.24,
+        "depth": 0.45,
+        "units": "meters",
+        "confidence": 0.91
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0.08,
+            3.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.9
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": true,
+          "scale": true,
+          "bend": true,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "sphere",
+          "offset": [
+            0,
+            0.14,
+            3.05
+          ],
+          "scale": [
+            0.45,
+            0.24,
+            0.45
+          ],
+          "isTrigger": true,
+          "notes": "Botanical cluster."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "foliage",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "moss_foliage"
+        }
+      },
+      "material": "moss_foliage",
+      "materialLayers": [
+        "moss_foliage"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "pinnate_fern_fronds",
+          "kind": "ridge",
+          "placement": "outer coping mortar seams",
+          "size": "0.35m frond length",
+          "orientation": "outward-arched",
+          "materialEffect": "olive-to-bright-green gradient",
+          "geometryEffect": "segmented arching fern blades",
+          "confidence": 0.92
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.78,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.01,
+        "normalPattern": "leaf-vein",
+        "displacementPattern": "none",
+        "occlusionPattern": "base-cluster",
+        "edgeWearPattern": "none",
+        "notes": "Low perimeter ferns never exceeding 0.28m height."
+      },
+      "evidenceRefs": [
+        "zone-r2c1",
+        "zone-r2c2",
+        "zone-r1c0"
+      ],
+      "details": [],
+      "fidelityTier": "form-refinement",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(90, 110, 48, 1.0)",
+        "secondaryAlbedo": "rgba(127, 160, 59, 1.0)",
+        "materialClass": "unknown",
+        "materialClassConfidence": 0.92,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(36, 44, 26, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(127, 160, 59, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mortar_moss_tufts",
+      "name": "Mortar Seam Moss Cushions",
+      "level": "meso",
+      "role": "botanical-moss",
+      "importance": 0.8,
+      "confidence": 0.9,
+      "primitive": "sphere",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Low flattened mossy pillows nestled in coping joints, palmette collars, and inner cobblestone crevices.",
+      "geometryDescriptor": {
+        "topologyIntent": "squashed organic moss pillows",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "box-triplanar",
+        "normalStrategy": "smooth"
+      },
+      "parent": "outer_coping_ring",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.2,
+          2.75
+        ],
+        "localEnd": [
+          0,
+          0.28,
+          2.85
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.28,
+        "height": 0.06,
+        "depth": 0.28,
+        "units": "meters",
+        "confidence": 0.9
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0.24,
+            2.8
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.9
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "sphere",
+          "offset": [
+            0,
+            0.24,
+            2.8
+          ],
+          "scale": [
+            0.28,
+            0.06,
+            0.28
+          ],
+          "isTrigger": true,
+          "notes": "Moss cushion."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "moss",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "moss_foliage"
+        }
+      },
+      "material": "moss_foliage",
+      "materialLayers": [
+        "moss_foliage"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.88,
+        "microRoughness": 0.92,
+        "bumpAmplitude": 0.015,
+        "normalPattern": "moss-fuzz",
+        "displacementPattern": "none",
+        "occlusionPattern": "crevice",
+        "edgeWearPattern": "none",
+        "notes": "Moss pillows."
+      },
+      "evidenceRefs": [
+        "zone-r0c2",
+        "zone-r2c1"
+      ],
+      "details": [],
+      "fidelityTier": "form-refinement",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(90, 110, 48, 1.0)",
+        "secondaryAlbedo": "rgba(127, 160, 59, 1.0)",
+        "materialClass": "unknown",
+        "materialClassConfidence": 0.92,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(36, 44, 26, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(127, 160, 59, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rosette_spiral_scrolls",
+      "name": "Rosette Carved Scroll Volutes",
+      "level": "micro",
+      "role": "carving-detail",
+      "importance": 0.85,
+      "confidence": 0.94,
+      "primitive": "tube",
+      "topologyClass": "surface-relief",
+      "topologyRationale": "6-pair radial carved scroll ridges + central dome boss on central_rosette_disc.",
+      "geometryDescriptor": {
+        "topologyIntent": "low raised stone ridges",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "smooth"
+      },
+      "parent": "central_rosette_disc",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.25,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.275,
+          0
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.02,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 1.36,
+        "height": 0.025,
+        "depth": 1.36,
+        "units": "meters",
+        "confidence": 0.93
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0.26,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.92
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "cylinder",
+          "offset": [
+            0,
+            0.26,
+            0
+          ],
+          "scale": [
+            1.36,
+            0.025,
+            1.36
+          ],
+          "isTrigger": true,
+          "notes": "Relief."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rosette",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.78,
+        "microRoughness": 0.84,
+        "bumpAmplitude": 0.015,
+        "normalPattern": "stone",
+        "displacementPattern": "none",
+        "occlusionPattern": "crevice",
+        "edgeWearPattern": "ridge-highlight",
+        "notes": "Center scrolls."
+      },
+      "evidenceRefs": [
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "form-refinement",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "palmette_fan_ribs",
+      "name": "Palmette Shell Fan Ribs",
+      "level": "micro",
+      "role": "carving-detail",
+      "importance": 0.82,
+      "confidence": 0.91,
+      "primitive": "tube",
+      "topologyClass": "surface-relief",
+      "topologyRationale": "Radiating fan petals & curled lower volutes on each of the 4 cardinal palmette medallions.",
+      "geometryDescriptor": {
+        "topologyIntent": "curved stone relief petals",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "smooth"
+      },
+      "parent": "cardinal_palmette_medallions",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.24,
+          2.55
+        ],
+        "localEnd": [
+          0,
+          0.265,
+          2.68
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.02,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.9,
+        "height": 0.025,
+        "depth": 0.55,
+        "units": "meters",
+        "confidence": 0.9
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0.25,
+            2.6
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.9
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0.25,
+            2.6
+          ],
+          "scale": [
+            0.9,
+            0.025,
+            0.55
+          ],
+          "isTrigger": true,
+          "notes": "Palmette relief."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "palmettes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.8,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.015,
+        "normalPattern": "stone",
+        "displacementPattern": "none",
+        "occlusionPattern": "crevice",
+        "edgeWearPattern": "ridge-highlight",
+        "notes": "Palmette petals."
+      },
+      "evidenceRefs": [
+        "zone-r0c1",
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "form-refinement",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rim_bevel_chips",
+      "name": "Outer Stone Weathering Chips",
+      "level": "micro",
+      "role": "wear-detail",
+      "importance": 0.72,
+      "confidence": 0.88,
+      "primitive": "box",
+      "topologyClass": "surface-relief",
+      "topologyRationale": "Deterministic vertex bevel perturbations and surface pitting on outer coping stones.",
+      "geometryDescriptor": {
+        "topologyIntent": "bevel edge notches",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.02,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "box-triplanar",
+        "normalStrategy": "flat"
+      },
+      "parent": "outer_coping_ring",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.16,
+          2.95
+        ],
+        "localEnd": [
+          0,
+          0.27,
+          3.08
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.12,
+        "height": 0.06,
+        "depth": 0.12,
+        "units": "meters",
+        "confidence": 0.86
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0.22,
+            3.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.85
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0.22,
+            3.0
+          ],
+          "scale": [
+            0.12,
+            0.06,
+            0.12
+          ],
+          "isTrigger": true,
+          "notes": "Chip."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "coping-ring",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.84,
+        "microRoughness": 0.9,
+        "bumpAmplitude": 0.02,
+        "normalPattern": "chipped-granite",
+        "displacementPattern": "none",
+        "occlusionPattern": "pits",
+        "edgeWearPattern": "chip-rim",
+        "notes": "Weathered rock facets."
+      },
+      "evidenceRefs": [
+        "zone-r2c1"
+      ],
+      "details": [],
+      "fidelityTier": "surface-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "broadleaf_sprout_leaves",
+      "name": "Broadleaf Sprout Leaflets",
+      "level": "micro",
+      "role": "botanical-leaf",
+      "importance": 0.78,
+      "confidence": 0.9,
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Small 3-to-5 leaf green sprout rosettes nestled alongside fern tufts and inner rim seams.",
+      "geometryDescriptor": {
+        "topologyIntent": "curved spade leaf blades",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "two-sided"
+      },
+      "parent": "fern_and_moss_clusters",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.1,
+          2.95
+        ],
+        "localEnd": [
+          0,
+          0.25,
+          3.15
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.18,
+        "height": 0.14,
+        "depth": 0.18,
+        "units": "meters",
+        "confidence": 0.9
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0.12,
+            3.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.88
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "sphere",
+          "offset": [
+            0,
+            0.15,
+            3.0
+          ],
+          "scale": [
+            0.18,
+            0.14,
+            0.18
+          ],
+          "isTrigger": true,
+          "notes": "Leaves."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "foliage",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "moss_foliage"
+        }
+      },
+      "material": "moss_foliage",
+      "materialLayers": [
+        "moss_foliage"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.76,
+        "microRoughness": 0.82,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "leaf-vein",
+        "displacementPattern": "none",
+        "occlusionPattern": "stem-base",
+        "edgeWearPattern": "none",
+        "notes": "Broadleaf sprouts."
+      },
+      "evidenceRefs": [
+        "zone-r2c1",
+        "zone-r0c2"
+      ],
+      "details": [],
+      "fidelityTier": "surface-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(90, 110, 48, 1.0)",
+        "secondaryAlbedo": "rgba(127, 160, 59, 1.0)",
+        "materialClass": "unknown",
+        "materialClassConfidence": 0.92,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(36, 44, 26, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(127, 160, 59, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "water_caustic_ripples",
+      "name": "Caustic Ripple & Sparkle Overlay",
+      "level": "micro",
+      "role": "water-caustics",
+      "importance": 0.82,
+      "confidence": 0.93,
+      "primitive": "plane-card",
+      "topologyClass": "material-only",
+      "topologyRationale": "Canvas-generated caustic web and luminous shore-edge gradient on water_surface_network.",
+      "geometryDescriptor": {
+        "topologyIntent": "planar texture overlay",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "flat-up"
+      },
+      "parent": "water_surface_network",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.19,
+          0
+        ],
+        "localEnd": [
+          0,
+          0.2,
+          0
+        ],
+        "contactType": "overlap",
+        "embedDepth": 0.02,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 5.4,
+        "height": 0.01,
+        "depth": 5.4,
+        "units": "meters",
+        "confidence": 0.92
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0.195,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.92
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0.195,
+            0
+          ],
+          "scale": [
+            5.4,
+            0.01,
+            5.4
+          ],
+          "isTrigger": true,
+          "notes": "Caustics."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "water",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "enchanted_water"
+        }
+      },
+      "material": "enchanted_water",
+      "materialLayers": [
+        "enchanted_water"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.12,
+        "microRoughness": 0.18,
+        "bumpAmplitude": 0.005,
+        "normalPattern": "caustics",
+        "displacementPattern": "none",
+        "occlusionPattern": "none",
+        "edgeWearPattern": "none",
+        "notes": "Bright Voronoi caustic web."
+      },
+      "evidenceRefs": [
+        "zone-r1c2",
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "material-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(122, 178, 200, 1.0)",
+        "secondaryAlbedo": "rgba(154, 225, 244, 1.0)",
+        "materialClass": "glass",
+        "materialClassConfidence": 0.9,
+        "colorGradient": {
+          "type": "radial",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(154, 225, 244, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(113, 140, 138, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "outer_coping_blocks",
+      "name": "Individual Outer Coping Stone Blocks",
+      "level": "meso",
+      "role": "coping-wedge",
+      "importance": 0.9,
+      "confidence": 0.94,
+      "primitive": "extrude",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "24 individual chamfered wedge coping blocks seated into outer_coping_ring.",
+      "geometryDescriptor": {
+        "topologyIntent": "radial wedge blocks",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.03,
+          "segments": 2
+        },
+        "deformationStack": [],
+        "uvStrategy": "box-triplanar",
+        "normalStrategy": "smooth-bevel"
+      },
+      "parent": "outer_coping_ring",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.0,
+          2.66
+        ],
+        "localEnd": [
+          0,
+          0.28,
+          3.1
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.04,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.72,
+        "height": 0.28,
+        "depth": 0.44,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.94
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0.14,
+            0
+          ],
+          "scale": [
+            0.72,
+            0.28,
+            0.44
+          ],
+          "isTrigger": true,
+          "notes": "Coping wedge."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "coping-ring",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.82,
+        "microRoughness": 0.88,
+        "bumpAmplitude": 0.02,
+        "normalPattern": "stone",
+        "displacementPattern": "none",
+        "occlusionPattern": "crevice",
+        "edgeWearPattern": "bevel",
+        "notes": "Outer ring blocks."
+      },
+      "evidenceRefs": [
+        "zone-r2c1",
+        "zone-r0c0"
+      ],
+      "details": [],
+      "fidelityTier": "structural-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "quadrant_cobble_blocks",
+      "name": "Concentric Quadrant Cobblestones",
+      "level": "meso",
+      "role": "paver-block",
+      "importance": 0.88,
+      "confidence": 0.93,
+      "primitive": "extrude",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Staggered rounded-bevel cobble blocks across middle_masonry_quadrants.",
+      "geometryDescriptor": {
+        "topologyIntent": "concentric staggered cobblestones",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.02,
+          "segments": 2
+        },
+        "deformationStack": [],
+        "uvStrategy": "planar-top",
+        "normalStrategy": "smooth-bevel"
+      },
+      "parent": "middle_masonry_quadrants",
+      "attachment": {
+        "parentSocket": "center_top",
+        "localStart": [
+          0,
+          0.12,
+          1.66
+        ],
+        "localEnd": [
+          0,
+          0.25,
+          2.34
+        ],
+        "contactType": "embed",
+        "embedDepth": 0.04,
+        "gapTolerance": 0.01
+      },
+      "dimensions": {
+        "width": 0.55,
+        "height": 0.13,
+        "depth": 0.34,
+        "units": "meters",
+        "confidence": 0.93
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-part",
+        "pivot": {
+          "mode": "base-center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.93
+        },
+        "transformChannels": {
+          "translate": false,
+          "rotate": false,
+          "scale": false,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0.18,
+            0
+          ],
+          "scale": [
+            0.55,
+            0.13,
+            0.34
+          ],
+          "isTrigger": true,
+          "notes": "Cobble block."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "masonry",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "carved_stone"
+        }
+      },
+      "material": "carved_stone",
+      "materialLayers": [
+        "carved_stone"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.8,
+        "microRoughness": 0.86,
+        "bumpAmplitude": 0.018,
+        "normalPattern": "stone",
+        "displacementPattern": "none",
+        "occlusionPattern": "grout",
+        "edgeWearPattern": "bevel",
+        "notes": "Quadrant pavers."
+      },
+      "evidenceRefs": [
+        "zone-r1c1"
+      ],
+      "details": [],
+      "fidelityTier": "structural-pass",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(100, 101, 80, 1.0)",
+        "secondaryAlbedo": "rgba(145, 150, 120, 1.0)",
+        "materialClass": "stone",
+        "materialClassConfidence": 0.96,
+        "colorGradient": {
+          "type": "linear",
+          "stops": [
+            {
+              "position": 0.0,
+              "color": "rgba(63, 75, 43, 1.0)"
+            },
+            {
+              "position": 1.0,
+              "color": "rgba(145, 150, 120, 1.0)"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "carved_stone",
+      "name": "Weathered Mossy Carved Stone",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#646550",
+      "color": "#646550",
+      "albedo": {
+        "dominant": "#3F4B2B",
+        "secondary": [
+          "#242C1A",
+          "#646550",
+          "#5A6E30"
+        ],
+        "samplingNotes": "Reference-derived from foreground pixels; de-lit to reduce baked shadows/highlights.",
+        "map": {
+          "path": "materials/carved-stone_albedo.png",
+          "url": "carved-stone_albedo.png",
+          "channel": "albedo",
+          "source": "reference-pixel-extraction"
+        }
+      },
+      "colorVariation": {
+        "palette": [
+          "#3F4B2B",
+          "#242C1A",
+          "#646550",
+          "#5A6E30",
+          "#919678"
+        ],
+        "pattern": "reference-derived pixel palette",
+        "amplitude": 0.184,
+        "heightCorrelation": 0.42
+      },
+      "textureResolution": 1024,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          1.0,
+          1.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Crisp stone pitting, mortar AO, and moss stains."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.433,
+          "role": "reference-derived broad albedo and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 14.0,
+          "amplitude": 0.35,
+          "role": "reference-derived cracks, ridges, pores, grain, or leaf clusters"
+        },
+        {
+          "id": "micro",
+          "frequency": 72.0,
+          "amplitude": 0.14,
+          "role": "reference-derived micro highlight breakup under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.705,
+        "variation": 0.134,
+        "map": {
+          "path": "materials/carved-stone_roughness.png",
+          "url": "carved-stone_roughness.png",
+          "channel": "roughness",
+          "source": "reference-pixel-extraction"
+        },
+        "localResponse": "reference-derived roughness estimate; cavities and textured zones trend rougher, bright highlights trend smoother"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "reference-derived height-gradient normal map",
+        "strength": 0.236,
+        "map": {
+          "path": "materials/carved-stone_normal.png",
+          "url": "carved-stone_normal.png",
+          "channel": "normal",
+          "source": "reference-pixel-extraction"
+        },
+        "heightSource": {
+          "path": "materials/carved-stone_height.png",
+          "url": "carved-stone_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        },
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "reference-derived height field",
+        "amplitude": 0.031,
+        "map": {
+          "path": "materials/carved-stone_height.png",
+          "url": "carved-stone_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        }
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.38,
+        "contactShadowBias": 0.35,
+        "map": {
+          "path": "materials/carved-stone_ao.png",
+          "url": "carved-stone_ao.png",
+          "channel": "ao",
+          "source": "reference-pixel-extraction"
+        },
+        "notes": "Reference-derived cavity estimate from local height minima; verify against grazing-light screenshot."
+      },
+      "wear": {
+        "edgeWear": 0.32,
+        "scratches": [
+          "chisel_marks"
+        ],
+        "chips": [
+          "rim_bevels"
+        ]
+      },
+      "dirt": {
+        "amount": 0.35,
+        "cavityBias": 0.85,
+        "color": "#3F4B2B"
+      },
+      "referencePbr": {
+        "version": "1.0",
+        "sourceImage": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r2c1.png",
+        "extractor": "stage1_intake/extract_pbr_evidence.py",
+        "method": "single-image pixel evidence with de-lighting estimate; not photogrammetry",
+        "usable": true,
+        "verdict": "pass",
+        "confidence": 0.86,
+        "estimatedFidelity": 0.86,
+        "targetThreshold": 0.7,
+        "hardLimit": "A single image cannot uniquely recover true albedo/roughness/normal/AO; maps are reference-derived estimates.",
+        "maps": {
+          "albedo": {
+            "path": "materials/carved-stone_albedo.png",
+            "url": "carved-stone_albedo.png",
+            "channel": "albedo",
+            "source": "reference-pixel-extraction"
+          },
+          "roughness": {
+            "path": "materials/carved-stone_roughness.png",
+            "url": "carved-stone_roughness.png",
+            "channel": "roughness",
+            "source": "reference-pixel-extraction"
+          },
+          "height": {
+            "path": "materials/carved-stone_height.png",
+            "url": "carved-stone_height.png",
+            "channel": "height",
+            "source": "reference-pixel-extraction"
+          },
+          "normal": {
+            "path": "materials/carved-stone_normal.png",
+            "url": "carved-stone_normal.png",
+            "channel": "normal",
+            "source": "reference-pixel-extraction"
+          },
+          "ao": {
+            "path": "materials/carved-stone_ao.png",
+            "url": "carved-stone_ao.png",
+            "channel": "ao",
+            "source": "reference-pixel-extraction"
+          }
+        },
+        "diagnostics": {
+          "sourceWidth": 917,
+          "sourceHeight": 512,
+          "mapSize": 1024,
+          "cropBBoxPixels": {
+            "x": 0,
+            "y": 0,
+            "width": 917,
+            "height": 457
+          },
+          "mask": {
+            "backgroundColor": "#C6C6C6",
+            "backgroundNoise": 197.55,
+            "transparentPixelFraction": 0.0,
+            "foregroundCoverage": 0.4083
+          },
+          "mapStats": {
+            "valueRange": 0.438,
+            "heightP90Gradient": 0.06808,
+            "roughnessBase": 0.705,
+            "roughnessVariation": 0.134,
+            "normalStrength": 0.236,
+            "blurRadius": 21
+          },
+          "palette": [
+            "#3F4B2B",
+            "#242C1A",
+            "#646550",
+            "#5A6E30",
+            "#919678"
+          ]
+        },
+        "warnings": [
+          "single-image inverse rendering cannot prove true physical PBR; confidence is capped"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "moss_joint_stain",
+          "kind": "stain",
+          "dirtAmount": 0.45,
+          "cavityBias": 0.9,
+          "streak": false,
+          "patinaColor": "#5A6E30",
+          "region": "outer_coping_ring mortar seams and palmette bases",
+          "evidenceRef": "zone-r0c2"
+        },
+        {
+          "id": "stone_edge_chip_wear",
+          "kind": "chip",
+          "region": "outer_coping_ring upper chamfer edges",
+          "roughness": 0.65,
+          "color": "#919678",
+          "evidenceRef": "zone-r2c1"
+        },
+        {
+          "id": "reference-pbr-pixel-evidence",
+          "type": "material-map-evidence",
+          "evidenceRefs": [
+            "full-object"
+          ],
+          "channels": [
+            "albedo",
+            "roughness",
+            "height",
+            "normal",
+            "ambient-occlusion"
+          ],
+          "notes": "Use generated maps as material evidence, then refine after browser screenshot comparison."
+        }
+      ],
+      "shaderNotes": [
+        "Independent canvas-baked albedo, roughness, and normal maps.",
+        "Reference-derived maps are estimates from image pixels; verify with neutral, grazing, and reference-matched renders.",
+        "Do not treat baked image shadows as final albedo; rerun extraction with a tighter material crop if highlights/shadows pollute the maps."
+      ],
+      "notes": "Matte-satin weathered granite with moss-filled crevices."
+    },
+    {
+      "id": "enchanted_water",
+      "name": "Luminous Enchanted Spring Water",
+      "type": "physical",
+      "shaderModel": "MeshPhysicalMaterial",
+      "baseColor": "#7AB2C8",
+      "color": "#7AB2C8",
+      "albedo": {
+        "dominant": "#718C8A",
+        "secondary": [
+          "#7AB2C8",
+          "#5A6F60",
+          "#445237"
+        ],
+        "samplingNotes": "Reference-derived from foreground pixels; de-lit to reduce baked shadows/highlights.",
+        "map": {
+          "path": "materials/enchanted-water_albedo.png",
+          "url": "enchanted-water_albedo.png",
+          "channel": "albedo",
+          "source": "reference-pixel-extraction"
+        }
+      },
+      "colorVariation": {
+        "palette": [
+          "#718C8A",
+          "#7AB2C8",
+          "#5A6F60",
+          "#445237",
+          "#9AE1F4"
+        ],
+        "pattern": "reference-derived pixel palette",
+        "amplitude": 0.254,
+        "heightCorrelation": 0.42
+      },
+      "textureResolution": 1024,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Sharp caustic Voronoi bright lines over deeper translucent aqua."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.492,
+          "role": "reference-derived broad albedo and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 14.0,
+          "amplitude": 0.35,
+          "role": "reference-derived cracks, ridges, pores, grain, or leaf clusters"
+        },
+        {
+          "id": "micro",
+          "frequency": 72.0,
+          "amplitude": 0.14,
+          "role": "reference-derived micro highlight breakup under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.712,
+        "variation": 0.127,
+        "map": {
+          "path": "materials/enchanted-water_roughness.png",
+          "url": "enchanted-water_roughness.png",
+          "channel": "roughness",
+          "source": "reference-pixel-extraction"
+        },
+        "localResponse": "reference-derived roughness estimate; cavities and textured zones trend rougher, bright highlights trend smoother"
+      },
+      "metalness": {
+        "base": 0.05,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "reference-derived height-gradient normal map",
+        "strength": 0.23,
+        "map": {
+          "path": "materials/enchanted-water_normal.png",
+          "url": "enchanted-water_normal.png",
+          "channel": "normal",
+          "source": "reference-pixel-extraction"
+        },
+        "heightSource": {
+          "path": "materials/enchanted-water_height.png",
+          "url": "enchanted-water_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        },
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "reference-derived height field",
+        "amplitude": 0.028,
+        "map": {
+          "path": "materials/enchanted-water_height.png",
+          "url": "enchanted-water_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        }
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.38,
+        "contactShadowBias": 0.35,
+        "map": {
+          "path": "materials/enchanted-water_ao.png",
+          "url": "enchanted-water_ao.png",
+          "channel": "ao",
+          "source": "reference-pixel-extraction"
+        },
+        "notes": "Reference-derived cavity estimate from local height minima; verify against grazing-light screenshot."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#242C1A"
+      },
+      "referencePbr": {
+        "version": "1.0",
+        "sourceImage": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r1c1.png",
+        "extractor": "stage1_intake/extract_pbr_evidence.py",
+        "method": "single-image pixel evidence with de-lighting estimate; not photogrammetry",
+        "usable": true,
+        "verdict": "pass",
+        "confidence": 0.86,
+        "estimatedFidelity": 0.86,
+        "targetThreshold": 0.7,
+        "hardLimit": "A single image cannot uniquely recover true albedo/roughness/normal/AO; maps are reference-derived estimates.",
+        "maps": {
+          "albedo": {
+            "path": "materials/enchanted-water_albedo.png",
+            "url": "enchanted-water_albedo.png",
+            "channel": "albedo",
+            "source": "reference-pixel-extraction"
+          },
+          "roughness": {
+            "path": "materials/enchanted-water_roughness.png",
+            "url": "enchanted-water_roughness.png",
+            "channel": "roughness",
+            "source": "reference-pixel-extraction"
+          },
+          "height": {
+            "path": "materials/enchanted-water_height.png",
+            "url": "enchanted-water_height.png",
+            "channel": "height",
+            "source": "reference-pixel-extraction"
+          },
+          "normal": {
+            "path": "materials/enchanted-water_normal.png",
+            "url": "enchanted-water_normal.png",
+            "channel": "normal",
+            "source": "reference-pixel-extraction"
+          },
+          "ao": {
+            "path": "materials/enchanted-water_ao.png",
+            "url": "enchanted-water_ao.png",
+            "channel": "ao",
+            "source": "reference-pixel-extraction"
+          }
+        },
+        "diagnostics": {
+          "sourceWidth": 917,
+          "sourceHeight": 512,
+          "mapSize": 1024,
+          "cropBBoxPixels": {
+            "x": 0,
+            "y": 0,
+            "width": 917,
+            "height": 512
+          },
+          "mask": {
+            "backgroundColor": "#68735B",
+            "backgroundNoise": 82.819,
+            "transparentPixelFraction": 0.0,
+            "foregroundCoverage": 0.4861
+          },
+          "mapStats": {
+            "valueRange": 0.6057,
+            "heightP90Gradient": 0.06254,
+            "roughnessBase": 0.712,
+            "roughnessVariation": 0.127,
+            "normalStrength": 0.23,
+            "blurRadius": 21
+          },
+          "palette": [
+            "#718C8A",
+            "#7AB2C8",
+            "#5A6F60",
+            "#445237",
+            "#9AE1F4"
+          ]
+        },
+        "warnings": [
+          "single-image inverse rendering cannot prove true physical PBR; confidence is capped"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "water_caustic_gloss",
+          "kind": "gloss",
+          "roughness": 0.12,
+          "clearcoat": 0.85,
+          "clearcoatRoughness": 0.1,
+          "region": "all exposed channels and inner/outer water rings",
+          "evidenceRef": "zone-r1c2"
+        },
+        {
+          "id": "reference-pbr-pixel-evidence",
+          "type": "material-map-evidence",
+          "evidenceRefs": [
+            "full-object"
+          ],
+          "channels": [
+            "albedo",
+            "roughness",
+            "height",
+            "normal",
+            "ambient-occlusion"
+          ],
+          "notes": "Use generated maps as material evidence, then refine after browser screenshot comparison."
+        }
+      ],
+      "shaderNotes": [
+        "MeshPhysicalMaterial with clearcoat + emissiveMap caustics.",
+        "Reference-derived maps are estimates from image pixels; verify with neutral, grazing, and reference-matched renders.",
+        "Do not treat baked image shadows as final albedo; rerun extraction with a tighter material crop if highlights/shadows pollute the maps."
+      ],
+      "notes": "Cyan-aqua for neutral/blue, pink-rose dew for red variant."
+    },
+    {
+      "id": "glowing_runes",
+      "name": "Glowing Arcane Harvest Runes",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#9AE1F4",
+      "color": "#9AE1F4",
+      "albedo": {
+        "dominant": "#718C8A",
+        "secondary": [
+          "#7AB2C8",
+          "#5A6F60",
+          "#445237"
+        ],
+        "samplingNotes": "Reference-derived from foreground pixels; de-lit to reduce baked shadows/highlights.",
+        "map": {
+          "path": "materials/glowing-runes_albedo.png",
+          "url": "glowing-runes_albedo.png",
+          "channel": "albedo",
+          "source": "reference-pixel-extraction"
+        }
+      },
+      "colorVariation": {
+        "palette": [
+          "#718C8A",
+          "#7AB2C8",
+          "#5A6F60",
+          "#445237",
+          "#9AE1F4"
+        ],
+        "pattern": "reference-derived pixel palette",
+        "amplitude": 0.254,
+        "heightCorrelation": 0.42
+      },
+      "textureResolution": 1024,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          1.0,
+          1.0
+        ],
+        "anisotropy": 4,
+        "texelDensityIntent": "Crisp glyph edges."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.492,
+          "role": "reference-derived broad albedo and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 14.0,
+          "amplitude": 0.35,
+          "role": "reference-derived cracks, ridges, pores, grain, or leaf clusters"
+        },
+        {
+          "id": "micro",
+          "frequency": 72.0,
+          "amplitude": 0.14,
+          "role": "reference-derived micro highlight breakup under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.712,
+        "variation": 0.127,
+        "map": {
+          "path": "materials/glowing-runes_roughness.png",
+          "url": "glowing-runes_roughness.png",
+          "channel": "roughness",
+          "source": "reference-pixel-extraction"
+        },
+        "localResponse": "reference-derived roughness estimate; cavities and textured zones trend rougher, bright highlights trend smoother"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "reference-derived height-gradient normal map",
+        "strength": 0.23,
+        "map": {
+          "path": "materials/glowing-runes_normal.png",
+          "url": "glowing-runes_normal.png",
+          "channel": "normal",
+          "source": "reference-pixel-extraction"
+        },
+        "heightSource": {
+          "path": "materials/glowing-runes_height.png",
+          "url": "glowing-runes_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        },
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "reference-derived height field",
+        "amplitude": 0.028,
+        "map": {
+          "path": "materials/glowing-runes_height.png",
+          "url": "glowing-runes_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        }
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.38,
+        "contactShadowBias": 0.35,
+        "map": {
+          "path": "materials/glowing-runes_ao.png",
+          "url": "glowing-runes_ao.png",
+          "channel": "ao",
+          "source": "reference-pixel-extraction"
+        },
+        "notes": "Reference-derived cavity estimate from local height minima; verify against grazing-light screenshot."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#000000"
+      },
+      "localOverrides": [
+        {
+          "id": "rune_emissive_core",
+          "kind": "emissive",
+          "emissive": "#5CD6FF",
+          "emissiveIntensity": 1.65,
+          "region": "inner_rune_stones and channel_rune_glyphs",
+          "evidenceRef": "zone-r1c1-runes"
+        },
+        {
+          "id": "reference-pbr-pixel-evidence",
+          "type": "material-map-evidence",
+          "evidenceRefs": [
+            "full-object"
+          ],
+          "channels": [
+            "albedo",
+            "roughness",
+            "height",
+            "normal",
+            "ambient-occlusion"
+          ],
+          "notes": "Use generated maps as material evidence, then refine after browser screenshot comparison."
+        }
+      ],
+      "shaderNotes": [
+        "Emissive glow for runes.",
+        "Reference-derived maps are estimates from image pixels; verify with neutral, grazing, and reference-matched renders.",
+        "Do not treat baked image shadows as final albedo; rerun extraction with a tighter material crop if highlights/shadows pollute the maps."
+      ],
+      "notes": "Switches color by variant (blue/neutral cyan vs red magenta-pink).",
+      "referencePbr": {
+        "version": "1.0",
+        "sourceImage": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r1c1.png",
+        "extractor": "stage1_intake/extract_pbr_evidence.py",
+        "method": "single-image pixel evidence with de-lighting estimate; not photogrammetry",
+        "usable": true,
+        "verdict": "pass",
+        "confidence": 0.86,
+        "estimatedFidelity": 0.86,
+        "targetThreshold": 0.7,
+        "hardLimit": "A single image cannot uniquely recover true albedo/roughness/normal/AO; maps are reference-derived estimates.",
+        "maps": {
+          "albedo": {
+            "path": "materials/glowing-runes_albedo.png",
+            "url": "glowing-runes_albedo.png",
+            "channel": "albedo",
+            "source": "reference-pixel-extraction"
+          },
+          "roughness": {
+            "path": "materials/glowing-runes_roughness.png",
+            "url": "glowing-runes_roughness.png",
+            "channel": "roughness",
+            "source": "reference-pixel-extraction"
+          },
+          "height": {
+            "path": "materials/glowing-runes_height.png",
+            "url": "glowing-runes_height.png",
+            "channel": "height",
+            "source": "reference-pixel-extraction"
+          },
+          "normal": {
+            "path": "materials/glowing-runes_normal.png",
+            "url": "glowing-runes_normal.png",
+            "channel": "normal",
+            "source": "reference-pixel-extraction"
+          },
+          "ao": {
+            "path": "materials/glowing-runes_ao.png",
+            "url": "glowing-runes_ao.png",
+            "channel": "ao",
+            "source": "reference-pixel-extraction"
+          }
+        },
+        "diagnostics": {
+          "sourceWidth": 917,
+          "sourceHeight": 512,
+          "mapSize": 1024,
+          "cropBBoxPixels": {
+            "x": 0,
+            "y": 0,
+            "width": 917,
+            "height": 512
+          },
+          "mask": {
+            "backgroundColor": "#68735B",
+            "backgroundNoise": 82.819,
+            "transparentPixelFraction": 0.0,
+            "foregroundCoverage": 0.4861
+          },
+          "mapStats": {
+            "valueRange": 0.6057,
+            "heightP90Gradient": 0.06254,
+            "roughnessBase": 0.712,
+            "roughnessVariation": 0.127,
+            "normalStrength": 0.23,
+            "blurRadius": 21
+          },
+          "palette": [
+            "#718C8A",
+            "#7AB2C8",
+            "#5A6F60",
+            "#445237",
+            "#9AE1F4"
+          ]
+        },
+        "warnings": [
+          "single-image inverse rendering cannot prove true physical PBR; confidence is capped"
+        ]
+      }
+    },
+    {
+      "id": "moss_foliage",
+      "name": "Olive Moss & Fern Foliage",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#5A6E30",
+      "color": "#5A6E30",
+      "albedo": {
+        "dominant": "#464D45",
+        "secondary": [
+          "#232C1D",
+          "#38442A",
+          "#5F6D47"
+        ],
+        "samplingNotes": "Reference-derived from foreground pixels; de-lit to reduce baked shadows/highlights.",
+        "map": {
+          "path": "materials/moss-foliage_albedo.png",
+          "url": "moss-foliage_albedo.png",
+          "channel": "albedo",
+          "source": "reference-pixel-extraction"
+        }
+      },
+      "colorVariation": {
+        "palette": [
+          "#464D45",
+          "#232C1D",
+          "#38442A",
+          "#5F6D47",
+          "#868971"
+        ],
+        "pattern": "reference-derived pixel palette",
+        "amplitude": 0.17,
+        "heightCorrelation": 0.42
+      },
+      "textureResolution": 1024,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          1.0,
+          1.0
+        ],
+        "anisotropy": 4,
+        "texelDensityIntent": "Visible leaf midrib and tip brightening."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.422,
+          "role": "reference-derived broad albedo and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 14.0,
+          "amplitude": 0.339,
+          "role": "reference-derived cracks, ridges, pores, grain, or leaf clusters"
+        },
+        {
+          "id": "micro",
+          "frequency": 72.0,
+          "amplitude": 0.14,
+          "role": "reference-derived micro highlight breakup under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.687,
+        "variation": 0.083,
+        "map": {
+          "path": "materials/moss-foliage_roughness.png",
+          "url": "moss-foliage_roughness.png",
+          "channel": "roughness",
+          "source": "reference-pixel-extraction"
+        },
+        "localResponse": "reference-derived roughness estimate; cavities and textured zones trend rougher, bright highlights trend smoother"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "reference-derived height-gradient normal map",
+        "strength": 0.209,
+        "map": {
+          "path": "materials/moss-foliage_normal.png",
+          "url": "moss-foliage_normal.png",
+          "channel": "normal",
+          "source": "reference-pixel-extraction"
+        },
+        "heightSource": {
+          "path": "materials/moss-foliage_height.png",
+          "url": "moss-foliage_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        },
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "reference-derived height field",
+        "amplitude": 0.02,
+        "map": {
+          "path": "materials/moss-foliage_height.png",
+          "url": "moss-foliage_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        }
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.38,
+        "contactShadowBias": 0.35,
+        "map": {
+          "path": "materials/moss-foliage_ao.png",
+          "url": "moss-foliage_ao.png",
+          "channel": "ao",
+          "source": "reference-pixel-extraction"
+        },
+        "notes": "Reference-derived cavity estimate from local height minima; verify against grazing-light screenshot."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.15,
+        "cavityBias": 0.6,
+        "color": "#242C1A"
+      },
+      "localOverrides": [
+        {
+          "id": "fern_tip_sunlight",
+          "kind": "stain",
+          "fadedMask": true,
+          "patinaColor": "#7FA03B",
+          "region": "outer fern frond tips",
+          "evidenceRef": "zone-r2c2"
+        },
+        {
+          "id": "reference-pbr-pixel-evidence",
+          "type": "material-map-evidence",
+          "evidenceRefs": [
+            "full-object"
+          ],
+          "channels": [
+            "albedo",
+            "roughness",
+            "height",
+            "normal",
+            "ambient-occlusion"
+          ],
+          "notes": "Use generated maps as material evidence, then refine after browser screenshot comparison."
+        }
+      ],
+      "shaderNotes": [
+        "Double-sided foliage material for clean silhouette from all angles.",
+        "Reference-derived maps are estimates from image pixels; verify with neutral, grazing, and reference-matched renders.",
+        "Do not treat baked image shadows as final albedo; rerun extraction with a tighter material crop if highlights/shadows pollute the maps."
+      ],
+      "notes": "Botanical moss and fern leaves.",
+      "referencePbr": {
+        "version": "1.0",
+        "sourceImage": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\zones\\zone-r2c2.png",
+        "extractor": "stage1_intake/extract_pbr_evidence.py",
+        "method": "single-image pixel evidence with de-lighting estimate; not photogrammetry",
+        "usable": true,
+        "verdict": "pass",
+        "confidence": 0.86,
+        "estimatedFidelity": 0.86,
+        "targetThreshold": 0.7,
+        "hardLimit": "A single image cannot uniquely recover true albedo/roughness/normal/AO; maps are reference-derived estimates.",
+        "maps": {
+          "albedo": {
+            "path": "materials/moss-foliage_albedo.png",
+            "url": "moss-foliage_albedo.png",
+            "channel": "albedo",
+            "source": "reference-pixel-extraction"
+          },
+          "roughness": {
+            "path": "materials/moss-foliage_roughness.png",
+            "url": "moss-foliage_roughness.png",
+            "channel": "roughness",
+            "source": "reference-pixel-extraction"
+          },
+          "height": {
+            "path": "materials/moss-foliage_height.png",
+            "url": "moss-foliage_height.png",
+            "channel": "height",
+            "source": "reference-pixel-extraction"
+          },
+          "normal": {
+            "path": "materials/moss-foliage_normal.png",
+            "url": "moss-foliage_normal.png",
+            "channel": "normal",
+            "source": "reference-pixel-extraction"
+          },
+          "ao": {
+            "path": "materials/moss-foliage_ao.png",
+            "url": "moss-foliage_ao.png",
+            "channel": "ao",
+            "source": "reference-pixel-extraction"
+          }
+        },
+        "diagnostics": {
+          "sourceWidth": 917,
+          "sourceHeight": 512,
+          "mapSize": 1024,
+          "cropBBoxPixels": {
+            "x": 0,
+            "y": 0,
+            "width": 633,
+            "height": 448
+          },
+          "mask": {
+            "backgroundColor": "#C8C8C8",
+            "backgroundNoise": 6.928,
+            "transparentPixelFraction": 0.0,
+            "foregroundCoverage": 0.3203
+          },
+          "mapStats": {
+            "valueRange": 0.4047,
+            "heightP90Gradient": 0.04502,
+            "roughnessBase": 0.687,
+            "roughnessVariation": 0.083,
+            "normalStrength": 0.209,
+            "blurRadius": 21
+          },
+          "palette": [
+            "#464D45",
+            "#232C1D",
+            "#38442A",
+            "#5F6D47",
+            "#868971"
+          ]
+        },
+        "warnings": [
+          "single-image inverse rendering cannot prove true physical PBR; confidence is capped"
+        ]
+      }
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "outer_coping_wedges",
+      "componentRef": "outer_coping_ring",
+      "distribution": "radial",
+      "count": 24,
+      "radius": 2.88,
+      "notes": "24 chunky beveled coping stone blocks forming outer rim."
+    },
+    {
+      "id": "quadrant_cobblestones_grid",
+      "componentRef": "middle_masonry_quadrants",
+      "distribution": "radial",
+      "count": 36,
+      "radius": 1.92,
+      "notes": "Staggered concentric cobblestones across 4 quadrants."
+    },
+    {
+      "id": "cardinal_palmette_set",
+      "componentRef": "cardinal_palmette_medallions",
+      "distribution": "radial",
+      "count": 4,
+      "radius": 2.48,
+      "notes": "4 cardinal semicircular palmette medallions at 0, 90, 180, 270 degrees."
+    },
+    {
+      "id": "rune_glyph_array",
+      "componentRef": "channel_rune_glyphs",
+      "distribution": "radial",
+      "count": 28,
+      "radius": 1.75,
+      "notes": "12 inner-ring rune blocks + 16 channel water runes (4 per diagonal conduit)."
+    },
+    {
+      "id": "perimeter_fern_clusters",
+      "componentRef": "fern_and_moss_clusters",
+      "distribution": "radial-clustered",
+      "count": 10,
+      "radius": 3.05,
+      "notes": "Asymmetric fern & broadleaf sprout clusters tucked into stone seams."
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match flush 6.2m x 0.28m circular medallion silhouette and primary ring/channel proportions.",
+      "componentRefs": [
+        "root",
+        "submerged_base_slab",
+        "outer_coping_ring",
+        "water_surface_network",
+        "middle_masonry_quadrants",
+        "central_rosette_disc"
+      ],
+      "acceptance": [
+        "Silhouette and flush proportions match reference."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Articulate 24 coping blocks, 4 palmette lunettes, 4 diagonal curbed channels, cobblestone quadrants, and inner rune blocks.",
+      "componentRefs": [
+        "outer_coping_ring",
+        "cardinal_palmette_medallions",
+        "radial_rune_curbs",
+        "inner_rune_stones"
+      ],
+      "acceptance": [
+        "All radial masonry segments & channels cleanly separated and anchored."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Sculpt chamfered stone bevels, central spiral rosette scrolls, palmette shell ribs, and perimeter fern/moss tufts.",
+      "componentRefs": [
+        "central_rosette_disc",
+        "rosette_spiral_scrolls",
+        "palmette_fan_ribs",
+        "fern_and_moss_clusters"
+      ],
+      "acceptance": [
+        "Relief carvings and ferns match reference details."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Apply reference-extracted mottled stone/moss, luminous caustic water, glowing runes, and team variants (neutral/blue vs red).",
+      "componentRefs": [
+        "outer_coping_ring",
+        "water_surface_network",
+        "channel_rune_glyphs",
+        "fern_and_moss_clusters"
+      ],
+      "acceptance": [
+        "Materials match extracted palettes and roughness contrast."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add crevice moss, edge chip highlights, normal relief, and water shore glow.",
+      "componentRefs": [
+        "outer_coping_ring",
+        "middle_masonry_quadrants",
+        "water_caustic_ripples"
+      ],
+      "acceptance": [
+        "Grazing light reveals stone texture without plastic sheen."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Tune key/fill/rim + subtle water emissive lookdev lighting.",
+      "componentRefs": [
+        "root"
+      ],
+      "acceptance": [
+        "Carvings and water caustics read crisply."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Verify bottom-center pivot (0,0,0), max Y <= 0.28m, and variant switching.",
+      "componentRefs": [
+        "root"
+      ],
+      "acceptance": [
+        "Clean bounds and metadata."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Verify triangle budget <= 30k and clean GLB export.",
+      "componentRefs": [
+        "root"
+      ],
+      "acceptance": [
+        "Exported GLB probes pass."
+      ]
+    }
+  ],
+  "visualEvidence": [],
+  "reviewHistory": [],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full masonry + carved relief + perimeter ferns"
+    },
+    {
+      "tier": "far",
+      "distance": 45,
+      "strategy": "keep instanced mesh sharing"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "reference-fidelity",
+    "targetTriangles": 32000,
+    "maxDrawCalls": 24,
+    "textureSize": 1024,
+    "fpsTarget": 60,
+    "optimizationPolicy": "Use InstancedMesh / merged static masonry batches by material so draw calls stay tiny."
+  },
+  "lightingFromPhoto": [
+    {
+      "role": "key",
+      "type": "DirectionalLight",
+      "color": "#FFF6E8",
+      "intensity": 2.1,
+      "direction": [
+        0.55,
+        0.82,
+        0.48
+      ],
+      "castsShadow": true
+    },
+    {
+      "role": "fill",
+      "type": "HemisphereLight",
+      "skyColor": "#DCE8F2",
+      "groundColor": "#3C4634",
+      "intensity": 0.95
+    },
+    {
+      "role": "rim",
+      "type": "DirectionalLight",
+      "color": "#BEE9FF",
+      "intensity": 0.75,
+      "direction": [
+        -0.6,
+        0.45,
+        -0.65
+      ]
+    },
+    {
+      "role": "lookdev",
+      "exposure": 1.0,
+      "toneMapping": "ACESFilmicToneMapping",
+      "background": "#D2D4D6",
+      "contactShadow": "soft ground shadow beneath outer bevel"
+    }
+  ],
+  "proceduralStrategy": [
+    "Build exact 6.20m diameter x 0.28m height walkable medallion with bottom at y=0.",
+    "Use CanvasTexture maps for stone albedo/roughness/normal, luminous water caustics, and glowing rune decals.",
+    "Support neutral/blue (cyan water & runes) and red (enchanted pink-rose dew water & runes) via options.variant."
+  ],
+  "animationAnchors": [
+    "root pivot supports clean rotation and placement"
+  ],
+  "destructionAnchors": [
+    "non-destructible capture pad"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Harvest Well Medallion",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": []
+  },
+  "pbrExtractionHistory": [
+    {
+      "materialId": "carved_stone",
+      "confidence": 0.86,
+      "verdict": "pass",
+      "usable": true,
+      "maps": {
+        "albedo": {
+          "path": "materials/carved-stone_albedo.png",
+          "url": "carved-stone_albedo.png",
+          "channel": "albedo",
+          "source": "reference-pixel-extraction"
+        },
+        "roughness": {
+          "path": "materials/carved-stone_roughness.png",
+          "url": "carved-stone_roughness.png",
+          "channel": "roughness",
+          "source": "reference-pixel-extraction"
+        },
+        "height": {
+          "path": "materials/carved-stone_height.png",
+          "url": "carved-stone_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        },
+        "normal": {
+          "path": "materials/carved-stone_normal.png",
+          "url": "carved-stone_normal.png",
+          "channel": "normal",
+          "source": "reference-pixel-extraction"
+        },
+        "ao": {
+          "path": "materials/carved-stone_ao.png",
+          "url": "carved-stone_ao.png",
+          "channel": "ao",
+          "source": "reference-pixel-extraction"
+        }
+      }
+    },
+    {
+      "materialId": "enchanted_water",
+      "confidence": 0.86,
+      "verdict": "pass",
+      "usable": true,
+      "maps": {
+        "albedo": {
+          "path": "materials/enchanted-water_albedo.png",
+          "url": "enchanted-water_albedo.png",
+          "channel": "albedo",
+          "source": "reference-pixel-extraction"
+        },
+        "roughness": {
+          "path": "materials/enchanted-water_roughness.png",
+          "url": "enchanted-water_roughness.png",
+          "channel": "roughness",
+          "source": "reference-pixel-extraction"
+        },
+        "height": {
+          "path": "materials/enchanted-water_height.png",
+          "url": "enchanted-water_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        },
+        "normal": {
+          "path": "materials/enchanted-water_normal.png",
+          "url": "enchanted-water_normal.png",
+          "channel": "normal",
+          "source": "reference-pixel-extraction"
+        },
+        "ao": {
+          "path": "materials/enchanted-water_ao.png",
+          "url": "enchanted-water_ao.png",
+          "channel": "ao",
+          "source": "reference-pixel-extraction"
+        }
+      }
+    },
+    {
+      "materialId": "glowing_runes",
+      "confidence": 0.86,
+      "verdict": "pass",
+      "usable": true,
+      "maps": {
+        "albedo": {
+          "path": "materials/glowing-runes_albedo.png",
+          "url": "glowing-runes_albedo.png",
+          "channel": "albedo",
+          "source": "reference-pixel-extraction"
+        },
+        "roughness": {
+          "path": "materials/glowing-runes_roughness.png",
+          "url": "glowing-runes_roughness.png",
+          "channel": "roughness",
+          "source": "reference-pixel-extraction"
+        },
+        "height": {
+          "path": "materials/glowing-runes_height.png",
+          "url": "glowing-runes_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        },
+        "normal": {
+          "path": "materials/glowing-runes_normal.png",
+          "url": "glowing-runes_normal.png",
+          "channel": "normal",
+          "source": "reference-pixel-extraction"
+        },
+        "ao": {
+          "path": "materials/glowing-runes_ao.png",
+          "url": "glowing-runes_ao.png",
+          "channel": "ao",
+          "source": "reference-pixel-extraction"
+        }
+      }
+    },
+    {
+      "materialId": "moss_foliage",
+      "confidence": 0.86,
+      "verdict": "pass",
+      "usable": true,
+      "maps": {
+        "albedo": {
+          "path": "materials/moss-foliage_albedo.png",
+          "url": "moss-foliage_albedo.png",
+          "channel": "albedo",
+          "source": "reference-pixel-extraction"
+        },
+        "roughness": {
+          "path": "materials/moss-foliage_roughness.png",
+          "url": "moss-foliage_roughness.png",
+          "channel": "roughness",
+          "source": "reference-pixel-extraction"
+        },
+        "height": {
+          "path": "materials/moss-foliage_height.png",
+          "url": "moss-foliage_height.png",
+          "channel": "height",
+          "source": "reference-pixel-extraction"
+        },
+        "normal": {
+          "path": "materials/moss-foliage_normal.png",
+          "url": "moss-foliage_normal.png",
+          "channel": "normal",
+          "source": "reference-pixel-extraction"
+        },
+        "ao": {
+          "path": "materials/moss-foliage_ao.png",
+          "url": "moss-foliage_ao.png",
+          "channel": "ao",
+          "source": "reference-pixel-extraction"
+        }
+      }
+    }
+  ],
+  "tier1Results": [
+    {
+      "passed": false,
+      "checks": {
+        "silhouetteIoU": 0.7006,
+        "aspectRatioDelta": 0.6502,
+        "scaleDelta": 0.2244,
+        "bilateralSymmetryError": 0.0074,
+        "colorDelta": {
+          "checked": 19,
+          "maxDeltaE": 27.46,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 18.98
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 9.57
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.46
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.46
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.46
+            },
+            {
+              "componentId": null,
+              "deltaE": 18.98
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.74
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [
+        "silhouette IoU 0.701 is below threshold 0.85",
+        "aspect-ratio delta 0.650 exceeds threshold 0.05",
+        "scale delta 0.224 exceeds threshold 0.08",
+        "blockout requires --map-stripped-render evidence"
+      ],
+      "maskWarnings": [],
+      "renderHash": "4947ec83bfc2d22c",
+      "passId": "blockout"
+    },
+    {
+      "passed": false,
+      "checks": {
+        "silhouetteIoU": 0.6139,
+        "aspectRatioDelta": 0.86,
+        "scaleDelta": 0.3119,
+        "bilateralSymmetryError": 0.0263,
+        "colorDelta": {
+          "checked": 19,
+          "maxDeltaE": 27.97,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 8.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 12.56
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.97
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.97
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.97
+            },
+            {
+              "componentId": null,
+              "deltaE": 8.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.33
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [
+        "silhouette IoU 0.614 is below threshold 0.85",
+        "aspect-ratio delta 0.860 exceeds threshold 0.05",
+        "scale delta 0.312 exceeds threshold 0.08"
+      ],
+      "maskWarnings": [],
+      "renderHash": "94075821f9f9ce7f",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.gemini\\antigravity\\brain\\75c58dca-d2c2-487b-bc35-a60ff8d98f91\\scratch\\obj_harvest_well\\render_blue_final.png"
+    }
+  ]
+}

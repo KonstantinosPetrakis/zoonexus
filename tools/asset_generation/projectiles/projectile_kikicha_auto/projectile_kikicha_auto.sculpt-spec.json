@@ -1,0 +1,747 @@
+{
+  "targetName": "Kikicha Basic Attack",
+  "targetId": "projectile_kikicha_auto",
+  "schemaVersion": "2.1",
+  "sourceImage": "./reference.jpg",
+  "suitability": "pass",
+  "coordinateFrame": {
+    "up": "+Y",
+    "forward": "+Z",
+    "units": "meters",
+    "pivot": [
+      0,
+      0,
+      0
+    ]
+  },
+  "silhouette": {
+    "boundingShape": "Slender pointed dart with two swept rear fins and a luminous inset near the front.",
+    "symmetry": "bilateral reflection across x=0",
+    "negativeSpaces": [
+      "The forward shoulder and rear fins are separated in plan by the narrow waist."
+    ],
+    "dimensionsMeters": [
+      0.35,
+      0.25,
+      0.65
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "nose",
+      "view": "front",
+      "file": "./reference.jpg",
+      "notes": "Left panel, viewed from +Z."
+    },
+    {
+      "id": "plan",
+      "view": "top",
+      "file": "./reference.jpg",
+      "notes": "Center panel, with the forward end at right."
+    },
+    {
+      "id": "tail",
+      "view": "rear",
+      "file": "./reference.jpg",
+      "notes": "Right panel, viewed from -Z."
+    }
+  ],
+  "assumptions": [
+    "The concept sheet is approximate. Catalog dimensions and lateral fin placement determine the geometry."
+  ],
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "faceted arcane projectile",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "hard-surface",
+        "geometric"
+      ],
+      "structureKind": [
+        "compound object",
+        "bilateral pair"
+      ],
+      "motionPotential": [
+        "whole-object transform"
+      ],
+      "materialFamilies": [
+        "obsidian",
+        "emissive crystal"
+      ]
+    },
+    "complexity": {
+      "tier": "simple",
+      "scores": {
+        "silhouetteComplexity": 1,
+        "componentCount": 1,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 1,
+        "materialLayerCount": 1,
+        "localDetailDensity": 1,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 0
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 0,
+        "microFeatureGroups": 9,
+        "materialLayers": 2,
+        "repetitionSystems": 0
+      },
+      "reasoning": [
+        "Three or four rigid masses and two PBR materials define the entire silhouette."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "simple",
+      "minimumComponentLevels": [
+        "macro"
+      ],
+      "needsRepetitionSystems": false,
+      "needsMaterialLocalOverrides": false,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "A shallow rigid hierarchy preserves the thin silhouette and leaves the crystal addressable."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "details": [
+        {
+          "id": "nose_point",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "nose_point"
+          }
+        },
+        {
+          "id": "front_shoulder",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "front_shoulder"
+          }
+        },
+        {
+          "id": "tail_chamfer_edge",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "tail_chamfer_edge"
+          }
+        },
+        {
+          "id": "narrow_waist",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "narrow_waist"
+          }
+        },
+        {
+          "id": "positive_swept_tip",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "positive_swept_tip"
+          }
+        },
+        {
+          "id": "positive_fin_ridge_edge",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "positive_fin_ridge_edge"
+          }
+        },
+        {
+          "id": "negative_swept_tip",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "negative_swept_tip"
+          }
+        },
+        {
+          "id": "negative_fin_ridge_edge",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "negative_fin_ridge_edge"
+          }
+        },
+        {
+          "id": "diamond_crown_edge",
+          "kind": "bevel",
+          "mapsTo": {
+            "ref": "diamond_crown_edge"
+          }
+        }
+      ]
+    },
+    "sourceImage": "./reference.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "simple",
+    "definitionOfDone": [
+      "Slender pointed dart with two swept rear fins and a luminous inset near the front.",
+      "A magenta diamond remains visible in the match view.",
+      "Centered origin, +Z point, 80–350 triangles, and one 256×256 embedded atlas."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "mesoComponents": 0,
+      "microFeatureGroups": 9,
+      "materialLayers": 2,
+      "repetitionSystems": 0,
+      "reviewViewpoints": 3
+    },
+    "featureGroups": [
+      {
+        "id": "silhouette",
+        "name": "Travel silhouette",
+        "required": true,
+        "qualityCriteria": [
+          "Slender pointed dart with two swept rear fins and a luminous inset near the front."
+        ],
+        "evidenceRefs": [
+          "plan"
+        ],
+        "failureModes": [
+          "Blunt or off-axis nose"
+        ]
+      },
+      {
+        "id": "symmetry",
+        "name": "Bilateral crescents",
+        "required": true,
+        "qualityCriteria": [
+          "Both dark lobes reflect across the longitudinal plane."
+        ],
+        "evidenceRefs": [
+          "nose",
+          "plan",
+          "tail"
+        ],
+        "failureModes": [
+          "Stacked or skewed crescents"
+        ]
+      },
+      {
+        "id": "crystal",
+        "name": "Core separation",
+        "required": true,
+        "qualityCriteria": [
+          "A readable fuchsia crystal owns the named core_glow material."
+        ],
+        "evidenceRefs": [
+          "nose",
+          "plan"
+        ],
+        "failureModes": [
+          "Core merges with the surrounding silhouette"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "Plan profile",
+      "Cross-section",
+      "Core exposure in three-quarter and overhead views"
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.75,
+    "mustMatch": [
+      "Slender pointed dart with two swept rear fins and a luminous inset near the front.",
+      "Bright faceted core"
+    ],
+    "reviewViewpoints": [
+      "front",
+      "side",
+      "rear",
+      "three-quarter",
+      "top"
+    ]
+  },
+  "featureReviewTargets": [
+    {
+      "id": "travel-silhouette",
+      "name": "Point and directional silhouette",
+      "tier": "critical",
+      "passIds": [
+        "blockout",
+        "form-refinement"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin"
+      ],
+      "evidenceRefs": [
+        "plan"
+      ]
+    },
+    {
+      "id": "crystal-readability",
+      "name": "Faceted magenta crystal",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "lighting-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "core"
+      ],
+      "evidenceRefs": [
+        "nose",
+        "plan"
+      ]
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin",
+        "core"
+      ],
+      "acceptance": [
+        "Confirm the bounds, pivot, and forward axis."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin",
+        "core"
+      ],
+      "acceptance": [
+        "Confirm the component tree and reflection."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin",
+        "core"
+      ],
+      "acceptance": [
+        "Compare crescent profiles and crystal placement."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin",
+        "core"
+      ],
+      "acceptance": [
+        "Read the core distinctly against the shell."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin",
+        "core"
+      ],
+      "acceptance": [
+        "Check faceting and subtle longitudinal color variation."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin",
+        "core"
+      ],
+      "acceptance": [
+        "Check overhead and off-axis readability under soft fill."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin",
+        "core"
+      ],
+      "acceptance": [
+        "Check part names and maintain a centered rigid pivot."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "spindle",
+        "positive_x_fin",
+        "negative_x_fin",
+        "core"
+      ],
+      "acceptance": [
+        "Measure triangles and inspect the exported atlas."
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-gameplay",
+    "materialPass": {
+      "minimumTextureResolution": 256
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key",
+        "fill",
+        "rim",
+        "exposure"
+      ]
+    }
+  },
+  "lightingFromPhoto": [
+    "Broad high key reveals the plum facets under neutral exposure.",
+    "Soft warm fill keeps the lower planes distinct against a pale gray background.",
+    "Cool edge light lifts the obsidian silhouette. The assets have no contact shadow."
+  ],
+  "componentTree": [
+    {
+      "id": "flight_root",
+      "level": "macro",
+      "role": "centered rigid pivot",
+      "primitive": "extrude",
+      "topologyClass": "material-only",
+      "topologyRationale": "The pivot groups the visible solids."
+    },
+    {
+      "id": "spindle",
+      "parent": "flight_root",
+      "level": "macro",
+      "role": "faceted dart body",
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Wide triangular planar faces intersect at a raised ridge.",
+      "material": "twilight_obsidian",
+      "evidenceRefs": [
+        "plan"
+      ],
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(61, 39, 79, 1)",
+        "secondaryAlbedo": "rgba(102, 59, 121, 1)",
+        "materialClassConfidence": 0.9,
+        "finishStyle": "Directional plum facet highlights with subdued albedo grain."
+      },
+      "localFeatures": [
+        {
+          "id": "nose_point",
+          "description": "Unobstructed forward tip on the centerline."
+        },
+        {
+          "id": "front_shoulder",
+          "description": "Broadest cross-section ahead of the waist."
+        },
+        {
+          "id": "tail_chamfer_edge",
+          "description": "Pitched faces close the rear shoulder."
+        },
+        {
+          "id": "narrow_waist",
+          "description": "Creates a clear break between forward body and rear shoulder."
+        }
+      ]
+    },
+    {
+      "id": "positive_x_fin",
+      "parent": "spindle",
+      "level": "macro",
+      "role": "swept crescent fin",
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "A continuous volume rolls from its root into a swept rear point.",
+      "material": "twilight_obsidian",
+      "evidenceRefs": [
+        "plan"
+      ],
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(61, 39, 79, 1)",
+        "secondaryAlbedo": "rgba(102, 59, 121, 1)",
+        "materialClassConfidence": 0.9,
+        "finishStyle": "Directional plum facet highlights with subdued albedo grain."
+      },
+      "localFeatures": [
+        {
+          "id": "positive_swept_tip",
+          "description": "A lateral point at the tail of the projectile."
+        },
+        {
+          "id": "positive_fin_ridge_edge",
+          "description": "A raised center facet follows the crescent."
+        }
+      ],
+      "attachment": {
+        "parentId": "spindle",
+        "parentSocket": "positive_x_tail",
+        "contactType": "embed",
+        "localStart": [
+          0.04,
+          0.01,
+          -0.16
+        ],
+        "localEnd": [
+          0.175,
+          0.014,
+          -0.325
+        ],
+        "embedDepth": 0.025,
+        "gapTolerance": 0.002
+      }
+    },
+    {
+      "id": "negative_x_fin",
+      "parent": "spindle",
+      "level": "macro",
+      "role": "swept crescent fin",
+      "primitive": "tapered-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "A continuous volume rolls from its root into a swept rear point.",
+      "material": "twilight_obsidian",
+      "evidenceRefs": [
+        "plan"
+      ],
+      "colorMaterialRecipe": {
+        "materialClass": "stone",
+        "dominantAlbedo": "rgba(61, 39, 79, 1)",
+        "secondaryAlbedo": "rgba(102, 59, 121, 1)",
+        "materialClassConfidence": 0.9,
+        "finishStyle": "Directional plum facet highlights with subdued albedo grain."
+      },
+      "localFeatures": [
+        {
+          "id": "negative_swept_tip",
+          "description": "A lateral point at the tail of the projectile."
+        },
+        {
+          "id": "negative_fin_ridge_edge",
+          "description": "A raised center facet follows the crescent."
+        }
+      ],
+      "attachment": {
+        "parentId": "spindle",
+        "parentSocket": "negative_x_tail",
+        "contactType": "embed",
+        "localStart": [
+          -0.04,
+          0.01,
+          -0.16
+        ],
+        "localEnd": [
+          -0.175,
+          0.014,
+          -0.325
+        ],
+        "embedDepth": 0.025,
+        "gapTolerance": 0.002
+      }
+    },
+    {
+      "id": "core",
+      "parent": "spindle",
+      "level": "macro",
+      "role": "embedded crystal",
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Four crown facets converge on one upper point.",
+      "material": "core_glow",
+      "evidenceRefs": [
+        "nose"
+      ],
+      "colorMaterialRecipe": {
+        "materialClass": "glass",
+        "dominantAlbedo": "rgba(222, 84, 238, 1)",
+        "secondaryAlbedo": "rgba(248, 177, 251, 1)",
+        "materialClassConfidence": 0.9,
+        "finishStyle": "Opaque violet-fuchsia facets with an emissive response."
+      },
+      "localFeatures": [
+        {
+          "id": "diamond_crown_edge",
+          "description": "Pale lilac crown with violet-magenta sides."
+        }
+      ],
+      "attachment": {
+        "parentId": "spindle",
+        "parentSocket": "forward_crown",
+        "contactType": "embed",
+        "localStart": [
+          0,
+          0.046,
+          0.13
+        ],
+        "localEnd": [
+          0,
+          0.125,
+          0.151
+        ],
+        "embedDepth": 0.025,
+        "gapTolerance": 0.002
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "twilight_obsidian",
+      "name": "Twilight obsidian",
+      "type": "standard",
+      "baseColor": "#3d274f",
+      "roughness": 0.46,
+      "metalness": 0.12,
+      "colorVariation": {
+        "palette": [
+          "#2e203c",
+          "#24192e",
+          "#372344",
+          "#59306b",
+          "#663b79",
+          "#3d2a56"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "plum_facet_ridge",
+          "region": "upper facets",
+          "notes": "Lighter upper planes meet the dark longitudinal bevels."
+        }
+      ],
+      "notes": "Six vertex-colored facets carry the indigo/plum color split. The atlas modulates albedo with faint longitudinal strokes."
+    },
+    {
+      "id": "core_glow",
+      "name": "core_glow",
+      "type": "standard",
+      "baseColor": "#ffffff",
+      "roughness": 0.44,
+      "metalness": 0.02,
+      "emissive": "#ffffff",
+      "emissiveIntensity": 0.60,
+      "notes": "The atlas colors both the visible and emissive faces of the crystal. The neutral emissive multiplier is available to the client."
+    }
+  ],
+  "proceduralStrategy": [
+    "Loft six-sided cross-sections along Z, closing each body at a single point at each end.",
+    "Reflect the paired parts across X and reverse the reflected triangle winding.",
+    "Build the crystal as a low-poly bipyramid and assign a distinct material.",
+    "Use a procedural albedo and emissive atlas with guarded UV regions."
+  ],
+  "performanceBudget": {
+    "minTriangles": 80,
+    "targetTriangles": 350,
+    "textureResolution": 256,
+    "maxMaterials": 2
+  },
+  "geometry": {
+    "shells": [
+      {
+        "parts": [
+          "spindle"
+        ],
+        "facetColors": [
+          "#2e203c",
+          "#24192e",
+          "#372344",
+          "#59306b",
+          "#663b79",
+          "#3d2a56"
+        ],
+        "sections": [
+          {"z": -0.291, "innerX": 0, "outerX": 0, "centerY": 0, "halfHeight": 0},
+          {"z": -0.232, "innerX": -0.072, "outerX": 0.072, "centerY": 0, "halfHeight": 0.081},
+          {"z": -0.077, "innerX": -0.044, "outerX": 0.044, "centerY": 0, "halfHeight": 0.049},
+          {"z": 0.083, "innerX": -0.093, "outerX": 0.093, "centerY": -0.0125, "halfHeight": 0.1125},
+          {"z": 0.174, "innerX": -0.065, "outerX": 0.065, "centerY": -0.007, "halfHeight": 0.064},
+          {"z": 0.325, "innerX": 0, "outerX": 0, "centerY": 0, "halfHeight": 0}
+        ]
+      },
+      {
+        "parts": [
+          "positive_x_fin",
+          "negative_x_fin"
+        ],
+        "facetColors": [
+          "#3d214d",
+          "#291932",
+          "#46294e",
+          "#5a3673",
+          "#774585",
+          "#5a376c"
+        ],
+        "sections": [
+          {"z": -0.325, "innerX": 0.175, "outerX": 0.175, "centerY": 0.014, "halfHeight": 0},
+          {"z": -0.282, "innerX": 0.127, "outerX": 0.174, "centerY": 0.015, "halfHeight": 0.017},
+          {"z": -0.23, "innerX": 0.054, "outerX": 0.144, "centerY": 0.015, "halfHeight": 0.036},
+          {"z": -0.16, "innerX": 0.031, "outerX": 0.101, "centerY": 0.013, "halfHeight": 0.031},
+          {"z": -0.083, "innerX": 0.029, "outerX": 0.029, "centerY": 0.002, "halfHeight": 0}
+        ]
+      }
+    ],
+    "core": {
+      "z": 0.164,
+      "halfWidth": 0.064,
+      "halfLength": 0.078,
+      "rimY": 0.081,
+      "rimSlope": -0.34,
+      "crownY": 0.125,
+      "baseY": 0.012
+    }
+  },
+  "assetVerification": {
+    "reviewReference": "./reference.jpg",
+    "reviewViews": [
+      "front",
+      "rear",
+      "side",
+      "top",
+      "three-quarter"
+    ],
+    "renderMethod": "Offline render of the published Three.js GLB",
+    "reviewNotes": "The diamond rim follows the nose slope to keep the full outline visible overhead.",
+    "exportedTriangles": 128
+  },
+  "glbExports": [
+    {
+      "variant": "default",
+      "file": "projectile_kikicha_auto.glb"
+    }
+  ]
+}

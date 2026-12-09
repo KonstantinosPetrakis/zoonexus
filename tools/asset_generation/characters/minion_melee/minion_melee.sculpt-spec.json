@@ -1,0 +1,693 @@
+{
+  "targetName": "Barrelshield Porcupine",
+  "targetId": "minion_melee",
+  "schemaVersion": "2.1",
+  "sourceImage": "./minion_melee_turnaround.jpg",
+  "references": [
+    {"file": "./minion_melee_turnaround.jpg", "role": "base", "panelBoundariesPx": [816, 1356]},
+    {"file": "./minion_melee_primal_harvest_turnaround.jpg", "role": "primal_harvest", "panelBoundariesPx": [816, 1356]}
+  ],
+  "suitability": "conditional",
+  "coordinateFrame": {"up": "+Y", "forward": "+Z", "handedness": "right", "units": "meters", "origin": "Ground plane beneath torso"},
+  "referenceCamera": {
+    "projection": "orthographic",
+    "width": 2172,
+    "height": 724,
+    "views": {
+      "front": {"eye": [0, 0, 1], "panel": 0, "cropBoundsPx": [0, 0, 816, 724]},
+      "profile": {"eye": [1, 0, 0], "panel": 1, "cropBoundsPx": [816, 0, 1356, 724]},
+      "rear": {"eye": [0, 0, -1], "panel": 2, "cropBoundsPx": [1356, 0, 2172, 724]}
+    }
+  },
+  "silhouette": {"pose": "T-pose", "widthToHeight": 1.17, "proportionSource": "Read from the turnaround panels"},
+  "preSpecAssessment": {
+    "objectClass": {"primaryType": "Barrelshield Porcupine", "primaryDomain": "character"},
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 3,
+        "componentCount": 3,
+        "hierarchyDepth": 2,
+        "repetitionDensity": 3,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {"macroComponents": 4, "mesoComponents": 4, "microFeatureGroups": 8, "materialLayers": 5, "repetitionSystems": 1}
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 4.0,
+      "proportions": {"headUnit": 0.25, "legs": 2.0, "torso": 2.0, "shoulderWidth": 1.28, "hipWidth": 1.32},
+      "pose": {"type": "T-pose"},
+      "source": "Approximate landmarks from the front and profile drawings",
+      "faceLandmarks": {"eyeLine": 0.57, "noseBase": 0.73, "mouthLine": 0.88, "source": "Approximate positions relative to skull extents"}
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": ["macro", "meso", "micro"],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Moderate depth beneath clothing, with more detail where repeated meshes define the silhouette."
+    },
+    "detailInventory": {
+      "details": [
+        {
+          "id": "body-form",
+          "name": "Broad barrel torso",
+          "kind": "contour",
+          "description": "Broad barrel torso",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "body",
+          "mapsTo": {"ref": "body/body-form"}
+        },
+        {
+          "id": "head-form",
+          "name": "Low broad muzzle",
+          "kind": "contour",
+          "description": "Low broad muzzle",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "head",
+          "mapsTo": {"ref": "head/head-form"}
+        },
+        {
+          "id": "legs-form",
+          "name": "Short splayed paws",
+          "kind": "contour",
+          "description": "Short splayed paws",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "legs",
+          "mapsTo": {"ref": "legs/legs-form"}
+        },
+        {
+          "id": "arms-form",
+          "name": "Wide tapering bare forearms",
+          "kind": "contour",
+          "description": "Wide tapering bare forearms",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "arms",
+          "mapsTo": {"ref": "arms/arms-form"}
+        },
+        {
+          "id": "mantle-form",
+          "name": "Swept multi-row chestnut quills with cream tips",
+          "kind": "contour",
+          "description": "Swept multi-row chestnut quills with cream tips",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "mantle",
+          "mapsTo": {"ref": "mantle/mantle-form"}
+        },
+        {
+          "id": "armor-form",
+          "name": "Vertical oak breastplate slats and twin iron buckles",
+          "kind": "contour",
+          "description": "Vertical oak breastplate slats and twin iron buckles",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "armor",
+          "mapsTo": {"ref": "armor/armor-form"}
+        },
+        {
+          "id": "tabard-form",
+          "name": "Indigo front and rear pennants with cyan tie",
+          "kind": "contour",
+          "description": "Indigo front and rear pennants with cyan tie",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "tabard",
+          "mapsTo": {"ref": "tabard/tabard-form"}
+        },
+        {
+          "id": "primal-form",
+          "name": "Overlapping olive leaf plates and amber brooch",
+          "kind": "contour",
+          "description": "Overlapping olive leaf plates and amber brooch",
+          "evidenceRefs": ["front", "profile", "rear"],
+          "component": "primal",
+          "mapsTo": {"ref": "primal/primal-form"}
+        }
+      ],
+      "targetMinDetails": 8
+    }
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Standalone bind-pose GLB at the entity visual height, with a grounded feet or hoof baseline.",
+      "The silhouette and the named character features read from front, profile, rear and three-quarter views.",
+      "Keep the base joints and body geometry shared with any Primal Harvest variant."
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"],
+    "minimumSpecDepth": {
+      "macroComponents": 4,
+      "mesoComponents": 4,
+      "microFeatureGroups": 8,
+      "materialLayers": 3,
+      "repetitionSystems": 1,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "mantle",
+        "name": "Swept multi-row chestnut quills with cream tips",
+        "required": true,
+        "qualityCriteria": ["Swept multi-row chestnut quills with cream tips"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "armor",
+        "name": "Vertical oak breastplate slats and twin iron buckles",
+        "required": true,
+        "qualityCriteria": ["Vertical oak breastplate slats and twin iron buckles"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "tabard",
+        "name": "Indigo front and rear pennants with cyan tie",
+        "required": true,
+        "qualityCriteria": ["Indigo front and rear pennants with cyan tie"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      },
+      {
+        "id": "primal",
+        "name": "Overlapping olive leaf plates and amber brooch",
+        "required": true,
+        "qualityCriteria": ["Overlapping olive leaf plates and amber brooch"],
+        "evidenceRefs": ["front", "profile", "rear"],
+        "failureModes": ["Part is absent or breaks the three-view silhouette"]
+      }
+    ],
+    "requiredRepeatedSystems": ["Swept multi-row chestnut quills with cream tips"],
+    "requiredMaterialLayers": ["coat", "quill", "wood", "iron", "tabard"],
+    "blockerConditions": ["An appendage floats, intersects visibly or breaks its bind-pose silhouette."]
+  },
+  "componentTree": [
+    {
+      "id": "body",
+      "name": "Broad barrel torso",
+      "parent": null,
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Broad barrel torso",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#965733"],
+        "finish": "opaque",
+        "notes": "Broad barrel torso",
+        "dominantAlbedo": "rgba(150, 87, 51, 1)",
+        "secondaryAlbedo": "rgba(99, 48, 29, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "body-form", "name": "Broad barrel torso", "evidenceRefs": ["front", "profile", "rear"]}],
+      "actionProfile": {"animationRole": "root", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "head",
+      "name": "Low broad muzzle",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Low broad muzzle",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#965733"],
+        "finish": "opaque",
+        "notes": "Low broad muzzle",
+        "dominantAlbedo": "rgba(150, 87, 51, 1)",
+        "secondaryAlbedo": "rgba(99, 48, 29, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "head-form", "name": "Low broad muzzle", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-head",
+        "localStart": [0, 0.19, 0.025],
+        "localEnd": [0, 0.19, 0.025],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "legs",
+      "name": "Short splayed paws",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Short splayed paws",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#965733"],
+        "finish": "opaque",
+        "notes": "Short splayed paws",
+        "dominantAlbedo": "rgba(150, 87, 51, 1)",
+        "secondaryAlbedo": "rgba(99, 48, 29, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "legs-form", "name": "Short splayed paws", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-legs",
+        "localStart": [0.112, -0.146, 0.011],
+        "localEnd": [0.112, -0.146, 0.011],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "arms",
+      "name": "Wide tapering bare forearms",
+      "parent": "body",
+      "level": "macro",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Wide tapering bare forearms",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "coat",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#965733"],
+        "finish": "opaque",
+        "notes": "Wide tapering bare forearms",
+        "dominantAlbedo": "rgba(150, 87, 51, 1)",
+        "secondaryAlbedo": "rgba(99, 48, 29, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [{"id": "arms-form", "name": "Wide tapering bare forearms", "evidenceRefs": ["front", "profile", "rear"]}],
+      "attachment": {
+        "parentSocket": "body-arms",
+        "localStart": [0.163, 0.148, 0.004],
+        "localEnd": [0.163, 0.148, 0.004],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "mantle",
+      "name": "Swept multi-row chestnut quills with cream tips",
+      "parent": "head",
+      "level": "meso",
+      "primitive": "curve-sweep",
+      "topologyClass": "continuous-sculpt",
+      "topologyRationale": "Swept multi-row chestnut quills with cream tips",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "quill",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#63301d"],
+        "finish": "opaque",
+        "notes": "Swept multi-row chestnut quills with cream tips",
+        "dominantAlbedo": "rgba(99, 48, 29, 1)",
+        "secondaryAlbedo": "rgba(152, 96, 56, 1)",
+        "materialClass": "skin",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "mantle-form",
+          "name": "Swept multi-row chestnut quills with cream tips",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "head-mantle",
+        "localStart": [0, 0.15, -0.075],
+        "localEnd": [0, 0.15, -0.075],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "armor",
+      "name": "Vertical oak breastplate slats and twin iron buckles",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Vertical oak breastplate slats and twin iron buckles",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "wood",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#986038"],
+        "finish": "opaque",
+        "notes": "Vertical oak breastplate slats and twin iron buckles",
+        "dominantAlbedo": "rgba(152, 96, 56, 1)",
+        "secondaryAlbedo": "rgba(100, 85, 77, 1)",
+        "materialClass": "wood",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "armor-form",
+          "name": "Vertical oak breastplate slats and twin iron buckles",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-armor",
+        "localStart": [0, 0.04, 0],
+        "localEnd": [0, 0.04, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "tabard",
+      "name": "Indigo front and rear pennants with cyan tie",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Indigo front and rear pennants with cyan tie",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "iron",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#64554d"],
+        "finish": "opaque",
+        "notes": "Indigo front and rear pennants with cyan tie",
+        "dominantAlbedo": "rgba(100, 85, 77, 1)",
+        "secondaryAlbedo": "rgba(69, 72, 115, 1)",
+        "materialClass": "metal",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "tabard-form",
+          "name": "Indigo front and rear pennants with cyan tie",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-tabard",
+        "localStart": [0, -0.091, 0.15],
+        "localEnd": [0, -0.091, 0.15],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    },
+    {
+      "id": "primal",
+      "name": "Overlapping olive leaf plates and amber brooch",
+      "parent": "body",
+      "level": "meso",
+      "primitive": "extrude",
+      "topologyClass": "conforming-shell",
+      "topologyRationale": "Overlapping olive leaf plates and amber brooch",
+      "evidenceRefs": ["front", "profile", "rear"],
+      "material": "tabard",
+      "colorMaterialRecipe": {
+        "albedoPalette": ["#454873"],
+        "finish": "opaque",
+        "notes": "Overlapping olive leaf plates and amber brooch",
+        "dominantAlbedo": "rgba(69, 72, 115, 1)",
+        "secondaryAlbedo": "rgba(150, 87, 51, 1)",
+        "materialClass": "fabric",
+        "materialClassConfidence": 0.78
+      },
+      "localFeatures": [
+        {
+          "id": "primal-form",
+          "name": "Overlapping olive leaf plates and amber brooch",
+          "evidenceRefs": ["front", "profile", "rear"]
+        }
+      ],
+      "attachment": {
+        "parentSocket": "body-primal",
+        "localStart": [0, 0.03, 0],
+        "localEnd": [0, 0.03, 0],
+        "contactType": "soft-overlap",
+        "embedDepth": 0.03,
+        "gapTolerance": 0.002,
+        "notes": "Attachment location in the procedural bind pose. Overlap is inspected on the exported draft."
+      },
+      "actionProfile": {"animationRole": "static", "pivot": {"mode": "component-origin", "localPosition": [0, 0, 0]}}
+    }
+  ],
+  "materials": [
+    {
+      "id": "coat",
+      "color": "#965733",
+      "roughness": {"base": 0.86, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#965733", "secondary": ["#63301d"]},
+      "localOverrides": [{"id": "coat-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "quill",
+      "color": "#63301d",
+      "roughness": {"base": 0.88, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#63301d", "secondary": ["#986038"]},
+      "localOverrides": [{"id": "quill-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "wood",
+      "color": "#986038",
+      "roughness": {"base": 0.78, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#986038", "secondary": ["#64554d"]},
+      "localOverrides": [{"id": "wood-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "iron",
+      "color": "#64554d",
+      "roughness": {"base": 0.62, "variation": 0.08},
+      "metalness": {"base": 0.55, "variation": 0},
+      "albedo": {"dominant": "#64554d", "secondary": ["#454873"]},
+      "localOverrides": [{"id": "iron-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    },
+    {
+      "id": "tabard",
+      "color": "#454873",
+      "roughness": {"base": 0.87, "variation": 0.08},
+      "metalness": {"base": 0.0, "variation": 0},
+      "albedo": {"dominant": "#454873", "secondary": ["#965733"]},
+      "localOverrides": [{"id": "tabard-shade", "pattern": "vertex albedo along local profile", "amplitude": 0.12}]
+    }
+  ],
+  "performanceBudget": {"targetTriangles": 13500},
+  "proceduralStrategy": [
+    "Build closed local forms with rounded lofts, tapered sweeps and separate fitted shells.",
+    "Use broad vertex-color albedo and standard roughness/metalness. Infer the underside and hidden surfaces."
+  ],
+  "teamMaterials": {
+    "team_trim": "Tabard panels",
+    "team_accent": "Tabard hem, shoulder bindings, waist cord, and tie ends"
+  },
+  "glbExports": [
+    {"variant": "base", "file": "minion_melee.glb"},
+    {"variant": "primal_harvest", "file": "minion_melee_primal_harvest.glb"}
+  ],
+  "assumptions": ["Underside, occluded mating surfaces and depth between panels are inferred."],
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": ["key light", "fill light", "rim light", "HDRI/environment reflection", "contact shadow"],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Broad barrel torso",
+      "Low broad muzzle",
+      "Short splayed paws",
+      "Wide tapering bare forearms",
+      "Swept multi-row chestnut quills with cream tips",
+      "Vertical oak breastplate slats and twin iron buckles",
+      "Indigo front and rear pennants with cyan tie",
+      "Overlapping olive leaf plates and amber brooch"
+    ],
+    "reviewViewpoints": ["front", "profile", "rear", "three-quarter"]
+  },
+  "actionReadiness": {"contract": "Named transform groups with stable rest pivots. Bind-pose draft for downstream skinning."},
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "featureReviewPolicy": {"enabled": true, "maxCriticalFeaturesPerPass": 5, "maxImportantFeaturesPerPass": 3}
+    }
+  },
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Set orthographic proportions and bind-pose footprint.",
+      "componentRefs": ["body", "head", "legs", "arms"],
+      "acceptance": ["Set orthographic proportions and bind-pose footprint."]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Fit appendage roots, joints and shells to the body.",
+      "componentRefs": ["body", "head", "legs", "arms", "mantle", "armor", "tabard", "primal"],
+      "acceptance": ["Fit appendage roots, joints and shells to the body."]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Block PBR finishes and silhouette-defining color regions.",
+      "componentRefs": ["body", "head", "legs", "arms", "mantle", "armor", "tabard", "primal"],
+      "acceptance": ["Block PBR finishes and silhouette-defining color regions."]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Check dark and light values under soft neutral light.",
+      "componentRefs": ["body", "head", "legs", "arms", "mantle", "armor", "tabard", "primal"],
+      "acceptance": ["Check dark and light values under soft neutral light."]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Preserve independent anatomical groups when merging by finish.",
+      "componentRefs": ["body", "head", "legs", "arms", "mantle", "armor", "tabard", "primal"],
+      "acceptance": ["Preserve independent anatomical groups when merging by finish."]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Verify the merged export against its triangle budget.",
+      "componentRefs": ["body", "head", "legs", "arms", "mantle", "armor", "tabard", "primal"],
+      "acceptance": ["Verify the merged export against its triangle budget."]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": ["blockout", "structural-pass", "material-pass", "lighting-pass", "interaction-pass", "optimization-pass"],
+    "currentPass": "blockout",
+    "completedPasses": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "stylized-real-time",
+    "materialPass": {
+      "albedo": "broad palette bands and shape-directed vertex tones",
+      "reflectance": "opaque glTF PBR with per-finish roughness and metalness",
+      "source": "front, profile and rear painted panels. Occluded colors inferred from adjacent panels."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "anatomy-proportion",
+      "name": "T-pose proportions",
+      "tier": "critical",
+      "passIds": ["blockout"],
+      "componentRefs": ["body", "head", "legs", "arms"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "face-landmark-placement",
+      "name": "Low broad muzzle",
+      "tier": "critical",
+      "passIds": ["structural-pass"],
+      "componentRefs": ["head"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "pose-silhouette",
+      "name": "Swept multi-row chestnut quills with cream tips",
+      "tier": "critical",
+      "passIds": ["blockout", "structural-pass"],
+      "componentRefs": ["legs", "arms", "mantle"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    },
+    {
+      "id": "outfit-and-palette",
+      "name": "armor, tabard, primal",
+      "tier": "critical",
+      "passIds": ["material-pass"],
+      "componentRefs": ["mantle", "armor", "tabard", "primal"],
+      "evidenceRefs": ["front", "profile", "rear"],
+      "minimumScore": 0.72,
+      "mustPass": true
+    }
+  ],
+  "viewEvidence": [
+    {
+      "id": "front",
+      "view": "front",
+      "imageRegion": {"x": 0.0, "y": 0, "width": 0.3756906077348066, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Swept multi-row chestnut quills with cream tips"],
+      "confidence": 0.85
+    },
+    {
+      "id": "profile",
+      "view": "profile",
+      "imageRegion": {"x": 0.3756906077348066, "y": 0, "width": 0.24861878453038674, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Swept multi-row chestnut quills with cream tips"],
+      "confidence": 0.85
+    },
+    {
+      "id": "rear",
+      "view": "rear",
+      "imageRegion": {"x": 0.6243093922651933, "y": 0, "width": 0.3756906077348066, "height": 1, "units": "normalized"},
+      "observations": ["T-pose", "Swept multi-row chestnut quills with cream tips"],
+      "confidence": 0.85
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "mantle-repeat",
+      "name": "Rear quills use four offset rows. Cream increases towards each tip.",
+      "componentRefs": ["mantle"],
+      "distribution": "Rear quills use four offset rows. Cream increases towards each tip.",
+      "evidenceRefs": ["front", "profile", "rear"]
+    }
+  ],
+  "lightingFromPhoto": [
+    "Large neutral area key above and forward.",
+    "Soft opposing fill with even exposure.",
+    "Soft rear edge light, neutral tone mapping and an orthographic ground-contact check. Inspect the foot contact shadow."
+  ]
+}

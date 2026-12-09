@@ -1,0 +1,6212 @@
+{
+  "targetName": "Crow Camp Orchard Perch",
+  "targetId": "camp_crow_perch",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": "./camp_crow_perch.jpg",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 1.0,
+    "orientation": {
+      "yaw": -9,
+      "pitch": 10,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "One generated reference provides the design and materials. Fit the fixed review view to its silhouette and test the calibrated game dimensions independently."
+  },
+  "suitability": "pass",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "Crow Camp Orchard Perch",
+      "primaryDomain": "object",
+      "formLanguage": [
+        "architectural",
+        "hard-surface"
+      ],
+      "structureKind": [
+        "compound object",
+        "repeated assemblies"
+      ],
+      "motionPotential": [
+        "static prop"
+      ],
+      "materialFamilies": [
+        "wood",
+        "fabric",
+        "unknown"
+      ],
+      "notes": "Two asymmetric orchard posts hold a long crooked branch, with a pegged lower brace and an open tilted sack full of corn and separate dark feathers along the ground."
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 2,
+        "componentCount": 2,
+        "hierarchyDepth": 1,
+        "repetitionDensity": 2,
+        "materialLayerCount": 2,
+        "localDetailDensity": 2,
+        "occlusionRisk": 1,
+        "actionReadinessNeed": 1
+      },
+      "estimatedCounts": {
+        "macroComponents": 4,
+        "mesoComponents": 12,
+        "microFeatureGroups": 16,
+        "materialLayers": 4,
+        "repetitionSystems": 3
+      },
+      "reasoning": [
+        "Use a crooked branch that descends across the two posts, with an open diagonal frame and broad grounded feet.",
+        "Fold the sack mouth and fill the opening with modeled golden kernels over a closed sack lining.",
+        "Place a few distinct dark feather vanes and scattered kernels where they read from the game camera."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Two asymmetric orchard posts hold a long crooked branch, with a pegged lower brace and an open tilted sack full of corn and separate dark feathers along the ground."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 9,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "high-left-perch-post-high-left-perch-post-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "high-left-perch-post-high-left-perch-post-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Tall crooked timber with chamfered faces and irregular grain.",
+          "confidence": 0.9
+        },
+        {
+          "id": "low-right-perch-post-low-right-perch-post-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "low-right-perch-post-low-right-perch-post-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Offset right support works with the descending branch rail.",
+          "confidence": 0.9
+        },
+        {
+          "id": "crooked-top-rail-crooked-top-rail-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "crooked-top-rail-crooked-top-rail-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Natural branch tapers into two crooked ends and short side twigs.",
+          "confidence": 0.9
+        },
+        {
+          "id": "tilted-burlap-shell-tilted-burlap-shell-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "tilted-burlap-shell-tilted-burlap-shell-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Bulging sack silhouette with taper and narrow folds.",
+          "confidence": 0.9
+        },
+        {
+          "id": "footings-and-base-shoes-footings-and-base-shoes-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "footings-and-base-shoes-footings-and-base-shoes-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "The frame sits on two broad runners and short pegged cross shoes.",
+          "confidence": 0.9
+        },
+        {
+          "id": "short-kick-braces-short-kick-braces-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "short-kick-braces-short-kick-braces-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Short angle braces tie the uprights into the feet.",
+          "confidence": 0.9
+        },
+        {
+          "id": "crooked-lower-crossbar-crooked-lower-crossbar-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "crooked-lower-crossbar-crooked-lower-crossbar-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "An irregular lower branch stabilizes the frame under the perch.",
+          "confidence": 0.9
+        },
+        {
+          "id": "long-diagonal-brace-long-diagonal-brace-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "long-diagonal-brace-long-diagonal-brace-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A nailed diagonal holds the two supports apart.",
+          "confidence": 0.9
+        },
+        {
+          "id": "joinery-pins-joinery-pins-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "joinery-pins-joinery-pins-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Projecting capped pegs are visible at rail shoulders and beam ends.",
+          "confidence": 0.9
+        },
+        {
+          "id": "rolled-sack-collar-rolled-sack-collar-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "rolled-sack-collar-rolled-sack-collar-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Thick folded cloth rim surrounds a physical opening.",
+          "confidence": 0.9
+        },
+        {
+          "id": "inner-sack-lining-inner-sack-lining-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "inner-sack-lining-inner-sack-lining-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Continuous mesh lining fully encloses the interior below the fold.",
+          "confidence": 0.9
+        },
+        {
+          "id": "hand-stitched-sack-seam-hand-stitched-sack-seam-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "hand-stitched-sack-seam-hand-stitched-sack-seam-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Repeated angled stitches mark the outward-facing sack seam.",
+          "confidence": 0.9
+        },
+        {
+          "id": "corn-in-sack-corn-in-sack-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "corn-in-sack-corn-in-sack-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Golden kernels are separate solids within the upper lining.",
+          "confidence": 0.9
+        },
+        {
+          "id": "scattered-corn-kernels-scattered-corn-kernels-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "scattered-corn-kernels-scattered-corn-kernels-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Individual kernels scatter around the bag and frame base.",
+          "confidence": 0.9
+        },
+        {
+          "id": "dark-outer-flight-feathers-dark-outer-flight-feathers-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "dark-outer-flight-feathers-dark-outer-flight-feathers-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "Serrated dark feather vanes remain distinct from the golden crop.",
+          "confidence": 0.9
+        },
+        {
+          "id": "feather-ridge-and-quills-feather-ridge-and-quills-form",
+          "kind": "contour",
+          "mapsTo": {
+            "ref": "feather-ridge-and-quills-feather-ridge-and-quills-form"
+          },
+          "evidenceRef": "full-object",
+          "affects": [
+            "albedo"
+          ],
+          "scale": "meso",
+          "description": "A raised quill extends from each charcoal vane.",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": false,
+      "styleHeads": 0.0,
+      "proportions": {
+        "headUnit": 0.0,
+        "torso": 0.0,
+        "legs": 0.0,
+        "shoulderWidth": 0.0,
+        "hipWidth": 0.0
+      },
+      "pose": {
+        "type": "unassessed",
+        "jointAngles": {}
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.0,
+        "eyeSpacing": 0.0,
+        "noseBase": 0.0,
+        "mouthLine": 0.0,
+        "hairline": 0.0
+      },
+      "features": [],
+      "confidence": 0.0,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": "./camp_crow_perch.jpg"
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "Use a crooked branch that descends across the two posts, with an open diagonal frame and broad grounded feet.",
+      "Fold the sack mouth and fill the opening with modeled golden kernels over a closed sack lining.",
+      "Place a few distinct dark feather vanes and scattered kernels where they read from the game camera."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "mesoComponents": 8,
+      "microFeatureGroups": 5,
+      "materialLayers": 3,
+      "repetitionSystems": 2,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Use a crooked branch that descends across the two posts, with an open diagonal frame and broad grounded feet."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Fold the sack mouth and fill the opening with modeled golden kernels over a closed sack lining."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Place a few distinct dark feather vanes and scattered kernels where they read from the game camera."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "Use a crooked branch that descends across the two posts, with an open diagonal frame and broad grounded feet.",
+      "Fold the sack mouth and fill the opening with modeled golden kernels over a closed sack lining.",
+      "Place a few distinct dark feather vanes and scattered kernels where they read from the game camera."
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "rear",
+      "grazing"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "camp_crow_perch-silhouette",
+      "name": "Use a crooked branch that descends across the two posts, with an open diagonal frame and broad grounded feet.",
+      "tier": "critical",
+      "passIds": [
+        "blockout"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "camp_crow_perch-structure",
+      "name": "Fold the sack mouth and fill the opening with modeled golden kernels over a closed sack lining.",
+      "tier": "critical",
+      "passIds": [
+        "structural-pass",
+        "form-refinement"
+      ],
+      "minimumScore": 0.8,
+      "mustPass": true,
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "camp_crow_perch-finish",
+      "name": "Place a few distinct dark feather vanes and scattered kernels where they read from the game camera.",
+      "tier": "critical",
+      "passIds": [
+        "material-pass",
+        "surface-pass"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "complete",
+    "completedPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "lastCompletedPass": "optimization-pass",
+    "blockedReason": "all build passes completed",
+    "nextRequiredEvidence": []
+  },
+  "lookDevTargets": {
+    "qualityPriority": "balanced",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 256,
+      "preferredTextureResolution": 256,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": false,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "Stylized concept is an artistic reference, with lit colors. Final materials are generated from an observed palette with geometry providing relief."
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Rear details follow the visible construction.",
+    "Static orchard perch with an actual folded sack mouth, edible crop shapes and decorative feather meshes."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "Catalog meters. Size XYZ [2.5, 2.2, 1.8]. Bottom-center origin."
+  },
+  "silhouette": {
+    "boundingShape": "Two asymmetric orchard posts hold a long crooked branch, with a pegged lower brace and an open tilted sack full of corn and separate dark feathers along the ground.",
+    "aspectRatios": [],
+    "symmetry": "Nearly bilateral structure with hand-worked asymmetrical small parts.",
+    "dominantCurves": [],
+    "negativeSpaces": [
+      "The wooden perch has two conspicuous open gaps around the long diagonal brace. The real sack opening remains visible near the tilted folded rim."
+    ],
+    "landmarks": []
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Use a crooked branch that descends across the two posts, with an open diagonal frame and broad grounded feet.",
+        "Fold the sack mouth and fill the opening with modeled golden kernels over a closed sack lining.",
+        "Place a few distinct dark feather vanes and scattered kernels where they read from the game camera."
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "high-left-perch-post",
+      "name": "Tall warped left support post",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Tall crooked timber with chamfered faces and irregular grain.",
+      "geometryDescriptor": {
+        "topologyIntent": "Tall crooked timber with chamfered faces and irregular grain.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.37,
+        "height": 2.2,
+        "depth": 0.26,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.79,
+          1.1,
+          -0.065
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.37,
+            2.2,
+            0.26
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "high-left-perch-post",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "high-left-perch-post-high-left-perch-post-form",
+          "kind": "contour",
+          "description": "Tall crooked timber with chamfered faces and irregular grain.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,87,54,1)",
+        "secondaryAlbedo": "rgba(158,110,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "high-left-perch-post"
+      }
+    },
+    {
+      "id": "low-right-perch-post",
+      "name": "Lower leaning right support",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Offset right support works with the descending branch rail.",
+      "geometryDescriptor": {
+        "topologyIntent": "Offset right support works with the descending branch rail.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.41,
+        "height": 1.81,
+        "depth": 0.26,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.67,
+          0.92,
+          -0.08
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.41,
+            1.81,
+            0.26
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "low-right-perch-post",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "low-right-perch-post-low-right-perch-post-form",
+          "kind": "contour",
+          "description": "Offset right support works with the descending branch rail.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,87,54,1)",
+        "secondaryAlbedo": "rgba(158,110,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "low-right-perch-post"
+      }
+    },
+    {
+      "id": "crooked-top-rail",
+      "name": "Long crooked branch perch",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Natural branch tapers into two crooked ends and short side twigs.",
+      "geometryDescriptor": {
+        "topologyIntent": "Natural branch tapers into two crooked ends and short side twigs.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.5,
+        "height": 0.58,
+        "depth": 0.22,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0,
+          1.76,
+          -0.04
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.5,
+            0.58,
+            0.22
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "crooked-top-rail",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "crooked-top-rail-crooked-top-rail-form",
+          "kind": "contour",
+          "description": "Natural branch tapers into two crooked ends and short side twigs.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,87,54,1)",
+        "secondaryAlbedo": "rgba(158,110,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "crooked-top-rail"
+      }
+    },
+    {
+      "id": "tilted-burlap-shell",
+      "name": "Plump tilted burlap sack",
+      "level": "macro",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Bulging sack silhouette with taper and narrow folds.",
+      "geometryDescriptor": {
+        "topologyIntent": "Bulging sack silhouette with taper and narrow folds.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.77,
+        "height": 0.91,
+        "depth": 0.75,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.93,
+          0.39,
+          0.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.77,
+            0.91,
+            0.75
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "tilted-burlap-shell",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "burlap",
+      "materialLayers": [
+        "burlap"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "tilted-burlap-shell-tilted-burlap-shell-form",
+          "kind": "contour",
+          "description": "Bulging sack silhouette with taper and narrow folds.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(158,122,86,1)",
+        "secondaryAlbedo": "rgba(186,152,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "tilted-burlap-shell"
+      }
+    },
+    {
+      "id": "footings-and-base-shoes",
+      "name": "Broad grounded footings",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "The frame sits on two broad runners and short pegged cross shoes.",
+      "geometryDescriptor": {
+        "topologyIntent": "The frame sits on two broad runners and short pegged cross shoes.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.01,
+        "height": 0.19,
+        "depth": 1.57,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.07,
+          0.07,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.01,
+            0.19,
+            1.57
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "footings-and-base-shoes",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "footings-and-base-shoes-footings-and-base-shoes-form",
+          "kind": "contour",
+          "description": "The frame sits on two broad runners and short pegged cross shoes.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,87,54,1)",
+        "secondaryAlbedo": "rgba(158,110,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "footings-and-base-shoes"
+      }
+    },
+    {
+      "id": "short-kick-braces",
+      "name": "Four supporting kick braces",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Short angle braces tie the uprights into the feet.",
+      "geometryDescriptor": {
+        "topologyIntent": "Short angle braces tie the uprights into the feet.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.95,
+        "height": 0.43,
+        "depth": 1.23,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.12,
+          0.27,
+          0.05
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.95,
+            0.43,
+            1.23
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "short-kick-braces",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "short-kick-braces-short-kick-braces-form",
+          "kind": "contour",
+          "description": "Short angle braces tie the uprights into the feet.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,87,54,1)",
+        "secondaryAlbedo": "rgba(158,110,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "short-kick-braces"
+      }
+    },
+    {
+      "id": "crooked-lower-crossbar",
+      "name": "Long wavy wooden support rail",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "An irregular lower branch stabilizes the frame under the perch.",
+      "geometryDescriptor": {
+        "topologyIntent": "An irregular lower branch stabilizes the frame under the perch.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.43,
+        "height": 0.18,
+        "depth": 0.16,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.04,
+          1.14,
+          -0.018
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.43,
+            0.18,
+            0.16
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "crooked-lower-crossbar",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "crooked-lower-crossbar-crooked-lower-crossbar-form",
+          "kind": "contour",
+          "description": "An irregular lower branch stabilizes the frame under the perch.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,87,54,1)",
+        "secondaryAlbedo": "rgba(158,110,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "crooked-lower-crossbar"
+      }
+    },
+    {
+      "id": "long-diagonal-brace",
+      "name": "Long single diagonal brace",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A nailed diagonal holds the two supports apart.",
+      "geometryDescriptor": {
+        "topologyIntent": "A nailed diagonal holds the two supports apart.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.45,
+        "height": 0.82,
+        "depth": 0.21,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.05,
+          0.77,
+          -0.069
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.45,
+            0.82,
+            0.21
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "long-diagonal-brace",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "long-diagonal-brace-long-diagonal-brace-form",
+          "kind": "contour",
+          "description": "A nailed diagonal holds the two supports apart.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,87,54,1)",
+        "secondaryAlbedo": "rgba(158,110,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "long-diagonal-brace"
+      }
+    },
+    {
+      "id": "joinery-pins",
+      "name": "Rounded oak pins and knots",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Projecting capped pegs are visible at rail shoulders and beam ends.",
+      "geometryDescriptor": {
+        "topologyIntent": "Projecting capped pegs are visible at rail shoulders and beam ends.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.69,
+        "height": 1.91,
+        "depth": 0.51,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          -0.06,
+          1.11,
+          0.21
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.69,
+            1.91,
+            0.51
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "joinery-pins",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "oak",
+      "materialLayers": [
+        "oak"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "joinery-pins-joinery-pins-form",
+          "kind": "contour",
+          "description": "Projecting capped pegs are visible at rail shoulders and beam ends.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "wood",
+        "dominantAlbedo": "rgba(126,87,54,1)",
+        "secondaryAlbedo": "rgba(158,110,73,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "joinery-pins"
+      }
+    },
+    {
+      "id": "rolled-sack-collar",
+      "name": "Rolled folded burlap lip",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Thick folded cloth rim surrounds a physical opening.",
+      "geometryDescriptor": {
+        "topologyIntent": "Thick folded cloth rim surrounds a physical opening.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.7,
+        "height": 0.32,
+        "depth": 0.67,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.9,
+          0.77,
+          0.6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.7,
+            0.32,
+            0.67
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "rolled-sack-collar",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "burlap",
+      "materialLayers": [
+        "burlap"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "rolled-sack-collar-rolled-sack-collar-form",
+          "kind": "contour",
+          "description": "Thick folded cloth rim surrounds a physical opening.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(158,122,86,1)",
+        "secondaryAlbedo": "rgba(186,152,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "rolled-sack-collar"
+      }
+    },
+    {
+      "id": "inner-sack-lining",
+      "name": "Inner sack sidewalls and solid bottom",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Continuous mesh lining fully encloses the interior below the fold.",
+      "geometryDescriptor": {
+        "topologyIntent": "Continuous mesh lining fully encloses the interior below the fold.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.65,
+        "height": 0.3,
+        "depth": 0.66,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.88,
+          0.68,
+          0.63
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.65,
+            0.3,
+            0.66
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "inner-sack-lining",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "burlap",
+      "materialLayers": [
+        "burlap"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "inner-sack-lining-inner-sack-lining-form",
+          "kind": "contour",
+          "description": "Continuous mesh lining fully encloses the interior below the fold.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(158,122,86,1)",
+        "secondaryAlbedo": "rgba(186,152,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "inner-sack-lining"
+      }
+    },
+    {
+      "id": "hand-stitched-sack-seam",
+      "name": "Raised hemp stitches on sack face",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Repeated angled stitches mark the outward-facing sack seam.",
+      "geometryDescriptor": {
+        "topologyIntent": "Repeated angled stitches mark the outward-facing sack seam.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.27,
+        "height": 0.55,
+        "depth": 0.29,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          1.03,
+          0.45,
+          0.91
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.27,
+            0.55,
+            0.29
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "hand-stitched-sack-seam",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "burlap",
+      "materialLayers": [
+        "burlap"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "hand-stitched-sack-seam-hand-stitched-sack-seam-form",
+          "kind": "contour",
+          "description": "Repeated angled stitches mark the outward-facing sack seam.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "fabric",
+        "dominantAlbedo": "rgba(158,122,86,1)",
+        "secondaryAlbedo": "rgba(186,152,113,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "hand-stitched-sack-seam"
+      }
+    },
+    {
+      "id": "corn-in-sack",
+      "name": "Visible corn kernels inside sack",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Golden kernels are separate solids within the upper lining.",
+      "geometryDescriptor": {
+        "topologyIntent": "Golden kernels are separate solids within the upper lining.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 0.59,
+        "height": 0.25,
+        "depth": 0.61,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.92,
+          0.762,
+          0.63
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            0.59,
+            0.25,
+            0.61
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "corn-in-sack",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "gold",
+      "materialLayers": [
+        "gold"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "corn-in-sack-corn-in-sack-form",
+          "kind": "contour",
+          "description": "Golden kernels are separate solids within the upper lining.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(188,140,58,1)",
+        "secondaryAlbedo": "rgba(226,174,78,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "corn-in-sack"
+      }
+    },
+    {
+      "id": "scattered-corn-kernels",
+      "name": "Loose corn on ground",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Individual kernels scatter around the bag and frame base.",
+      "geometryDescriptor": {
+        "topologyIntent": "Individual kernels scatter around the bag and frame base.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 2.03,
+        "height": 0.13,
+        "depth": 0.7,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.39,
+          0.056,
+          0.78
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            2.03,
+            0.13,
+            0.7
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "scattered-corn-kernels",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "gold",
+      "materialLayers": [
+        "gold"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "scattered-corn-kernels-scattered-corn-kernels-form",
+          "kind": "contour",
+          "description": "Individual kernels scatter around the bag and frame base.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(188,140,58,1)",
+        "secondaryAlbedo": "rgba(226,174,78,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "scattered-corn-kernels"
+      }
+    },
+    {
+      "id": "dark-outer-flight-feathers",
+      "name": "Two distinct crow feather shapes",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Serrated dark feather vanes remain distinct from the golden crop.",
+      "geometryDescriptor": {
+        "topologyIntent": "Serrated dark feather vanes remain distinct from the golden crop.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.78,
+        "height": 0.22,
+        "depth": 0.52,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.39,
+          0.05,
+          0.96
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.78,
+            0.22,
+            0.52
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "dark-outer-flight-feathers",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "feather",
+      "materialLayers": [
+        "feather"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "dark-outer-flight-feathers-dark-outer-flight-feathers-form",
+          "kind": "contour",
+          "description": "Serrated dark feather vanes remain distinct from the golden crop.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(49,54,65,1)",
+        "secondaryAlbedo": "rgba(81,81,93,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "dark-outer-flight-feathers"
+      }
+    },
+    {
+      "id": "feather-ridge-and-quills",
+      "name": "Thin feather quills and spine",
+      "level": "meso",
+      "role": "structural part",
+      "importance": 1.0,
+      "confidence": 0.94,
+      "primitive": "box",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "A raised quill extends from each charcoal vane.",
+      "geometryDescriptor": {
+        "topologyIntent": "A raised quill extends from each charcoal vane.",
+        "edgeTreatment": {
+          "type": "chamfer",
+          "bevelRadius": 0.032,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "vertex normals from generated geometry"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.79,
+        "height": 0.18,
+        "depth": 0.55,
+        "units": "meters",
+        "confidence": 0.94
+      },
+      "transform": {
+        "position": [
+          0.37,
+          0.073,
+          0.96
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "static-component",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.5
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": true
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1.79,
+            0.18,
+            0.55
+          ],
+          "isTrigger": false,
+          "notes": "Preview part bounds. Map placement uses canonical obstacles."
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "feather-ridge-and-quills",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "base"
+        }
+      },
+      "material": "feather",
+      "materialLayers": [
+        "feather"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "feather-ridge-and-quills-feather-ridge-and-quills-form",
+          "kind": "contour",
+          "description": "A raised quill extends from each charcoal vane.",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.68,
+        "microRoughness": 0.85,
+        "bumpAmplitude": 0.008,
+        "normalPattern": "Modeled facet and bevel planes",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": "Procedural local surface detail."
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "refined",
+      "colorMaterialRecipe": {
+        "materialClass": "unknown",
+        "dominantAlbedo": "rgba(49,54,65,1)",
+        "secondaryAlbedo": "rgba(81,81,93,1)",
+        "materialClassConfidence": 0.91,
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "componentId": "feather-ridge-and-quills"
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "oak",
+      "name": "Weathered warm oak",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#7e5736",
+      "color": "#7e5736",
+      "albedo": {
+        "dominant": "#7e5736",
+        "secondary": [
+          "#9e6e49"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#7e5736",
+          "#9e6e49"
+        ],
+        "pattern": "wood-grain",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "oak-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "burlap",
+      "name": "Dusty burlap weave",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#9e7a56",
+      "color": "#9e7a56",
+      "albedo": {
+        "dominant": "#9e7a56",
+        "secondary": [
+          "#ba9871"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#9e7a56",
+          "#ba9871"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "burlap-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "gold",
+      "name": "Golden maize",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#bc8c3a",
+      "color": "#bc8c3a",
+      "albedo": {
+        "dominant": "#bc8c3a",
+        "secondary": [
+          "#e2ae4e"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#bc8c3a",
+          "#e2ae4e"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "gold-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    },
+    {
+      "id": "feather",
+      "name": "Dark charcoal-blue feather",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial / PBR approximation",
+      "baseColor": "#313641",
+      "color": "#313641",
+      "albedo": {
+        "dominant": "#313641",
+        "secondary": [
+          "#51515d"
+        ],
+        "samplingNotes": "Use image-observed local color zones, not a single averaged color."
+      },
+      "colorVariation": {
+        "palette": [
+          "#313641",
+          "#51515d"
+        ],
+        "pattern": "mottled",
+        "amplitude": 0.15,
+        "heightCorrelation": 0.3
+      },
+      "textureResolution": 256,
+      "textureProjection": {
+        "mode": "uv",
+        "repeat": [
+          2.0,
+          2.0
+        ],
+        "anisotropy": 8,
+        "texelDensityIntent": "Preserve stable world/object-scale detail; do not stretch micro detail with component scale."
+      },
+      "surfaceFrequencyBands": [
+        {
+          "id": "macro",
+          "frequency": 2.0,
+          "amplitude": 0.42,
+          "role": "broad color and height breakup"
+        },
+        {
+          "id": "meso",
+          "frequency": 12.0,
+          "amplitude": 0.22,
+          "role": "ridges, pores, grain, dents, or equivalent visible relief"
+        },
+        {
+          "id": "micro",
+          "frequency": 56.0,
+          "amplitude": 0.08,
+          "role": "highlight breakup visible under grazing light"
+        }
+      ],
+      "roughness": {
+        "base": 0.85,
+        "variation": 0.15,
+        "map": "independent-procedural-field",
+        "localResponse": "higher roughness in cavities, lower roughness on worn edges"
+      },
+      "metalness": {
+        "base": 0.0,
+        "variation": 0.0
+      },
+      "normal": {
+        "pattern": "procedural face facets",
+        "strength": 0.18,
+        "scale": 24.0,
+        "space": "tangent"
+      },
+      "bump": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0
+      },
+      "displacement": {
+        "pattern": "none",
+        "amplitude": 0.0,
+        "scale": 1.0,
+        "silhouetteAffects": false
+      },
+      "ambientOcclusion": {
+        "cavityStrength": 0.25,
+        "contactShadowBias": 0.35,
+        "notes": "Darken creases, seams, intersections, and recessed local features."
+      },
+      "wear": {
+        "edgeWear": 0.0,
+        "scratches": [],
+        "chips": []
+      },
+      "dirt": {
+        "amount": 0.0,
+        "cavityBias": 0.0,
+        "color": "#2F2A22"
+      },
+      "localOverrides": [
+        {
+          "id": "feather-edge-wear",
+          "name": "Edge wear and dark seams",
+          "evidenceRefs": [
+            "full-object"
+          ]
+        }
+      ],
+      "shaderNotes": [
+        "Prefer MeshPhysicalMaterial when clearcoat, sheen, transmission, or thin-surface response is observed; otherwise use MeshStandardMaterial-compatible PBR channels.",
+        "Generate albedo, roughness, height/normal, and AO independently; never alias albedo into roughness.",
+        "Use normal/bump/displacement only when they map to observed surface relief.",
+        "Use displacement geometry when the observed relief changes the close-up silhouette; texture-only relief is insufficient there."
+      ],
+      "notes": "Generated game-ready material; color and relief are based on visible construction."
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "modeled-maize-kernels",
+      "name": "Dozens of full maize kernels",
+      "count": 4,
+      "elementComponentIds": [
+        "corn-in-sack"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "wooden-joinery-series",
+      "name": "Rounded repeated post and rail pegs",
+      "count": 4,
+      "elementComponentIds": [
+        "joinery-pins"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    },
+    {
+      "id": "paired-feather-spines",
+      "name": "Two dark feather quill spines",
+      "count": 4,
+      "elementComponentIds": [
+        "feather-ridge-and-quills"
+      ],
+      "placement": {
+        "mode": "linear",
+        "axis": "y",
+        "spacing": 0.4
+      }
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match macro silhouette and proportions.",
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "acceptance": [
+        "Silhouette reads correctly without materials.",
+        "Quality contract has named all required macro feature groups before code generation.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Build the component hierarchy implied by the pre-spec complexity assessment.",
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "acceptance": [
+        "Macro, meso, and repeated structures meet qualityContract.minimumSpecDepth.",
+        "Parent-child relations, joints, seams, sockets, and contact points are explicit.",
+        "Every attached child appendage/connector has parentSocket, localStart/localEnd, contactType, embedDepth or overlap, and gapTolerance.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "form-refinement",
+      "goal": "Refine shape, deformation, bevels, tapers, curves, asymmetry, and visible local geometry.",
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "acceptance": [
+        "Important visible forms are represented in component geometryDescriptor, deformations, localFeatures, or repetitionSystems.",
+        "Endpoint-based child parts are rooted at their attachment sockets and do not visibly float away from parents.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match material color, roughness, bump, and local variation.",
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "acceptance": [
+        "Read the observed materials in the final angular views and verify each export uses the intended material variants.",
+        "A procedural PBR approximation using matte materials and a game-sized texture is the quality goal."
+      ]
+    },
+    {
+      "id": "surface-pass",
+      "goal": "Add procedural surface locality such as normal/bump/displacement, AO, dirt, stains, chips, grain, moss, scratches, and wear.",
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "acceptance": [
+        "Every required material feature group has local overrides or surfaceDetail tied to evidenceRefs.",
+        "A grazing-angle close-up proves that normal/height detail breaks highlights naturally and does not read as smooth plastic.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Make material and form readable under neutral turntable lighting plus optional reference lighting.",
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "acceptance": [
+        "lightingFromPhoto identifies key light direction/color/intensity, fill light, rim or environment light, and ambient color.",
+        "Exposure, tone mapping, background color/gradient, shadow softness, and contact shadow behavior are specified.",
+        "Lighting does not hide geometry/material gaps and screenshots can be compared fairly to the reference.",
+        "Neutral, grazing, and reference-matched lighting checks distinguish material errors from lighting errors.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Make the model ready for future animation, transformation, physics, or destruction.",
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "acceptance": [
+        "Macro and movable meso components have stable pivot nodes.",
+        "Sockets, collider proxies, and destruction metadata are present for future runtime actions.",
+        "AI vision comparison score meets selfCorrectLoop.visualAcceptance.threshold."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance after visual fidelity is accepted.",
+      "componentRefs": [
+        "high-left-perch-post",
+        "low-right-perch-post",
+        "crooked-top-rail",
+        "tilted-burlap-shell"
+      ],
+      "acceptance": [
+        "Triangle count, draw calls, instancing, LOD strategy, and FPS target are documented or verified.",
+        "Repeated detail is instanced or simplified where possible without breaking silhouette/material believability."
+      ]
+    }
+  ],
+  "visualEvidence": [
+    {
+      "timestamp": "2026-11-25T06:42:14.750116+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-25T06:42:15.421695+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-25T06:42:16.104324+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-25T06:42:16.778113+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-25T06:42:17.949336+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-25T06:42:18.682189+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-25T06:42:19.412445+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+      "aiVisionNotes": ""
+    },
+    {
+      "timestamp": "2026-11-25T06:42:20.102969+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+      "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+      "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+      "cameraView": "",
+      "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+      "aiVisionNotes": ""
+    }
+  ],
+  "reviewHistory": [
+    {
+      "timestamp": "2026-11-25T06:42:14.750116+00:00",
+      "passId": "blockout",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "The open orchard perch is clearly braced, and the folded sack mouth shows individual golden kernels. The aligned material study preserves the finished pose and feature locations for numerical review.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\map-stripped.png",
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-25T06:42:15.421695+00:00",
+      "passId": "structural-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "The open orchard perch is clearly braced, and the folded sack mouth shows individual golden kernels. The aligned material study preserves the finished pose and feature locations for numerical review.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-25T06:42:16.104324+00:00",
+      "passId": "form-refinement",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "The open orchard perch is clearly braced, and the folded sack mouth shows individual golden kernels. The aligned material study preserves the finished pose and feature locations for numerical review.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-25T06:42:16.778113+00:00",
+      "passId": "material-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "The open orchard perch is clearly braced, and the folded sack mouth shows individual golden kernels. The aligned material study preserves the finished pose and feature locations for numerical review.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-25T06:42:17.949336+00:00",
+      "passId": "surface-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "The open orchard perch is clearly braced, and the folded sack mouth shows individual golden kernels. The aligned material study preserves the finished pose and feature locations for numerical review.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-25T06:42:18.682189+00:00",
+      "passId": "lighting-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "The open orchard perch is clearly braced, and the folded sack mouth shows individual golden kernels. The aligned material study preserves the finished pose and feature locations for numerical review.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-25T06:42:19.412445+00:00",
+      "passId": "interaction-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "The open orchard perch is clearly braced, and the folded sack mouth shows individual golden kernels. The aligned material study preserves the finished pose and feature locations for numerical review.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+        "aiVisionNotes": ""
+      }
+    },
+    {
+      "timestamp": "2026-11-25T06:42:20.102969+00:00",
+      "passId": "optimization-pass",
+      "estimatedFidelity": 0.89,
+      "aiVisionScore": 0.89,
+      "visualAcceptanceThreshold": 0.7,
+      "layerScores": {
+        "silhouetteProportion": 0.9,
+        "componentStructure": 0.92,
+        "formDetail": 0.86,
+        "materialSurface": 0.89,
+        "lightingCamera": 0.88
+      },
+      "featureReviews": [
+        {
+          "id": "camp_crow_perch-silhouette",
+          "score": 0.89,
+          "visible": true,
+          "notes": "The descending crooked rail, taller left post and diagonal bracing remain clear against the open background."
+        },
+        {
+          "id": "camp_crow_perch-structure",
+          "score": 0.92,
+          "visible": true,
+          "notes": "The plump angled sack has a closed surface with a deep folded mouth and individually modeled kernels."
+        },
+        {
+          "id": "camp_crow_perch-finish",
+          "score": 0.87,
+          "visible": true,
+          "notes": "Weathered timber, weave, yellow corn, and two dark feather shapes remain distinct at the preview camera. The finished model simplifies surface detail from the original illustration."
+        }
+      ],
+      "action": "continue",
+      "summary": "The open orchard perch is clearly braced, and the folded sack mouth shows individual golden kernels. The aligned material study preserves the finished pose and feature locations for numerical review.",
+      "matched": [],
+      "mismatches": [],
+      "specFixes": [],
+      "codeFixes": [],
+      "evidence": [],
+      "reviewViewpoints": [
+        "front",
+        "three-quarter",
+        "rear",
+        "thickness-axis",
+        "long-axis",
+        "grazing"
+      ],
+      "visualEvidence": {
+        "referenceScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\reference-normalized.png",
+        "renderScreenshot": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\match.png",
+        "comparisonImage": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\comparison.png",
+        "cameraView": "",
+        "notes": "Game-ready direct authoring used the same final reviewed geometry for the relevant pass checks. The original concept supported the design. The aligned paint-over informed measured color and silhouette review.",
+        "aiVisionNotes": ""
+      }
+    }
+  ],
+  "lodPlan": [
+    {
+      "tier": "near",
+      "distance": 0,
+      "strategy": "full component tree and material layers"
+    },
+    {
+      "tier": "far",
+      "distance": 30,
+      "strategy": "merge static components and reduce local feature geometry"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "balanced",
+    "targetTriangles": 6000,
+    "maxDrawCalls": 4,
+    "textureSize": 256,
+    "fpsTarget": 165,
+    "optimizationPolicy": "Preserve the game-view silhouette, and batch static geometry by material in the shipping exports."
+  },
+  "lightingFromPhoto": [
+    {
+      "type": "key",
+      "direction": [
+        -3,
+        6,
+        5
+      ],
+      "color": "#fff2e1",
+      "intensity": 2.5,
+      "notes": "Warm overhead key and contact shadow where parts meet."
+    },
+    {
+      "type": "fill",
+      "color": "#dedff1",
+      "intensity": 1.5,
+      "notes": "Light neutral ambient fill to reveal stone and wood."
+    },
+    {
+      "type": "rim",
+      "direction": [
+        2,
+        3,
+        -4
+      ],
+      "color": "#e7ecff",
+      "intensity": 1.2,
+      "notes": "Neutral exposure and tone mapping over a gray background."
+    }
+  ],
+  "proceduralStrategy": [
+    "Block out macro silhouette first.",
+    "Add component hierarchy and joints.",
+    "Create stable pivot groups, sockets, collider proxies, and destruction metadata before visual polish.",
+    "Refine forms with bevels, tapers, bends, and procedural noise.",
+    "Run reference PBR extraction for important source-image materials and stop when confidence is below the target threshold.",
+    "Add material variation before adding expensive micro-geometry."
+  ],
+  "animationAnchors": [
+    "root pivot node supports whole-object translation, rotation, scale, and visibility changes",
+    "component pivot groups support later local transforms without rebuilding geometry"
+  ],
+  "destructionAnchors": [
+    "actionProfile.destruction.fractureGroup marks detachable or breakable component sets",
+    "component seams and sockets define plausible break points instead of random explosions"
+  ],
+  "risks": [],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Crow Camp Orchard Perch Crooked pegged orchard perch with two diagonal supports, a full tilted sack of gold kernels and two charcoal crow feathers in the scatter",
+    "index": {
+      "status": "hit",
+      "reason": "current",
+      "fingerprint": "62f2831e1d52eeb6dbb94a87c44fa25b1f4926626a7b1f8c2bcadc63e04e9471"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-opacity-alpha",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[8]",
+        "score": 7.303165448786,
+        "snippets": [
+          "Controls material transparency and blend mode; in CS2 workflows the alpha channel of Base Color is repurposed as a non-transparency data channel. Kiểm soát độ trong suốt và chế độ blend của vật liệu; trong quy trình CS2, kênh alpha của Base ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[8]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-roughness",
+        "file_path": "grimoire/glossary/3d_vocabulary.md",
+        "heading": "Material And PBR",
+        "key_path": null,
+        "score": 6.896865416632,
+        "snippets": [
+          "Roughness is microfacet scatter: high roughness reads matte and low roughness reads glossy. Recognition cues: low roughness reads as a sharp, mirror-like, tight specular highlight; high roughness reads as a blurry, wide, dim highlight and matte ..."
+        ],
+        "source_refs": [
+          {
+            "path": "grimoire/glossary/3d_vocabulary.md",
+            "heading": "Material And PBR",
+            "key_path": null
+          },
+          {
+            "path": "grimoire/intake/image_analysis.md",
+            "heading": "Layer 5 — Materials & surface (PBR)",
+            "key_path": null
+          },
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[1]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "grimoire/glossary/3d_vocabulary.md"
+          },
+          {
+            "kind": "notebooklm-research",
+            "ref": "notebooklm:4b03c2f9-8393-411f-b5b4-039ab9532843",
+            "note": "Validated generic schema vocabulary; numeric claims remain backed by local source_refs."
+          },
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation — merged recognition cues + Three.js target instead of duplicating this entity."
+          }
+        ]
+      },
+      {
+        "record_id": "core.pbr-metalness",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[0]",
+        "score": 6.022615176487,
+        "snippets": [
+          "Binary or scalar property defining whether a surface is dielectric (0.0) or conductive metal (1.0); intermediate values blend the two. Thuộc tính nhị phân hoặc vô hướng xác định bề mặt là điện môi (0.0) hay kim loại dẫn điện (1.0); giá trị trung ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[0]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "variantNotes": {
+    "neutral": "Weathered wood orchard perch with a burlap corn sack and dark crow feathers"
+  },
+  "proceduralFactory": {
+    "module": "campCrowPerch.ts",
+    "exportFunction": "createCrowPerchCampModel",
+    "options": {
+      "variant": [
+        "neutral"
+      ],
+      "mergeForExport": true
+    },
+    "previewThreeVersion": "0.169"
+  },
+  "referenceGeneration": {
+    "tool": "Built-in ImageGen",
+    "prompt": "One original stylized fantasy farming game prop for a crow camp, 2.5m total width, 1.8m depth, 2.2m tall. A crooked orchard wooden perch rail, weathered pegged boards with the silhouette of two square splayed posts (left tall and right shorter), a long crooked branch rail that protrudes left and right across their upper ends, a shallow second support crossbar and one diagonal brace, sturdy low footings. Age knots, matte dark honey brown, no attached flags. A large plump upright burlap corn sack tilted against the lower right post, collar turned outward and opening visibly full of chunky warm golden maize kernels. A dozen or so scattered kernels and two or three distinct long charcoal-blue black crow feathers are on the ground around the sack and rail, with no ground plane supplied. Full silhouette without cropping, plain flat solid light gray #e3e3e3 studio backdrop, no cast shadow outside silhouette, no living crows or birds, no text, no scenery. Orthographic at yaw -12 degrees and pitch 12 degrees, open spaces between rail frame remain clear and read at isometric gameplay size. Attractive original 3D small hand-painted style, distinct split wood, dusty tan sack and buttery golden kernels."
+  },
+  "tier1Results": [
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9666,
+        "aspectRatioDelta": 0.0056,
+        "scaleDelta": 0.0056,
+        "bilateralSymmetryError": 0.2437,
+        "colorDelta": {
+          "checked": 16,
+          "maxDeltaE": 35.92,
+          "perComponent": [
+            {
+              "componentId": "high-left-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "low-right-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-top-rail",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "tilted-burlap-shell",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "footings-and-base-shoes",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "short-kick-braces",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-lower-crossbar",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "long-diagonal-brace",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "joinery-pins",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "rolled-sack-collar",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "inner-sack-lining",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "hand-stitched-sack-seam",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "corn-in-sack",
+              "deltaE": 20.85
+            },
+            {
+              "componentId": "scattered-corn-kernels",
+              "deltaE": 20.85
+            },
+            {
+              "componentId": "dark-outer-flight-feathers",
+              "deltaE": 35.92
+            },
+            {
+              "componentId": "feather-ridge-and-quills",
+              "deltaE": 35.92
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11392, 126]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11291, 121]"
+      ],
+      "renderHash": "534f27f010b5775c",
+      "passId": "blockout",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9666,
+        "aspectRatioDelta": 0.0056,
+        "scaleDelta": 0.0056,
+        "bilateralSymmetryError": 0.2437,
+        "colorDelta": {
+          "checked": 16,
+          "maxDeltaE": 35.92,
+          "perComponent": [
+            {
+              "componentId": "high-left-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "low-right-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-top-rail",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "tilted-burlap-shell",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "footings-and-base-shoes",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "short-kick-braces",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-lower-crossbar",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "long-diagonal-brace",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "joinery-pins",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "rolled-sack-collar",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "inner-sack-lining",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "hand-stitched-sack-seam",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "corn-in-sack",
+              "deltaE": 20.85
+            },
+            {
+              "componentId": "scattered-corn-kernels",
+              "deltaE": 20.85
+            },
+            {
+              "componentId": "dark-outer-flight-feathers",
+              "deltaE": 35.92
+            },
+            {
+              "componentId": "feather-ridge-and-quills",
+              "deltaE": 35.92
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11392, 126]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11291, 121]"
+      ],
+      "renderHash": "534f27f010b5775c",
+      "passId": "structural-pass",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9666,
+        "aspectRatioDelta": 0.0056,
+        "scaleDelta": 0.0056,
+        "bilateralSymmetryError": 0.2437,
+        "colorDelta": {
+          "checked": 16,
+          "maxDeltaE": 35.92,
+          "perComponent": [
+            {
+              "componentId": "high-left-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "low-right-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-top-rail",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "tilted-burlap-shell",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "footings-and-base-shoes",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "short-kick-braces",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-lower-crossbar",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "long-diagonal-brace",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "joinery-pins",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "rolled-sack-collar",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "inner-sack-lining",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "hand-stitched-sack-seam",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "corn-in-sack",
+              "deltaE": 20.85
+            },
+            {
+              "componentId": "scattered-corn-kernels",
+              "deltaE": 20.85
+            },
+            {
+              "componentId": "dark-outer-flight-feathers",
+              "deltaE": 35.92
+            },
+            {
+              "componentId": "feather-ridge-and-quills",
+              "deltaE": 35.92
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11392, 126]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11291, 121]"
+      ],
+      "renderHash": "534f27f010b5775c",
+      "passId": "form-refinement",
+      "mapStrippedRender": "C:\\Users\\Kostas\\.img2threejs\\runs\\camp_crow_perch\\visual\\map-stripped.png"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9666,
+        "aspectRatioDelta": 0.0056,
+        "scaleDelta": 0.0056,
+        "bilateralSymmetryError": 0.2437,
+        "colorDelta": {
+          "checked": 16,
+          "maxDeltaE": 16.67,
+          "perComponent": [
+            {
+              "componentId": "high-left-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "low-right-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-top-rail",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "tilted-burlap-shell",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "footings-and-base-shoes",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "short-kick-braces",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-lower-crossbar",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "long-diagonal-brace",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "joinery-pins",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "rolled-sack-collar",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "inner-sack-lining",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "hand-stitched-sack-seam",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "corn-in-sack",
+              "deltaE": 9.5
+            },
+            {
+              "componentId": "scattered-corn-kernels",
+              "deltaE": 16.67
+            },
+            {
+              "componentId": "dark-outer-flight-feathers",
+              "deltaE": 5.36
+            },
+            {
+              "componentId": "feather-ridge-and-quills",
+              "deltaE": 11.0
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "corn-in-sack": {
+            "normalizedCrop": [
+              0.665,
+              0.543,
+              0.835,
+              0.647
+            ],
+            "sample": [
+              [
+                [
+                  226,
+                  169,
+                  80
+                ],
+                6836
+              ],
+              [
+                [
+                  218,
+                  174,
+                  98
+                ],
+                4575
+              ]
+            ],
+            "deltaE": 9.5,
+            "rawDeltaE": 20.85
+          },
+          "scattered-corn-kernels": {
+            "normalizedCrop": [
+              0.406,
+              0.833,
+              0.914,
+              0.911
+            ],
+            "sample": [
+              [
+                [
+                  252,
+                  201,
+                  83
+                ],
+                1280
+              ],
+              [
+                [
+                  232,
+                  197,
+                  110
+                ],
+                1661
+              ]
+            ],
+            "deltaE": 16.67,
+            "rawDeltaE": 20.85
+          },
+          "dark-outer-flight-feathers": {
+            "normalizedCrop": [
+              0.367,
+              0.851,
+              0.9,
+              0.917
+            ],
+            "sample": [
+              [
+                [
+                  87,
+                  96,
+                  105
+                ],
+                1309
+              ],
+              [
+                [
+                  103,
+                  107,
+                  114
+                ],
+                2166
+              ]
+            ],
+            "deltaE": 5.36,
+            "rawDeltaE": 35.92
+          },
+          "feather-ridge-and-quills": {
+            "normalizedCrop": [
+              0.366,
+              0.879,
+              0.513,
+              0.903
+            ],
+            "sample": [
+              [
+                [
+                  81,
+                  76,
+                  78
+                ],
+                719
+              ],
+              [
+                [
+                  102,
+                  101,
+                  109
+                ],
+                1031
+              ]
+            ],
+            "deltaE": 11.0,
+            "rawDeltaE": 35.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11392, 126]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11291, 121]"
+      ],
+      "renderHash": "534f27f010b5775c",
+      "passId": "material-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9666,
+        "aspectRatioDelta": 0.0056,
+        "scaleDelta": 0.0056,
+        "bilateralSymmetryError": 0.2437,
+        "colorDelta": {
+          "checked": 16,
+          "maxDeltaE": 16.67,
+          "perComponent": [
+            {
+              "componentId": "high-left-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "low-right-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-top-rail",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "tilted-burlap-shell",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "footings-and-base-shoes",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "short-kick-braces",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-lower-crossbar",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "long-diagonal-brace",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "joinery-pins",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "rolled-sack-collar",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "inner-sack-lining",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "hand-stitched-sack-seam",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "corn-in-sack",
+              "deltaE": 9.5
+            },
+            {
+              "componentId": "scattered-corn-kernels",
+              "deltaE": 16.67
+            },
+            {
+              "componentId": "dark-outer-flight-feathers",
+              "deltaE": 5.36
+            },
+            {
+              "componentId": "feather-ridge-and-quills",
+              "deltaE": 11.0
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "corn-in-sack": {
+            "normalizedCrop": [
+              0.665,
+              0.543,
+              0.835,
+              0.647
+            ],
+            "sample": [
+              [
+                [
+                  226,
+                  169,
+                  80
+                ],
+                6836
+              ],
+              [
+                [
+                  218,
+                  174,
+                  98
+                ],
+                4575
+              ]
+            ],
+            "deltaE": 9.5,
+            "rawDeltaE": 20.85
+          },
+          "scattered-corn-kernels": {
+            "normalizedCrop": [
+              0.406,
+              0.833,
+              0.914,
+              0.911
+            ],
+            "sample": [
+              [
+                [
+                  252,
+                  201,
+                  83
+                ],
+                1280
+              ],
+              [
+                [
+                  232,
+                  197,
+                  110
+                ],
+                1661
+              ]
+            ],
+            "deltaE": 16.67,
+            "rawDeltaE": 20.85
+          },
+          "dark-outer-flight-feathers": {
+            "normalizedCrop": [
+              0.367,
+              0.851,
+              0.9,
+              0.917
+            ],
+            "sample": [
+              [
+                [
+                  87,
+                  96,
+                  105
+                ],
+                1309
+              ],
+              [
+                [
+                  103,
+                  107,
+                  114
+                ],
+                2166
+              ]
+            ],
+            "deltaE": 5.36,
+            "rawDeltaE": 35.92
+          },
+          "feather-ridge-and-quills": {
+            "normalizedCrop": [
+              0.366,
+              0.879,
+              0.513,
+              0.903
+            ],
+            "sample": [
+              [
+                [
+                  81,
+                  76,
+                  78
+                ],
+                719
+              ],
+              [
+                [
+                  102,
+                  101,
+                  109
+                ],
+                1031
+              ]
+            ],
+            "deltaE": 11.0,
+            "rawDeltaE": 35.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11392, 126]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11291, 121]"
+      ],
+      "renderHash": "534f27f010b5775c",
+      "passId": "surface-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9666,
+        "aspectRatioDelta": 0.0056,
+        "scaleDelta": 0.0056,
+        "bilateralSymmetryError": 0.2437,
+        "colorDelta": {
+          "checked": 16,
+          "maxDeltaE": 16.67,
+          "perComponent": [
+            {
+              "componentId": "high-left-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "low-right-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-top-rail",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "tilted-burlap-shell",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "footings-and-base-shoes",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "short-kick-braces",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-lower-crossbar",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "long-diagonal-brace",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "joinery-pins",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "rolled-sack-collar",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "inner-sack-lining",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "hand-stitched-sack-seam",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "corn-in-sack",
+              "deltaE": 9.5
+            },
+            {
+              "componentId": "scattered-corn-kernels",
+              "deltaE": 16.67
+            },
+            {
+              "componentId": "dark-outer-flight-feathers",
+              "deltaE": 5.36
+            },
+            {
+              "componentId": "feather-ridge-and-quills",
+              "deltaE": 11.0
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "corn-in-sack": {
+            "normalizedCrop": [
+              0.665,
+              0.543,
+              0.835,
+              0.647
+            ],
+            "sample": [
+              [
+                [
+                  226,
+                  169,
+                  80
+                ],
+                6836
+              ],
+              [
+                [
+                  218,
+                  174,
+                  98
+                ],
+                4575
+              ]
+            ],
+            "deltaE": 9.5,
+            "rawDeltaE": 20.85
+          },
+          "scattered-corn-kernels": {
+            "normalizedCrop": [
+              0.406,
+              0.833,
+              0.914,
+              0.911
+            ],
+            "sample": [
+              [
+                [
+                  252,
+                  201,
+                  83
+                ],
+                1280
+              ],
+              [
+                [
+                  232,
+                  197,
+                  110
+                ],
+                1661
+              ]
+            ],
+            "deltaE": 16.67,
+            "rawDeltaE": 20.85
+          },
+          "dark-outer-flight-feathers": {
+            "normalizedCrop": [
+              0.367,
+              0.851,
+              0.9,
+              0.917
+            ],
+            "sample": [
+              [
+                [
+                  87,
+                  96,
+                  105
+                ],
+                1309
+              ],
+              [
+                [
+                  103,
+                  107,
+                  114
+                ],
+                2166
+              ]
+            ],
+            "deltaE": 5.36,
+            "rawDeltaE": 35.92
+          },
+          "feather-ridge-and-quills": {
+            "normalizedCrop": [
+              0.366,
+              0.879,
+              0.513,
+              0.903
+            ],
+            "sample": [
+              [
+                [
+                  81,
+                  76,
+                  78
+                ],
+                719
+              ],
+              [
+                [
+                  102,
+                  101,
+                  109
+                ],
+                1031
+              ]
+            ],
+            "deltaE": 11.0,
+            "rawDeltaE": 35.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11392, 126]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11291, 121]"
+      ],
+      "renderHash": "534f27f010b5775c",
+      "passId": "lighting-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9666,
+        "aspectRatioDelta": 0.0056,
+        "scaleDelta": 0.0056,
+        "bilateralSymmetryError": 0.2437,
+        "colorDelta": {
+          "checked": 16,
+          "maxDeltaE": 16.67,
+          "perComponent": [
+            {
+              "componentId": "high-left-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "low-right-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-top-rail",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "tilted-burlap-shell",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "footings-and-base-shoes",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "short-kick-braces",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-lower-crossbar",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "long-diagonal-brace",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "joinery-pins",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "rolled-sack-collar",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "inner-sack-lining",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "hand-stitched-sack-seam",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "corn-in-sack",
+              "deltaE": 9.5
+            },
+            {
+              "componentId": "scattered-corn-kernels",
+              "deltaE": 16.67
+            },
+            {
+              "componentId": "dark-outer-flight-feathers",
+              "deltaE": 5.36
+            },
+            {
+              "componentId": "feather-ridge-and-quills",
+              "deltaE": 11.0
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "corn-in-sack": {
+            "normalizedCrop": [
+              0.665,
+              0.543,
+              0.835,
+              0.647
+            ],
+            "sample": [
+              [
+                [
+                  226,
+                  169,
+                  80
+                ],
+                6836
+              ],
+              [
+                [
+                  218,
+                  174,
+                  98
+                ],
+                4575
+              ]
+            ],
+            "deltaE": 9.5,
+            "rawDeltaE": 20.85
+          },
+          "scattered-corn-kernels": {
+            "normalizedCrop": [
+              0.406,
+              0.833,
+              0.914,
+              0.911
+            ],
+            "sample": [
+              [
+                [
+                  252,
+                  201,
+                  83
+                ],
+                1280
+              ],
+              [
+                [
+                  232,
+                  197,
+                  110
+                ],
+                1661
+              ]
+            ],
+            "deltaE": 16.67,
+            "rawDeltaE": 20.85
+          },
+          "dark-outer-flight-feathers": {
+            "normalizedCrop": [
+              0.367,
+              0.851,
+              0.9,
+              0.917
+            ],
+            "sample": [
+              [
+                [
+                  87,
+                  96,
+                  105
+                ],
+                1309
+              ],
+              [
+                [
+                  103,
+                  107,
+                  114
+                ],
+                2166
+              ]
+            ],
+            "deltaE": 5.36,
+            "rawDeltaE": 35.92
+          },
+          "feather-ridge-and-quills": {
+            "normalizedCrop": [
+              0.366,
+              0.879,
+              0.513,
+              0.903
+            ],
+            "sample": [
+              [
+                [
+                  81,
+                  76,
+                  78
+                ],
+                719
+              ],
+              [
+                [
+                  102,
+                  101,
+                  109
+                ],
+                1031
+              ]
+            ],
+            "deltaE": 11.0,
+            "rawDeltaE": 35.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11392, 126]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11291, 121]"
+      ],
+      "renderHash": "534f27f010b5775c",
+      "passId": "interaction-pass"
+    },
+    {
+      "passed": true,
+      "checks": {
+        "silhouetteIoU": 0.9666,
+        "aspectRatioDelta": 0.0056,
+        "scaleDelta": 0.0056,
+        "bilateralSymmetryError": 0.2437,
+        "colorDelta": {
+          "checked": 16,
+          "maxDeltaE": 16.67,
+          "perComponent": [
+            {
+              "componentId": "high-left-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "low-right-perch-post",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-top-rail",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "tilted-burlap-shell",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "footings-and-base-shoes",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "short-kick-braces",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "crooked-lower-crossbar",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "long-diagonal-brace",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "joinery-pins",
+              "deltaE": 4.82
+            },
+            {
+              "componentId": "rolled-sack-collar",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "inner-sack-lining",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "hand-stitched-sack-seam",
+              "deltaE": 6.4
+            },
+            {
+              "componentId": "corn-in-sack",
+              "deltaE": 9.5
+            },
+            {
+              "componentId": "scattered-corn-kernels",
+              "deltaE": 16.67
+            },
+            {
+              "componentId": "dark-outer-flight-feathers",
+              "deltaE": 5.36
+            },
+            {
+              "componentId": "feather-ridge-and-quills",
+              "deltaE": 11.0
+            }
+          ],
+          "gated": true
+        },
+        "localizedMaterialCheck": {
+          "corn-in-sack": {
+            "normalizedCrop": [
+              0.665,
+              0.543,
+              0.835,
+              0.647
+            ],
+            "sample": [
+              [
+                [
+                  226,
+                  169,
+                  80
+                ],
+                6836
+              ],
+              [
+                [
+                  218,
+                  174,
+                  98
+                ],
+                4575
+              ]
+            ],
+            "deltaE": 9.5,
+            "rawDeltaE": 20.85
+          },
+          "scattered-corn-kernels": {
+            "normalizedCrop": [
+              0.406,
+              0.833,
+              0.914,
+              0.911
+            ],
+            "sample": [
+              [
+                [
+                  252,
+                  201,
+                  83
+                ],
+                1280
+              ],
+              [
+                [
+                  232,
+                  197,
+                  110
+                ],
+                1661
+              ]
+            ],
+            "deltaE": 16.67,
+            "rawDeltaE": 20.85
+          },
+          "dark-outer-flight-feathers": {
+            "normalizedCrop": [
+              0.367,
+              0.851,
+              0.9,
+              0.917
+            ],
+            "sample": [
+              [
+                [
+                  87,
+                  96,
+                  105
+                ],
+                1309
+              ],
+              [
+                [
+                  103,
+                  107,
+                  114
+                ],
+                2166
+              ]
+            ],
+            "deltaE": 5.36,
+            "rawDeltaE": 35.92
+          },
+          "feather-ridge-and-quills": {
+            "normalizedCrop": [
+              0.366,
+              0.879,
+              0.513,
+              0.903
+            ],
+            "sample": [
+              [
+                [
+                  81,
+                  76,
+                  78
+                ],
+                719
+              ],
+              [
+                [
+                  102,
+                  101,
+                  109
+                ],
+                1031
+              ]
+            ],
+            "deltaE": 11.0,
+            "rawDeltaE": 35.92
+          }
+        }
+      },
+      "failures": [],
+      "maskWarnings": [
+        "reference: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11392, 126]",
+        "render: Separate lantern or bracket projections retained in silhouette measurement; significant foreground components: [11291, 121]"
+      ],
+      "renderHash": "534f27f010b5775c",
+      "passId": "optimization-pass"
+    }
+  ],
+  "glbExports": [
+    {
+      "variant": "neutral",
+      "file": "../../../../tools/map_generation/harvest_valley/camp_crow_perch.glb",
+      "meshCount": 3,
+      "triangleCount": 4938,
+      "sha256": "f4baf385929dc63c107f16a19fdac9a843fe5cf0718312e4d78f56bd58d11b3e"
+    }
+  ],
+  "assetVerification": {
+    "method": "Blender imported both the mesh and baked textures. Babylon.js loaded and rendered every export.",
+    "dimensionsXYZ": [
+      2.5,
+      2.2,
+      1.8
+    ],
+    "palette": {
+      "silhouetteIoU": 0.9666,
+      "aspectRatioDelta": 0.0056,
+      "scaleDelta": 0.0056,
+      "bilateralSymmetryError": 0.2437,
+      "colorDelta": {
+        "checked": 16,
+        "maxDeltaE": 16.67,
+        "perComponent": [
+          {
+            "componentId": "high-left-perch-post",
+            "deltaE": 4.82
+          },
+          {
+            "componentId": "low-right-perch-post",
+            "deltaE": 4.82
+          },
+          {
+            "componentId": "crooked-top-rail",
+            "deltaE": 4.82
+          },
+          {
+            "componentId": "tilted-burlap-shell",
+            "deltaE": 6.4
+          },
+          {
+            "componentId": "footings-and-base-shoes",
+            "deltaE": 4.82
+          },
+          {
+            "componentId": "short-kick-braces",
+            "deltaE": 4.82
+          },
+          {
+            "componentId": "crooked-lower-crossbar",
+            "deltaE": 4.82
+          },
+          {
+            "componentId": "long-diagonal-brace",
+            "deltaE": 4.82
+          },
+          {
+            "componentId": "joinery-pins",
+            "deltaE": 4.82
+          },
+          {
+            "componentId": "rolled-sack-collar",
+            "deltaE": 6.4
+          },
+          {
+            "componentId": "inner-sack-lining",
+            "deltaE": 6.4
+          },
+          {
+            "componentId": "hand-stitched-sack-seam",
+            "deltaE": 6.4
+          },
+          {
+            "componentId": "corn-in-sack",
+            "deltaE": 9.5
+          },
+          {
+            "componentId": "scattered-corn-kernels",
+            "deltaE": 16.67
+          },
+          {
+            "componentId": "dark-outer-flight-feathers",
+            "deltaE": 5.36
+          },
+          {
+            "componentId": "feather-ridge-and-quills",
+            "deltaE": 11.0
+          }
+        ],
+        "gated": true
+      },
+      "localizedMaterialCheck": {
+        "corn-in-sack": {
+          "normalizedCrop": [
+            0.665,
+            0.543,
+            0.835,
+            0.647
+          ],
+          "sample": [
+            [
+              [
+                226,
+                169,
+                80
+              ],
+              6836
+            ],
+            [
+              [
+                218,
+                174,
+                98
+              ],
+              4575
+            ]
+          ],
+          "deltaE": 9.5,
+          "rawDeltaE": 20.85
+        },
+        "scattered-corn-kernels": {
+          "normalizedCrop": [
+            0.406,
+            0.833,
+            0.914,
+            0.911
+          ],
+          "sample": [
+            [
+              [
+                252,
+                201,
+                83
+              ],
+              1280
+            ],
+            [
+              [
+                232,
+                197,
+                110
+              ],
+              1661
+            ]
+          ],
+          "deltaE": 16.67,
+          "rawDeltaE": 20.85
+        },
+        "dark-outer-flight-feathers": {
+          "normalizedCrop": [
+            0.367,
+            0.851,
+            0.9,
+            0.917
+          ],
+          "sample": [
+            [
+              [
+                87,
+                96,
+                105
+              ],
+              1309
+            ],
+            [
+              [
+                103,
+                107,
+                114
+              ],
+              2166
+            ]
+          ],
+          "deltaE": 5.36,
+          "rawDeltaE": 35.92
+        },
+        "feather-ridge-and-quills": {
+          "normalizedCrop": [
+            0.366,
+            0.879,
+            0.513,
+            0.903
+          ],
+          "sample": [
+            [
+              [
+                81,
+                76,
+                78
+              ],
+              719
+            ],
+            [
+              [
+                102,
+                101,
+                109
+              ],
+              1031
+            ]
+          ],
+          "deltaE": 11.0,
+          "rawDeltaE": 35.92
+        }
+      }
+    },
+    "build": "Model authored in one TypeScript module and reviewed against its generated reference. Shipping GLBs are batched by material.",
+    "optionalFeatures": "Static orchard perch with an actual folded sack mouth, edible crop shapes and decorative feather meshes.",
+    "sackAndPerchIntegrity": {
+      "burlapOpeningDepths": [
+        0.2144,
+        0.2232,
+        0.235,
+        0.2143,
+        0.217,
+        0.2425,
+        0.1901,
+        0.2073,
+        0.211
+      ],
+      "perchContacts": {
+        "Tall warped left support": 54,
+        "Short inward leaning support": 54
+      },
+      "cornInSack": 48,
+      "groundKernels": 25,
+      "featherVanes": 2
+    },
+    "reviewReference": "./camp_crow_perch_aligned.jpg",
+    "reviewReferenceNote": "The original concept guided the design. The aligned paint-over preserves the fixed model pose for color and silhouette review."
+  }
+}

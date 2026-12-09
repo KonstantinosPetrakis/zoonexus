@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color: #080b10;">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zoonexus Promo Director</title>
+    <style>
+      html,
+      body,
+      #promo-root {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background-color: #080b10;
+        user-select: none;
+        cursor: none;
+      }
+
+      /* Clean Victory End-Slate: keep crest, title & subtitle, hide lobby countdown/button */
+      .promo-clean-victory .game-over-actions {
+        display: none !important;
+      }
+      .promo-clean-victory .game-over-modal {
+        padding-bottom: 40px;
+      }
+
+      /* Hide unimplemented interactive controls/popups in promo HUD recording */
+      .promo-hud-mode .hv-top-actions {
+        display: none !important;
+      }
+      .promo-hud-mode .shop-trigger-btn {
+        cursor: default;
+      }
+
+      /* Responsive HUD scaling for 9:16 vertical captures */
+      .promo-aspect-9-16 .hud-overlay .hud-bottom {
+        transform: translateX(-50%) scale(0.68);
+        transform-origin: bottom center;
+      }
+      .promo-aspect-9-16 .hud-overlay .hud-bottom-left {
+        transform: scale(0.68);
+        transform-origin: bottom left;
+        left: 10px;
+        bottom: 132px;
+      }
+      .promo-aspect-9-16 .hud-overlay .hud-bottom-right {
+        transform: scale(0.56);
+        transform-origin: bottom right;
+        right: 10px;
+        bottom: 132px;
+      }
+      .promo-aspect-9-16 .hud-overlay .hud-header {
+        transform: scale(0.82);
+        transform-origin: top center;
+      }
+
+      .promo-logo-stage {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 40;
+      }
+    </style>
+  </head>
+  <body oncontextmenu="return false;">
+    <div id="promo-root"></div>
+    <script type="module" src="/@fs/__PROMO_MAIN_PATH__"></script>
+  </body>
+</html>
