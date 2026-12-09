@@ -56,7 +56,7 @@ Run `pnpm championgen kikicha` to export Kikicha’s unrigged T-pose beside its 
 | `pnpm build:website` | Builds the `@zoonexus/website` static site (`packages/website/dist/`) |
 | `pnpm build:app` | Packages desktop release archives (`.zip` / `.tar.gz`) + `zoonexus-web.zip` and cleans raw client files (`--app [win\|linux\|mac\|all]`) |
 | `pnpm build:client` | Packages `dist/zoonexus-web.zip` and desktop release archives for Windows, Linux, and macOS |
-| `pnpm build:server` | Builds Node SEA standalone server executables (`--server [win\|linux\|mac\|all]`; also `:win`, `:linux`, `:mac`) |
+| `pnpm build:server` | Builds Node SEA standalone server executables (`--server [win\|linux\|mac\|all]`; also `:win`, `:linux` for x64+arm64, `:mac`) |
 | `pnpm build:all` | Builds everything (`build:client` + `build:server` for Windows, Linux, and macOS) |
 | `pnpm typecheck` | Typechecks monorepo packages and tooling scripts |
 | `pnpm modelgen [asset-id]` | Generates all prop, projectile, and accessory GLBs, or the GLBs for a selected asset |

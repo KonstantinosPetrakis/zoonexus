@@ -42,6 +42,39 @@ jobs:
       - name: Typecheck workspace and tooling
         run: pnpm typecheck
 
+      - name: Cache generated modelgen 3D assets
+        id: modelgen-cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            packages/client/public/models/projectiles
+            packages/client/public/models/vfx
+            tools/map_generation/harvest_valley
+          key: modelgen-assets-v1-${{ hashFiles('tools/asset_generation/props/**', 'tools/asset_generation/projectiles/**', 'tools/asset_generation/accessories/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
+
+      - name: Cache Playwright Chromium
+        if: steps.modelgen-cache.outputs.cache-hit != 'true'
+        id: playwright-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-v1-${{ hashFiles('pnpm-lock.yaml') }}
+          restore-keys: playwright-chromium-v1-
+
+      - name: Install Playwright Chromium & OS dependencies
+        if: steps.modelgen-cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.playwright-cache.outputs.cache-hit }}" = "true" ]; then
+            pnpm exec playwright install-deps chromium
+          else
+            pnpm exec playwright install --with-deps chromium
+          fi
+
+      - name: Generate 3D props, projectiles & VFX assets
+        if: steps.modelgen-cache.outputs.cache-hit != 'true'
+        run: pnpm modelgen
+
       - name: Run all test suites
         run: pnpm test
 
@@ -128,19 +161,25 @@ jobs:
       - name: Setup workspace
         uses: ./.github/actions/setup-workspace
 
-      - name: Cache generated 3D assets
-        id: assets-cache
+      - name: Cache generated modelgen 3D assets
+        id: modelgen-cache
         uses: actions/cache@v4
         with:
           path: |
-            packages/client/public/models/harvest_valley.glb
             packages/client/public/models/projectiles
             packages/client/public/models/vfx
             tools/map_generation/harvest_valley
-          key: generated-assets-v1-${{ hashFiles('tools/asset_generation/props/**', 'tools/asset_generation/projectiles/**', 'tools/asset_generation/accessories/**', 'tools/map_generation/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
+          key: modelgen-assets-v1-${{ hashFiles('tools/asset_generation/props/**', 'tools/asset_generation/projectiles/**', 'tools/asset_generation/accessories/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
+
+      - name: Cache baked Harvest Valley arena GLB
+        id: mapgen-cache
+        uses: actions/cache@v4
+        with:
+          path: packages/client/public/models/harvest_valley.glb
+          key: mapgen-assets-v1-${{ hashFiles('tools/asset_generation/props/**', 'tools/map_generation/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
 
       - name: Cache Playwright Chromium
-        if: steps.assets-cache.outputs.cache-hit != 'true'
+        if: steps.modelgen-cache.outputs.cache-hit != 'true'
         id: playwright-cache
         uses: actions/cache@v4
         with:
@@ -149,7 +188,7 @@ jobs:
           restore-keys: playwright-chromium-v1-
 
       - name: Install Playwright Chromium & OS dependencies
-        if: steps.assets-cache.outputs.cache-hit != 'true'
+        if: steps.modelgen-cache.outputs.cache-hit != 'true'
         run: |
           set -euo pipefail
           if [ "${{ steps.playwright-cache.outputs.cache-hit }}" = "true" ]; then
@@ -158,8 +197,12 @@ jobs:
             pnpm exec playwright install --with-deps chromium
           fi
 
+      - name: Generate 3D props, projectiles & VFX assets
+        if: steps.modelgen-cache.outputs.cache-hit != 'true'
+        run: pnpm modelgen
+
       - name: Cache Blender ${{ env.BLENDER_VERSION }} LTS tarball
-        if: steps.assets-cache.outputs.cache-hit != 'true'
+        if: steps.mapgen-cache.outputs.cache-hit != 'true'
         id: blender-cache
         uses: actions/cache@v4
         with:
@@ -167,7 +210,7 @@ jobs:
           key: blender-${{ env.BLENDER_VERSION }}-linux-x64-v1
 
       - name: Setup Blender ${{ env.BLENDER_VERSION }} LTS (headless)
-        if: steps.assets-cache.outputs.cache-hit != 'true'
+        if: steps.mapgen-cache.outputs.cache-hit != 'true'
         run: |
           set -euo pipefail
           sudo apt-get update
@@ -186,12 +229,9 @@ jobs:
           echo "${BLENDER_DIR}" >> "$GITHUB_PATH"
           "${BLENDER_DIR}/blender" --version
 
-      - name: Generate 3D props, projectiles, VFX & Harvest Valley arena
-        if: steps.assets-cache.outputs.cache-hit != 'true'
-        run: |
-          set -euo pipefail
-          pnpm modelgen
-          pnpm mapgen
+      - name: Bake Harvest Valley arena GLB
+        if: steps.mapgen-cache.outputs.cache-hit != 'true'
+        run: pnpm mapgen
 
       - name: Verify generated 3D assets
         run: |
@@ -244,14 +284,16 @@ jobs:
           pnpm build:server:linux
           pnpm build:server:win
 
-      - name: Smoke-test Linux server executable
+      - name: Smoke-test Linux server executables
         env:
           EXPECTED_VERSION: ${{ needs.verify.outputs.version }}
         run: |
           set -euo pipefail
           VERSION_OUT=$(./dist/zoonexus-server-linux_x64 --version)
-          echo "Linux server reports: ${VERSION_OUT}"
+          echo "Linux x64 server reports: ${VERSION_OUT}"
           [[ "${VERSION_OUT}" == *"v${EXPECTED_VERSION}"* ]]
+          test -s ./dist/zoonexus-server-linux_arm64
+          file ./dist/zoonexus-server-linux_arm64 | grep -q "ARM aarch64"
 
       - name: Upload Linux & Windows server artifacts
         uses: actions/upload-artifact@v4
@@ -259,6 +301,7 @@ jobs:
           name: server-linux-win
           path: |
             dist/zoonexus-server-linux_x64
+            dist/zoonexus-server-linux_arm64
             dist/zoonexus-server-win_x64.exe
           if-no-files-found: error
           retention-days: 1
@@ -344,6 +387,7 @@ jobs:
             "zoonexus-server-mac_arm64"
             "zoonexus-server-mac_x64"
             "zoonexus-server-linux_x64"
+            "zoonexus-server-linux_arm64"
           )
 
           for asset in "${REQUIRED_ASSETS[@]}"; do

@@ -51,6 +51,17 @@ const SERVER_SEA_TARGETS: readonly SeaTargetSpec[] = [
     isMac: false,
   },
   {
+    id: 'linux-arm64',
+    platform: 'linux',
+    archiveName: (version) => `node-${version}-linux-arm64.tar.gz`,
+    archiveType: 'tar.gz',
+    binaryPathInArchive: 'bin/node',
+    outputFileName: 'zoonexus-server-linux_arm64',
+    hostPlatform: 'linux',
+    hostArch: 'arm64',
+    isMac: false,
+  },
+  {
     id: 'mac-arm64',
     platform: 'mac',
     archiveName: (version) => `node-${version}-darwin-arm64.tar.gz`,
