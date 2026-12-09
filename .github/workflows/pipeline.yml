@@ -24,7 +24,7 @@ jobs:
   verify:
     name: Verify (Version, Typecheck & Tests)
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     outputs:
       version: ${{ steps.release-check.outputs.version }}
       tag: ${{ steps.release-check.outputs.tag }}
@@ -42,18 +42,17 @@ jobs:
       - name: Typecheck workspace and tooling
         run: pnpm typecheck
 
-      - name: Cache generated modelgen 3D assets
-        id: modelgen-cache
+      - name: Cache generated VFX & projectile 3D assets
+        id: vfx-cache
         uses: actions/cache@v4
         with:
           path: |
             packages/client/public/models/projectiles
             packages/client/public/models/vfx
-            tools/map_generation/harvest_valley
-          key: modelgen-assets-v1-${{ hashFiles('tools/asset_generation/props/**', 'tools/asset_generation/projectiles/**', 'tools/asset_generation/accessories/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
+          key: vfx-assets-v1-${{ hashFiles('tools/asset_generation/projectiles/**', 'tools/asset_generation/accessories/fx_ignatius_spell_shapes/**', 'tools/asset_generation/accessories/gear_lily_burrow_trap/**', 'tools/asset_generation/accessories/gear_lily_harvest_carrot/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
 
       - name: Cache Playwright Chromium
-        if: steps.modelgen-cache.outputs.cache-hit != 'true'
+        if: steps.vfx-cache.outputs.cache-hit != 'true'
         id: playwright-cache
         uses: actions/cache@v4
         with:
@@ -62,18 +61,27 @@ jobs:
           restore-keys: playwright-chromium-v1-
 
       - name: Install Playwright Chromium & OS dependencies
-        if: steps.modelgen-cache.outputs.cache-hit != 'true'
+        if: steps.vfx-cache.outputs.cache-hit != 'true'
+        env:
+          DEBIAN_FRONTEND: noninteractive
         run: |
           set -euo pipefail
+          sudo tee /etc/apt/apt.conf.d/99ci-timeouts >/dev/null <<'EOF'
+          Acquire::ForceIPv4 "true";
+          Acquire::http::Timeout "20";
+          Acquire::https::Timeout "20";
+          Acquire::Retries "3";
+          DPkg::Lock::Timeout "60";
+          EOF
           if [ "${{ steps.playwright-cache.outputs.cache-hit }}" = "true" ]; then
             pnpm exec playwright install-deps chromium
           else
             pnpm exec playwright install --with-deps chromium
           fi
 
-      - name: Generate 3D props, projectiles & VFX assets
-        if: steps.modelgen-cache.outputs.cache-hit != 'true'
-        run: pnpm modelgen
+      - name: Generate projectile & VFX 3D assets
+        if: steps.vfx-cache.outputs.cache-hit != 'true'
+        run: pnpm exec tsx scripts/modelgen/cli.ts vfx
 
       - name: Run all test suites
         run: pnpm test
@@ -150,7 +158,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: verify
     if: needs.verify.outputs.should_release == 'true'
-    timeout-minutes: 25
+    timeout-minutes: 30
     env:
       BLENDER_VERSION: '5.2.2'
       BLENDER_SERIES: '5.2'
@@ -161,15 +169,21 @@ jobs:
       - name: Setup workspace
         uses: ./.github/actions/setup-workspace
 
-      - name: Cache generated modelgen 3D assets
-        id: modelgen-cache
+      - name: Cache generated VFX & projectile 3D assets
+        id: vfx-cache
         uses: actions/cache@v4
         with:
           path: |
             packages/client/public/models/projectiles
             packages/client/public/models/vfx
-            tools/map_generation/harvest_valley
-          key: modelgen-assets-v1-${{ hashFiles('tools/asset_generation/props/**', 'tools/asset_generation/projectiles/**', 'tools/asset_generation/accessories/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
+          key: vfx-assets-v1-${{ hashFiles('tools/asset_generation/projectiles/**', 'tools/asset_generation/accessories/fx_ignatius_spell_shapes/**', 'tools/asset_generation/accessories/gear_lily_burrow_trap/**', 'tools/asset_generation/accessories/gear_lily_harvest_carrot/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
+
+      - name: Cache generated map prop 3D assets
+        id: props-cache
+        uses: actions/cache@v4
+        with:
+          path: tools/map_generation/harvest_valley
+          key: props-assets-v1-${{ hashFiles('tools/asset_generation/props/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
 
       - name: Cache baked Harvest Valley arena GLB
         id: mapgen-cache
@@ -179,7 +193,7 @@ jobs:
           key: mapgen-assets-v1-${{ hashFiles('tools/asset_generation/props/**', 'tools/map_generation/**', 'scripts/modelgen/**', 'scripts/asset_folders.ts') }}
 
       - name: Cache Playwright Chromium
-        if: steps.modelgen-cache.outputs.cache-hit != 'true'
+        if: steps.vfx-cache.outputs.cache-hit != 'true' || steps.props-cache.outputs.cache-hit != 'true'
         id: playwright-cache
         uses: actions/cache@v4
         with:
@@ -188,18 +202,31 @@ jobs:
           restore-keys: playwright-chromium-v1-
 
       - name: Install Playwright Chromium & OS dependencies
-        if: steps.modelgen-cache.outputs.cache-hit != 'true'
+        if: steps.vfx-cache.outputs.cache-hit != 'true' || steps.props-cache.outputs.cache-hit != 'true'
+        env:
+          DEBIAN_FRONTEND: noninteractive
         run: |
           set -euo pipefail
+          sudo tee /etc/apt/apt.conf.d/99ci-timeouts >/dev/null <<'EOF'
+          Acquire::ForceIPv4 "true";
+          Acquire::http::Timeout "20";
+          Acquire::https::Timeout "20";
+          Acquire::Retries "3";
+          DPkg::Lock::Timeout "60";
+          EOF
           if [ "${{ steps.playwright-cache.outputs.cache-hit }}" = "true" ]; then
             pnpm exec playwright install-deps chromium
           else
             pnpm exec playwright install --with-deps chromium
           fi
 
-      - name: Generate 3D props, projectiles & VFX assets
-        if: steps.modelgen-cache.outputs.cache-hit != 'true'
-        run: pnpm modelgen
+      - name: Generate projectile & VFX 3D assets
+        if: steps.vfx-cache.outputs.cache-hit != 'true'
+        run: pnpm exec tsx scripts/modelgen/cli.ts vfx
+
+      - name: Generate map prop 3D assets
+        if: steps.props-cache.outputs.cache-hit != 'true'
+        run: pnpm exec tsx scripts/modelgen/cli.ts props
 
       - name: Cache Blender ${{ env.BLENDER_VERSION }} LTS tarball
         if: steps.mapgen-cache.outputs.cache-hit != 'true'
@@ -211,8 +238,17 @@ jobs:
 
       - name: Setup Blender ${{ env.BLENDER_VERSION }} LTS (headless)
         if: steps.mapgen-cache.outputs.cache-hit != 'true'
+        env:
+          DEBIAN_FRONTEND: noninteractive
         run: |
           set -euo pipefail
+          sudo tee /etc/apt/apt.conf.d/99ci-timeouts >/dev/null <<'EOF'
+          Acquire::ForceIPv4 "true";
+          Acquire::http::Timeout "20";
+          Acquire::https::Timeout "20";
+          Acquire::Retries "3";
+          DPkg::Lock::Timeout "60";
+          EOF
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             libx11-6 libxi6 libxrender1 libxxf86vm1 libxfixes3 libgl1 libsm6 libxkbcommon0

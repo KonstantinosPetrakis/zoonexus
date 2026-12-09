@@ -39,12 +39,17 @@ async function readModelExports(file: string): Promise<ModelExport[]> {
   return glbExports;
 }
 
-async function getModelJobs(groups: readonly AssetGroup[], assetId?: string): Promise<ModelJob[]> {
+async function getModelJobs(
+  groups: readonly AssetGroup[],
+  assetId?: string,
+  vfxOnly: boolean = false
+): Promise<ModelJob[]> {
   const jobs: ModelJob[] = [];
   const destinations = new Set<string>();
   const assets = (await Promise.all(groups.map(listAssetFolders))).flat();
   for (const { id, folder, group } of assets) {
     if (assetId !== undefined && assetId !== id) continue;
+    if (vfxOnly && group === 'accessories' && !CLIENT_VFX_ACCESSORIES.has(id)) continue;
     const files = (await fs.readdir(folder, { withFileTypes: true }))
       .filter((file) => file.isFile())
       .map((file) => file.name);
@@ -150,13 +155,16 @@ async function publish(jobs: ModelJob[]) {
 
 async function main() {
   const [category, assetId, ...rest] = process.argv.slice(2);
+  const vfxOnly = category === 'vfx';
   const groups = category === 'models'
     ? ['props', 'projectiles', 'accessories'] as const
-    : assetGroups.filter((name) => name === category);
+    : vfxOnly
+      ? ['projectiles', 'accessories'] as const
+      : assetGroups.filter((name) => name === category);
   if (groups.length === 0 || rest.length > 0) {
-    throw new Error('Use pnpm modelgen [asset-id] or pnpm championgen [asset-id]');
+    throw new Error('Use pnpm modelgen [asset-id], tsx scripts/modelgen/cli.ts vfx, or pnpm championgen [asset-id]');
   }
-  await publish(await getModelJobs(groups, assetId));
+  await publish(await getModelJobs(groups, assetId, vfxOnly));
 }
 
 void main();
