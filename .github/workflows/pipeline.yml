@@ -344,7 +344,7 @@ jobs:
 
   build-server-mac:
     name: Build Server Binaries (macOS arm64 & x64)
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     needs: verify
     if: needs.verify.outputs.should_release == 'true'
     timeout-minutes: 15
@@ -365,14 +365,18 @@ jobs:
       - name: Build macOS Node SEA server executables (with native codesign)
         run: pnpm build:server:mac
 
-      - name: Smoke-test macOS arm64 server executable
+      - name: Smoke-test macOS x64 & verify arm64 codesign
         env:
           EXPECTED_VERSION: ${{ needs.verify.outputs.version }}
         run: |
           set -euo pipefail
-          VERSION_OUT=$(./dist/zoonexus-server-mac_arm64 --version)
-          echo "macOS arm64 server reports: ${VERSION_OUT}"
+          VERSION_OUT=$(./dist/zoonexus-server-mac_x64 --version)
+          echo "macOS x64 server reports: ${VERSION_OUT}"
           [[ "${VERSION_OUT}" == *"v${EXPECTED_VERSION}"* ]]
+          test -s ./dist/zoonexus-server-mac_arm64
+          file ./dist/zoonexus-server-mac_arm64 | grep -q "arm64"
+          codesign --verify --verbose=2 ./dist/zoonexus-server-mac_arm64
+          codesign --verify --verbose=2 ./dist/zoonexus-server-mac_x64
 
       - name: Upload macOS server artifacts
         uses: actions/upload-artifact@v4

@@ -166,7 +166,7 @@ When running as a standalone Node SEA executable, `.env` discovery checks `proce
 
 > [!NOTE]
 > **Cross-building macOS Node SEA binaries (`pnpm build:server:mac`):**
-> On a macOS host, `codesign --remove-signature` and `codesign --force --sign -` run automatically. When cross-building `mac` targets from Windows or Linux, `postject` injects the SEA blob without Apple's `codesign` tool, so Apple Silicon Macs will require `codesign --force --sign - dist/zoonexus-server-mac_arm64` (or building on a `macos-latest` CI runner) before execution.
+> On a macOS host, `codesign --remove-signature` and `codesign --force --sign -` run automatically. When cross-building `mac` targets from Windows or Linux, `postject` injects the SEA blob without Apple's `codesign` tool, so Apple Silicon Macs will require `codesign --force --sign - dist/zoonexus-server-mac_arm64` (or building on a macOS CI runner such as `macos-15-intel`) before execution.
 
 See [`.env.example`](../.env.example) for the complete list of client, server, audio, and graphics environment variables.
 
@@ -197,5 +197,5 @@ The unified workflow [`.github/workflows/pipeline.yml`](../.github/workflows/pip
 2. **Version-Gated Releases (`build-client`, `build-server-linux-win`, `build-server-mac`, `publish-release`)**:
    - Checks whether GitHub Release `v<version>` (from root `package.json`) already exists.
    - **If already released**: Omits the heavy binary builds/release (logging `Omitting release: version x.x.x is already released.`) and runs a fast `pnpm build:web` bundle check instead.
-   - **If not yet released** (or manually triggered with `force_release: true`): Regenerates/restores cached 3D `.glb` assets (`pnpm modelgen && pnpm mapgen`), builds all Windows/Linux/macOS client & server binaries (with native `codesign` on `macos-latest`), smoke-tests the server binaries, verifies the 8 website download filenames, generates `SHA256SUMS.txt`, and publishes GitHub Release `v<version>`.
+   - **If not yet released** (or manually triggered with `force_release: true`): Regenerates/restores cached 3D `.glb` assets (`pnpm modelgen && pnpm mapgen`), builds all Windows/Linux/macOS client & server binaries (with native `codesign` on `macos-15-intel`), smoke-tests the server binaries, verifies the release asset filenames, generates `SHA256SUMS.txt`, and publishes GitHub Release `v<version>`.
 3. **Website Deployment (`build-website` → `deploy-pages`)**: Builds `@zoonexus/website` and deploys to GitHub Pages on `main` after `verify` (and `publish-release`, when triggered) succeeds.
